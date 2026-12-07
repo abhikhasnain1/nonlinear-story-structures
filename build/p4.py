@@ -17,7 +17,7 @@ P("token-net-sync-barriers", "Token net with synchronisation barriers", "multipl
   "sourced",
   D("a1:20,25,A a2:60,25,A j1:100,60,g a3:140,25,A b1:20,95,B b2:60,95,B b3:140,95,B j2:180,60,g",
     "a1-a2 a2-j1 b1-b2 b2-j1 j1-a3,b3:c a3-j2 b3-j2",
-    "Each player moves in their own lane; the diamonds are joint scenes that wait until both tokens are present, then send them apart again.",
+    "Each player moves in their own lane; the locked squares are joint scenes that wait until both tokens are present, then send them apart again.",
     LANES),
   aliases="MUSE | Petri-net story | Places-and-tokens",
   twoPlayer="Native two-player model: set m = 2 for joint scenes and m = 1 for solo scenes; storylets can carry a 'required players' count.")
@@ -179,7 +179,7 @@ P("conversation-hub", "Conversation hub (hub and spoke dialogue)", "dialogue", "
   "hub-and-spoke waterfall nested-hub choice-limited-hub exhaustible-topic-list",
   "br=medium rm=constant st=light rv=free tr=no sel=player-link gt=flag rp=sometimes cy=cycles ps=within-run pv=single pl=one ctl=authored sz=small",
   "sourced",
-  D("s:25,60,s h:80,60,h p1:80,18 p2:125,30 p2b:170,42 p3:125,90 p4:80,102,g v:35,100,v x:180,60,e",
+  D("s:25,60,s h:80,60,h p1:80,18 p2:125,30 p2b:170,42 p3:125,90 p4:80,102,g v:30,80,v x:180,60,e",
     "s-h h-p1,p2,p3:c p1-h:r p2-p2b p2b-h:r p3-h:r p3-v:w v-p4:R h-p4:g p4-h:r h-x:c",
     "Topics radiate from the menu and return to it; finishing one topic unlocks another (diamond); one option exits."),
   aliases="Question hub | Ask-about loop | Hub conversation")
@@ -199,7 +199,7 @@ P("waterfall", "Waterfall conversation", "dialogue", "meso",
   D("n0:15,60,s n1a:50,30 n1b:50,90 n2a:90,15 n2:90,60 n2b:90,105 n3a:130,35 n3b:130,85 end:180,60,e",
     "n0-n1a,n1b:c n1a-n2a,n2:c n1b-n2,n2b:c n2a-n3a n2-n3a,n3b:c n2b-n3b n3a-end n3b-end",
     "Every arrow points right: the talk falls forward through layers, sometimes merging, never returning."),
-  aliases="Forward-only conversation | Linear-with-branches | Funnel (Freed's alias)")
+  aliases="Forward-only conversation | Linear-with-branches")
 
 P("mass-effect-wheel", "Dialogue wheel (tone-coded waterfall)", "dialogue", "meso",
   "A waterfall in which positioned tone options (paragon, neutral, renegade) all advance the talk, plus an Investigate submenu and stat-gated persuasion options.",
@@ -247,7 +247,7 @@ P("choice-limited-hub", "Choice-limited hub (pick budget)", "dialogue", "micro",
   "conversation-hub exhaustible-topic-list unverifiable-judgement",
   "br=medium rm=constant st=light rv=free tr=no sel=player-link gt=quality rp=never cy=cycles ps=within-run pv=single pl=one ctl=authored sz=small",
   "sourced",
-  D("s:20,60,s h:70,60,h o1:70,15 o2:115,25 o3:130,80 o4:110,102 o5:70,105 v:25,102,v e:180,60,e",
+  D("s:20,60,s h:70,60,h o1:70,15 o2:115,25 o3:138,96 o4:110,102 o5:70,105 v:25,102,v e:180,60,e",
     "s-h h-o1,o2,o3,o4,o5:c o1-h:r o2-h:r o3-h:r o4-h:r o5-h:r o1-v:w o5-v:w v-e:R h-e:g",
     "Five topics but a budget: each pick adds to the counter, and when it is full the gate moves the talk on."),
   aliases="Limited picks")
@@ -300,7 +300,7 @@ P("threaded-quips", "Threaded conversation (quips)", "dialogue", "meso",
   "sourced",
   D("q1:25,60,s q2:65,30 q3:65,90,g q4:110,30 q5:110,75 q6:110,105 q7:160,50",
     "q1-q2:o q1-q3:c q3-q5,q6:c q2-q4:o q4-q7:o q5-q7:o",
-    "Dotted arrows are soft 'follows' links; the restrictive question (diamond) allows only its own answers until one is chosen.",
+    "Dotted arrows are soft 'follows' links; the restrictive question (locked square) allows only its own answers until one is chosen.",
     "quip pool,12,8,176,106,pool"),
   aliases="Quip model")
 

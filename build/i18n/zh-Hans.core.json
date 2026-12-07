@@ -1,0 +1,2409 @@
+{
+ "ui": {
+  "Sourced": "有出处",
+  "Partly sourced": "部分有出处",
+  "Unverified": "未核实",
+  "Low writing cost": "写作成本低",
+  "Medium writing cost": "写作成本中等",
+  "High writing cost": "写作成本高",
+  "Very high writing cost": "写作成本很高",
+  "More in the glossary": "术语表中有更多内容",
+  "Diagram of {name}": "{name} 的示意图",
+  "Text description of the diagram": "示意图的文字说明",
+  "Points": "点",
+  "Connections": "连接",
+  "How to read the diagrams": "如何看示意图",
+  "Field Guide to Nonlinear Story Structures": "非线性故事结构图鉴",
+  "Every recurring shape found in branching interactive fiction, games and dialogue, drawn as points and arrows. Each card explains the shape in plain words, shows what it costs to write, plays a tiny sample story, and tells you where the name comes from.": "收录分支互动小说、游戏和对话中反复出现的各种结构，用点和箭头画出来。每张卡片用简单的话解释这种结构，说明写起来要花多少功夫，带一个可以玩的小故事，并告诉你这个名字从哪里来。",
+  "New here? Start here": "第一次来？从这里开始",
+  "Which shapes fit my story?": "哪些结构适合我的故事？",
+  "Glossary": "术语表",
+  "patterns": "种模式",
+  "families": "个家族",
+  "classification axes": "条分类维度",
+  "sources": "个出处",
+  "sourced": "有出处",
+  "partly": "部分有出处",
+  "unverified": "未核实",
+  "Search names, other names, games…": "搜索名称、别名、作品……",
+  "Search patterns": "搜索模式",
+  "Filter by evidence": "按出处筛选",
+  "Any evidence": "任意出处",
+  "Filter by scale": "按规模筛选",
+  "Any scale": "任意规模",
+  "Whole work (macro)": "整部作品（宏观）",
+  "Part of a work (meso)": "作品的一部分（中观）",
+  "Building block (micro)": "基本构件（微观）",
+  "Filter by writing cost": "按写作成本筛选",
+  "Any writing cost": "任意写作成本",
+  "Families": "家族",
+  "All": "全部",
+  "{n} patterns": "{n} 种模式",
+  "No pattern matches. Clear the search or pick another family.": "没有匹配的模式。请清空搜索，或换一个家族。",
+  "Close": "关闭",
+  "Compare": "对比",
+  "Build it": "动手搭建",
+  "Copy link": "复制链接",
+  "Also called": "又称",
+  "Names in other languages": "其他语言中的名称",
+  "Features": "特点",
+  "Sample story": "示例故事",
+  "What it costs to write": "写作成本",
+  "Grows: {g}": "增长方式：{g}",
+  "Keep it small:": "控制规模：",
+  "Structure": "结构",
+  "State and memory": "状态与记忆",
+  "How it plays": "玩起来是什么样",
+  "Strengths": "优点",
+  "Weaknesses": "缺点",
+  "For two players": "双人游玩",
+  "Build it in a free tool": "用免费工具搭建",
+  "Examples": "例子",
+  "Seen in these works": "出现在这些作品中",
+  "Where the name comes from": "名字的由来",
+  "No published source found so far names this shape.": "目前还没有找到为这种结构命名的公开出处。",
+  "What this means": "这是什么意思",
+  "Classification": "分类",
+  "Related shapes": "相关结构",
+  "Go to {n}": "前往 {n}",
+  "The story ends here.": "故事到此结束。",
+  "Back": "返回",
+  "Start again": "重新开始",
+  "Stop": "停止",
+  "Play the suggested path": "按推荐路线游玩",
+  "Step {n}": "第 {n} 步",
+  "This page is being written.": "本页正在撰写中。",
+  "Start here": "从这里开始",
+  "How branching stories are built": "分支故事是怎样搭起来的",
+  "Five parts make every shape": "五个部件组成所有结构",
+  "Every pattern in this guide is a different mix of the same five parts. Learn these and every card becomes readable.": "本指南中的每一种模式，都是同样五个部件的不同组合。学会这五个部件，每张卡片就都能看懂。",
+  "Part {n}": "部件 {n}",
+  "Example:": "例子：",
+  "How to read a card": "如何阅读卡片",
+  "Classification axes": "分类维度",
+  "Scale: macro, meso, micro": "规模：宏观、中观、微观",
+  "How sure we are: evidence levels": "可信程度：出处等级",
+  "Good shapes to look at first": "适合先看的结构",
+  "Browse all patterns": "浏览全部模式",
+  "Build one in a free tool": "用免费工具搭一个",
+  "works as a whole structure": "可以作为整部作品的结构",
+  "made for conversations": "为对话而设计",
+  "a building block you can drop into a scene": "可以放进一个场景的基本构件",
+  "built for more than one player": "为多名玩家设计",
+  "cheap to write": "写起来便宜",
+  "fits a medium budget": "适合中等预算",
+  "rewards a large budget": "预算越大越出彩",
+  "gives replays something new": "重玩时能看到新内容",
+  "satisfying in one reading": "读一遍就能满足",
+  "matches how much storyline is shared": "与共享剧情的多少相符",
+  "the reader picks": "由读者选择",
+  "the game picks fitting scenes": "由游戏挑选合适的场景",
+  "free exploration": "自由探索",
+  "time repeats": "时间会重复",
+  "good for mysteries": "适合推理悬疑",
+  "good for relationships": "适合人物关系",
+  "good for journeys": "适合旅程",
+  "Choose a shape": "选择一种结构",
+  "Answer any of these questions. Skip the ones you are unsure about. Suggestions update as you go, with the reasons for each one.": "回答下面任意问题即可，不确定的可以跳过。建议会随着你的回答更新，并附上每条建议的理由。",
+  "Not sure": "不确定",
+  "Suggestions": "建议",
+  "Answer a question to see suggestions.": "回答一个问题，就能看到建议。",
+  "Why:": "理由：",
+  "Real works": "真实作品",
+  "Lesson:": "启示：",
+  "Shapes it combines": "组合了哪些结构",
+  "Sources": "出处",
+  "How real works combine shapes": "真实作品如何组合结构",
+  "Few works use a single shape. These breakdowns show which shapes a work mixes and what a new author can learn from the mix.": "很少有作品只用一种结构。这些拆解展示了一部作品混合了哪些结构，以及新作者能从中学到什么。",
+  "Tested": "已实测",
+  "Checked against docs": "已对照文档",
+  "Workaround": "变通做法",
+  "Copy code": "复制代码",
+  "No recipe for this tool.": "这个工具没有对应的做法。",
+  "Used to build": "用于搭建",
+  "Build these shapes in free tools": "用免费工具搭建这些结构",
+  "Small recipes for the building blocks most shapes are made of, in six free tools. Each pattern card lists the recipes that build it. Badges say whether a recipe was run in the real tool or checked against its documentation.": "大多数结构都由一些基本构件组成，这里给出这些构件在六种免费工具中的简短做法。每张模式卡片都会列出搭建它要用的做法。标签说明这个做法是在真实工具里运行过，还是对照文档检查过。",
+  "Tool": "工具",
+  "Traditions": "传统",
+  "Story traditions from around the world": "世界各地的故事传统",
+  "This page is being researched.": "本页正在调研中。",
+  "What you can borrow:": "可以借鉴的：",
+  "Care:": "注意：",
+  "Tools and platforms:": "工具与平台：",
+  "Communities:": "社区：",
+  "Older traditions with nonlinear shapes": "具有非线性结构的古老传统",
+  "Interactive fiction around the world": "世界各地的互动小说",
+  "Every term used in this guide, in plain words. Dotted-underlined words on pattern cards link here.": "本指南用到的所有术语，都用简单的话解释。模式卡片上带虚线下划线的词会链接到这里。",
+  "Search the glossary": "搜索术语表",
+  "See also:": "另见：",
+  "No term matches.": "没有匹配的术语。",
+  "Free to read": "免费阅读",
+  "Paywalled": "需付费",
+  "Needs login": "需要登录",
+  "Book or print": "书籍或印刷品",
+  "Link broken": "链接失效",
+  "Not checked": "未检查",
+  "Reading list": "阅读清单",
+  "Every source this guide draws on, marked by whether you can read it for free.": "本指南参考的所有出处，并标明能否免费阅读。",
+  "Any access": "任意获取方式",
+  "Any level": "任意难度",
+  "Beginner": "入门",
+  "Intermediate": "进阶",
+  "Academic": "学术",
+  "cited by {n} patterns": "被 {n} 种模式引用",
+  "Archived copy": "存档副本",
+  "Open the full card": "打开完整卡片",
+  "Compare two shapes": "对比两种结构",
+  "First shape": "第一种结构",
+  "Second shape": "第二种结构",
+  "Where they differ": "不同之处",
+  "Highlighted rows differ.": "高亮的行表示不同。",
+  "Axis": "维度",
+  "Contribute": "参与贡献",
+  "Help improve this guide": "帮助改进本指南",
+  "This guide grows when writers share what they know: a shape it is missing, a source, a tradition, a correction or a better translation.": "作者们分享自己的经验，本指南才能不断完善：缺少的结构、出处、传统、更正或更好的翻译，都欢迎提供。",
+  "Use a simple form": "使用简单表单",
+  "No account needed. Tell us about a shape, a source, a tradition or a mistake.": "无需注册账号。告诉我们一种结构、一个出处、一种传统或一个错误。",
+  "Open the form": "打开表单",
+  "Suggest on GitHub": "在 GitHub 上提建议",
+  "If you have a GitHub account, these forms go straight to the project.": "如果你有 GitHub 账号，这些表单会直接提交到项目中。",
+  "Suggest a new shape": "建议新的结构",
+  "Suggest a tradition or a scene": "建议一种传统或场景",
+  "Suggest a source": "建议一个出处",
+  "Report a mistake": "报告错误",
+  "Improve a translation": "改进翻译",
+  "How to cite": "如何引用",
+  "Copy citation": "复制引用格式",
+  "Credits": "致谢",
+  "The shapes in this guide were named and described by the writers, designers and researchers listed in the reading list. Their names appear on every card that uses their work.": "本指南中的结构，是由阅读清单中列出的作者、设计师和研究者命名并描述的。凡是用到他们成果的卡片，都会写上他们的名字。",
+  "Contributors will be listed here.": "贡献者名单将列在这里。",
+  "About": "关于",
+  "About this guide": "关于本指南",
+  "License": "许可协议",
+  "Text, data and diagrams are shared under Creative Commons Attribution 4.0 (CC BY 4.0): you may copy, adapt and use them, including commercially, as long as you credit this guide. The site code and build scripts are under the MIT License.": "文字、数据和示意图采用知识共享署名 4.0 协议（CC BY 4.0）：只要注明出自本指南，你就可以复制、改编和使用，包括商业用途。网站代码和构建脚本采用 MIT 许可证。",
+  "Changes": "更新记录",
+  "Copied": "已复制",
+  "Menu": "菜单",
+  "Sections": "栏目",
+  "Language": "语言",
+  "This translation is a draft made with machine help and has not yet been reviewed by a native speaker.": "本译文是借助机器翻译完成的草稿，尚未经过母语者审校。",
+  "Help improve it": "帮助改进",
+  "Text, data and diagrams: CC BY 4.0. Code: MIT.": "文字、数据和示意图：CC BY 4.0。代码：MIT。",
+  "Source on GitHub": "GitHub 上的源代码",
+  "Suggest a change": "建议修改",
+  "Last updated {d}.": "最后更新于 {d}。",
+  "Patterns": "模式",
+  "Choose": "选择",
+  "Reading": "阅读",
+  "What are you designing?": "你在设计什么？",
+  "How many people play together?": "几个人一起玩？",
+  "How much can you write?": "你能写多少？",
+  "Should readers play more than once?": "读者应该玩不止一遍吗？",
+  "Should everyone share one main storyline?": "所有人都应该共享一条主线剧情吗？",
+  "Who or what picks what comes next?": "由谁或由什么决定接下来发生什么？",
+  "Should time repeat or loop?": "时间应该重复或循环吗？",
+  "What is your story mostly about?": "你的故事主要讲什么？",
+  "A whole story or game": "一个完整的故事或游戏",
+  "A conversation": "一段对话",
+  "A small part inside a scene": "场景里的一个小部分",
+  "One": "一个人",
+  "Two or more": "两个人或更多",
+  "A short piece, alone": "一个短篇，独自完成",
+  "A medium project": "一个中等规模的项目",
+  "A large project, maybe with a team": "一个大型项目，可能有团队",
+  "Yes, each time should show something new": "是的，每次都应该有新内容",
+  "Once is enough": "一遍就够",
+  "Yes": "是",
+  "Partly": "部分",
+  "No, each reader's story can be very different": "不，每位读者的故事可以差别很大",
+  "The reader picks a choice": "读者做出选择",
+  "The game picks scenes that fit the situation": "游戏挑选符合当前情况的场景",
+  "The reader explores or searches freely": "读者自由探索或搜寻",
+  "No": "否",
+  "Finding out what happened": "弄清发生了什么",
+  "Relationships between people": "人与人之间的关系",
+  "Surviving or travelling through a world": "在一个世界里生存或旅行",
+  "growth-cycles": "成长回环",
+  "player-pick-gated": "玩家挑选（受门槛限制）",
+  "The five parts": "五个部件",
+  "Using this guide": "使用本指南",
+  "Evidence levels": "出处等级",
+  "Scale": "规模",
+  "Diagram points": "示意图中的点",
+  "Diagram arrows": "示意图中的箭头",
+  "Craft terms": "创作术语",
+  "Systems and research": "系统与研究",
+  "Tools, forms and genres": "工具、形式与类型",
+  "macro": "宏观",
+  "meso": "中观",
+  "micro": "微观",
+  "flat": "不增长",
+  "linear": "线性",
+  "branching": "分支式",
+  "exponential": "指数",
+  "pool": "素材池",
+  "beginner": "入门",
+  "intermediate": "进阶",
+  "academic": "学术",
+  "essay": "随笔",
+  "talk": "演讲",
+  "paper": "论文",
+  "book": "书籍",
+  "docs": "文档",
+  "wiki": "维基",
+  "article": "文章",
+  "forum": "论坛"
+ },
+ "patterns": {
+  "linear-sequence": {
+   "name": "线性序列（Linear sequence）",
+   "plain": "玩家按固定顺序一个场景接一个场景地走完故事，就像读一本书，不能选择接下来去哪里。",
+   "costNote": "每个场景只写一次，每位玩家都会读到全部场景。没有任何浪费。",
+   "keepSmall": "把功夫花在每个场景内部的小选择上，比如说什么话，这样不用增加新场景，玩家也能有参与感。"
+  },
+  "deadly-gauntlet": {
+   "name": "致命长廊（Deadly gauntlet）",
+   "plain": "故事沿着一条主路线前进；每一步选错都会让故事提前结束或把玩家送回去，只有小心选择才能走到最后。",
+   "costNote": "每一步增加一个主场景和一个简短的失败场景。失败场景可以写得很短。",
+   "keepSmall": "失败场景只写几行，并让它教会玩家一点东西，这样玩家会觉得公平，而不是随机。"
+  },
+  "friendly-gauntlet": {
+   "name": "友好长廊（Friendly gauntlet）",
+   "plain": "故事沿着一条主路线前进；每一步的支线选择会通向一段短短的绕路，很快回到主路线，而不会结束故事。",
+   "costNote": "每一步增加一个主场景和一段短绕路。因为绕路很快汇合，规模不会失控。",
+   "keepSmall": "每段绕路只写一个短场景，马上汇合；如果想让它产生影响，就让一个被记住的细节把影响带到后面。"
+  },
+  "string-of-pearls": {
+   "name": "珍珠串（带支线的主线，String of pearls）",
+   "plain": "故事只有一条主线，沿途某些地方玩家可以去做可选的支线小旅程，结束后回到离开的地方，不会改变情节。",
+   "costNote": "主线只写一次。每段支线都有自己的场景，但它们都会回来，所以不会成倍增加。",
+   "keepSmall": "先只写主线，再在有时间时一段一段地加入支线；就算一段支线都没有，故事也能成立。"
+  },
+  "predetermined-arc-variations": {
+   "name": "带变体的预定弧线（Predetermined arc with variations）",
+   "plain": "故事总是按同样的顺序经过同样的阶段；玩家选择如何应对每个阶段，失败了就要重来。",
+   "costNote": "每个阶段需要几种不同的解法，但阶段本身不会成倍增加。",
+   "keepSmall": "每个阶段给两种解法，不要给五种，而且两种解法都接到同一个下一阶段。"
+  },
+  "scripted-trajectory-gated-problems": {
+   "name": "带门槛难题的固定路线（Scripted trajectory with gated problems）",
+   "plain": "故事有一条被谜题挡住的固定路线；每解开一个谜题就打开下一部分，结局只有两三种。",
+   "costNote": "情节只写一次，但每个谜题都需要精心设计、提示和测试，免得玩家卡住。",
+   "keepSmall": "谜题少一点，每个谜题附近都放清楚的线索让它公平，结局控制在两个。"
+  },
+  "expressive-choice-spine": {
+   "name": "线性主干上的表达型选择（Expressive choice on a linear spine）",
+   "plain": "故事只走一条路线，但玩家可以选择角色的感受和说话方式，这会改变语气并被记住，却不会改变故事的走向。",
+   "costNote": "每个选择只多写一两句替代台词，所有路线马上回到共同的场景。",
+   "keepSmall": "每个替代选项只写一两句，再用一个被记住的值给后面几句台词添上不同色彩。"
+  },
+  "vignette-structure": {
+   "name": "小故事分章结构（Vignette structure）",
+   "plain": "故事分章节讲述；选择只在章节内部分支，每章都在同一个点结束，只记住少数几件后面用得上的事。",
+   "costNote": "分支只留在一章之内，所以工作量随章节数增长，而不是随每个选择增长。",
+   "keepSmall": "一开始就决定每章要记住哪两三件事，章节之间的其他东西一概不管。"
+  },
+  "cut-scene-alternation": {
+   "name": "过场动画交替（Cut-scene alternation）",
+   "plain": "玩家先玩一小段，然后看一段无法控制、推动情节的过场，再接着玩，如此反复。",
+   "costNote": "情节作为固定场景只写一次。可玩部分增加的是活动，而不是新的故事分支。",
+   "keepSmall": "固定场景写短一点，可玩部分重复利用同一个地点，加一些小的可选活动。"
+  },
+  "time-cave": {
+   "name": "时间洞穴（分支树，Time cave）",
+   "plain": "每个选择都把故事分成新的路线，这些路线再也不会相遇，所以玩家会走到许多截然不同的结局之一。",
+   "costNote": "每个选择都会让你要写的场景数量翻倍。只要三层选择，就已经需要八个结局。",
+   "keepSmall": "只做三四层选择，场景写短，这样才写得完那么多结局。"
+  },
+  "delta": {
+   "name": "三角洲（Delta）",
+   "plain": "故事从一个起点出发，不断扩散出越来越多的可选地点或场景，就像一条河分成许多支流，而且哪一条都不是必去的。",
+   "costNote": "每条新分支都会增加场景，但因为它们是可选的而且很短，你随时可以停止添加。",
+   "keepSmall": "先把前三条支流写完整，再只在读者自然会想看更多的地方加入小的可选场景。"
+  },
+  "sieve": {
+   "name": "筛子（Sieve）",
+   "plain": "几层选择把每位玩家分到几个段落中的一个，玩家接着读与自己的选择相符的那一段。",
+   "costNote": "选择会分支，但有些分支通向同一个段落，所以要写的段落比路线少。",
+   "keepSmall": "尽量让不同路线通向同一个段落，这样只需要写三四个段落。"
+  },
+  "final-choice-fork": {
+   "name": "最终选择分岔（Final choice fork）",
+   "plain": "整个故事所有玩家都一样，直到结尾的最后一个决定，从几个结局中选出一个。",
+   "costNote": "你只写一个故事和几个结局。成本很小，但玩家可能会觉得之前的选择都不重要。",
+   "keepSmall": "让最终的选择从故事中发生过的事情里自然长出来，这样几个结局才显得是靠自己争取来的。"
+  },
+  "branch-and-bottleneck": {
+   "name": "分支与瓶颈（Branch and bottleneck）",
+   "plain": "故事分成不同的路线，然后在所有人都会经历的关键事件处重新汇合，同时游戏会记住之前的选择，用来改变后面的内容。",
+   "costNote": "分支很短而且总会汇合，所以工作量稳步增长。被记住的值让你不用写全新的路线，也能展示差别。",
+   "keepSmall": "每条分支只有一两个场景就汇合，并通过共同场景中几句改动过的台词来展示后果。"
+  },
+  "split-join": {
+   "name": "分开与汇合（菱形，Split/join）",
+   "plain": "一个选择把故事分成两条短路线，然后在同一个场景再次相遇；这是在大故事里使用的小构件。",
+   "costNote": "每次分开会多一条短路线，但两条都在同一个地方结束，所以成本很小。",
+   "keepSmall": "让两条路线一样长，并以相近的情绪到达汇合场景，这样一个场景就能同时接住两条。"
+  },
+  "invisible-bottleneck": {
+   "name": "隐形瓶颈（Invisible bottleneck）",
+   "plain": "故事分成几条再也不会汇合的路线，但每条路线都被写成会走到相似的处境和相似的选择，所以它们感觉是相通的。",
+   "costNote": "每条路线都要完整地写，因为没有共用的部分。让它们形状一致有助于规划，但不会减少写作量。",
+   "keepSmall": "每条路线用同一个大纲，只改细节，这样写第二条路线时可以照着第一条快速写出来。"
+  },
+  "sorting-hat": {
+   "name": "分院帽（共通线到角色线，Sorting hat）",
+   "plain": "所有人从共同的开头出发；在开头快结束时，一个决定把玩家送上几条独立路线中的一条，每条路线大体是一个直线故事。",
+   "costNote": "每条路线几乎都是一个完整的短篇故事，所以每多一条路线，工作量就多一份。",
+   "keepSmall": "先做两条路线，不要做五条，每条路线保持直线，不再分支。"
+  },
+  "vn-early-branching": {
+   "name": "直线型早分支（Straight line, early branching）",
+   "plain": "在一段短暂的共同开头之后，故事很早就分成截然不同的路线，这些路线不断分叉，再也不会相遇。",
+   "costNote": "故事的大部分都在各自的路线里，所以几乎每个场景都只写给一部分玩家。",
+   "keepSmall": "每条路线写短一点，后面的分叉只限于一次在好结局和坏结局之间的快速选择。"
+  },
+  "vn-late-branching": {
+   "name": "直线型晚分支（Straight line, late branching）",
+   "plain": "故事的大部分所有人都一样；途中的小选择悄悄累积，直到最后才决定玩家得到哪个结局。",
+   "costNote": "长长的共同故事只写一次。只有结局是分开的，再加上途中对选择的小反应。",
+   "keepSmall": "在共同故事里只追踪一两个数值，为每种可能的结果各写一个结局。"
+  },
+  "ladder-structure": {
+   "name": "梯子结构（Ladder structure）",
+   "plain": "主线从头走到尾；沿途某些地方玩家可以离开主线，走上一条有自己结局的支路，或者继续走向最终结局。",
+   "costNote": "主线只写一次，每条支路增加一个简短的独立结局。每加一级梯子，工作量就稳步增加一点。",
+   "keepSmall": "每条支路写成两三个场景的简短尾声，而不是一个完整的故事。"
+  },
+  "act-split-mirrored": {
+   "name": "平行分幕（Act split with parallel acts）",
+   "plain": "故事进行到一半时，一个重大选择把它分成两段不同的战役，各自并行发展到两个不同的结局，往往地点相同但事件不同。",
+   "costNote": "分开之后你要写两大段内容，所以后半部分的成本是原来的两倍。",
+   "keepSmall": "两半重复使用同样的地点和角色，只改变你站在哪一边。"
+  },
+  "quest": {
+   "name": "探索任务（Quest）",
+   "plain": "玩家在几条独立路线之间选择，每条路线由相互连接的小场景组成，这些路线后来会一起通向一个或几个胜利结局。",
+   "costNote": "每条路线都是自己的一小簇场景，但路线会在结尾之前汇合，所以结局是共用的。",
+   "keepSmall": "用两条路线，在一个共同的最终场景相遇，把大部分变化放在每一小簇场景里面。"
+  },
+  "funnel": {
+   "name": "漏斗（Funnel）",
+   "plain": "玩家一开始有许多不同的选项，但路线一步步收窄，最后所有人都到达同一个结局。",
+   "costNote": "只有前面部分有变化。路线很快合并，结局只写一次。",
+   "keepSmall": "把变化放在开头，一两个场景后就合并路线，把功夫花在共同的结局上。"
+  },
+  "hourglass": {
+   "name": "沙漏（Hourglass）",
+   "plain": "故事开头有几条路线，然后它们都经过一个共同的中心事件，之后故事再次扩散成几个结局。",
+   "costNote": "开头和结局各有几条分支，但共同的中段让它们不会成倍增加。",
+   "keepSmall": "让中间的事件足够有力，能接在任何一种开头后面，这样它只需要写一次。"
+  },
+  "overview-and-tour": {
+   "name": "概览与导览（Overview and tour）",
+   "plain": "玩家在一条简短的概括路线和一条较长的详细路线之间选择，两者讲的是同样的内容，并到达同一个下一场景。",
+   "costNote": "同样的内容要写两遍，一遍短一遍长。两者都在同一个地方结束。",
+   "keepSmall": "先写长的导览，再从每一部分里保留一句话，组成概览。"
+  },
+  "delayed-branching": {
+   "name": "延迟分支（Delayed branching）",
+   "plain": "选择不会马上改变故事，而是在后台悄悄改变数值，由这些数值决定后来某个时刻的结果。",
+   "costNote": "场景大多是共用的。额外的工作在于后来那些需要检查数值、展示不同结果的时刻。",
+   "keepSmall": "只用一两个数值，只在几个重大时刻检查它们，不要每个场景都检查。"
+  },
+  "hub-and-spoke": {
+   "name": "中心辐射（海葵，Hub and spoke）",
+   "plain": "玩家一次又一次回到同一个中心地点，并从那里选择接下来去哪段短小的冒险，顺序随意。",
+   "costNote": "每条辐条都是一个独立的短故事，所以每加一条辐条，工作量就多一份。它们不会相互叠乘。",
+   "keepSmall": "每条辐条写成一个短小、自成一体的场景，并且不要让辐条的顺序产生影响。"
+  },
+  "hub-final-exam": {
+   "name": "带汇合式期末考的枢纽（Hub with a convergent final exam）",
+   "plain": "玩家从中心基地选择可选任务；最后，终章会检查完成了哪些任务，并逐个人物决定结局如何展开。",
+   "costNote": "每个任务都是自己的故事，而终章必须根据完成情况，为每位帮手准备不同版本。",
+   "keepSmall": "用三四位帮手，每人一个任务，每位帮手的终章时刻只写两个版本：准备好了，或没准备好。"
+  },
+  "open-acts-one-way-gates": {
+   "name": "单向门的开放分幕（Open acts with one-way gates）",
+   "plain": "故事有几个可以自由探索的大区域，每幕一个；玩家一旦穿过通往下一个区域的门，就不能回去。",
+   "costNote": "每一幕都是一个充满可选场景的小型开放区域。因为门是单向的，你永远不需要处理回到旧幕的情况。",
+   "keepSmall": "用两三幕，每幕三个可选场景，并在每扇单向门前清楚地提醒玩家。"
+  },
+  "anthology-hub": {
+   "name": "合集枢纽（框架中的小故事，Anthology hub）",
+   "plain": "玩家在一个框架地点里移动，比如一座房子，每个房间打开一个自成一体的小故事，故事结束时回到框架。",
+   "costNote": "每个小故事都是独立而简短的，所以工作量一个故事一个故事地增加。",
+   "keepSmall": "每个内部故事写两三个场景，再用框架里一条简单的线索把它们串起来。"
+  },
+  "loop-and-grow": {
+   "name": "循环成长（螺旋，Loop and grow）",
+   "plain": "故事不断回到同一个点，比如一天或一套日常，但每转一圈都有东西变了，于是新的选项打开，旧的选项关闭。",
+   "costNote": "每一圈都重复使用同样几个场景。额外的工作是写出随着记忆值增长而变化的内容。",
+   "keepSmall": "用一个三四个场景的短循环，每一轮每个场景只改一两句。"
+  },
+  "ouroboros": {
+   "name": "衔尾蛇（闭合回环，Ouroboros）",
+   "plain": "故事是一个圆：每个场景通向下一个，最后一个又回到第一个，于是玩家重读时会有不同的理解。",
+   "costNote": "只有一条固定的场景链。难点在于让结尾和开头完美衔接。",
+   "keepSmall": "把第一个和最后一个场景一起写，让两者的衔接清楚，读者能感觉到这个圆。"
+  },
+  "cycle": {
+   "name": "回环（Cycle）",
+   "plain": "玩家回到一个已经看过的场景，然后这一次沿着一条之前没有开放的新路线离开。",
+   "costNote": "回程时重复使用场景。你只需加上新的出口，或许再改一句话。",
+   "keepSmall": "让第二次访问的场景有一个明显不同的细节，好让玩家注意到新的出口。"
+  },
+  "joyces-cycle": {
+   "name": "Joyce 回环（Joyce's cycle）",
+   "plain": "玩家重走一条已经读过的路线，文字一模一样，但第一次学到的东西让这些文字有了不同的意思。",
+   "costNote": "场景只写一次，却会被读两次。功夫在于写出在某个发现之后会改变含义的句子。",
+   "keepSmall": "先规划一个关键发现，再写前面的场景，让其中几句话在知道真相后读起来不一样。"
+  },
+  "douglas-cycle": {
+   "name": "Douglas 回环（Douglas's cycle）",
+   "plain": "接近结尾时，玩家进入一个没有出口的小场景圈；再绕一圈，就表示故事（或故事的这一部分）结束了。",
+   "costNote": "只需要几个连成一圈的短场景。功夫在于让这个循环显得平静而有终结感。",
+   "keepSmall": "最后的圆圈只用三四个非常短的场景，让它们安静的重复来完成表达。"
+  },
+  "web-ring": {
+   "name": "网络环（Web ring）",
+   "plain": "几个完整的故事或网站连成一个大圆圈，每个都有一个入口链接和一个出口链接，读者可以绕着它们走一圈。",
+   "costNote": "环上的每一部分都是一部完整的作品，但它们之间的链接很简单。通常由几位作者分担工作。",
+   "keepSmall": "邀请其他作者各写一部分，并约定一个小小的共同主题把它们连起来。"
+  },
+  "contour": {
+   "name": "等高线（Contour）",
+   "plain": "故事形成一个个由紧密相连的场景组成的小簇，玩家在簇内自由移动，簇与簇之间只有少数链接。",
+   "costNote": "每一簇是一小组场景。簇内的链接无论按什么顺序都要讲得通，这需要一些规划。",
+   "keepSmall": "每一簇围绕一个地点或话题搭建，簇与簇之间只用一个链接相连。"
+  },
+  "mobius-loop": {
+   "name": "莫比乌斯环（Mobius loop）",
+   "plain": "故事两次经过同样的事件：第二次玩家看到这些事件的另一面，比如另一个角色的视角，然后再回到第一面。",
+   "costNote": "每个事件要写两遍，每一面一遍。两面必须严丝合缝。",
+   "keepSmall": "只用三四个事件，并且同时写好每个事件的两面，让它们对得上。"
+  },
+  "carousel": {
+   "name": "旋转木马（Carousel）",
+   "plain": "故事按计时重复，比如一个学期：玩家每周选择一些短场景，学期末由一个最终场景结束这个学期，并重新开始计时。",
+   "costNote": "你要为这个学期写一池小场景，再加几个最终场景。随时都可以往池子里加场景。",
+   "keepSmall": "先每周一个场景、两个最终场景，如果玩家想要更多变化，再加每周场景。"
+  },
+  "knowledge-gated-time-loop": {
+   "name": "知识门槛时间循环（Knowledge-gated time loop）",
+   "plain": "世界在固定时间后重启，一切都恢复原样，只有玩家学到的东西除外；知道得更多是唯一的前进方式。",
+   "costNote": "每次循环都重复使用同一个世界，但每个场景都要对玩家可能已知内容的许多种组合作出反应。",
+   "keepSmall": "把世界做小，只设三四个需要学到的关键事实，每个事实恰好打开一扇新门。"
+  },
+  "knowledge-only-loop": {
+   "name": "只保留知识的循环（土拨鼠之日循环，Knowledge-only loop）",
+   "plain": "一个小情境不断重复，比如一个晚上；只有主角和玩家记得之前的循环，当他们知道了新东西时，新的选择就会打开。",
+   "costNote": "场景集合很小并会重复使用，但每个场景都需要为玩家可能知道的内容多写几句。",
+   "keepSmall": "循环只保留在一个地点的几个场景里，每个重要事实在每个场景中多写一句新台词。"
+  },
+  "timed-schedule-loop": {
+   "name": "定时日程循环（Timed schedule loop）",
+   "plain": "故事重复同样的几天，角色们按固定日程行动；时间用完时玩家从头开始，但保留之前获得的少数永久性东西。",
+   "costNote": "每个角色都需要一张完整的时间表，场景在一天中的许多不同时间都要讲得通。",
+   "keepSmall": "用三个角色，每人三个时段，永久解锁的内容只保留两三样。"
+  },
+  "collective-rule-loop": {
+   "name": "集体规则循环（Collective-rule loop）",
+   "plain": "一个小社区重复同样的几天，只要有人打破共同的规则，一切就重新开始；最好的结局需要玩家调查得最深入。",
+   "costNote": "每个村民都需要自己的故事和秘密，而且每个人都可能触发重置，所以要追踪的东西很多。",
+   "keepSmall": "用四个村民，每人一个秘密，只让其中两人能够打破规则。"
+  },
+  "space-time-grid-loop": {
+   "name": "时空网格循环（Space-time grid loop）",
+   "plain": "一天被分成几个时段，分布在几个地点；这一天不断重复，经过多次尝试，玩家规划出一条穿过各个地点和时段的完美路线。",
+   "costNote": "许多“地点加时段”的组合都需要一个场景，而且它们之间的连接要讲得通。",
+   "keepSmall": "最多用三个地点和四个时段，有些组合可以空着，只放一句“这里什么也没发生”。"
+  },
+  "roguelite-narrative-loop": {
+   "name": "肉鸽叙事循环（Roguelite narrative loop）",
+   "plain": "玩家每次挑战失败，都会回到大本营，故事通过那里的对话向前推进，而这些对话取决于到目前为止发生的事。",
+   "costNote": "你要写一大池简短的大本营对话，每段对应不同的情况，让玩家不断看到新的对话。",
+   "keepSmall": "为少数几种情况各写几段对话，再为每个角色写一句通用的兜底台词。"
+  },
+  "re-encounter-loop": {
+   "name": "重逢循环（Re-encounter loop）",
+   "plain": "故事的每一轮都重演同样的开局，但上一轮如何结束，会改变下一轮发生的事。",
+   "costNote": "同样的开局场景会重复使用，但每一轮都需要新的版本来回应过去的结局。",
+   "keepSmall": "只规划三轮，每一轮在开局里改变一个明显的细节。"
+  },
+  "reset-to-earlier": {
+   "name": "回到较早的节点（Reset to an earlier point）",
+   "plain": "玩家走到坏结局时，故事并不停止，而是把玩家送回较早的某个节点，让他们再试一次。",
+   "costNote": "坏结局很短，并会把玩家送回去，所以每个错误只需增加一个小场景。",
+   "keepSmall": "每个坏结局只写几行，暗示更好的选择，然后把玩家送回去。"
+  },
+  "complete-graph": {
+   "name": "完全图（一切相连，Complete graph）",
+   "plain": "每个场景都直接链接到所有其他场景，所以玩家可以在任何时候、按任何顺序去任何地方。",
+   "costNote": "每个场景只写一次，但无论前面是哪个场景，每个场景都必须讲得通。",
+   "keepSmall": "每个场景都写得能独立成立，并且只用少数场景，因为场景一多，链接就增长得很快。"
+  },
+  "network": {
+   "name": "网络（Network）",
+   "plain": "场景之间自由链接，有循环，也有多条路通往同一个地方，所以没有哪一条路线能控制玩家遇到事物的顺序。",
+   "costNote": "每个场景只写一次，但你必须检查每一条经过这些链接的路线是否都讲得通。",
+   "keepSmall": "先在纸上画出链接，并给每个场景一个清楚的用途，让读者永远不会迷路。"
+  },
+  "maze": {
+   "name": "迷宫（Maze）",
+   "plain": "玩家在死路和回环之间寻找出口，所以在故事中移动就像在解谜。",
+   "costNote": "每个房间都很短，但迷宫必须经过设计和测试，做到有难度又公平。",
+   "keepSmall": "用大约十个短房间，每个房间给一个好记的细节，并加入指向出口的小线索。"
+  },
+  "open-map": {
+   "name": "开放地图（Open map）",
+   "plain": "故事发生在一组固定的地点之间，玩家可以朝任何方向、任意多次地在其间往来，同时朝一个目标努力。",
+   "costNote": "每个地点只写一次，但它必须能应对任何顺序的到访和许多次重复到访。",
+   "keepSmall": "用五六个地点，每个地点一个主要场景，外加一句重复到访时的短台词。"
+  },
+  "action-space": {
+   "name": "行动空间（史诗漫游、故事世界，Action space）",
+   "plain": "玩家在一个由许多地点组成的开放世界里漫游，每个地点都有自己的小冒险，没有一条主线把它们串在一起。",
+   "costNote": "每个地点都需要自己的冒险，也没有主线可以重复利用。你想加多少地点就可以一直加下去。",
+   "keepSmall": "先做三四个地点，每个地点一段短冒险，等第一批能运转了再加新的。"
+  },
+  "plain": {
+   "name": "平原（Plain）",
+   "plain": "你从一个开放空间出发，所有短场景同时可选。你可以按任何顺序访问它们，没有哪个场景会通向另一个场景。",
+   "costNote": "每个场景只写一次，并且独立成立。加一个场景就只是多一段文字，别无其他。",
+   "keepSmall": "先写四五个各自都能独立成立的场景，避免写任何依赖其他场景的场景。"
+  },
+  "tangle": {
+   "name": "乱麻（根茎，Tangle）",
+   "plain": "每一页都有几个链接，但几乎不提示它们通向哪里。你四处游荡、感到迷失，而这正是体验的一部分。",
+   "costNote": "每一页都很短，链接也不需要严密的逻辑。真正的功夫在于让这种混乱有意义，而不是写更多文字。",
+   "keepSmall": "在一个更清晰的故事里放一小团五到八页的乱麻，并给读者一条清楚的出路。"
+  },
+  "neighborhood": {
+   "name": "街区（Neighborhood）",
+   "plain": "页面被分成一个个小区域，就像房间或街区。每个区域有一个你会回到的主页面，各个主页面之间相互连接。",
+   "costNote": "每个新页面属于一个区域，只链接到该区域的主页面。加一个区域，就是加一个主页面和几个小页面。",
+   "keepSmall": "用两三个区域，每个区域两三个页面，并给每个区域一个清楚的外观或主题，让读者知道自己在哪里。"
+  },
+  "travel-graph-resource-clock": {
+   "name": "带资源时钟的旅行图（Travel graph with a resource clock）",
+   "plain": "你在一张地图上旅行，每次选择下一个要去的地方。每段旅程都花费时间和金钱，用完时旅程就结束。",
+   "costNote": "每个地点都需要自己的场景，而且无论旅行者从哪里来，每个场景都必须讲得通。一次旅程只能看到全部文字中的一小部分。",
+   "keepSmall": "用五六个地点和一种资源，比如剩余天数，并且每个地点的写法都不要预设之前发生过什么。"
+  },
+  "lattice-grid": {
+   "name": "格子（网格式跳跃，Lattice）",
+   "plain": "故事一步一步穿过一排排场景向前推进。每一步你可以留在本排，或者移到相邻的一排。",
+   "costNote": "场景数量等于排数乘以步数，所以稳步增长。路线会交叉并共用场景，从而节省写作量。",
+   "keepSmall": "用三排、三四步，每一排设定一种清楚的情绪或处境，这样共用的场景就容易写。"
+  },
+  "combinatorial-shuffle": {
+   "name": "洗牌（组合式印刷品，Shuffled deck）",
+   "plain": "故事是一组散页或卡片，阅读前先洗乱。你从头读到尾，每次的顺序都不一样。",
+   "costNote": "每张卡片只写一次，没有任何选择。难点在于让每张卡片放在任何位置都讲得通。",
+   "keepSmall": "写五到八张短卡片，每张都是一个完整的瞬间，并避免用“然后”“后来”这类预设顺序的词。"
+  },
+  "combinatorial-matrix": {
+   "name": "从矩阵中挑选（Selection from a matrix）",
+   "plain": "你从每一栏选项中各挑一段，拼成一篇文字。任何一段都能和其他任何一段搭配，所以少量片段就能组成许多不同的文字。",
+   "costNote": "每一栏只写少量片段，但可能组成的文字数量会成倍增长。每一段都必须能和所有相邻片段搭配。",
+   "keepSmall": "用三栏、每栏三段，同一栏里保持相同的语法和节奏，这样任何一段都能接得上。"
+  },
+  "metroidbrainia": {
+   "name": "知识门槛式推进（知识型银河恶魔城，Metroidbrainia）",
+   "plain": "你在一个到处都是封锁地点的世界里探索。它们打开不是因为你找到了钥匙，而是因为你学会了某样东西，比如一个密码或一条隐藏规则。",
+   "costNote": "每个区域只写一次，但每把锁和每条线索都要一起规划。玩家可能以任何顺序学到东西，所以每条提示都必须测试。",
+   "keepSmall": "用两三条知识，每条打开一扇门，并记下每条线索在哪里、打开哪扇门。"
+  },
+  "quality-based-narrative": {
+   "name": "基于属性的叙事（故事片段、浮动模块，Quality-based narrative）",
+   "plain": "没有固定路线。故事由许多小场景组成，每个场景只有在你的数值（比如技能或信任度）足够高时，才会出现在你的菜单上。",
+   "costNote": "每个小场景都很便宜，但一个让人满意的故事需要很多个。你还必须记录哪些数值会打开哪些场景。",
+   "keepSmall": "只用两三个数值，写十到十五个小场景，每当某个数值达到新的等级，就加入一个新场景。"
+  },
+  "salience-based": {
+   "name": "基于显著性的选择（Salience-based selection）",
+   "plain": "由游戏而不是你来挑选角色说什么。它观察正在发生的事，选出最贴合当下的那句台词。",
+   "costNote": "你要写许多带条件的短台词。少量通用台词能覆盖大部分时刻，特殊台词则随着时间慢慢添加。",
+   "keepSmall": "先写通用台词，保证总有话可说，再加几句非常具体的台词，奖励那些留心的玩家。"
+  },
+  "waypoint-narrative": {
+   "name": "路标叙事（Waypoint narrative）",
+   "plain": "在一段对话中，角色慢慢把话题引向自己想说的事。你可以把话题拉到别处，但他们总会找到办法绕回来。",
+   "costNote": "你要写话题和话题之间的短过渡。每个新话题会增加几个链接，你还需要准备一些备用台词，应对话题跑远的情况。",
+   "keepSmall": "用六到八个话题、一个目标话题，并给每个话题至少一个更接近目标的过渡。"
+  },
+  "goal-pathfinding-selection": {
+   "name": "目标导向的故事片段搜索（故事规格，Goal-directed storylet search）",
+   "plain": "电脑知道故事最终应该走到哪里。你每做一个动作，它就搜索下一个仍然通向那个结局的场景。",
+   "costNote": "你要写一大组场景，每个都有清楚的条件和结果，外加目标。只有场景多到能组成许多条路线，搜索才能起作用。",
+   "keepSmall": "设一个目标，写两条各有三个场景的不同路线，并测试电脑是否总能到达目标。"
+  },
+  "weighted-deck": {
+   "name": "加权牌组（发牌式叙事，Weighted deck）",
+   "plain": "故事事件就像牌组里的卡牌。发出一张，你作出回答，你的回答会改变接下来可能出现哪些牌。",
+   "costNote": "每张牌都很短，有两个回答。你需要很多牌才能让发牌保持新鲜，还要有规则决定哪些牌更容易出现。",
+   "keepSmall": "只追踪两个数值，写大约二十张牌，并让少数几张牌在某个数值很高或很低时极有可能出现。"
+  },
+  "random-selection-pool": {
+   "name": "随机选择池（Random selection pool）",
+   "plain": "每一步，游戏都从当前允许的场景中随机挑一个。你永远不知道下一个事件是什么。",
+   "costNote": "每个场景都很短而且相互独立。你需要足够多的场景，让重复很少出现，而且每个场景接在任何其他场景之后都要讲得通。",
+   "keepSmall": "写十到十五个条件简单的短事件，并让少数稀有事件只在某件特定的事发生后才出现。"
+  },
+  "drama-manager-beats": {
+   "name": "带节拍的戏剧管理器（Drama manager with beats）",
+   "plain": "一个隐藏的导演观察你的行动，选择下一段短场景，让戏剧张力先升后缓，就像一出结构完好的戏。",
+   "costNote": "你要为每个紧张阶段写许多小场景，外加导演的规则。每个场景都必须适合许多不同的时刻。",
+   "keepSmall": "用三个阶段（平静、冲突、释放），每个阶段写三个场景，再用一个表示紧张程度的数值在其中选择。"
+  },
+  "generative-planner": {
+   "name": "带故事修复的生成式规划器（Generative planner with story repair）",
+   "plain": "电脑提前替你规划情节。如果你做了破坏计划的事，它会迅速制定一个仍能走到结局的新计划。",
+   "costNote": "你必须描述每个动作、它的前提和结果，电脑才能规划。为它可能做出的所有新计划写文字，是一项很大的工作。",
+   "keepSmall": "规划一个有四个步骤的短目标，只为玩家最可能破坏计划的方式写一两条备用路线。"
+  },
+  "emergent-simulation": {
+   "name": "涌现式模拟（可供性网络，Emergent simulation）",
+   "plain": "没有写好的情节。人和物遵循简单的规则，故事从它们相互影响的方式中自己冒出来。",
+   "costNote": "你写的是规则和简短的反应，而不是场景。要让规则产生人们在乎的故事，需要大量测试。",
+   "keepSmall": "先用三个角色、三件物品和一个共享数值，并为它们能做的每件事写一句短台词。"
+  },
+  "ai-storyteller": {
+   "name": "AI 说书人（模拟之上的节奏导演，AI storyteller）",
+   "plain": "一个隐藏的说书人观察你的世界运转得怎么样，并派发事件让它保持有趣，轮流给你平静的时光和艰难的时光。",
+   "costNote": "你要写一池事件，外加每个事件何时派发的规则。每个事件都必须能用于许多不同的情况。",
+   "keepSmall": "写大约十二个事件，分为轻松、困难和平静三类，并只用一条简单规则：困难事件之后派发一个平静事件。"
+  },
+  "parametrized-storylets": {
+   "name": "参数化故事片段（动态查询，Parametrized storylets）",
+   "plain": "一个场景写成带空格的模板。游戏用你世界里的角色或物品来填空，于是一个场景变成许多个。",
+   "costNote": "一个模板可以生成许多场景，节省写作量。但每个模板配上任何可能的名字或物品都要读得通。",
+   "keepSmall": "写五个模板，每个只有一两个空格，在加更多模板之前，先用每个角色测试每个模板。"
+  },
+  "database-narrative": {
+   "name": "数据库叙事（查询门槛档案，Database narrative）",
+   "plain": "你通过输入词语来搜索一批录像或文件。这些碎片之间没有链接，故事要在你自己的脑子里拼起来。",
+   "costNote": "每个碎片只写一次，没有需要管理的链接。难点在于在每个碎片里放对词语，让搜索能有所收获。",
+   "keepSmall": "写十五到二十个短碎片，列出每个碎片里的关键词，并确保每个重要事实至少能通过两个词找到。"
+  },
+  "deduction-ledger": {
+   "name": "批量验证的推理账本（Deduction ledger with batched verification）",
+   "plain": "你探索过去的场景，在笔记本里填写谁做了什么。只有几个答案同时正确时，游戏才会告诉你，所以瞎猜没用。",
+   "costNote": "每个场景只写一次，但每个事实都必须在某处藏有清楚的线索。规划和测试线索占了大部分时间。",
+   "keepSmall": "用六个人、每人三个事实，并为每个事实准确记下是哪个场景证明了它。"
+  },
+  "cloze-deduction-board": {
+   "name": "填空推理板（Fill-in-the-blank deduction board）",
+   "plain": "每个案件中，你探索一个凝固的瞬间来收集词语，再填进一段文字记述的空格里。填对的部分会锁定，完成整段记述就会打开下一个案件。",
+   "costNote": "每个案件是一个场景加一段带空格的记述。案件按顺序一个接一个，所以写作量稳步增长。",
+   "keepSmall": "每段记述写三四个短句，每句两个空格，每个需要的词只藏在一个清楚的地方。"
+  },
+  "hidden-story": {
+   "name": "隐藏的故事（考古式叙事，Hidden story）",
+   "plain": "故事已经在过去发生了。你按任何顺序探索一个地方，每一个发现都向你展示那段过去故事的一部分。",
+   "costNote": "过去的故事按顺序只写一次。然后你把它的碎片分散到各个地方，这需要规划，但不需要多写很多文字。",
+   "keepSmall": "先把过去的故事写成四五个短事件，再把每个事件藏进一个房间或一件物品里。"
+  },
+  "narrative-architecture": {
+   "name": "叙事建筑（隐藏故事的世界，Narrative architecture）",
+   "plain": "你探索一个充满小型隐藏故事的世界。每个地方都藏着自己的小故事，通过物品和细节来讲述，而不是靠一条大情节。",
+   "costNote": "每个地方和它的故事只写一次，彼此之间互不依赖。加一个地方，就是加一个小故事。",
+   "keepSmall": "选四五个地方，每个地方用三件物品或细节讲一个小故事。"
+  },
+  "jigsaw-reconstruction": {
+   "name": "拼图式重建（Jigsaw reconstruction）",
+   "plain": "你不按时间顺序读一个故事的各个片段。一边读，一边在脑子里理清究竟什么先发生、什么后发生、什么最后发生。",
+   "costNote": "故事只写一次。唯一额外的工作是选一个阅读顺序，同时仍然给出足够的线索，让人推出真正的顺序。",
+   "keepSmall": "先按时间顺序写五到七个场景，再打乱顺序，并给每个场景加一个日期或小线索。"
+  },
+  "any-order-collection-gate": {
+   "name": "任意顺序收集门槛（先收集，再指认，Any-order collection gate）",
+   "plain": "你按自己喜欢的任意顺序收集几样东西。只有全部收齐，最后一步才会打开。",
+   "costNote": "每样东西是一个小场景，再加一个最终场景。你不需要为每种顺序各写一个版本，所以成本很低。",
+   "keepSmall": "用三样东西，让每个场景都能独立成立，并简单地记下玩家手上有几样。"
+  },
+  "unverifiable-judgement": {
+   "name": "无法验证的判断与延迟后果（Unverifiable judgement with delayed consequence）",
+   "plain": "每一章你在有限的时间里调查，然后必须指认某个人。游戏从不告诉你是否判断正确，但后面的章节会记住你的选择。",
+   "costNote": "每一次指认都必须导向一个可信的结果，后面的章节也必须对每一种指认作出反应。每多一个可以被指认的人，文字就多一份。",
+   "keepSmall": "每章只允许两个嫌疑人，后面的章节只根据你指认了谁改动几句话。"
+  },
+  "braided-plot": {
+   "name": "编织情节（带切换的平行轨道，Braided plot）",
+   "plain": "几个角色并排经历同样的事件。你可以在同一时刻切换到另一个角色，但事件保持不变。",
+   "costNote": "每个角色的轨道从头到尾只写一次。加一个角色，就是加一整条轨道。",
+   "keepSmall": "用两三个角色和三四个共同时刻，并在动笔之前规划好共同的时间线。"
+  },
+  "parallel-strands-cross-links": {
+   "name": "带交叉链接的平行线索（Parallel strands with cross-links）",
+   "plain": "两个声音用两条并排的线讲述故事。每一段都链接到另一个声音中对应的一段，所以你可以顺着读，也可以跳过去读。",
+   "costNote": "你要写两个长度相同的直线故事。每一段新的文字都需要在另一条线索里有对应的一段，但没有分支。",
+   "keepSmall": "两条线索写成段落数相同，并让每一对段落相互回应或相互映照。"
+  },
+  "time-block-braid": {
+   "name": "多主角时间块编织（Multi-protagonist time-block braid）",
+   "plain": "几个角色经历同一个小时。你在他们之间切换，只有每个人都安全度过，下一个小时才会打开。",
+   "costNote": "每个角色在每个小时都需要场景，他们之间的链接也必须仔细测试。角色之间每多一个关联，就要多写几种情况。",
+   "keepSmall": "用两个角色和两个小时，只设一两个一个角色影响另一个角色的时刻。"
+  },
+  "survivor-vector-braid": {
+   "name": "带永久死亡的多主角编织（Multi-protagonist braid with permadeath）",
+   "plain": "故事在几个主角之间切换，其中任何一个都可能在途中失去。结局取决于谁还和你在一起。",
+   "costNote": "之后的每个场景无论有没有某个角色都必须讲得通。角色一多，组合数量就增长得非常快。",
+   "keepSmall": "用三个角色，每人只在一两个节点可能离开，并给每人一句简短的结局台词，而不是一整个场景。"
+  },
+  "counterpoint": {
+   "name": "对位（Counterpoint）",
+   "plain": "两个声音轮流讲述故事。每一部分都回应或答复前一部分，就像一场对话。",
+   "costNote": "这是一串没有选择的直线段落。功夫在于让每个声音都清晰，并让每次回应都有意义。",
+   "keepSmall": "写六到十个短段落，并给每个声音明显不同的说话方式。"
+  },
+  "mirrorworld": {
+   "name": "镜像世界（Mirrorworld）",
+   "plain": "主线故事旁边还有第二个故事，用另一个声音来呼应、夸大或调侃它。你可以在某些节点跨过去。",
+   "costNote": "你要写主线故事，再加一个较短的第二个故事。第二个故事对读者是可选的，所以可以写得很小。",
+   "keepSmall": "只映照三四个关键时刻，镜像段落写得简短而俏皮。"
+  },
+  "rashomon": {
+   "name": "罗生门（围绕核心事件的多个版本，Rashomon）",
+   "plain": "同一件事由不同的人讲了好几遍。你选择听哪个版本，回来再选另一个，没有哪个版本被宣布为真相。",
+   "costNote": "每个版本都是关于同一事件的一个短故事。加一个讲述者，就是加一个版本，仅此而已。",
+   "keepSmall": "用三个讲述者和一个小事件，让每个版本揭示一个不同的细节。"
+  },
+  "token-net-sync-barriers": {
+   "name": "带同步屏障的令牌网络（Token net with synchronisation barriers）",
+   "plain": "每位玩家在自己的场景中前进。只有足够多的玩家到达、条件也满足时，共同场景才会开始。",
+   "costNote": "每位玩家都需要自己的场景，共同场景必须适应玩家们到达的每一种方式。和真人一起测试也很慢。",
+   "keepSmall": "用两名玩家、一个共同会合点，会合之后只设一个选择。"
+  },
+  "matchmaking-then-braid": {
+   "name": "先配对再编织（双人分院帽，Matchmaking then braid）",
+   "plain": "两名玩家一起开始。每个人早期的行动决定了自己的角色，然后两人的故事分头进行，并在共同场景中再次相遇。",
+   "costNote": "每个角色都需要自己的场景，共同场景必须适合每一对角色组合。角色越多，组合就多得越多。",
+   "keepSmall": "只用两个角色，一个共同开头和一个共同会面场景。"
+  },
+  "parallel-split-cross-effects": {
+   "name": "带相互影响和隐藏选择的平行分支（Parallel split with cross-effects and hidden choices）",
+   "plain": "两名玩家同时玩各自的部分。一名玩家的隐藏选择会改变另一名玩家的遭遇，而对方可能并不知道原因。",
+   "costNote": "每名玩家都有自己的路线，每一个相互影响都需要被影响场景的两个版本。这些成对的版本会迅速累积。",
+   "keepSmall": "只用两三个相互影响，并让每个影响只改变对方场景中的一个细节。"
+  },
+  "two-player-interleave": {
+   "name": "双人交替（对位，Two-player interleave）",
+   "plain": "两名玩家轮流行动。每名玩家的部分都回应对方刚才的行动，所以故事在两人之间来回推进。",
+   "costNote": "这是一条单一的回合链。每个回合可以有几种回应，但故事不会分成独立的路线。",
+   "keepSmall": "用五六个回合，每个回合给两三个简短的回应，接到下一回合。"
+  },
+  "faust-tea-party": {
+   "name": "浮士德茶会（Faust's Tea Party）",
+   "plain": "一名玩家邀请另一名玩家一起做某件事。如果对方接受，两人都会得到或失去一些东西；如果拒绝，两人都不受影响。",
+   "costNote": "每个邀请是给邀请者的一个小场景，加上给受邀者的一个小场景。拒绝几乎不需要写什么。",
+   "keepSmall": "写三四个邀请，每个邀请对两名玩家都有一个明确的收获和一个明确的代价。"
+  },
+  "faust-ham-and-eggs": {
+   "name": "浮士德火腿煎蛋会（Faust's Ham and Eggs Party）",
+   "plain": "一名玩家邀请另一名玩家一起做某件事。发出邀请本身要付出代价，所以就算对方拒绝，邀请者也会有损失。",
+   "costNote": "和简单的邀请一样，只是拒绝时多一个小结果。文字仍然很短。",
+   "keepSmall": "让邀请者的代价小而明确，这样拒绝会有分量，但不至于残忍。"
+  },
+  "coop-to-adversarial-fork": {
+   "name": "从合作走向对抗的分岔（Convergent co-op to adversarial fork）",
+   "plain": "两名玩家在故事的大部分时间里一起合作。到了最后，故事让他们反目，只有一人能胜出。",
+   "costNote": "大部分场景是共用的，节省写作量。结局需要为每个胜者各写一个版本。",
+   "keepSmall": "几乎所有内容都共用，只写两个结局，每名玩家获胜各一个。"
+  },
+  "asymmetric-information": {
+   "name": "信息不对称合作（Asymmetric information co-op）",
+   "plain": "每名玩家都能看到对方看不到的东西。他们必须交谈、分享自己知道的事，才能一起向前推进。",
+   "costNote": "你要写同一个谜题的两半，每名玩家一半。文字不多，但谜题必须对双方都公平。",
+   "keepSmall": "让每个谜题恰好需要每名玩家提供一个事实，并找两个真人边聊边测试。"
+  },
+  "pass-the-pad": {
+   "name": "传递手柄的角色归属（Pass-the-pad character ownership）",
+   "plain": "几名玩家共用一台设备。每人负责某些角色，下一个场景属于谁的角色，就把手柄交给谁。",
+   "costNote": "故事是一条共同的线，但一名玩家的选择会改变其他人后面的场景。每一处这样的改变都需要额外的版本。",
+   "keepSmall": "用两个角色、五六个场景，只让一两个选择改变后面的某个场景。"
+  },
+  "conversation-hub": {
+   "name": "对话枢纽（中心辐射式对话，Conversation hub）",
+   "plain": "在对话中，你从列表里选一个话题，听完回答，再回到同一个列表选另一个，直到你说再见。",
+   "costNote": "每个话题是一个回到列表的简短回答。加一个话题就是加一个回答，没有分支。",
+   "keepSmall": "提供四到六个话题，并让其中一个回答解锁一个新话题，奖励好奇的玩家。"
+  },
+  "waterfall": {
+   "name": "瀑布式对话（Waterfall conversation）",
+   "plain": "对话只会向前推进。你选的每个回答都通向下一步，你不能回头去选跳过的选项。",
+   "costNote": "每个选择都可能引出新的台词，但分支常常会重新汇合，这让规模保持可控。",
+   "keepSmall": "让分支在一两步之后汇合，这样你写的是不同的反应，主路线却是同一条。"
+  },
+  "mass-effect-wheel": {
+   "name": "对话轮盘（按语气编码的瀑布式对话，Dialogue wheel）",
+   "plain": "一段只向前推进的对话，把简短的回答放在固定位置，分别代表友善、中立或强硬的回复。侧边菜单可以让你多问一些，有些回答需要先赢得点数。",
+   "costNote": "不同语气的选项通常通向同一个下一步，只是反应台词不同。这样每一步只多几句台词，不会产生新的分支。",
+   "keepSmall": "每一步写三种语气的反应，但让它们都通向同一句下一句台词。"
+  },
+  "nested-hub": {
+   "name": "嵌套枢纽（调查子菜单，Nested hub）",
+   "plain": "在对话列表中，某个话题会打开它自己的一个小列表。聊完这个小列表后，你会回到主列表。",
+   "costNote": "每个话题是一个简短的回答。内层列表为想了解更多细节的玩家增加几个可选回答。",
+   "keepSmall": "只用一个内层列表，放好奇的玩家想看、其他人可以跳过的背景故事。"
+  },
+  "choice-limited-hub": {
+   "name": "限定选择次数的枢纽（选择预算，Choice-limited hub）",
+   "plain": "对话列表只让你在时间用完之前选几个话题，所以你必须决定什么最重要。",
+   "costNote": "每个话题是一个简短的回答。限制只需加一个小计数器，结尾可以根据选了什么改动一句话。",
+   "keepSmall": "提供五个话题，只允许选两个，并让一两个选择改变最后一句台词。"
+  },
+  "exhaustible-topic-list": {
+   "name": "会用完的话题列表（一次性、常驻和兜底选项，Exhaustible topic list）",
+   "plain": "有些对话选项用过一次就会消失，有些一直都在，当什么都不剩时，对话就自己结束。",
+   "costNote": "每个选项是一个简短的回答。兜底选项只是额外一句台词，把对话干净利落地收尾。",
+   "keepSmall": "用三个一次性选项、一个常驻选项和一句兜底台词。"
+  },
+  "ask-tell-topics": {
+   "name": "询问/告知话题系统（Ask/tell topic system）",
+   "plain": "你输入任意一个词，向角色询问相关的事。角色知道就回答，不知道就给一个笼统的回复。",
+   "costNote": "每个话题是一个简短的回答。你需要很多话题，因为玩家会输入你没想到的词。",
+   "keepSmall": "为十到十五个可能被问到的词写回答，再为其他所有词写几句友好的笼统回复。"
+  },
+  "threaded-quips": {
+   "name": "线索式对话（短句，Threaded conversation）",
+   "plain": "在对话中，会出现承接刚才所说内容的新选项，所以谈话顺着自然的线索展开。有些问题必须先回答，才能换话题。",
+   "costNote": "每句台词都很短，但你必须标明哪句接在哪句后面。线索越多，需要检查的链接就越多。",
+   "keepSmall": "用一两条线索，每条三句台词，并且只设一个必须回答的问题。"
+  },
+  "versu-social-practice": {
+   "name": "社交惯例与规划器选定的发言（Social practices with planner-chosen speech）",
+   "plain": "日常的社交场合，比如一顿家庭聚餐，会暗示人们可能做什么。不只是你，每个角色都会根据自己的目标和礼节来决定说什么。",
+   "costNote": "你要为每种社交场合写规则，并为每个角色写许多台词。电脑会把它们组合起来，所以测试很费时间。",
+   "keepSmall": "用一个场合、三个角色和五六种社交行为，每种行为两三句台词。"
+  },
+  "line-level-storylets": {
+   "name": "台词级故事片段（台词组与节点组，Line-level storylets）",
+   "plain": "角色说话时，游戏根据此刻成立的条件，从一小组台词中挑出最合适的一句。如果没有别的合适，总有一句普通台词可用。",
+   "costNote": "你为同一个时刻写几个版本，再加一个稳妥的默认版本。每多一个版本只是多一句台词，而不是一条新分支。",
+   "keepSmall": "每个时刻先写一句默认台词，只为玩家最常遇到的情况加入特殊版本。"
+  },
+  "train-of-thought": {
+   "name": "由知识驱动的思路（Knowledge-driven train of thought）",
+   "plain": "你四处走动时，主角会谈论自己最近发现的东西，所以他们说出口的想法会跟着你刚找到的东西走。",
+   "costNote": "每个发现都需要自己的台词，你还必须记录角色知道什么。工作量随事实和地点的数量增长。",
+   "keepSmall": "把故事限制在五六个关键发现，每个发现写一句短台词，再加几句通用的兜底台词。"
+  },
+  "always-available-companion": {
+   "name": "随时可用的同伴频道（Always-available companion channel）",
+   "plain": "你自由探索，随时可以用无线电或电话呼叫一位朋友。他们聊什么，取决于你在哪里、看到了什么。",
+   "costNote": "朋友能谈论的每个地点或物品都需要自己的对话。地点越多，要写的对话就越多。",
+   "keepSmall": "挑选少数几个重要地点写真正的对话，其他每个地点只给一句简短的通用回复。"
+  },
+  "walk-and-talk-interrupt": {
+   "name": "可打断的边走边聊（Walk-and-talk with interrupts）",
+   "plain": "你和一个角色一起走，对方边走边说。你可以随时回应并打断对方，也可以保持沉默让对方说完。",
+   "costNote": "主要的谈话是一条线，但每个可以打断的地方都需要一句回应和一条回来的路。你还得处理话说到一半就停下的情况。",
+   "keepSmall": "每段谈话只在两三个时刻允许打断，并让每个回应都汇合到同一句下一句台词。"
+  },
+  "timed-choice": {
+   "name": "限时选择（沉默分支，Timed choice）",
+   "plain": "你必须在计时结束前回答。如果等得太久，你的角色什么也不说，而这份沉默也算作一种回答。",
+   "costNote": "每个限时时刻只多一句沉默时的回应。分支通常马上就会汇合。",
+   "keepSmall": "把沉默时的回应写成一个简短的反应，并让所有回答在下一句台词处汇合。"
+  },
+  "passive-skill-voices": {
+   "name": "被动技能之声（暗骰检定，Passive skill voices）",
+   "plain": "对话中，当角色自身的某项才能足够强时，它会在角色脑海里开口，提供额外的话可以说出来，或者藏在心里。",
+   "costNote": "每个技能之声是一句额外的台词和一个选项。技能一多，可能出现的声音很快就会累积起来。",
+   "keepSmall": "用三四项技能，每段对话只设一两个可能出现声音的时刻。"
+  },
+  "retryable-and-one-shot-checks": {
+   "name": "可重试与一次性检定（白色与红色，Retryable and one-shot checks）",
+   "plain": "有些技能检定在你提升之后可以再试一次。另一些只会发生一次，无论成败，你都得接受结果。",
+   "costNote": "每次检定都需要一段成功文字和一段失败文字。一次性检定还需要一个长期的失败后果，但整体规模不会增长太多。",
+   "keepSmall": "只在少数重大时刻使用一次性检定，大多数检定设为可重试，这样失败永远不会卡住故事。"
+  },
+  "prioritised-event-pool": {
+   "name": "按优先级排序的事件池（Prioritised event pool）",
+   "plain": "每个角色都有一堆可能会说的话。游戏挑出符合已发生情况、最重要的那一句；没有新鲜事时，就说些日常闲聊。",
+   "costNote": "每段特殊对话只写一次、只用一次，所以你需要很多。一堆闲聊用来填补空档。",
+   "keepSmall": "先写好一堆扎实的闲聊，再只为故事里最重大的事件加入特殊对话。"
+  },
+  "delayed-consequence-callback": {
+   "name": "延迟后果回响（“某某会记住这件事”，Delayed consequence callback）",
+   "plain": "你做的选择会被记住。很久以后，某个角色会提起它，或者因此做出不同的举动，尽管故事本身并没有分开。",
+   "costNote": "故事在选择后马上汇合，所以你只需要在后面写一些改动过的小台词。每次回响只有一两句话。",
+   "keepSmall": "只追踪少数几个让人印象深刻的选择，每个选择用一句简短、清楚的台词回收一次。"
+  },
+  "cross-examination": {
+   "name": "交叉询问（追问与出示，Cross-examination）",
+   "plain": "证人循环重复自己的证词。你可以追问任何一句的细节，在那句不实的证词处出示正确的证据，你就赢了。",
+   "costNote": "每句证词都需要追问时的回应和出示错误证据时的回应。规模随证词和线索的数量增长，而不是随分支增长。",
+   "keepSmall": "每段证词只保留四五句，所有错误证据共用一句回应。"
+  },
+  "persuasion-ladder": {
+   "name": "说服阶梯（Persuasion ladder）",
+   "plain": "你一步一步地说服某人。每个好的论点让你更近一步，而一个站不住脚的论点就可能让谈话结束。",
+   "costNote": "每一步是一段成功文字，所有失败可以共用一个结局。成本一次只增加一步。",
+   "keepSmall": "用三四步和一个共用的失败场景。"
+  },
+  "emotional-state-machine": {
+   "name": "情绪状态机（Emotional state machine）",
+   "plain": "角色的情绪被公开记录，比如平静、谨慎或愤怒。你说的话会让他们在不同情绪之间转换，每种情绪都有自己的回应。",
+   "costNote": "每种情绪都需要自己的台词和选项。情绪越多、转换方式越多，工作量增长得越快。",
+   "keepSmall": "最多用三种情绪，并让它们共用大部分台词，只做小的改动。"
+  },
+  "frame-reset-narrator": {
+   "name": "带评论旁白的分支重置（Branch-and-reset with a commentating narrator）",
+   "plain": "一个只有几个选择的短故事，总是以把你送回开头结束，而旁白记得你之前做过什么，并加以评论。",
+   "costNote": "分支树很小，但每个结局和每句针对重玩的旁白评论都必须写出来。旁白记住的东西越多，评论就成倍增加。",
+   "keepSmall": "分支树只做两层选择，旁白只准备三四种基于记忆的开场白。"
+  },
+  "knowledge-gated-flowchart": {
+   "name": "知识门槛流程图（Knowledge-gated flowchart）",
+   "plain": "你可以在一张展示故事所有分支的地图上来回跳转。有些路线会一直锁着，直到你带回在另一条路线上学到的线索。",
+   "costNote": "许多分支都必须各自完整，线索也必须在分支之间对得上。你还需要测试每一把锁。",
+   "keepSmall": "用两条分支和一条关键线索，让整个谜题写在一页纸上就能装下。"
+  },
+  "locked-true-route": {
+   "name": "锁定的真结局路线（Locked true route）",
+   "plain": "故事分成几条路线，其中最后一条“真”路线会一直锁着，直到你完成其他路线。",
+   "costNote": "每条路线都是一个完整的故事，真结局路线还必须把它们全部串起来。这是很大的写作量。",
+   "keepSmall": "用两条短路线和一条短的真结局路线，并让它重复利用前两条路线的场景。"
+  },
+  "route-chain": {
+   "name": "路线链（固定的路线顺序，Route chain）",
+   "plain": "几个故事共用同一个开头，但你必须按固定顺序游玩，完成一个才会打开下一个。",
+   "costNote": "每条路线都是一个完整的故事，但没有随意的分叉。成本一次增加一条路线。",
+   "keepSmall": "共同的开头写短一点，并让后面的每条路线只改动开头中的几句话。"
+  },
+  "perspective-shift-ng-plus": {
+   "name": "切换视角的新周目（Perspective-shift new game plus）",
+   "plain": "你会把故事玩不止一遍。第二遍你会通过另一个人的眼睛看到同样的事件，而最终结局要在前几个结局之后才会打开。",
+   "costNote": "同样的事件你要从两个角度各写一遍，甚至更多。每一周目都接近一个完整的故事。",
+   "keepSmall": "共同的事件写短一点，只改动第二个角色看到的不同场景。"
+  },
+  "in-fiction-memory": {
+   "name": "跨越重置的故事内记忆（In-fiction memory across resets）",
+   "plain": "即使你开始了新游戏，角色们仍然记得你在之前几周目里做过的事，因为有些记忆保存在普通存档之外。",
+   "costNote": "故事本身可以很小，但每件被记住的事都需要在之后的周目里写新台词。你追踪的记忆越多，这些台词就越多。",
+   "keepSmall": "跨周目只记住一两件事，并且只因为它们改动开场的几句台词。"
+  },
+  "meta-restart": {
+   "name": "元重启（被破坏的重复，Meta-restart）",
+   "plain": "游戏在各部分之间自行重启，甚至会修改你电脑上它自己的文件，所以故事的记忆存在于普通存档之外。",
+   "costNote": "故事大体是一条直线，但每次重启和每次文件修改都必须仔细规划和测试。",
+   "keepSmall": "只用一个简单的文本文件作为记忆，只重启两次。"
+  },
+  "genre-shifting-acts": {
+   "name": "类型变换的分幕与嵌套框架（Nested frames with genre-shifting acts）",
+   "plain": "故事经过几个部分，每部分玩起来都像一种不同类型的游戏，失败规则也各不相同，而这一切都包在一个关于“谁在玩”的外层故事里。",
+   "costNote": "每部分几乎都是一个独立的游戏，有自己的规则和内容。在各部分之间传递数据还需要更多规划。",
+   "keepSmall": "各部分之间只改一条规则，比如失败时会发生什么，而不是改变整个游戏风格。"
+  },
+  "world-line-backtracking": {
+   "name": "世界线回溯（World-line backtracking）",
+   "plain": "你改变过去，每一次改变都会导向它自己的结局。只有把这些改变一个一个撤销，真结局才会出现。",
+   "costNote": "每一次改变都会打开一个新结局，撤销也必须写出来。各部分相互关联，所以规划很花时间。",
+   "keepSmall": "在一条主世界线上只做两三次改变，每个结局写成一个短场景。"
+  },
+  "island-ending": {
+   "name": "孤岛结局（Island ending）",
+   "plain": "一个没有任何选择会通向的结局。你只能靠翻书，或在常规规则之外寻找，才能发现它。",
+   "costNote": "只是多一个场景。故事的其余部分完全不变。",
+   "keepSmall": "最后再写这个隐藏场景，把它当作一份小奖励，并且写短一点。"
+  },
+  "peripheral-interactivity": {
+   "name": "外围互动（Peripheral interactivity）",
+   "plain": "你在一个带有菜单、地图或笔记的界面里阅读一个固定的故事。你可以探索这些内容，但故事和它的顺序永远不变。",
+   "costNote": "故事按一种顺序只写一次。附加内容是你随意添加的旁注。",
+   "keepSmall": "只在读者可能需要帮助的地方加旁注，比如人名和地名。"
+  },
+  "navigational-feint": {
+   "name": "导航虚招（Navigational feint）",
+   "plain": "一个地点或链接很早就展示给你，但暂时还不能用。它显示了故事有多大，并暗示后面会出现什么。",
+   "costNote": "只是一个之后才会打开的可见链接。除了它通向的地方，你不需要多写任何东西。",
+   "keepSmall": "早早地把远方的地点展示一次，并确保主路线后来真的能到达那里。"
+  },
+  "missing-link": {
+   "name": "缺失的链接（Missing link）",
+   "plain": "故事先建立一个清楚的规律，然后故意漏掉一个链接，让读者注意到这片空白，并想知道为什么。",
+   "costNote": "你不需要多写任何东西，而是要省掉一样东西。功夫在于建立那个规律。",
+   "keepSmall": "先建立一个简单、重复的规律，然后只去掉一个链接。"
+  },
+  "montage": {
+   "name": "蒙太奇（拼贴，Montage）",
+   "plain": "几个短场景同时并排展示，意义来自对它们的比较。",
+   "costNote": "每个窗口都是一个独立的小场景。窗口越多，场景越多，但它们不会分支。",
+   "keepSmall": "用两三个窗口，每个窗口只放两个短暂的瞬间。"
+  },
+  "holographic": {
+   "name": "全息文本（Holographic text）",
+   "plain": "你读的文字可以就地展开，显示更深层的细节，然后再收起来，而不会把你带到别处。",
+   "costNote": "每多一层都只是附在一个词上的一小段文字。主文本保持不变。",
+   "keepSmall": "只挑少数几个背后真有故事可讲的词，每个词加一层。"
+  },
+  "constructive-hypertext": {
+   "name": "建构式超文本（元互动，Constructive hypertext）",
+   "plain": "读者不只是在故事里移动；他们还可以添加新的页面和链接，所以故事会随着人们的使用而生长。",
+   "costNote": "最初的作者只写一个开头故事。其余部分由读者来写，但必须有人照看他们添加的内容。",
+   "keepSmall": "先写一个简短的框架，并定下读者可以添加什么的清楚规则，然后时不时检查新页面。"
+  },
+  "fractal-nested": {
+   "name": "分形（嵌套自相似）结构（Fractal structure）",
+   "plain": "同一个小形状——一个先分开再汇合的选择——在自身内部以更大和更小的尺寸重复出现，就像树叶上的纹路。",
+   "costNote": "每次分开都很快汇合，所以成本随小菱形的数量增长，而不会爆炸式增长。",
+   "keepSmall": "只嵌套一层，每个小分支只写两个短场景。"
+  },
+  "reactive-infinite-loop": {
+   "name": "反应式无限循环（Reactive infinite loop）",
+   "plain": "文字会自己不断变化，不需要读者做任何事，它依据的是时间、天气或新闻之类的东西。",
+   "costNote": "你要为不同条件写许多小段文字。系统会以无穷无尽的方式把它们组合起来。",
+   "keepSmall": "挑一两个外部输入，比如一天中的时间，为每个输入写几个版本。"
+  },
+  "weave": {
+   "name": "编织（选项与汇聚，Weave）",
+   "plain": "选择把故事分成短小的独立路线，这些路线很快又会合拢，所以故事总是向前推进。",
+   "costNote": "每个选择只增加几句台词，路线随即汇合。增长稳定，容易管理。",
+   "keepSmall": "每隔一两句就让路线重新合拢，并让更大的故事保持在一条主线上。"
+  },
+  "questicle": {
+   "name": "小任务线（Questicle，冒险）",
+   "plain": "一个有开头、中间和结尾的小故事，每一步都会给一个进度计数器加值，从而打开下一步。",
+   "costNote": "几个由一个计数器串起来的短场景。每新增一步，就多一个场景。",
+   "keepSmall": "用一个计数器和三到五步，每一步只写一个短场景。"
+  },
+  "mark-of-cain": {
+   "name": "该隐的印记（放逐属性，Mark of Cain）",
+   "plain": "当你完成某个故事时，一个隐藏的标记会被设置，它会移除这个故事的所有场景，所以这个故事只能玩一次。",
+   "costNote": "只是给已有的故事加一个标记。不需要额外的场景。",
+   "keepSmall": "把它用在特殊的一次性故事上，并给标记取一个清楚的名字，比如“delivered_lost_letter”。"
+  },
+  "midnight-staircase": {
+   "name": "午夜阶梯（累积器，Midnight Staircase）",
+   "plain": "你一步一步做准备，从而填满一个隐藏的计数器。随着它增长，更大的奖励会打开，由你决定何时停下来使用它。",
+   "costNote": "准备场景可以重复，每个奖励是一个场景。成本增长缓慢，一次一步。",
+   "keepSmall": "写两个准备场景和三个奖励，并让准备场景在重复时有小变化。"
+  },
+  "grind": {
+   "name": "刷（Grind）",
+   "plain": "你多次重复同一项活动来提升技能，直到足够熟练，能通过考验并继续前进。",
+   "costNote": "一个可重复的场景加一次考验。写起来很便宜，但玩家可能会觉得节奏慢。",
+   "keepSmall": "给重复的场景加一些会变化的小细节，让它每次都感觉稍有不同。"
+  },
+  "menace": {
+   "name": "威胁值（与威胁轮，Menace）",
+   "plain": "一个数值记录你惹上了多大的麻烦。如果它太高，你会被送到某个不愉快的地方待上一阵，直到恢复为止。",
+   "costNote": "你需要正常的故事，再加一个有自己场景的独立恢复区域。这个区域可以很小，但必须能反复游玩。",
+   "keepSmall": "把恢复区域做成几个可重复的短场景，并用一个麻烦值涵盖所有情况。"
+  },
+  "wheel": {
+   "name": "转轮（部分随机的牌组段落，Wheel）",
+   "plain": "故事中的一段，事件来自一副洗过的牌。抽到什么就玩什么，一直抽到出现出路为止。",
+   "costNote": "你要写一堆可以按任意顺序出现的短事件。这堆牌必须足够多，才不会让人觉得重复。",
+   "keepSmall": "写大约八张互不依赖的短卡牌，再加一张清楚的出口牌。"
+  },
+  "square-set-piece": {
+   "name": "方块（固定段落，Square）",
+   "plain": "一个按固定顺序播放、没有选择的短场景，就像大故事里的一个基本构件。",
+   "costNote": "只是几段固定的文字，完全没有分支。",
+   "keepSmall": "多用这种构件，让读者在较大的选择之间歇口气。"
+  },
+  "knobbly-square": {
+   "name": "凹凸方块（Knobbly square）",
+   "plain": "在一个场景里，你可以按任意顺序做几件小事，并自己决定什么时候离开。",
+   "costNote": "每个动作是一段回到原处的短文字。每加一个新动作，就多一点文字。",
+   "keepSmall": "提供三个动作，并让每个动作改变一件下一个场景可以提到的小事。"
+  },
+  "rhombus-aftermath": {
+   "name": "菱形（余波，Rhombus）",
+   "plain": "一小段直线排列的场景，节奏越来越快、越来越紧张，最后停在悬念上。",
+   "costNote": "几个排成一条直线的短场景。没有分支。",
+   "keepSmall": "让每一步都比上一步更短，并在揭晓答案之前停下。"
+  },
+  "cost-element": {
+   "name": "代价元素与关联代价的选择（Cost element and cost-linked choice）",
+   "plain": "要继续前进，你必须从故事的另一部分带来某样东西，而且你可以现在多付一点，以换取之后更大的机会。",
+   "costNote": "只增加一段简短的跑腿和一个改变数值的选择。几乎不需要额外的文字。",
+   "keepSmall": "跑腿写短一点，并清楚地向玩家展示代价如何改变他们的机会。"
+  },
+  "simple-faust": {
+   "name": "简单浮士德（Simple Faust）",
+   "plain": "有人给你一笔交易：你会得到好处，但必须付出一些东西作为交换。",
+   "costNote": "一个提议场景和两个回答。后面的场景可以提到这份代价。",
+   "keepSmall": "让收获和代价都是简单的标记或数值，方便后面的场景检查。"
+  },
+  "fires-in-the-desert": {
+   "name": "沙漠中的篝火（蒙太奇、梦境结构，Fires in the desert）",
+   "plain": "故事由一个个独立的场景组成，它们之间没有路线。你按自己的顺序访问它们，在脑子里建立起联系。",
+   "costNote": "每个场景都独立成立，所以你想加多少就加多少。难点在于让它们感觉像同一个故事。",
+   "keepSmall": "围绕同一个地方或同一个家庭写五六个场景，并用一个简单的值，比如季节，把它们串起来。"
+  },
+  "phasing": {
+   "name": "分阶段（一起上锁和解锁的章节，Phasing）",
+   "plain": "故事被分成若干章节。当前章节的所有场景都是开放的，完成一个特殊场景会关闭这一章并打开下一章。",
+   "costNote": "每一章包含一组场景，每加一个场景，成本就增加一点。同一章里的场景彼此依赖不多。",
+   "keepSmall": "用三章，每章两三个场景，并且每章一个清楚的触发场景。"
+  },
+  "locking-unlocking": {
+   "name": "上锁与解锁（Locking and unlocking）",
+   "plain": "读一个场景会打开另一个场景，读一个场景也可能把其他场景永远关上。",
+   "costNote": "你添加的是场景之间的规则，而不是新场景。功夫在于检查每一把锁是否讲得通。",
+   "keepSmall": "在纸上画出你的锁，并测试读者永远不会被卡住。"
+  },
+  "gating": {
+   "name": "门槛控制（一条线索等待另一条，Gating）",
+   "plain": "故事分成两条或更多线索，一条线索要等你读了另一条线索中的某个场景，才能继续推进。",
+   "costNote": "你写的就是本来就要写的线索。每道门槛只增加一个条件，而不是新场景。",
+   "keepSmall": "在一条线索中的揭秘需要另一条线索先到达某一点的时刻，使用一两道门槛。"
+  },
+  "concurrent-nodes": {
+   "name": "并行节点（Concurrent nodes）",
+   "plain": "几个场景同时开放，在故事继续之前，你可以按任意顺序阅读它们。",
+   "costNote": "每个场景只写一次，并且独立成立。成本一次增加一个场景。",
+   "keepSmall": "让每个开放的场景都相互独立，这样顺序永远无关紧要。"
+  },
+  "alternative-nodes": {
+   "name": "替代节点（按条件区分的版本，Alternative nodes）",
+   "plain": "同一个时刻写成几个版本，每个版本对应不同的条件，比如日期或天气。你到达时看到的是符合条件的那个版本。",
+   "costNote": "每个版本都是一整个额外的场景，但之后的故事保持不变，所以成本不会成倍增加。",
+   "keepSmall": "只为日期、天气或地点真正会改变感受的一两个时刻写不同版本。"
+  },
+  "parallel-threads": {
+   "name": "平行线索（Parallel threads）",
+   "plain": "两个或更多独立的故事并排进行，你可以随意在它们之间切换。",
+   "costNote": "每条线索都是一条完整的线。成本随每条线索的长度增长，没有分支。",
+   "keepSmall": "用两条短线索，并给它们一个共同的物品或时刻把它们连起来。"
+  },
+  "flashback-uncommon-pattern": {
+   "name": "闪回（一种少见模式，Flashback）",
+   "plain": "一种专为某个故事设计、并在故事中多次重复的结构。在这里，现在的一件物品解锁一段回忆，回忆再解锁回到现在。",
+   "costNote": "每次使用这个模式都需要一个现在场景、一段回忆和一次返回。它会重复，所以每用一次成本就增加一次。",
+   "keepSmall": "先在纸上设计好一次这个模式，之后每次都沿用同样的上锁规则。"
+  },
+  "trail": {
+   "name": "路径（Trail）",
+   "plain": "有人在一大批文本中铺出一条挑选好的路径，读者可以按顺序跟着走，其余内容仍在手边。",
+   "costNote": "你不写新文本，而是在现有文本中选一个顺序，或许再加些简短的注释。",
+   "keepSmall": "挑五到七个条目，每个条目加一句话，说明为什么它排在下一个。"
+  },
+  "conditional-link": {
+   "name": "条件链接（Conditional link）",
+   "plain": "一个链接会根据你已经看过或做过的事，把你带到不同的地方。",
+   "costNote": "每个条件只多一个目标场景。故事增长缓慢。",
+   "keepSmall": "每个链接只用一个条件，并让每个目标场景都能独立成立。"
+  },
+  "nested-frame-tale": {
+   "name": "故事中的故事（框架故事，Story inside a story）",
+   "plain": "一个故事停下来，让某个角色讲另一个故事，而那个故事里还可以再套第三个。每个故事结束时都回到容纳它的那个故事。",
+   "costNote": "每个内部故事只写一次。额外的功夫在衔接处：每次返回都必须从外层故事中正确的那一句接上。",
+   "keepSmall": "只用两层：一个框架和三四个短故事。在中间附近加一次第三层，作为惊喜。"
+  },
+  "argument-by-story": {
+   "name": "以故事为论据（Story told as an argument）",
+   "plain": "两个人意见不合，你不讲道理，而是讲一个能说明你观点的短故事。你选哪个故事，决定了对方会不会同意。",
+   "costNote": "每个故事都很短，可以重复使用。你还需要每位听者对每个故事的反应。",
+   "keepSmall": "写一场争论、三个短故事和两种结果。让每个故事对听者观点的影响程度各不相同。"
+  },
+  "story-duel-countdown": {
+   "name": "倒计时故事对决（Story duel with a countdown）",
+   "plain": "两个人轮流讲故事来争取一位裁判。经过规定的回合数后，由裁判作出裁决。",
+   "costNote": "每一回合双方各需要一个故事。裁决只需要两三个结局。",
+   "keepSmall": "用三个回合和两个结局。给每一方三个可选的故事，让出场顺序变得重要。"
+  },
+  "present-past-connection": {
+   "name": "现在、过去与关联（Present, past and connection）",
+   "plain": "今天发生了一件事，有人讲了一个很久以前的故事，最后告诉你，旧故事里的谁就是今天的谁。",
+   "costNote": "一个现在场景、一个过去的故事和一段简短的揭晓。过去的故事是主要的写作工作。",
+   "keepSmall": "现在场景只写几行，关联只写两三句。把功夫花在过去的故事上。"
+  },
+  "link-and-shift-chain": {
+   "name": "衔接与转移链（Link-and-shift chain）",
+   "plain": "故事的每一部分都与紧挨着的前一部分共有一样东西，但与更前面的部分毫无共同之处。所以故事会不断走向新的地方。",
+   "costNote": "单元很短，相互独立。功夫在于给每个单元标注它共有的东西，以便检查规则。",
+   "keepSmall": "写十个短场景，每个标注两三个意象。在搭建任何系统之前，先手动玩一条六个场景的链。"
+  },
+  "open-question-ending": {
+   "name": "开放问题结局（Open-question ending）",
+   "plain": "故事以一个问题结束，比如“谁是对的？”没有正确答案。听众们争论，并自己作出判断。",
+   "costNote": "一个故事和一个问题。可选：一个显示其他玩家如何回答的界面。",
+   "keepSmall": "写一个短故事，里面有三个角色，各自以不同的方式帮了忙。最后问：谁应该得到奖赏？"
+  },
+  "responder-line": {
+   "name": "应答句（Responder line）",
+   "plain": "一个人讲故事，一次讲一句。每句之后，另一个人用一个短词回应，比如“是啊！”或“真的？”，讲述者再接着讲。",
+   "costNote": "故事只写一次。回应是一小组共用的短词。",
+   "keepSmall": "拿一个八句长的故事，给应答者四个可选的回答。让其中一个回答，比如“等等！”，放慢下一句的节奏。"
+  },
+  "canon-preserving-side-story": {
+   "name": "不违背正史的外传（Canon-preserving side story）",
+   "plain": "大家都已经知道主线故事如何结束。你在它的中途写一段新冒险，有自己的惊喜，但它必须在已知故事继续的地方结束。",
+   "costNote": "在外传内部，分支的成本和平常一样。结局很便宜，因为所有路线都会回到正史。",
+   "keepSmall": "写一个外传，只有一个选择和两条路线，两条都结束于同一个已知事件。"
+  },
+  "sponsor-chosen-episode": {
+   "name": "开演前选定的一集（Episode chosen before play）",
+   "plain": "故事开始前，有人从一份已知的剧目列表中选出今晚要演哪一集。然后就把这一集从头演到尾。",
+   "costNote": "每一集都是一个独立的短故事。加一集只增加它自己的文字。",
+   "keepSmall": "围绕同样的角色写三个短集，每集都完整。让玩家在开头选一集。"
+  },
+  "three-prompt-story": {
+   "name": "三题故事（Three-prompt story）",
+   "plain": "观众随口喊出三样随机的东西，讲述者必须在结尾前讲出一个用上全部三样的故事。",
+   "costNote": "现场表演时不需要写任何东西。做成游戏时，你需要能应对许多可能题目的灵活场景模板。",
+   "keepSmall": "提供一个十二个题目的小列表和三个场景模板，每个模板一个空位。手动测试所有组合。"
+  },
+  "paired-editions": {
+   "name": "只差一段的成对版本（Paired editions that differ in one passage）",
+   "plain": "两个人读的看起来是同一个故事，但两份副本中各有一段不同。他们只有通过比较才能发现。",
+   "costNote": "你写一个故事，再为其中一个场景写一个额外版本。",
+   "keepSmall": "写一个短故事，把其中最重要的场景写两遍，改动一个事实。"
+  },
+  "two-reading-orders": {
+   "name": "两种阅读顺序（Two reading orders）",
+   "plain": "作者给你两种读同样章节的方式：一种是从头读到尾的短读法，另一种是带额外章节和跳转的长读法，以一串数字列出。",
+   "costNote": "额外的章节会增加文字，每次跳转在两种顺序中都必须讲得通。",
+   "keepSmall": "写六个主要章节和三个额外章节。让长读法在每两个章节之间插入一个额外章节。"
+  },
+  "four-beat-turn": {
+   "name": "带转折的四拍场景（Four-beat scene with a turn）",
+   "plain": "一个分四步的短场景：展示一个处境，补充细节，然后展示一件看似无关的事，最后把它们联系起来，让第一部分显得不一样。",
+   "costNote": "每个单元是四个短拍。为第 3 拍增加的每个转折各多一拍。",
+   "keepSmall": "写一个有两种可能转折的单元。然后再写三个单元，按任意顺序游玩。"
+  },
+  "relay-story": {
+   "name": "接力故事（Relay story）",
+   "plain": "一群人一起写一个故事，每人写一部分。你只能看到别人到目前为止写了什么，永远不知道他们接下来会把故事带向哪里。",
+   "costNote": "每位参与者写一部分。组织者只负责设定长度和规则。",
+   "keepSmall": "四名玩家，每人一段，并规定第四段必须结束故事。"
+  }
+ },
+ "glossary": {
+  "five-parts": {
+   "term": "五个部件",
+   "short": "单元、链接、门槛、状态和选择器：本指南中每种结构都由这五个部件搭成。",
+   "long": "本指南中的每种故事结构都使用同样的五个部件。单元是故事的片段。链接把单元连起来，门槛挡住或打开链接，状态记住发生过的事，选择器决定接下来是什么。当承担结构的部件不同，你就得到一个不同的结构家族。"
+  },
+  "unit": {
+   "term": "单元",
+   "short": "玩家一次读到的一段故事，比如一个场景、一个段落、一句对白或一张卡牌。",
+   "long": "单元是五个部件中的第一个。它可以是游戏书的一页、Twine 里的一个段落、一句对白，或者一个故事片段（storylet）。可以把单元想成一盒卡片中的一张索引卡。其余四个部件决定卡片之间如何相连，以及每张卡片何时出现。"
+  },
+  "scene": {
+   "term": "场景",
+   "short": "发生在同一时间、同一地点的一段故事，在游戏和视觉小说中常被用作单元。",
+   "long": "很多作者会一个场景一个场景地规划作品。一个场景里可以有许多台词和小选择，但在示意图上它常常只是一个方框。比如，“一家人吃晚饭时吵了起来”就可以是一个场景。"
+  },
+  "passage": {
+   "term": "段落",
+   "short": "一次显示的一块文字；在 Twine 等超文本工具中，单元通常就叫这个名字。",
+   "long": "在 Twine 中，故事地图上的每个方框都是一个段落。段落里有一些文字，以及从它出发的链接。阅读一个选择式故事，基本上就是从一个段落走到下一个段落。"
+  },
+  "node": {
+   "term": "节点",
+   "short": "故事地图上代表一个单元的点；链接在节点之间连接。",
+   "long": "节点是图论绘图中的说法。故事地图由节点（点或方框）和连接它们的边（线或箭头）组成。每个节点代表一个单元，比如一个段落或一个场景。在本指南中，每张卡片上的示意图就是由节点和边画成的。"
+  },
+  "link": {
+   "term": "链接",
+   "short": "让故事从一个单元走到另一个单元的连接；五个部件中的第二个。",
+   "long": "链接的意思是“从这里，你可以去那里”。在网页中，它是你点击的带下划线的文字。在游戏书中，它是“请翻到第 34 页”。链接可以是单向或双向的，也可以被门槛挡住。"
+  },
+  "edge": {
+   "term": "边",
+   "short": "故事地图上两个节点之间的线或箭头；即链接的画法。",
+   "long": "边是图论绘图中对链接的说法。从节点 A 指向节点 B 的箭头，表示故事可以从 A 走到 B。在本网站上，边有不同的种类，比如选择、流程和返回，每一种的画法都不同。"
+  },
+  "choice": {
+   "term": "选择",
+   "short": "玩家从几个选项中挑一个的时刻，所挑的选项决定或影响接下来的内容。",
+   "long": "选择是互动小说中最常见的一种链接。有些选择会改变下一个出现的单元。另一些只改变角色说话的方式或被记住的东西。比如，“打开门”和“转身离开”通向不同的场景，而“微笑”和“皱眉”可能通向同一个场景。"
+  },
+  "gate": {
+   "term": "门槛",
+   "short": "让一个链接或单元保持关闭、直到某件事成立的规则；五个部件中的第三个。",
+   "long": "门槛在放玩家通过之前会先检查一个条件。条件可以是一个标记、一个数值、一个地点，或者玩家已经知道的某件事。可以想象一扇只有你带着正确钥匙才能打开的门。很多结构正是靠门槛来控制顺序，而不需要固定的链接。"
+  },
+  "lock": {
+   "term": "锁",
+   "short": "一种门槛：让一个单元保持关闭，直到玩家先读过或做过另一个单元；阅读也可以关闭其他单元。",
+   "long": "在超文本研究中，“上锁”指一个单元要在另一个单元被读过之后才会打开。锁也可以反过来起作用：读了一个单元，可能会让其他单元永久关闭。比如，你读了那封信之后，“询问那封信”这个场景打开，而“寻找那封信”关闭。"
+  },
+  "condition": {
+   "term": "条件（前提条件）",
+   "short": "门槛所做的检查，比如“玩家有钥匙”或“信任度高于 3”。",
+   "long": "条件是一个关于当前状态的是非题。答案为“是”时，门槛就打开。在故事片段系统中，每个故事片段都会列出自己的前提条件，只有条件满足的故事片段才能被选中。比如：“只有在夜里、而且商店已经关门时，才显示这个场景。”"
+  },
+  "state": {
+   "term": "状态",
+   "short": "游戏记住的、到目前为止发生过的一切；五个部件中的第四个。",
+   "long": "状态是故事的记忆。它由变量组成：标记、数值、物品和去过的地方。门槛读取状态，选择写入状态。比如，游戏记住你对妹妹撒了谎，后面的某个场景就因此改变。"
+  },
+  "variable": {
+   "term": "变量",
+   "short": "游戏存储并且可以改变的一个有名字的值，比如 gold = 12 或 met_the_guard = true。",
+   "long": "变量是状态的一部分。它有一个名字和一个值。作者在某件事发生时设置变量，之后再检查它们。标记、属性（quality）和数值（stat）都是变量的种类。"
+  },
+  "flag": {
+   "term": "标记（flag）",
+   "short": "一个“是或否”的变量，表示某件事发生过，比如“看到了鬼”或“打碎了花瓶”。",
+   "long": "标记是最简单的一种状态。它要么被设置，要么没被设置。后面的场景会检查这个标记，改动一句台词或打开一个选择。比如，如果“帮助了农夫”这个标记被设置了，农夫会在最后一章向你挥手。galgame 玩家常说的“立 flag”，说的就是这类标记。"
+  },
+  "quality": {
+   "term": "属性（quality）",
+   "short": "一个描述玩家或世界的、有名字的数值，故事片段系统用它来开放和关闭内容。",
+   "long": "Quality 是 Failbetter Games 对变量的叫法。一个属性可以是一项技能（说服力 5）、一个物品数量（蜡烛 12）、一段故事的进度（调查谋杀案 3），或者一种威胁值（嫌疑 4）。当合适的属性达到合适的等级时，故事片段就会变得可用。"
+  },
+  "stat": {
+   "term": "数值（stat）",
+   "short": "衡量玩家角色或某段关系的数字，比如勇气、金钱或信任度。",
+   "long": "Stat 是 statistic（统计数值）的简称。很多选择式游戏会随着每次选择提高或降低数值，好感度就是常见的一种。之后，对数值的检定决定出现哪个场景或结局。比如，勇气达到 6 或更高，你就跳下去；否则，你就爬下去。"
+  },
+  "selector": {
+   "term": "选择器",
+   "short": "决定下一个出现哪个单元的人或机制：玩家、随机、规则或系统；五个部件中的第五个。",
+   "long": "在简单的分支树中，玩家就是选择器：他们点击一个链接。在故事片段游戏中，系统可能替他们挑选：靠随机、靠最佳匹配，或者按照计划。改变选择器，就会改变整个故事的感觉。“下一节点由谁决定”这个维度列出了选择器的各种类型。"
+  },
+  "effect": {
+   "term": "效果",
+   "short": "一个单元被播放时对状态做出的改变，比如添加一件物品或提高一个数值。",
+   "long": "单元不只是显示文字，它们还会写入状态。一个故事片段可能这样规定：播放时，嫌疑加 1，并移除那封信。效果就是一个单元留下印记、供之后的门槛读取的方式。"
+  },
+  "trigger": {
+   "term": "触发器",
+   "short": "让系统去寻找新内容的事件，比如走进一个房间、计时结束或一句台词说完。",
+   "long": "有些系统不会等待点击。世界里发生了某件事，这个事件就开始搜索该播放的合适单元。比如，玩家拿起一张照片时，同伴会对它发表看法。"
+  },
+  "player-character": {
+   "term": "主角（玩家角色）",
+   "short": "其行动由玩家控制或选择的主要角色。",
+   "long": "在大多数互动小说中，玩家操控一位主角。有些结构让玩家在几位主角之间切换。主角并不总是等同于玩家：角色可能会忘记玩家记得的事。"
+  },
+  "npc": {
+   "term": "NPC（非玩家角色）",
+   "short": "故事中任何不由玩家控制的角色。",
+   "long": "NPC 是 non-player character 的缩写，意思是非玩家角色。店主、朋友和敌人通常都是 NPC。许多对话结构描述的是玩家如何与 NPC 交谈，以及 NPC 如何决定说什么。"
+  },
+  "shape": {
+   "term": "结构（模式）",
+   "short": "一种有名字的故事部件编排方式；本网站的每张卡片描述一种结构。",
+   "long": "结构是作者或研究者注意到并命名的一种模式。本指南列出了其中 170 种。有些是整部游戏的结构，有些是在更大结构内部使用的小部件。很多结构有好几个名字，因为不同的社区是各自独立发现它们的。"
+  },
+  "card": {
+   "term": "卡片",
+   "short": "本网站上描述一种结构的方框：包括示意图、简单说明、成本、示例故事、别名和出处。",
+   "long": "每种结构都有一张卡片。卡片开头是一张小示意图和一句简单说明。下面是这种结构的成本、一个简短的示例故事、别名和一个出处标签。“从这里开始”页面会一步一步地讲解如何阅读卡片。"
+  },
+  "card-diagram": {
+   "term": "卡片示意图",
+   "short": "每张卡片上的小图，用由边连接的节点来展示结构。",
+   "long": "每张示意图都画在同样的小网格上，所以你可以把结构并排比较。从起点出发，顺着箭头走。每种节点和每种边都有自己的样子，本术语表为它们一一命名。有些节点后面的彩色方框标出分组，比如一幕、一个素材池，或某一位玩家的线路。"
+  },
+  "group-box": {
+   "term": "分组框",
+   "short": "示意图中某些节点后面的阴影方框，表示它们属于同一组：一幕、一个循环、一个素材池或某一位玩家的线路。",
+   "long": "有些示意图会在几个节点周围画一个框。这个框表示这些节点是一组的。“幕”框是游戏的一部分。“循环”框是会重复的部分，“素材池”框装着选择器从中挑选的卡片，“玩家 A”和“玩家 B”框则显示每位玩家自己的线路。"
+  },
+  "plain-sentence": {
+   "term": "简单说明",
+   "short": "每张卡片顶部的一句话概括，用日常用语说明这是什么结构。",
+   "long": "如果一张卡片你只读一行，就读这一行。它不用专业术语，告诉你玩家会遇到什么。比如，“线性序列”的简单说明讲的是场景一个接一个出现，不能选择路线。"
+  },
+  "cost": {
+   "term": "成本",
+   "short": "卡片上说明这种结构对作者和玩家有什么要求的部分，比如额外的写作量或被浪费的内容。",
+   "long": "每种结构都有代价。分支树需要大量大多数玩家永远看不到的文字。故事片段系统需要仔细记录状态。成本这一行帮助你挑选一种适合你的时间、团队和故事的结构。"
+  },
+  "sample-story": {
+   "term": "示例故事",
+   "short": "卡片上展示这种结构如何运作的小例子故事。",
+   "long": "示意图可能让人觉得抽象。示例故事给你一些具体的东西去想象：几个场景、一两个选择，以及会发生什么。把它当作起点，再换成你自己的世界和角色。"
+  },
+  "also-called": {
+   "term": "又称",
+   "short": "同一种结构的其他名字，由其他作者、研究者或社区使用。",
+   "long": "同一种结构常常有许多名字。比如，“分支与瓶颈”（branch and bottleneck）、“分开与汇合”（split/join）、“折回”（foldback）和“编织与汇聚”（weave and gather）描述的是非常相近的思路。“又称”这一行列出这些别名，方便你到别处搜索。"
+  },
+  "tags": {
+   "term": "标签",
+   "short": "卡片上的简短标签，比如家族、规模或维度取值，帮助你找到相似的结构。",
+   "long": "标签让你可以对本指南进行排序和筛选。像“状态：重度”或“玩家：两人”这样的标签，告诉你关于这种结构的一个事实。共有好几个标签的结构，运作方式往往相似。"
+  },
+  "related-shapes": {
+   "term": "相关结构",
+   "short": "本网站上与这种结构相近的其他结构：一个变体、一个更大的版本，或一个常见的搭档。",
+   "long": "结构很少单独存在。一张卡片可能指向它用到的更小的构件，或者指向它所属的更大的结构。顺着这些指引看下去，是了解结构如何组合的好办法。"
+  },
+  "two-player-notes": {
+   "term": "双人游玩说明",
+   "short": "部分卡片上的说明，讲单人结构如何改成双人可玩。",
+   "long": "很多结构原本是为一名玩家设计的。有些卡片加了一段简短的说明，讲两个人一起玩时这种结构会怎样变化。比如，瓶颈可以变成一个会合点，两名玩家都必须到达，故事才会继续。"
+  },
+  "family": {
+   "term": "家族",
+   "short": "一组把结构放在同一处的模式，比如放在链接、循环、枢纽或选择器中。",
+   "long": "本指南把 170 种结构分成 13 个家族。同一家族的结构有共同的主要思路。比如，所有枢纽都有一个玩家离开后又回来的中心，所有树形结构都会不断分叉。一种结构只属于一个家族，但可以借用其他家族的思路。"
+  },
+  "family-linear-spines": {
+   "term": "线性主干",
+   "short": "只有一条所有玩家都会走的主线事件的结构；选择只是点缀，或短暂离开这条线。",
+   "long": "在线性主干中，所有玩家看到的主线故事都一样。选择可能让玩家死掉、送他们去做一段短短的支线，或者改动一句文字，但故事很快会回到主线上。一次带少量侧厅的博物馆导览，就是一个很好的比喻。"
+  },
+  "family-trees": {
+   "term": "树形结构",
+   "short": "不断分叉、很少或从不汇合的结构，所以每条路线都是一个独立的故事，有自己的结局。",
+   "long": "树形结构从一个点出发，一次又一次地分叉，就像真正的树枝一样。每条路线都是一个不同的故事。树形结构的选择分量很重，但写作量增长得非常快，而每位玩家只能看到其中一小部分。"
+  },
+  "family-reconverging": {
+   "term": "汇合分支",
+   "short": "先分开、再在共同事件处汇合的结构，包括视觉小说的路线和分幕分支。",
+   "long": "这些结构让故事分开一段时间，然后再把各条路线合拢。共同事件让写作量保持可控，同时状态会记住玩家的选择。想象几个朋友走不同的路去参加同一场婚礼，到达时各自带着不同的故事。"
+  },
+  "family-hubs": {
+   "term": "枢纽结构",
+   "short": "有一个玩家离开后又回来的中心地点或菜单的结构；辐条是任务、房间或分幕。",
+   "long": "枢纽就像一个大本营。玩家沿着一条辐条出发，完成后回来选择下一条。一座通往许多城镇的火车站，你总会回到这座车站，就是一个很好的比喻。"
+  },
+  "family-loops-and-cycles": {
+   "term": "循环与回环",
+   "short": "玩家会再次经过同一个点的结构，比如时间循环、肉鸽轮回和重置，每一轮之间都会保留一些东西。",
+   "long": "在这些结构中，玩家会回到之前去过的地方。重要的是第二次有什么不同：新的选项、新的知识，或者记得你的角色。一个每晚都听同一个睡前故事、却总能注意到新细节的孩子，就是一个很好的比喻。"
+  },
+  "family-networks-and-open": {
+   "term": "网络与开放空间",
+   "short": "链接密集的地图、迷宫和开放空间，由玩家选择路线和顺序。",
+   "long": "这里的单元朝许多方向相连，玩家四处漫游。通常没有唯一正确的顺序。一座你步行探索、边走边选街道的城市，就是一个很好的比喻。"
+  },
+  "family-state-driven": {
+   "term": "状态驱动的选择",
+   "short": "没有固定链接的结构：一池单元加上一条规则，决定接下来是什么。",
+   "long": "作者不画箭头，而是写许多单元，并给每个单元设定条件。选择器（玩家、随机、最佳匹配、计划或模拟）从符合当前状态的单元中挑选。一副此刻只有部分牌能打出的卡牌，就是一个很好的比喻。"
+  },
+  "family-investigation": {
+   "term": "调查与数据库",
+   "short": "故事是一组固定的事实或碎片，玩家通过搜索或推理把情节拼起来的结构。",
+   "long": "过去已经写好，不会改变。玩家通过探索、搜索或推理，以任意顺序找到碎片。真正的情节是在玩家的脑子里搭起来的。一位读着旧信件、想弄清发生了什么的侦探，就是一个很好的比喻。"
+  },
+  "family-multi-protagonist": {
+   "term": "多主角与多视角",
+   "short": "几个角色、声音或版本同时展开，由玩家跟随、切换或比较它们的结构。",
+   "long": "故事有不止一个视角。玩家可以在同一时刻切换角色，或者读两个相互回应的声音。一部从三位邻居的眼睛看同一个夜晚的电影，就是一个很好的比喻。"
+  },
+  "family-multiplayer": {
+   "term": "双人与多人",
+   "short": "为不止一名玩家设计的结构：平行线路、会合点、相互影响、邀请和隐藏信息。",
+   "long": "当两个或更多人一起玩时，结构必须说明他们什么时候在一起、什么时候分开，以及每个人能看到什么。一名玩家的选择可能改变另一名玩家的故事。两个人通过电话解谜、各自只能看到一半线索，就是一个很好的比喻。"
+  },
+  "family-dialogue": {
+   "term": "对话与交谈",
+   "short": "在一段对话或一套对话系统内部使用的结构：枢纽、瀑布、轮盘、话题列表、检定和审问。",
+   "long": "对话有自己的小结构。有的让你按任意顺序问遍所有问题；有的只能向前推进；有的会检定一项技能。这些结构比整部游戏的结构小，常常被放在整部游戏的结构里面。"
+  },
+  "family-meta-and-frame": {
+   "term": "元叙事、框架与呈现",
+   "short": "作用于这一次游玩本身的结构：框架、会记忆的重置、锁定的真结局路线，以及对游戏自身文件的修改。",
+   "long": "这些结构把整个游玩行为都当作素材。游戏可能记得你之前的周目，在你完成其他路线之前锁住某条路线，或者通过一个不寻常的界面来呈现故事。一本谈论自己读者的书，就是一个很好的比喻。"
+  },
+  "family-building-blocks": {
+   "term": "基本构件（微观与中观）",
+   "short": "构成大型结构的可复用小结构：锁、阶段、门槛和故事片段模式。",
+   "long": "大结构由小结构组成。这个家族收录的是那些小部件：一道门槛、一个阶段、一小串故事片段、一份要付的代价。学会其中几种，你就会在许多更大的结构里看到它们。"
+  },
+  "classification-axis": {
+   "term": "分类维度",
+   "short": "本指南对每种结构都会问的一个问题，比如“它多久分叉一次？”，并附有一小组答案。",
+   "long": "本指南从 17 个维度描述每种结构。每个维度是一个问题，每种结构在这个维度上得到一个答案（取值）。维度让你可以比较不同家族的结构。有些结构会略去不适用于它们的维度。"
+  },
+  "axis-branching": {
+   "term": "分支广度",
+   "short": "结构分成不同路线的频率和幅度。",
+   "long": "取值：“无”（none）表示故事从不分叉。“低”（low）表示分叉几次，“中”（medium）表示经常分叉，“高”（high）表示故事分叉频繁而且分得很开。一条铁路线是“无”；一张家谱是“高”。"
+  },
+  "axis-remerging": {
+   "term": "重新汇合",
+   "short": "分开的路线多久会重新合拢。",
+   "long": "取值：“无”（none）表示路线再也不会相遇。“少见”（rare）表示相遇一两次。“定期”（periodic）表示在固定节点的共同事件处相遇。“持续”（constant）表示几乎马上就汇合，所以选择主要改变的是状态或风味。"
+  },
+  "axis-state": {
+   "term": "状态依赖",
+   "short": "结构在多大程度上依靠被记住的变量来承载后果。",
+   "long": "取值：“无”（none）表示什么都不记住。“轻度”（light）表示几个标记会改动一些台词。“中度”（medium）表示变量会改变一些场景，“重度”（heavy）表示变量决定许多结果。“核心”（core）表示状态本身就是结构：没有它，就什么都选不出来。"
+  },
+  "axis-reversibility": {
+   "term": "移动的可逆性",
+   "short": "玩家能否回到之前的单元。",
+   "long": "取值：“单向”（one-way）表示你永远不能回去，就像一条河。“部分”（partial）表示有时或在某些区域可以回去。“自由”（free）表示你可以回到任何地方，就像在镇上散步。"
+  },
+  "axis-trunk": {
+   "term": "中心主干",
+   "short": "是否有一条每次游玩都会经过的主线。",
+   "long": "取值：“是”（yes）表示每位玩家都走同一条主线。“部分”（partial）表示有主线，但有很大一部分内容在主线之外。“否”（no）表示根本没有主线，比如一池故事片段。"
+  },
+  "axis-selector": {
+   "term": "下一节点由谁决定",
+   "short": "由谁或由什么决定下一个出现哪个单元。",
+   "long": "“玩家点链接”（player-link）表示玩家点击一个链接，“玩家挑选（受门槛限制）”（player-pick-gated）表示玩家在条件已满足的单元中挑选。“随机”（random）和“加权随机”（weighted-random）交给运气，加权时有些单元更容易出现。“显著性”（salience）挑出与当前状态最匹配的单元，“寻路”（pathfinding）搜索一条通往目标的路线，“戏剧管理器”（drama-manager）调控戏剧张力，“模拟”（simulation）让故事从遵循规则的角色中产生。“查询”（query）表示玩家输入搜索词，“计时或事件”（timer-or-event）表示由时间或世界中的事件推动发展。"
+  },
+  "axis-gate": {
+   "term": "门槛类型",
+   "short": "什么样的条件会打开一个链接或单元。",
+   "long": "“无”（none）表示什么都没有上锁。“标记”（flag）检查一个是或否的标记，“属性”（quality）检查某个数值是否达到某个等级，“知识”（knowledge）检查玩家这个人学到了什么。“位置”（location）检查是否身处某地，可以是游戏里，也可以是现实世界，“查询”（query）检查一个搜索词。“元”（meta）检查本轮之外的东西，比如之前的周目，“玩家人数”（player-count）检查在场的玩家是否足够。"
+  },
+  "axis-repeatability": {
+   "term": "单元可否重复",
+   "short": "一个单元能否被播放不止一次。",
+   "long": "取值：“从不”（never）表示每个单元只出现一次。“有时”（sometimes）表示少数单元会重复。“通常”（usually）表示大部分单元可以重复，就像游戏里的日常任务。“由作者决定”（author-chosen）表示作者把每个单元标为一次性或可重复。"
+  },
+  "axis-cycles": {
+   "term": "回环",
+   "short": "地图是否会绕回自身，以及这个回环意味着什么。",
+   "long": "取值：“无回环”（acyclic）表示没有回环，“有回环”（cycles）表示玩家可以回到之前的单元。“成长回环”（growth-cycles）表示每过一轮都会打开新东西。“收束回环”（closure-cycle）表示回环本身告诉你某一部分已经结束。“重置循环”（reset-loop）表示整个世界回到起点。"
+  },
+  "axis-persistence": {
+   "term": "持久层",
+   "short": "重置、换路线或开始新周目之后，什么会保留下来。",
+   "long": "取值：“仅限本轮”（within-run）表示重新开始后什么都不保留，“存档标记”（save-flags）表示存下的标记会跨路线或跨周目带过去。“玩家知识”（player-knowledge）表示只保留玩家这个人记住的东西。“故事内记忆”（in-fiction-memory）表示故事里的角色会记得。“元文件”（meta-file）表示普通存档之外的文件会改变，所以下一次游戏本身就不一样了。"
+  },
+  "axis-perspective": {
+   "term": "视角数量",
+   "short": "结构承载了多少个声音或视角，以及它们之间的关系。",
+   "long": "取值：“单一”（single）是一个视角，“对位”（counterpoint）是两个轮流发声、相互回应的声音。“镜像”（mirror）是第二个呼应或嘲弄第一个的声音。“蒙太奇”（montage）同时展示几个片段。“多主角”（multi-protagonist）让玩家拥有几位主角。"
+  },
+  "axis-players": {
+   "term": "玩家人数",
+   "short": "这种结构是为几名玩家设计的。",
+   "long": "取值：“一人”（one）、“两人”（two）或“多人”（many）。大多数结构是为一名玩家设计的。为两人或多人设计的结构，还必须决定玩家何时相遇、每个人能看到什么。"
+  },
+  "axis-information": {
+   "term": "玩家之间的信息",
+   "short": "玩家们是否看到相同的内容，以及彼此的选择。",
+   "long": "取值：“共享”（shared）表示每个人看到的都一样。“隐藏选择”（hidden-choice）表示玩家共享一个故事，但看不到对方选了什么。“不对称”（asymmetric）表示每名玩家看到的信息不同，所以必须交流才能推进。"
+  },
+  "axis-control": {
+   "term": "作者控制与生成式控制",
+   "short": "故事有多少是由人事先写好的，有多少是由系统生成的。",
+   "long": "取值：“作者编写”（authored）表示每个单元和每个链接都是人写的。“混合”（hybrid）表示单元是人写的，但由系统来编排。“生成式”（generative）表示故事的大部分由系统自己搭建，比如通过模拟。"
+  },
+  "axis-size": {
+   "term": "能成立的最小规模",
+   "short": "这种结构需要多少内容，玩家才能察觉到它的效果。",
+   "long": "取值：“小”（small）表示少量单元就能起作用。“中”（medium）需要一款短游戏的内容量。“大”（large）需要大量内容，结构才会显现出来，比如一大池故事片段。"
+  },
+  "axis-interactivity": {
+   "term": "Ryan 的互动类型",
+   "short": "Marie-Laure Ryan 提出的两个问题：玩家在故事世界之内还是之外？选择会改变故事，还是只是探索故事？",
+   "long": "取值：“外部”（external）表示玩家在外面，像读者或神；“内部”（internal）表示玩家是世界里的一个角色。“探索型”（exploratory）表示选择只是在一个固定的故事中移动；“本体型”（ontological）表示选择会改变发生的事。所以“内部-本体型”（internal-ontological）就是一个行动会改变情节的玩家角色。"
+  },
+  "axis-plot-type": {
+   "term": "Ryan 的情节类型",
+   "short": "Marie-Laure Ryan 的情节类型：在险恶世界中求生、不断变化的人际关系，或调查。",
+   "long": "取值：“史诗型”（epic）是在危险世界中的旅程或求生之战。“戏剧型”（dramatic）讲的是人与人之间不断变化的关系。“认知型”（epistemic）讲的是弄清发生了什么，比如推理悬疑。“混合”（mixed）结合了不止一种。"
+  },
+  "scale": {
+   "term": "规模",
+   "short": "一种结构有多大：宏观结构描述整部作品，中观结构描述一个部分，微观结构描述最小的部件。",
+   "long": "本指南沿用 David Millard 按大小给结构分类的方法。宏观结构是整部游戏的布局。中观结构是为一种效果而搭建的部分，微观结构是一个小构件。可以对比一下：房屋的平面图、一个房间的设计，以及门铰链的选择。"
+  },
+  "macro": {
+   "term": "宏观",
+   "short": "描述整部作品结构的结构。",
+   "long": "宏观结构回答的问题是“整部游戏的布局是什么？”。例子有时间洞穴、分支与瓶颈，以及中心辐射。大多数作品有一个主要的宏观结构，有时混合第二个。"
+  },
+  "meso": {
+   "term": "中观",
+   "short": "在更大的作品内部、为营造一种效果而搭建的中等大小的结构，比如一段会汇合的分支。",
+   "long": "中观就是中等的意思。中观结构比单个链接大，又比整部游戏小。比如，“分开与汇合”是一段很快汇合的短分支，它可以放在更大结构中的任何位置。"
+  },
+  "micro": {
+   "term": "微观",
+   "short": "非常小的基本构件，玩家常常几乎察觉不到，比如一个条件链接或一条路径。",
+   "long": "微观结构是最小的部件：一道门槛、一个会改变去向的链接、一条记录下来的路径。玩家很少注意到它们，但正是它们让更大的结构运转起来。"
+  },
+  "uncommon-pattern": {
+   "term": "少见模式",
+   "short": "只在一部作品中出现、但在其中反复使用的结构，由 Millard 及其同事命名。",
+   "long": "并不是每种有用的结构都会被许多作品共用。有些作者会发明一个小结构，并在一个故事里多次使用。Millard 称之为少见模式。给你自己的少见模式取个名字，可以让大型项目更容易规划。"
+  },
+  "evidence-level": {
+   "term": "出处等级",
+   "short": "一种结构的名称和定义得到公开出处支持的程度：有出处、部分有出处或未核实。",
+   "long": "每张卡片都标有出处等级。它告诉你，本指南是否找到了为这种结构命名并加以描述的公开发表的作者或研究者。它关乎名称和描述，而不关乎这种结构好不好，或在游戏里是否真实存在。"
+  },
+  "evidence-badge": {
+   "term": "出处标签",
+   "short": "每张卡片上显示该结构出处等级的小标签。",
+   "long": "这个标签是一个快速的信号。“有出处”表示你可以顺着出处去读原始描述。“部分有出处”和“未核实”表示在引用这个名称之前，你应该更仔细地读一读卡片上的说明。"
+  },
+  "sourced": {
+   "term": "有出处",
+   "short": "有公开出处为这种结构命名，而且描述与卡片一致。",
+   "long": "本指南中的大多数结构都有出处。至少有一篇文章、一本书、一场演讲或一份文档用这个名称（或列出的某个别名）指称这种结构。你可以顺着出处去读原文。"
+  },
+  "partly-sourced": {
+   "term": "部分有出处",
+   "short": "出处支持卡片的一部分，但名称或完整结构是本指南对它们的概括。",
+   "long": "有时，某个出处描述了一款游戏的事实，却没有为这种模式命名。有时，名称是有的，但定义很单薄。在这些情况下，本指南会把碎片拼起来，并把卡片标为“部分有出处”，让你知道其中有一部分是本指南自己的解读。"
+  },
+  "unverified": {
+   "term": "未核实",
+   "short": "本指南没有找到为这种结构命名并下定义的公开出处；这并不代表这种结构是错的。",
+   "long": "未核实的结构是作者们在交流、博客或教程中使用的名字，比如“沙漏”，但没有公开出处把它定义为一种结构。这种结构仍然可能是真实而有用的。本指南保留它、画出它，并指向与它最接近的有出处的结构。"
+  },
+  "source": {
+   "term": "出处（命名者）",
+   "short": "最早或最好地为一种结构命名的文章、书籍、演讲或文档，以及它的作者。",
+   "long": "每张卡片都列出是谁、在哪里为这种结构命名的。本指南采用来自许多社区的出处：超文本研究、互动小说评论、游戏写作、人工智能研究和视觉小说评论。不同的出处常常为同一个思路取不同的名字。"
+  },
+  "kind-start": {
+   "term": "起点节点",
+   "short": "故事或某一部分开始的地方；从这里开始看示意图。",
+   "long": "大多数示意图有一个起点节点。顺着从它出发的箭头走。在循环结构中，后面的箭头可能会回到起点。"
+  },
+  "kind-end": {
+   "term": "终点节点",
+   "short": "一个结局：故事或这一次游玩正常结束的地方。",
+   "long": "一张示意图可以有一个或许多个终点节点。终点节点多，就表示结局多。终点节点并不是失败；失败会画成坏结局。"
+  },
+  "kind-bad-end": {
+   "term": "坏结局节点",
+   "short": "让故事提前结束的结局，比如死亡或失败。",
+   "long": "坏结局在游戏书和长廊结构中很常见。有些结构会在坏结局之后把玩家送回较早的节点，而不是让这本书就此结束。"
+  },
+  "kind-node": {
+   "term": "普通节点",
+   "short": "一个普通的故事单元，比如一个场景或段落，没有特殊作用。",
+   "long": "示意图中的大多数节点都是普通节点。特殊的节点种类（枢纽、门槛、素材池等）标出在结构中承担特定任务的单元。"
+  },
+  "kind-hub": {
+   "term": "枢纽节点",
+   "short": "玩家一次又一次离开又回来的中心单元。",
+   "long": "箭头从枢纽出发通向辐条，再回到枢纽。枢纽可以是一个地点，比如一艘船或一个家，也可以是对话中的一个话题菜单。"
+  },
+  "kind-gate": {
+   "term": "门槛节点",
+   "short": "故事继续之前要检查一个条件的地方。",
+   "long": "门槛节点常常有一个“读取状态”箭头指向它。它显示结构在哪里检查一个标记、一个数值或玩家的知识。"
+  },
+  "kind-pool": {
+   "term": "素材池节点",
+   "short": "一组单元，比如故事片段或卡牌，由选择器从中挑选。",
+   "long": "一个素材池节点同时代表许多单元。“挑选”箭头从素材池出发，指向被挑中的那个单元。素材池在状态驱动的结构中很常见。"
+  },
+  "kind-state": {
+   "term": "状态节点",
+   "short": "一个或一组存储的值，比如一个标记、一个数值或一份已看过的结局列表。",
+   "long": "状态节点不是玩家会去的地方。箭头写入它们、从它们读取，以此展示过去如何改变未来。"
+  },
+  "kind-player-a": {
+   "term": "玩家 A 节点",
+   "short": "在双人结构中由第一名玩家游玩的单元。",
+   "long": "玩家 A 节点和玩家 B 节点的画法不同，所以你能看出每名玩家的线路。“跨玩家”箭头显示一名玩家在哪里影响了另一名玩家。"
+  },
+  "kind-player-b": {
+   "term": "玩家 B 节点",
+   "short": "在双人结构中由第二名玩家游玩的单元。",
+   "long": "把玩家 B 的线路和玩家 A 的线路对比一下。两条线路相遇的地方，就是两名玩家共享一个场景的地方。"
+  },
+  "kind-knowledge": {
+   "term": "知识节点",
+   "short": "玩家学到的某样东西，比如一个事实或一个密码，之后可以打开门槛。",
+   "long": "知识节点代表的是玩家脑子里的东西，而不是存档文件里的。在时间循环和调查类结构中，知识常常是唯一能保留下来的东西。"
+  },
+  "edge-choice": {
+   "term": "选择边",
+   "short": "玩家从多个箭头中挑选的一个箭头；故事走向玩家所选的地方。",
+   "long": "当几个选择箭头从同一个节点出发时，玩家从中挑一个。这就是经典的分支箭头。"
+  },
+  "edge-flow": {
+   "term": "流程边",
+   "short": "故事自动沿着走、没有选择的箭头，从一个单元通向下一个。",
+   "long": "流程箭头表示强制的顺序，就像翻书页一样。一串流程箭头就是一个线性序列。"
+  },
+  "edge-return": {
+   "term": "返回边",
+   "short": "一条辐条或一段支线结束后，指回之前某个单元（通常是枢纽）的箭头。",
+   "long": "返回箭头表示玩家会回来。它们在枢纽、对话菜单和支线小旅程中很常见。"
+  },
+  "edge-loop": {
+   "term": "循环边",
+   "short": "让一个循环重新开始的箭头，比如时间循环回到它的第一个早晨。",
+   "long": "循环箭头表示故事会再次经过同一个点。卡片通常会说明循环重新开始时保留了什么。"
+  },
+  "edge-optional": {
+   "term": "可选边",
+   "short": "指向玩家可以访问也可以跳过、不影响主线的内容的箭头。",
+   "long": "可选箭头通向支线内容。跳过它是允许的。它们常常会通过一个返回箭头回来。"
+  },
+  "edge-gate": {
+   "term": "门槛边",
+   "short": "条件满足之前一直关闭的箭头。",
+   "long": "门槛箭头就是一扇锁着的门。只有当状态、知识或玩家人数正确时，它才会打开。找一找为它提供输入的“读取状态”箭头。"
+  },
+  "edge-state-write": {
+   "term": "写入状态边",
+   "short": "从一个单元指向状态节点的箭头：播放这个单元会改变一个被记住的值。",
+   "long": "写入状态箭头显示哪些选择或场景会留下印记。这个印记可能不会马上起作用；之后会有门槛读取它。"
+  },
+  "edge-state-read": {
+   "term": "读取状态边",
+   "short": "从状态节点指向一个单元或门槛的箭头：这个单元会检查一个被记住的值。",
+   "long": "读取状态箭头显示过去在哪里重新出现。它和写入状态箭头一起，解释了延迟后果。"
+  },
+  "edge-cross-player": {
+   "term": "跨玩家边",
+   "short": "从一名玩家的单元指向另一名玩家的单元的箭头：一名玩家影响另一名玩家。",
+   "long": "跨玩家箭头是双人结构的核心。一条线路中的选择，会改变另一条线路中发生的事。"
+  },
+  "edge-select": {
+   "term": "挑选边",
+   "short": "从素材池指向选择器从中挑出的单元的箭头。",
+   "long": "在状态驱动的结构中，挑选箭头取代了固定链接。这个箭头不是作者事先画好的路线，而是显示游玩时作出的一次挑选。"
+  },
+  "edge-search": {
+   "term": "搜索边",
+   "short": "通过搜索或查询走的箭头，比如输入一个词来找到一段片段。",
+   "long": "搜索箭头出现在数据库和调查类结构中。玩家是通过主动询问来找到一个碎片的，而不是顺着链接走过去。"
+  },
+  "branch": {
+   "term": "分支",
+   "short": "故事分成两条或更多路线的地方，或者指其中的一条路线。",
+   "long": "当一个选择把玩家送到不同的单元时，就出现了分支。这个词也用来指路线本身，比如“背叛分支”。分支让选择有分量，但要额外的写作量。"
+  },
+  "bottleneck": {
+   "term": "瓶颈",
+   "short": "所有分支都必须经过的共同事件，分开的路线在这里重新合拢。",
+   "long": "瓶颈就像每条路都必须经过的一座桥。无论之前选了什么，所有玩家都会到达这里。瓶颈让分支故事保持在写得完的规模，同时由状态记住之前发生的事。"
+  },
+  "rejoin": {
+   "term": "汇合（合并）",
+   "short": "两条或更多分开的路线通回同一个单元。",
+   "long": "分开之后，路线可以在一个共同场景汇合。之前选择不同的玩家，现在看到的是同一个场景，也许会根据状态有些小变化。汇合是控制分支规模的主要工具。"
+  },
+  "spine": {
+   "term": "主干（贯穿线）",
+   "short": "每位玩家都会经过的主线事件。",
+   "long": "主干是故事的脊梁。选择可以在它周围增加、删减或点缀一些东西，但主干不变。“中心主干”这个维度说明一种结构是否有主干。"
+  },
+  "ending": {
+   "term": "结局",
+   "short": "故事的一次游玩在此结束的最终单元。",
+   "long": "有些作品只有一个结局，有些有几十个。结局多可以让玩家想重玩，但每个结局都需要写。有些游戏会给结局分等级：好结局、坏结局、普通结局和真结局。"
+  },
+  "bad-ending": {
+   "term": "坏结局（Game Over）",
+   "short": "让故事提前结束的结局，通常是因为玩家失败、死亡或选错了。",
+   "long": "游戏书常常以“你掉进了坑里。全书完。”结束。这些就是坏结局（BE）。有些结构用它们来惩罚错误的选择；另一些则把玩家送回去再试一次。"
+  },
+  "true-ending": {
+   "term": "真结局（True End）",
+   "short": "游戏呈现为真正或完整结局的那个结局，往往要在看过其他结局之后才能达成。",
+   "long": "很多视觉小说和游戏会把一个结局标为“真结局”（TE）。通常它需要之前几周目获得的知识或标记。评论者会区分真结局和真结局路线：前者结束的是一条路线，后者为整部作品收尾。"
+  },
+  "route": {
+   "term": "路线",
+   "short": "贯穿故事的一条长路线，常常每个角色一条，主要用于视觉小说。",
+   "long": "路线是一条你要跟着走好几个小时的大分支。在很多视觉小说中，每条路线跟随一个角色，并有自己的结局。玩家常常会把每条路线都玩一遍，以看到完整的故事。中文玩家也常把路线简称为“线”，比如“某某线”。"
+  },
+  "common-route": {
+   "term": "共通线",
+   "short": "视觉小说中共同的开头部分，每位玩家在路线分开之前都会读到。",
+   "long": "共通线介绍世界和角色。在共通线中作出的选择（常常以对每个角色的好感度计算）决定玩家进入哪条路线。共通线长，分支就晚；共通线短，分支就早。"
+  },
+  "true-route": {
+   "term": "真结局路线（True route）",
+   "short": "为整部作品收尾的最终路线，通常要在完成其他路线之后才会解锁。",
+   "long": "在很多视觉小说中，真结局路线要在你看过某些结局之后才会打开。它回答其他路线留下的重大问题。这把锁通常记录在一份不依赖存档的“已看结局”记录里。"
+  },
+  "playthrough": {
+   "term": "周目（一轮）",
+   "short": "从开始到某个结局，完整地玩一遍游戏或故事。",
+   "long": "每次从头玩到一个结局，就是一个周目。在肉鸽游戏中，以死亡告终的短周目被称为“一轮”（run）。很多结构的设计，要玩好几周目才能看懂。"
+  },
+  "replay": {
+   "term": "重玩",
+   "short": "从头再玩一遍故事，通常是为了作出不同的选择或看到不同的结局。",
+   "long": "分支故事常常预期玩家会重玩（多周目）。有些结构用新内容、锁定的路线或记得上一次的角色来奖励重玩。另一些则设计成玩一遍就感觉完整。"
+  },
+  "new-game-plus": {
+   "term": "New Game+（二周目继承）",
+   "short": "通关后再玩一遍的模式，会保留部分进度或知识。",
+   "long": "在 New Game+ 中，你重新开始故事，但保留一些东西：物品、等级或关于结局的知识。有些游戏用它从另一个角色的角度讲述同样的事件。"
+  },
+  "save-reload": {
+   "term": "存档与读档",
+   "short": "保存游戏的当前状态，之后再回到这里，比如为了试试另一个选择。",
+   "long": "存档让玩家可以回头。有些结构预期玩家会这样做，有些想让它失去意义，还有些游戏在存档之外另存一份记录，让读档无法抹去一切。"
+  },
+  "delayed-consequence": {
+   "term": "延迟后果",
+   "short": "效果要很久以后才显现、而不是立刻显现的选择。",
+   "long": "游戏把一个选择记成一个标记，几个小时后再用上它。比如，你在第 1 章把面包分给一个陌生人，到第 5 章这个陌生人帮助了你。延迟后果让选择显得重要，而不需要马上让故事分开。"
+  },
+  "point-of-no-return": {
+   "term": "不归点",
+   "short": "一个单向的步骤，过了之后玩家就不能回到之前的区域或选择。",
+   "long": "游戏常常会在不归点之前提醒玩家。留在身后的内容，在这一周目里就错过了。开放式游戏中的各幕，常常就是由这样的点隔开的。"
+  },
+  "act": {
+   "term": "幕",
+   "short": "故事中的一大段，比如前半部分或最后三分之一。",
+   "long": "很多游戏和戏剧把故事分成几幕。有些结构在幕的层面分开，所以第二幕会因选择而大不相同。本网站的示意图有时会把一幕放在一个框里。"
+  },
+  "chapter": {
+   "term": "章节",
+   "short": "作为一个整体来规划（而且常常作为一个整体来写作和测试）的一段故事。",
+   "long": "章节帮助作者控制分支。如果每一章都从同一个地方开始，一章之内的分支就不会失控。变量仍然可以把变化从一章带到下一章。"
+  },
+  "vignette": {
+   "term": "小故事（vignette）",
+   "short": "一段短小、自成一体的故事，常常是框架或章节结构中的许多段之一。",
+   "long": "小故事讲一件小事，就像一部由许多短场景组成的电影中的一个短场景。有些游戏由一组小故事构成，用一个框架地点把它们串起来，比如一座房子里的各个房间。"
+  },
+  "spoke": {
+   "term": "辐条",
+   "short": "从枢纽出发、又回到枢纽的一条路线，比如一个任务或一个房间。",
+   "long": "想象自行车车轮的辐条。每一根都从中心出发向外延伸。在枢纽结构中，玩家挑一条辐条，玩完后回到枢纽。"
+  },
+  "hub": {
+   "term": "枢纽",
+   "short": "在故事其他部分之间，玩家会回到的中心地点或菜单。",
+   "long": "枢纽可以是一艘船、一个营地、一个家，或者一份对话话题列表。它给玩家休息和选择的机会。“枢纽结构”家族收录的是整部游戏级别的枢纽结构；对话也有它自己的小枢纽。"
+  },
+  "beat": {
+   "term": "节拍",
+   "short": "非常小的戏剧动作单位，比场景还小，比如一来一回的台词。",
+   "long": "作者用“节拍”来指角色之间发生变化的最小一步。在互动戏剧《Façade》中，戏剧管理器从一个素材池中选出下一个节拍，让张力不断上升。"
+  },
+  "expressive-choice": {
+   "term": "表达型选择",
+   "short": "改变角色感受或说话方式、而不改变下一个场景的选择。",
+   "long": "并不是每个选择都必须分支。选一个温和或冷淡的回答，即使情节不变，对玩家也可能很重要。表达型选择写起来便宜，还能帮助玩家塑造自己的角色。"
+  },
+  "agency": {
+   "term": "能动感（agency）",
+   "short": "玩家感到自己的选择对故事或世界有真正的影响。",
+   "long": "能动感是一种感觉，而不是一种结构。如果游戏把选择的结果展示出来，一个简单的结构也能带来很强的能动感。如果玩家从来察觉不到差别，一个庞大的分支结构也会显得无力。"
+  },
+  "combinatorial-explosion": {
+   "term": "组合爆炸",
+   "short": "当每个选择都产生再也不汇合的新路线时，所需写作量的极速增长。",
+   "long": "如果每个场景提供两个选择，而且没有任何汇合，连续十个选择就需要一千多个结局。这就是为什么大多数分支作品会用瓶颈、状态或章节来控制增长。"
+  },
+  "once-only-option": {
+   "term": "一次性选项",
+   "short": "玩家选过一次之后就会消失的选择。",
+   "long": "在对话菜单中，问过的问题可以消失，让列表变短。在 ink 中，这类选项用“*”来写。当所有一次性选项都用完时，可以用一个兜底选项结束对话。"
+  },
+  "sticky-option": {
+   "term": "常驻选项",
+   "short": "被选过之后仍然可用、可以再选一次的选择。",
+   "long": "像“离开”或“聊聊天气”这样的选项可能会一直留在列表上。在 ink 中，常驻选项用“+”来写。常驻选项适合用于可重复的动作和出口。"
+  },
+  "fallback": {
+   "term": "兜底内容",
+   "short": "当没有更具体的内容合适时，系统使用的内容，比如一句通用台词或一个自动出口。",
+   "long": "兜底内容让故事不会卡住。如果没有特殊台词匹配，角色就说一句通用的话。如果所有选项都用完了，一个隐藏的兜底选择会让故事继续。"
+  },
+  "topic": {
+   "term": "话题",
+   "short": "玩家可以在对话中提起的主题，比如“丢失的戒指”或“你的哥哥”。",
+   "long": "话题系统让玩家选择聊什么，而不是选择确切的台词。角色再根据话题和已经发生的事作出回答。话题可以随着故事推进而打开和关闭。"
+  },
+  "dialogue-tree": {
+   "term": "对话树",
+   "short": "由分支台词和回复组成的对话，每个回复都会引出新的选项。",
+   "long": "对话树是游戏中编写分支对话最常见的方式。虽然叫“树”，但大多数对话树会大量汇合、使用枢纽，并绕回菜单。"
+  },
+  "skill-check": {
+   "term": "技能检定",
+   "short": "对角色技能的考验，常常要掷骰，决定一个行动能否成功。",
+   "long": "游戏把技能数值加上运气，与难度作比较。在《极乐迪斯科》中，白色检定在你提升之后可以再试，红色检定只能试一次。检定把数值变成了分支。"
+  },
+  "meter": {
+   "term": "计量条",
+   "short": "在场景中升降的数值，可以显示也可以隐藏，比如信任、怀疑或耐心。",
+   "long": "计量条把许多小选择变成一个数值。当计量条越过某条线时，就会发生某件事：一扇门打开，一场争吵结束，一名守卫呼叫支援。"
+  },
+  "inventory": {
+   "term": "物品栏",
+   "short": "玩家随身携带的物品，常常被用作打开门槛的钥匙。",
+   "long": "经典冒险游戏会把门锁住，直到你带着正确的物品。很多故事结构也以同样的方式使用物品，把它当作一种玩家容易看到的状态。"
+  },
+  "time-loop": {
+   "term": "时间循环",
+   "short": "同一段时间不断重复、主角一次又一次重新经历的故事。",
+   "long": "世界会重置，常常是在同一个时刻，但总有东西保留下来：玩家的知识、少量解锁内容或某个角色的记忆。电影《土拨鼠之日》让这个思路有了一个广为人知的名字。"
+  },
+  "reset": {
+   "term": "重置",
+   "short": "故事或世界回到较早的状态，比如一个循环的开头，或一个新周目。",
+   "long": "重置会抹去一部分状态。有意思的设计问题是：它不抹去什么。有些游戏把重置写进故事本身，让角色们也能察觉到。"
+  },
+  "hub-world": {
+   "term": "枢纽世界",
+   "short": "作为枢纽使用的游戏区域：玩家在任务、轮次或关卡之间回到这里。",
+   "long": "枢纽世界是一个地点，而不只是一个菜单。角色们住在那里，故事常常通过那里的对话向前推进。肉鸽游戏常在轮次之间使用枢纽世界。"
+  },
+  "open-world": {
+   "term": "开放世界",
+   "short": "一个玩家可以自由探索的大型游戏空间，地点和故事的顺序由玩家选择。",
+   "long": "开放世界给了玩家移动的自由，这让故事顺序很难控制。作者们常用故事片段、门槛或自成一体的局部故事来让故事保持清晰。"
+  },
+  "flowchart": {
+   "term": "流程图（路线图）",
+   "short": "一些游戏向玩家展示的、可见的故事分支地图，玩家可以跳到任意节点。",
+   "long": "有些游戏会展示自己的分支地图。玩家可以回到过去的某个选择，试试另一个。有些分支会一直锁着，直到玩家在另一条分支上学到某样东西。"
+  },
+  "knowledge-gate": {
+   "term": "知识门槛",
+   "short": "因为玩家这个人知道了某件事而打开的门槛，而不是因为游戏存了一个标记。",
+   "long": "在有些游戏里，唯一的钥匙就是理解。如果你知道密码，哪怕是第一天，你也可以把它输进去。这让故事即使经历完全重置也能延续。"
+  },
+  "braid": {
+   "term": "编织",
+   "short": "几条并排进行、在共同时刻交叉的故事线，就像辫子的一股股头发。",
+   "long": "在编织结构中，每一股跟随一个角色或一群人。玩家可以切换股线。在股线交叉的地方，一股中的事件会改变另一股。"
+  },
+  "frame": {
+   "term": "框架故事",
+   "short": "容纳内部故事的外层故事，比如一个讲故事的叙述者，或一座有许多房间的房子。",
+   "long": "框架保持不变，而内部故事各不相同。每晚讲故事的祖母就是一个经典的框架。有些游戏用一个框架地点来容纳许多短小的小故事。"
+  },
+  "metafiction": {
+   "term": "元虚构（第四面墙）",
+   "short": "表现出自己知道自己是虚构作品的作品，比如一个谈论存档文件的角色。",
+   "long": "“第四面墙”是故事和观众之间那道看不见的墙。元叙事结构故意打破它，把这一次游玩、游戏文件或玩家本身用作故事素材。"
+  },
+  "fragment": {
+   "term": "碎片",
+   "short": "不按顺序找到的一段故事，比如一封信、一段录像或一页纸。",
+   "long": "调查类结构给玩家的是碎片，而不是按顺序排列的场景。玩家在脑子里整理它们，拼出情节。一盒旧照片就是一个很好的比喻。"
+  },
+  "affinity": {
+   "term": "好感度",
+   "short": "记录每个角色有多喜欢玩家的隐藏分数，常被用来决定进入哪条路线。",
+   "long": "在很多视觉小说中，每个选择都会给某个角色加分。共通线结束时，分数最高的角色决定打开哪条路线。玩家不一定看得到这些数值。"
+  },
+  "storylet": {
+   "term": "故事片段（storylet）",
+   "short": "一段短小、自成一体的故事，带有决定它何时出现的条件，以及对状态的效果。",
+   "long": "故事片段就像一张菜谱卡：它写明你需要什么（条件）和它会改变什么（效果）。游戏把许多故事片段放在一个素材池里，只展示条件已满足的那些。故事片段让作者可以添加内容，而不必重画一张链接地图。"
+  },
+  "qbn": {
+   "term": "基于属性的叙事（QBN）",
+   "short": "一种故事片段系统，由属性（存储的数值）决定玩家可以选择哪些故事片段。",
+   "long": "Failbetter Games 为《Fallen London》建立了这种方法。它没有分支树：每个故事片段在合适的属性达到合适的值时解锁，而玩它又会改变属性。Emily Short 为这一类结构命名并作了描述。"
+  },
+  "salience": {
+   "term": "显著性",
+   "short": "选择最符合当前情况的单元，通常是条件最具体的那个。",
+   "long": "在显著性系统中，可能有许多台词都合适。系统会挑出最具体的那一句。比如，“下雨了”适合任何下雨的时刻，但当两者都成立时，“你生日这天下雨了”会胜出。如果没有特殊台词合适，就播放一句通用的兜底台词。"
+  },
+  "waypoint": {
+   "term": "路标叙事",
+   "short": "一种对话系统：NPC 在一张话题地图上朝目标话题引导，而玩家把话题往别处拉。",
+   "long": "Emily Short 描述了这种结构。话题是地图上的点。角色试图一步一步把谈话引向自己想谈的话题，而玩家说的话会把它带到别处。"
+  },
+  "pathfinding": {
+   "term": "寻路",
+   "short": "系统在内容中搜索一条到达目标的路线，就像地图应用找出去某个地址的路线一样。",
+   "long": "有些故事系统会提前规划。它们寻找一串能从当前状态通往目标状态的单元，然后播放第一步。如果玩家改变了情况，它们就重新搜索。"
+  },
+  "drama-manager": {
+   "term": "戏剧管理器",
+   "short": "一个观察游玩过程、选择下一个故事单元，让戏剧保持在预定轨道上的程序。",
+   "long": "戏剧管理器就像一位在演员还在表演时就修改下一场戏的电影导演。它读取玩家做过的事，挑出一个符合预定张力曲线的单元。互动戏剧《Façade》是最有名的例子。"
+  },
+  "ai-director": {
+   "term": "AI 说书人（导演）",
+   "short": "读取正在运行的模拟，并按照节奏曲线选择事件的系统。",
+   "long": "导演不写台词。它决定何时送来麻烦、何时给予平静，比如在一段平静期之后来一次突袭。故事来自模拟，并由导演的选择塑造。"
+  },
+  "planner": {
+   "term": "规划器",
+   "short": "把情节搭成一系列朝向目标的步骤，并在玩家打破计划时重新规划的程序。",
+   "long": "人工智能研究者们做过故事规划器。作者给出目标和可能的行动；规划器找出一个顺序。如果玩家挡住了某一步，规划器就搜索一个新的顺序。"
+  },
+  "simulation": {
+   "term": "模拟",
+   "short": "一套关于角色和物品、能自行运转的规则，事件不需要剧本就会发生。",
+   "long": "在模拟中，角色有需求、情绪和关系。他们按规则行动，发生的事就是故事。作者写的是规则，而不是情节。"
+  },
+  "emergent-narrative": {
+   "term": "涌现式叙事",
+   "short": "从规则和玩家行动中产生、而不是作为固定场景写出来的故事。",
+   "long": "玩家常常会把模拟游戏中发生的事当作故事讲给别人听，尽管没有哪位作者规划过它。涌现式叙事带来惊喜和自由，但作者的控制较少。"
+  },
+  "procedural-narrative": {
+   "term": "程序化叙事",
+   "short": "在你游玩时由电脑按规则组装或生成的故事内容。",
+   "long": "程序化可以指小事情，比如把一个名字填进模板，也可以指大事情，比如规划整个情节。很多结构把作者写的片段和程序化的编排混合在一起。"
+  },
+  "pool": {
+   "term": "素材池",
+   "short": "一组单元，比如故事片段，由选择器从中挑出下一个。",
+   "long": "素材池就像一盒没有固定顺序的卡片。每一步，选择器查看素材池，把条件不满足的卡片放到一边，再从剩下的卡片中挑一张。"
+  },
+  "deck": {
+   "term": "牌组",
+   "short": "被当作扑克牌对待的故事片段池：游戏抽出或发出几张，玩家从中选择。",
+   "long": "在一些故事片段游戏中，你会从牌组里抽一手牌。状态可以让某些牌更容易出现。Failbetter 所说的“转轮”（wheel），就是由这样一副牌组驱动的一段游戏。"
+  },
+  "sculptural-hypertext": {
+   "term": "雕塑式超文本",
+   "short": "一种超文本模型：每个单元一开始都是相连的，由条件去掉链接，就像雕塑家把石头凿掉。",
+   "long": "普通的超文本是一个一个地添加链接。雕塑式超文本一开始让一切都可以到达，再用条件把连接去掉。南安普顿大学的研究者用它来制作基于位置的故事。"
+  },
+  "hypertext": {
+   "term": "超文本",
+   "short": "由相互链接的片段组成的文字，读者通过链接在其间移动，就像在网上一样。",
+   "long": "超文本小说在 20 世纪 80 年代和 90 年代随着 Storyspace 等工具发展起来。Mark Bernstein 等研究者为许多超文本模式命名，比如回环、乱麻和对位。今天的许多网络故事都是超文本。"
+  },
+  "lexia": {
+   "term": "词块（lexia）",
+   "short": "超文本理论中的一个词，指读者通过链接到达的一个文字单元。",
+   "long": "Lexia（复数为 lexias 或 lexia）的意思是阅读单元。它是超文本评论者的说法，相当于 Twine 里所说的段落（passage）。"
+  },
+  "weave-gather": {
+   "term": "编织与汇聚（ink）",
+   "short": "ink 编写选择的方式：选择短暂分开，然后在一个汇聚点重新合拢。",
+   "long": "在 ink 中，选择会像扇子一样展开，再由一行“汇聚”（gather）把它们合起来，所以故事总是向前流动。编织可以相互嵌套。它是“分支与瓶颈”的小规模形式。"
+  },
+  "petri-net": {
+   "term": "Petri 网",
+   "short": "一种由位置和令牌组成的数学模型，只有当某一步的位置上有足够的令牌时，这一步才会发生。",
+   "long": "在 MUSE 模型（Riedl 等人，2011）中，场景是位置，玩家是令牌。只有足够多的玩家到达后，共同场景才会开始。可以想象一个座位坐满才发车的游乐设施。"
+  },
+  "muse": {
+   "term": "MUSE",
+   "short": "由 Riedl、Li、Ai 和 Ram 于 2011 年提出的多人讲故事模型，把玩家当作 Petri 网中的令牌。",
+   "long": "MUSE 描述的场景带有最少玩家人数、前提条件和效果。每名玩家的过滤器决定他们接下来去哪个场景。本指南把它作为双人结构的一个关键模型。"
+  },
+  "interactive-fiction": {
+   "term": "互动小说（IF）",
+   "short": "以文字为主的故事，读者通过选择或输入接下来发生什么来参与其中。",
+   "long": "互动小说既包括需要输入指令的解析器游戏，也包括点击选项的选择式游戏。这个说法被一个庞大的作者和玩家社区使用，这个社区有自己的比赛和资料库。"
+  },
+  "parser-if": {
+   "term": "解析器互动小说（Parser IF）",
+   "short": "玩家输入“开门”之类的指令、由解析器读取的互动小说。",
+   "long": "解析器互动小说可以追溯到早期的文字冒险游戏。它常常把房间、物品和谜题用作门槛。解析器游戏中的对话常常建立在话题之上，比如“问守卫关于钥匙的事”。"
+  },
+  "choice-based-if": {
+   "term": "选择式互动小说",
+   "short": "玩家从选项列表中挑选或点击链接、而不是输入文字的互动小说。",
+   "long": "本指南中的大多数结构，最初都是针对选择式作品命名的。Twine、ink 和 ChoiceScript 等工具都用来制作选择式故事。"
+  },
+  "visual-novel": {
+   "term": "视觉小说（VN）",
+   "short": "一种在日本尤其流行的游戏形式，用角色立绘、背景和音乐讲述一个以文字为主的故事，并在路线之间作出选择。",
+   "long": "视觉小说常常先有一段共通线，再进入各个角色线。很多作品还藏着一条在其他路线完成后才打开的真结局路线。Ren'Py 是制作视觉小说的常用工具。中文玩家常把这类作品称为 galgame 或 AVG。"
+  },
+  "gamebook": {
+   "term": "游戏书",
+   "short": "一种印刷书籍，各段落有编号，读者选择接下来翻到哪一段。",
+   "long": "游戏书常常会为战斗加入骰子和数值。因为书页是实物，读者还可以随手翻阅，找到没有任何选择会通向的结局。"
+  },
+  "cyoa": {
+   "term": "CYOA（Choose Your Own Adventure）",
+   "short": "一套分支儿童读物，它的名字后来泛指所有选择式故事。",
+   "long": "Choose Your Own Adventure 系列图书用第二人称（“你”）写成，许多页的末尾都会分支。很多结局都是坏结局。人们常把任何分支故事都称为 CYOA。"
+  },
+  "twine": {
+   "term": "Twine",
+   "short": "一款免费开源的工具，用相互链接的段落编写选择式故事，并发布为网页。",
+   "long": "在 Twine 中，你看到的故事是一张由链接连起来的段落地图。入门几乎不需要编程，但它支持变量和条件。很多新作者都是从 Twine 开始的。"
+  },
+  "ink": {
+   "term": "ink",
+   "short": "inkle 公司开源的分支故事脚本语言，常在游戏引擎中使用。",
+   "long": "ink 以纯文本编写，用简单的符号表示选择、汇聚和跳转。它会记录哪些内容读过，这有助于处理状态。inkle 用它制作了《80天》和《Heaven's Vault》等游戏。"
+  },
+  "choicescript": {
+   "term": "ChoiceScript",
+   "short": "Choice of Games 公司的脚本语言，用于制作记录大量数值的长篇多选项文字游戏。",
+   "long": "ChoiceScript 游戏通常篇幅很长，用第二人称写成，并用数值决定之后的事件。Choice of Games 的作者们描述过延迟分支和小故事分章结构。"
+  },
+  "renpy": {
+   "term": "Ren'Py",
+   "short": "一款基于 Python 编程语言的免费开源视觉小说引擎。",
+   "long": "Ren'Py 负责处理文字、角色立绘、菜单和存档。作者编写场景和选择的脚本，还可以加入 Python 代码来处理更复杂的状态。"
+  },
+  "yarn-spinner": {
+   "term": "Yarn Spinner",
+   "short": "一款为游戏编写分支对话的工具，以由台词和选项组成的节点来组织内容。",
+   "long": "Yarn Spinner 常与 Unity 游戏引擎一起使用。它的文档介绍了故事片段和显著性，所以台词既可以通过链接选出，也可以按匹配程度选出。"
+  },
+  "inform": {
+   "term": "Inform 7",
+   "short": "一个用于制作解析器互动小说的设计系统，用读起来像英语句子的方式编写。",
+   "long": "Inform 7 由 Graham Nelson 创建。扩展插件可以增加线索式对话等功能，让一句短句（quip）引出其他短句。"
+  },
+  "failbetter": {
+   "term": "Failbetter Games",
+   "short": "一家制作基于故事片段的叙事游戏、并为若干故事片段模式命名的英国工作室。",
+   "long": "Failbetter 的作者们发表过文章，为小任务线（questicle）、威胁值（menace）、刷（grind）和旋转木马（carousel）等结构命名。他们的游戏用属性来打开和关闭故事片段。"
+  },
+  "fallen-london": {
+   "term": "Fallen London",
+   "short": "Failbetter Games 长期运营的浏览器故事游戏，最初名为 Echo Bazaar，由故事片段和属性构成。",
+   "long": "《Fallen London》是基于属性的叙事的经典例子。Failbetter 命名的许多模式，都来自编写这款游戏的经验。"
+  },
+  "versu": {
+   "term": "Versu",
+   "short": "由 Richard Evans 和 Emily Short 开发的社交模拟讲故事系统，其中每个角色都自己选择行动。",
+   "long": "在 Versu 中，晚宴之类的社交惯例会提示可做的行动，所有角色都根据自己的目标和情绪从中选择。玩家在这个模拟中控制一个角色。"
+  },
+  "facade": {
+   "term": "Façade",
+   "short": "Michael Mateas 和 Andrew Stern 于 2005 年发布的互动戏剧，由戏剧管理器编排节拍的顺序。",
+   "long": "在《Façade》中，玩家去拜访一对婚姻出了问题的夫妻。玩家输入句子，戏剧管理器挑选戏剧节拍，让剧情沿着一条张力曲线发展。一次拜访大约持续十五分钟。"
+  },
+  "roguelite": {
+   "term": "肉鸽（Roguelite）",
+   "short": "一种游戏形式：每一轮通常以死亡告终并重新开始，但轮与轮之间会保留部分进度。",
+   "long": "肉鸽游戏可以跨越许多轮来讲一个故事。比如，《哈迪斯》在每次死亡后把玩家送回一个枢纽，故事通过那里的对话向前推进。"
+  },
+  "metroidvania": {
+   "term": "银河恶魔城（Metroidvania）",
+   "short": "一种游戏形式，有一个相互连通的大世界，新的能力或物品会打开你之前去不了的区域。",
+   "long": "这个名字合并了两个游戏系列：《银河战士》（Metroid）和《恶魔城》（Castlevania）。世界是一个带门槛的网络，门槛靠玩家不断增加的能力来打开。"
+  },
+  "metroidbrainia": {
+   "term": "知识型银河恶魔城（Metroidbrainia）",
+   "short": "一种类似银河恶魔城的游戏，区域打开是因为玩家学到了某样东西，而不是找到了某件物品。",
+   "long": "在知识型银河恶魔城中，钥匙是玩家脑子里的知识。理论上，一个已经知道答案的玩家可以很快通关。《星际拓荒》（Outer Wilds）和《Hadean Lands》常被举为例子。"
+  },
+  "location-based": {
+   "term": "基于位置的故事",
+   "short": "一边走路一边在手机上读的故事，单元会在真实的地点打开。",
+   "long": "研究者们研究过读者走过一座城镇或一座岛屿时逐步解锁的故事。他们为结构取的名字，比如峡谷、三角洲和平原，就来自这项研究。"
+  }
+ },
+ "primer": {
+  "page": {
+   "intro": "本指南收录了 170 种有名字的结构，作者们用它们来搭建分支故事、游戏和对话。它写给刚接触互动小说的人，也写给来自任何讲故事传统、想掌握这套共同词汇又不想被术语绕晕的作者。每种结构都配有一张小图、一句简单的说明和一个简短的例子。",
+   "families": "家族是一组把结构放在同一处的模式。在树形结构中，结构体现在不断分叉的链接里；在枢纽结构中，结构体现在玩家反复回到的中心地点；在循环结构中，结构体现在每一轮之后留下来的东西；在状态驱动的结构中，结构体现在一池单元和从中挑选的规则里。本指南共有 13 个家族，从线性主干、树形结构，到对话、多人游戏和小型基本构件。家族只是开始查找的地方，并不是严格的分类框：很多真实作品会混用多个家族的结构。",
+   "axes": "维度是本指南对每种结构都会问的一个问题，并附有几个可选答案。比如“分支广度”这个维度问的是故事多久分叉一次，答案有无、低、中、高。另一个维度“持久层”问的是：重置或开始新周目之后，什么会保留下来。本指南共有 17 个维度。家族按主要思路给结构分组，而维度让你可以比较任意两种结构，哪怕它们属于不同家族。如果两种结构的大多数维度取值相同，它们玩起来和写起来大概也差不多。",
+   "scale": "结构有大有小。宏观结构描述整部作品的布局，比如带任务的枢纽，或者分开后又在共同事件处汇合的故事。中观结构是为了营造某一种效果而搭的中等大小的部分，比如一段分开后很快又合拢的短分支。微观结构是玩家很少注意到的小构件，比如一个会根据你读过的内容改变去向的链接。大型作品通常是在一两个宏观结构里放入许多中观和微观结构搭成的。这种按大小分类的方法来自研究者 David Millard。",
+   "evidence": "每张卡片都有一个出处等级。“有出处”表示本指南找到了公开发表的文章、书籍、演讲或文档，为这种结构命名，而且描述与卡片一致。“部分有出处”表示出处只支持卡片的一部分，名称或完整结构是本指南自己的概括。“未核实”表示本指南没有找到为这种结构命名并下定义的公开出处，但这并不代表这种结构是错的或没用。未核实的结构通常来自作者们在教程、论坛和交流中使用的名字，比如“沙漏”，只是还没有人把它作为一种结构写下来；本指南把它们画出来，并指向最接近的有出处的结构。"
+  },
+  "part-units": {
+   "name": "单元",
+   "plain": "单元是玩家一次读到的一段故事。它可以是一页、一个段落、一个场景、一句对白或一张卡牌。每种结构都由单元组成。",
+   "example": "一本印刷的“选择你的路线”书中的一页，就是一个单元。",
+   "caption": "四个单元排成一行。故事会自动从一个单元走到下一个。"
+  },
+  "part-links": {
+   "name": "链接",
+   "plain": "链接把一个单元和另一个单元连起来，说明故事接下来可以去哪里。当一个单元有不止一个出口链接时，就由玩家选择。链接可以让故事分开，也可以让它重新合拢。",
+   "example": "“如果你打开门，请翻到第 12 页。如果你转身离开，请翻到第 30 页。”",
+   "caption": "玩家从两个链接中选一个。两条路线会在同一个场景再次相遇。"
+  },
+  "part-gates": {
+   "name": "门槛",
+   "plain": "门槛让一个链接或单元保持关闭，直到某个条件成立。条件可以是一个标记、一个数值、一件物品，或者玩家已经知道的某件事。门槛可以控制顺序，而不必事先定死每一个链接。",
+   "example": "只有你带着银钥匙，宝库的门才会打开。",
+   "caption": "门槛读取一个已存储的值。只有这个值正确时，通往结局的路才会打开。"
+  },
+  "part-state": {
+   "name": "状态",
+   "plain": "状态就是游戏记住的东西：做过的选择、去过的地方，以及信任度、金钱之类的数值。选择会写入状态，后面的单元会读取它。状态让早期的选择能够改变后期的场景。",
+   "example": "在第 1 章，你把面包分给一个陌生人。到第 5 章，这个陌生人还记得你，并出手相助。",
+   "caption": "一个早期单元写入状态。后面的一个单元读取它，并因此发生变化。"
+  },
+  "part-selector": {
+   "name": "选择器",
+   "plain": "选择器决定下一个出现的是哪个单元。通常由玩家点击链接来决定。在另一些结构中则由游戏决定：靠随机、靠与状态最匹配，或者按照某个计划。",
+   "example": "一副卡牌，你只能抽出当前满足条件的牌。",
+   "caption": "一池单元。选择器读取状态，挑出一个合适的单元。"
+  },
+  "read-0": {
+   "text": "先读名称和那句简单说明。两者合起来，用日常的话告诉你这是什么结构。"
+  },
+  "read-1": {
+   "text": "看示意图。找到起点，顺着箭头走。把鼠标指向带标记的词或符号，就能看到它的意思。"
+  },
+  "read-2": {
+   "text": "留意箭头的种类：选择箭头由玩家挑选，流程箭头会自动往下走，返回或循环箭头会往回走。"
+  },
+  "read-3": {
+   "text": "看成本。它告诉你这种结构对作者有什么要求，对玩家又有什么要求。"
+  },
+  "read-4": {
+   "text": "读示例故事。它用真实的人物和事件展示这种结构，帮你想象自己的版本。"
+  },
+  "read-5": {
+   "text": "看看“又称”。同一种结构在不同社区里常有别的名字，可以用它们去搜索更多资料。"
+  },
+  "read-6": {
+   "text": "看出处标签。“有出处”表示有公开出处为这种结构命名；“部分有出处”和“未核实”表示本指南补上了一些空白。"
+  },
+  "read-7": {
+   "text": "利用家族、规模和维度标签，找到与这种结构相近的结构，并顺着相关结构继续看。"
+  },
+  "first-linear-sequence": {
+   "why": "最简单的结构：一个单元接一个单元。在任何分支出现之前，它先教你怎么看示意图。"
+  },
+  "first-time-cave": {
+   "why": "纯粹的分支树。它说明了为什么每个不再汇合的选择都会让写作量增长得飞快。"
+  },
+  "first-branch-and-bottleneck": {
+   "why": "应对这种增长最常见的办法：路线先分开，再在共同事件处汇合，同时由状态记住其中的差别。"
+  },
+  "first-delayed-consequence-callback": {
+   "why": "让选择变得重要的一种便宜又有力的方法：现在记住一个选择，很久以后再展示它的影响。"
+  },
+  "first-hub-and-spoke": {
+   "why": "一个中心地点，从这里出发再回来。它容易规划、容易扩展，被很多游戏采用。"
+  },
+  "first-conversation-hub": {
+   "why": "把同样的枢纽思路放进一段对话里。你要写的大部分游戏对话都会用到它。"
+  },
+  "first-quality-based-narrative": {
+   "why": "一种不同的思路：没有链接地图，只有在数值合适时才会开放的故事片段。"
+  },
+  "first-knowledge-gated-time-loop": {
+   "why": "一种只有玩家学到的东西才能保留下来的循环。它说明状态也可以存在于玩家的脑子里。"
+  }
+ },
+ "families": {
+  "linear-spines": {
+   "name": "线性主干",
+   "description": "所有玩家都走同一条主线事件；选择会删减、点缀或短暂离开这条线，但不会让故事长时间分开。"
+  },
+  "trees": {
+   "name": "树形结构",
+   "description": "不断分叉、很少或从不汇合的结构，所以每条路线都是一个独立的故事，有自己的结局。"
+  },
+  "reconverging": {
+   "name": "汇合分支",
+   "description": "先分开、再在共同事件处汇合的结构，包括视觉小说（galgame）的路线结构和分幕分支。"
+  },
+  "hubs": {
+   "name": "枢纽结构",
+   "description": "一个玩家离开后又会回来的中心地点或菜单；辐条是任务、房间、小故事或分幕。"
+  },
+  "loops-and-cycles": {
+   "name": "循环与回环",
+   "description": "玩家会再次经过同一个点的结构：超文本回环、时间循环、肉鸽（roguelite）轮回和重置，每一轮之间都有东西保留下来。"
+  },
+  "networks-and-open": {
+   "name": "网络与开放空间",
+   "description": "链接密集的图、迷宫、开放地图和可随意访问的空间，由玩家选择路线和顺序。"
+  },
+  "state-driven": {
+   "name": "状态驱动的选择",
+   "description": "没有固定的连线：一池内容单元加上一条规则（玩家挑选、随机发牌、显著性、寻路、戏剧管理器、模拟）决定接下来发生什么。"
+  },
+  "investigation": {
+   "name": "调查与数据库",
+   "description": "故事是一组固定的事实或碎片；玩家通过搜索、探索或推理找到它们，情节在玩家的脑子里拼合起来。"
+  },
+  "multi-protagonist": {
+   "name": "多主角与多视角",
+   "description": "几个角色、声音或版本同时展开，玩家跟随、切换或比较它们。"
+  },
+  "multiplayer": {
+   "name": "双人与多人",
+   "description": "为不止一名玩家设计的结构：平行线路、同步点、相互影响、邀请和不对称信息。"
+  },
+  "dialogue": {
+   "name": "对话与交谈",
+   "description": "在一段对话或一套对话系统内部使用的结构：枢纽、瀑布、对话轮盘、话题系统、检定和审问。"
+  },
+  "meta-and-frame": {
+   "name": "元叙事、框架与呈现",
+   "description": "作用于这一次游玩本身的结构：框架、会记忆的重置、锁定的真结局路线、路线链、文件级的持久保存，以及超文本的呈现手法。"
+  },
+  "building-blocks": {
+   "name": "基本构件（微观与中观）",
+   "description": "构成大型结构的可复用小结构：锁、阶段、门槛、故事片段（storylet）的微观结构，以及 Failbetter 命名的各种模式。"
+  }
+ },
+ "axes": {
+  "branching": {
+   "name": "分支广度"
+  },
+  "remerging": {
+   "name": "重新汇合"
+  },
+  "state": {
+   "name": "状态依赖"
+  },
+  "reversibility": {
+   "name": "移动的可逆性"
+  },
+  "trunk": {
+   "name": "中心主干"
+  },
+  "selector": {
+   "name": "下一节点由谁决定"
+  },
+  "gate": {
+   "name": "门槛类型"
+  },
+  "repeatability": {
+   "name": "单元可否重复"
+  },
+  "cycles": {
+   "name": "回环"
+  },
+  "persistence": {
+   "name": "持久层"
+  },
+  "perspective": {
+   "name": "视角数量"
+  },
+  "players": {
+   "name": "玩家人数"
+  },
+  "information": {
+   "name": "玩家之间的信息"
+  },
+  "control": {
+   "name": "作者控制与生成式控制"
+  },
+  "size": {
+   "name": "能成立的最小规模"
+  },
+  "interactivity": {
+   "name": "Ryan 的互动类型"
+  },
+  "plotType": {
+   "name": "Ryan 的情节类型"
+  }
+ },
+ "about": {
+  "why": {
+   "title": "为什么要做这本指南",
+   "paragraphs": [
+    "刚接触互动小说的作者，或者来自欧美游戏和超文本传统之外的作者，往往不知道一个会分支、会循环、会回应读者的故事，原来有这么多种编排方式。",
+    "这些结构的名字散落在博客文章、会议演讲、学术论文和粉丝维基里，多半是英文，而且常常默认读者有很多背景知识。本指南把它们集中在一处，用简单的话解释每一种，并说明它写起来要花多少功夫，以及如何用免费工具搭建。"
+   ]
+  },
+  "method": {
+   "title": "本指南是怎么做的",
+   "paragraphs": [
+    "第一版于 2026 年 12 月完成调研，资料来自公开发表的随笔、演讲、论文、开发者文章和游戏文档，并借助了一个 AI 研究助手（Claude）。每种模式都列出了为它命名的出处，并标有出处等级，让你知道我们有多大把握。",
+    "示意图是每种结构的简化画法，不是示例作品的地图。示例故事是为展示每种结构而新写的短故事，并非取自文中提到的作品。"
+   ]
+  },
+  "evidence": {
+   "title": "出处等级",
+   "paragraphs": [
+    "有出处：有被引用的作者、设计师或研究者为这种结构命名并作了描述。部分有出处：根据相近的出处、某一款游戏的文档或粉丝分析来描述。未核实：一种可以辨认出来的结构，但目前还没有找到为它命名的公开出处；描述是我们自己写的，我们保留它，是因为它有用，而且以后也许还能找到出处。"
+   ]
+  },
+  "traditions": {
+   "title": "传统与尊重",
+   "paragraphs": [
+    "本指南中有些传统是仍在延续的、神圣的或受限制的习俗。我们把它们作为知识体系来描述，尽可能引用这些社区自己的资料，而不是把它们当成游戏机制。标注为等待社区审阅的条目，正在等待来自这些传统的读者核对。如果你能帮忙，请使用“参与贡献”页面。"
+   ]
+  },
+  "translations": {
+   "title": "翻译",
+   "paragraphs": [
+    "西班牙语、简体中文、印地语和孟加拉语版本是借助机器翻译完成的草稿。尤其是技术术语，可能会有错误。非常欢迎母语者指正。"
+   ]
+  }
+ }
+}

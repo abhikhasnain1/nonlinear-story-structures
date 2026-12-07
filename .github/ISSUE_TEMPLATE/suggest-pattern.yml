@@ -1,0 +1,35 @@
+name: Suggest a new shape
+description: A story structure, dialogue structure or building block the guide is missing.
+title: "[Shape] "
+labels: ["new shape"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. Plain words are fine; you do not need technical terms. You may write in any language.
+  - type: input
+    id: name
+    attributes:
+      label: What is the shape called?
+      description: Every name you know for it, in any language. Leave empty if it has no name yet.
+  - type: textarea
+    id: shape
+    attributes:
+      label: Describe the shape
+      description: How are the scenes arranged? Where does the story split, join or loop? Who decides what comes next?
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Works that use it
+      description: Games, interactive fiction, books, performances or traditions, with where they come from.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links or references where someone names or describes this shape. Leave empty if you do not know any; we will mark it unverified.
+  - type: input
+    id: credit
+    attributes:
+      label: How should we credit you?
+      description: A name or handle for the credits list, or leave empty to stay anonymous.

@@ -1,0 +1,57 @@
+{
+  "repo": "abhikhasnain1/nonlinear-story-structures",
+  "googleFormUrl": "",
+  "languages": [
+    { "code": "en", "name": "English" },
+    { "code": "es", "name": "Español", "draft": true, "hint": "Esta guía también está disponible en español (borrador)." },
+    { "code": "zh-Hans", "name": "简体中文", "draft": true, "hint": "本指南也有简体中文版（草稿）。" },
+    { "code": "hi", "name": "हिन्दी", "draft": true, "hint": "यह गाइड हिन्दी में भी उपलब्ध है (मसौदा)।" },
+    { "code": "bn", "name": "বাংলা", "draft": true, "hint": "এই গাইডটি বাংলাতেও পাওয়া যায় (খসড়া)।" }
+  ],
+  "citation": "abhikhasnain1 and contributors (2026). Field Guide to Nonlinear Story Structures. https://abhikhasnain1.github.io/nonlinear-story-structures/. Licensed CC BY 4.0.",
+  "about": {
+    "sections": [
+      {
+        "id": "why",
+        "title": "Why this guide exists",
+        "paragraphs": [
+          "Writers who are new to interactive fiction, or who come from outside the Euro-American game and hypertext traditions, often do not know how many ways there are to arrange a story that branches, loops or responds to the reader.",
+          "The names for these shapes are scattered across blog posts, conference talks, academic papers and fan wikis, often in English and often assuming a lot of background. This guide gathers them in one place, explains each in plain words, and shows what each costs to write and how to build it in free tools."
+        ]
+      },
+      {
+        "id": "method",
+        "title": "How it was made",
+        "paragraphs": [
+          "The first version was researched in December 2026 from published essays, talks, papers, developer writing and game documentation, with the help of an AI research assistant (Claude). Every pattern lists the sources that name it, and carries an evidence level so you can see how sure we are.",
+          "Diagrams are simplified drawings of each shape, not maps of the example works. Sample stories are short new stories written to show each shape; they are not taken from the works named."
+        ]
+      },
+      {
+        "id": "evidence",
+        "title": "Evidence levels",
+        "paragraphs": [
+          "Sourced: a cited writer, designer or researcher names and describes the shape. Partly sourced: described from nearby sources, a single game's documentation or fan analysis. Unverified: a recognisable shape that no published source found so far names; the description is our own, and we keep it because it is useful and because a source may yet be found."
+        ]
+      },
+      {
+        "id": "traditions",
+        "title": "Traditions and care",
+        "paragraphs": [
+          "Some traditions in this guide are living, sacred or restricted practices. They are described as knowledge systems, with their communities' own sources where possible, and are not presented as game mechanics. Items marked for community review are waiting for readers from those traditions to check them. If you can help, please use the contribute page."
+        ]
+      },
+      {
+        "id": "translations",
+        "title": "Translations",
+        "paragraphs": [
+          "The Spanish, Simplified Chinese, Hindi and Bengali versions are drafts made with machine help. Technical terms in particular may be wrong. Corrections from native speakers are very welcome."
+        ]
+      }
+    ]
+  },
+  "changelog": [
+    { "date": "2026-12-07", "text": "First public version: 156 patterns with diagrams, sources and evidence levels." },
+    { "date": "2026-12-07", "text": "Added the Start here page, glossary, plain-language summaries, writing costs, sample stories, the shape chooser, real-work breakdowns, code recipes in six free tools, world storytelling traditions and interactive fiction scenes, 14 shapes drawn from those traditions (170 in all), a reading list, draft translations, and accessible diagrams. Corrected the definitions of gating and alternative nodes from the original paper, and removed a wrong credit for the name 'funnel'." }
+  ]
+}

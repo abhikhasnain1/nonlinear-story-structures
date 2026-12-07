@@ -1,0 +1,3076 @@
+{
+ "intro": "Long before computers, storytellers around the world built stories that nest, loop, branch, pass between tellers or end on an open question. These traditions show many shapes that interactive authors use today, and some shapes that digital games have not yet tried. Several of them are living or sacred practices that belong to their communities, so we describe them with care, point to sources from those communities where we can, and do not turn sacred knowledge into game rules.",
+ "items": [
+  {
+   "id": "thousand-and-one-nights",
+   "name": "One Thousand and One Nights",
+   "original": "ألف ليلة وليلة",
+   "originalLang": "ar",
+   "region": "Arabic, with Persian and Indian roots",
+   "era": "Arabic compilations from about the 9th century onward",
+   "plain": "King Shahryar hears one tale each night from Scheherazade. She stops each tale unfinished at dawn, so the king wants to hear the rest the next night. Some tales hold further tales inside them, several levels deep. Others stand alone. The Sindbad the Sailor stories repeat the frame inside the frame: Sindbad tells one voyage each day to a listener.",
+   "borrow": "Telling can be what keeps the frame alive: an unfinished story at the end of a session brings the listener back. A story can also hold smaller stories that copy its own situation.",
+   "closest": [
+    "nested-frame-tale",
+    "fractal-nested",
+    "anthology-hub"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: One Thousand and One Nights",
+     "url": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights"
+    },
+    {
+     "title": "Cambridge: The Scheherazade Factor (chapter PDF)",
+     "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CD8BA6C49BA86EB9C7F8BE225FE72A63/9781108474856c2_52-92.pdf/scheherazade_factor.pdf"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "k",
+      "x": 15,
+      "y": 95,
+      "kind": "start",
+      "label": "Frame"
+     },
+     {
+      "id": "n1",
+      "x": 50,
+      "y": 95,
+      "kind": "node",
+      "label": "Night 1"
+     },
+     {
+      "id": "ta",
+      "x": 50,
+      "y": 55,
+      "kind": "node",
+      "label": "Tale A"
+     },
+     {
+      "id": "n2",
+      "x": 100,
+      "y": 95,
+      "kind": "node",
+      "label": "Night 2"
+     },
+     {
+      "id": "tb",
+      "x": 100,
+      "y": 55,
+      "kind": "node",
+      "label": "Tale A ends"
+     },
+     {
+      "id": "tc",
+      "x": 100,
+      "y": 15,
+      "kind": "node",
+      "label": "Tale in tale"
+     },
+     {
+      "id": "e",
+      "x": 165,
+      "y": 95,
+      "kind": "end",
+      "label": "More nights"
+     }
+    ],
+    "edges": [
+     {
+      "from": "k",
+      "to": "n1",
+      "kind": "flow"
+     },
+     {
+      "from": "n1",
+      "to": "ta",
+      "kind": "flow"
+     },
+     {
+      "from": "ta",
+      "to": "n2",
+      "kind": "flow"
+     },
+     {
+      "from": "n2",
+      "to": "tb",
+      "kind": "flow"
+     },
+     {
+      "from": "tb",
+      "to": "tc",
+      "kind": "flow"
+     },
+     {
+      "from": "tc",
+      "to": "tb",
+      "kind": "return"
+     },
+     {
+      "from": "tb",
+      "to": "e",
+      "kind": "flow"
+     }
+    ],
+    "groups": [
+     {
+      "label": "Frame: the nights",
+      "x": 5,
+      "y": 82,
+      "w": 190,
+      "h": 26,
+      "kind": "act"
+     }
+    ],
+    "caption": "Each night a tale begins and stops at dawn, unfinished. The next night finishes it. Some tales open a further tale and then return."
+   },
+   "cautions": "",
+   "review": false
+  },
+  {
+   "id": "panchatantra",
+   "name": "Panchatantra",
+   "original": "पञ्चतन्त्र",
+   "originalLang": "sa",
+   "region": "India",
+   "era": "Dates differ: about 200 BCE (Britannica) or about 300 CE (Olivelle)",
+   "plain": "A teacher, Vishnusharman, promises to teach statecraft to a king's slow sons in six months. The work has five books. Each book has its own frame story, and animal fables are boxed inside it, sometimes three or four levels deep. Characters often tell a story to make a point in an argument, then the argument goes on. Scholars note that Book 2 is built differently and does not truly box its fables.",
+   "borrow": "A character can answer a problem by telling a short story as a precedent, and the player can choose which story to tell.",
+   "closest": [
+    "nested-frame-tale",
+    "argument-by-story",
+    "anthology-hub"
+   ],
+   "confidence": "partly-sourced",
+   "sources": [
+    {
+     "title": "Britannica: Panchatantra",
+     "url": "https://britannica.com/topic/Panchatantra-Indian-literature"
+    },
+    {
+     "title": "Wikipedia: Panchatantra",
+     "url": "https://en.wikipedia.org/wiki/Panchatantra"
+    },
+    {
+     "title": "Wikipedia: List of Panchatantra stories",
+     "url": "https://en.wikipedia.org/wiki/List_of_Panchatantra_stories"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "f",
+      "x": 15,
+      "y": 60,
+      "kind": "start",
+      "label": "Teacher"
+     },
+     {
+      "id": "b1",
+      "x": 55,
+      "y": 25,
+      "kind": "node",
+      "label": "Book frame"
+     },
+     {
+      "id": "d",
+      "x": 95,
+      "y": 25,
+      "kind": "node",
+      "label": "Argument"
+     },
+     {
+      "id": "s",
+      "x": 135,
+      "y": 25,
+      "kind": "node",
+      "label": "Cited tale"
+     },
+     {
+      "id": "s2",
+      "x": 175,
+      "y": 60,
+      "kind": "node",
+      "label": "Deeper tale"
+     },
+     {
+      "id": "b2",
+      "x": 55,
+      "y": 95,
+      "kind": "node",
+      "label": "Next book"
+     },
+     {
+      "id": "e",
+      "x": 135,
+      "y": 95,
+      "kind": "end",
+      "label": "Lesson"
+     }
+    ],
+    "edges": [
+     {
+      "from": "f",
+      "to": "b1",
+      "kind": "flow"
+     },
+     {
+      "from": "b1",
+      "to": "d",
+      "kind": "flow"
+     },
+     {
+      "from": "d",
+      "to": "s",
+      "kind": "flow"
+     },
+     {
+      "from": "s",
+      "to": "s2",
+      "kind": "flow"
+     },
+     {
+      "from": "s2",
+      "to": "s",
+      "kind": "return"
+     },
+     {
+      "from": "s",
+      "to": "d",
+      "kind": "return"
+     },
+     {
+      "from": "d",
+      "to": "b2",
+      "kind": "flow"
+     },
+     {
+      "from": "b2",
+      "to": "e",
+      "kind": "flow"
+     }
+    ],
+    "groups": [],
+    "caption": "A teaching frame holds five books. Inside a book, a character argues by telling a tale, which may hold another tale, and then the argument continues."
+   },
+   "cautions": "",
+   "review": false
+  },
+  {
+   "id": "hitopadesha",
+   "name": "Hitopadesha",
+   "original": "हितोपदेश",
+   "originalLang": "sa",
+   "region": "Bengal region, India",
+   "era": "Dates differ: 800–950 CE, or the 12th century (Britannica)",
+   "plain": "A preface and four books: Winning Friends, Parting of Friends, War and Peace. It uses the same frame as the Panchatantra: the teacher Vishnu Sharma instructs idle princes. Each book mixes stories within stories. The first two Panchatantra books appear here in reversed order.",
+   "borrow": "A frame can hold the same stories in a different order and still work. This suggests that such collections behave like a pool of stories more than a fixed line.",
+   "closest": [
+    "nested-frame-tale",
+    "argument-by-story"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: Hitopadesha",
+     "url": "https://en.wikipedia.org/wiki/Hitopadesha"
+    },
+    {
+     "title": "Britannica: Hitopadesha",
+     "url": "https://www.britannica.com/topic/Hitopadesha"
+    }
+   ],
+   "cautions": "",
+   "review": false,
+   "diagram": null
+  },
+  {
+   "id": "kathasaritsagara",
+   "name": "Kathasaritsagara (Ocean of the Streams of Story)",
+   "original": "कथासरित्सागर",
+   "originalLang": "sa",
+   "region": "Kashmir, India",
+   "era": "About 1063–1081 CE, by Somadeva",
+   "plain": "About 350 tales are built around one central life, that of Naravahanadatta. Stories sit inside stories at several levels. The outer frames explain where the book came from: the poet Gunadhya burnt six of the seven parts of a huge older work, and only this one strand survived.",
+   "borrow": "A frame can explain why most branches are missing: the reader holds the one strand that survived.",
+   "closest": [
+    "nested-frame-tale"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: Kathasaritsagara",
+     "url": "https://en.wikipedia.org/wiki/Kathasaritsagara"
+    }
+   ],
+   "cautions": "",
+   "review": false,
+   "diagram": null
+  },
+  {
+   "id": "mahabharata-frames",
+   "name": "Mahabharata (its storytelling frames)",
+   "original": "महाभारत",
+   "originalLang": "sa",
+   "region": "India",
+   "era": "Composed over many centuries; scholars disagree on the age of the outer frames",
+   "plain": "The outer frame is a bard, Ugrashravas, reciting to sages in the Naimisha forest. Inside it, Vaishampayana recites Vyasa's poem to King Janamejaya. Scholars count three or four levels. Each level is a dialogue: a named listener asks questions, and the answers carry the story.",
+   "borrow": "The listener can be a character whose questions lead to each new story. In interactive work, the player can be that listener.",
+   "cautions": "The Mahabharata is a sacred text for many Hindus. Describe its frames as a way of telling, and do not turn its episodes into game content.",
+   "review": true,
+   "closest": [
+    "nested-frame-tale"
+   ],
+   "confidence": "partly-sourced",
+   "sources": [
+    {
+     "title": "LitCharts: Stories and storytelling in the Mahabharata",
+     "url": "https://www.litcharts.com/lit/mahabharata/themes/stories-and-storytelling"
+    },
+    {
+     "title": "Tsuchida, University of Tokyo repository (PDF)",
+     "url": "https://repository.dl.itc.u-tokyo.ac.jp/record/37012/files/ib015001.pdf"
+    },
+    {
+     "title": "Wikipedia: Ugrasrava",
+     "url": "https://en.wikipedia.org/wiki/Ugrasrava"
+    }
+   ],
+   "diagram": null
+  },
+  {
+   "id": "jataka",
+   "name": "Jataka tales (birth stories of the Buddha)",
+   "original": "जातक",
+   "originalLang": "pi",
+   "region": "South Asia",
+   "era": "Verses are early; the Pali prose commentary is later (exact dates not confirmed here)",
+   "plain": "Each tale has three parts. The story of the present: something happens in the Buddha's life. The story of the past: he tells a tale from a past life, usually with verses. The connection: he says who in the past was who in the present. A commentator notes that this linking is what makes a tale a Jataka. Some tales leave out the present and the connection and refer the reader to another tale.",
+   "borrow": "After a story from the past, a closing scene can show which past people are the people of the present. This makes the reader see both stories again.",
+   "cautions": "The Jatakas are Buddhist scripture and are used in teaching and devotion today. Borrow the three-part form only; do not retell the tales as game content.",
+   "review": true,
+   "closest": [
+    "present-past-connection"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Ancient Buddhist Texts: Introduction to the Birth Stories",
+     "url": "https://ancient-buddhist-texts.net/English-Texts/Jataka/000-AJ.htm"
+    },
+    {
+     "title": "Wikipedia: Jataka tales",
+     "url": "https://en.wikipedia.org/wiki/Jataka_tales"
+    },
+    {
+     "title": "Ancient Buddhist Texts: Table of the Jataka stories",
+     "url": "https://ancient-buddhist-texts.net/English-Texts/Jataka/000-Jataka-Table.htm"
+    }
+   ],
+   "diagram": null
+  },
+  {
+   "id": "book-of-sindibad",
+   "name": "Book of Sindibad (Seven Sages)",
+   "original": "سندبادنامه",
+   "originalLang": "fa",
+   "region": "Probably Indian origin; Persian and Arabic versions; later Latin, Hebrew and many others",
+   "era": "Medieval; translated into at least 32 languages",
+   "plain": "A prince must stay silent for seven days. His stepmother accuses him and tells stories that urge his death. Each day a sage answers with a counter-story to delay it. The Persian version usually has fifteen tales. When the prince can speak, the truth comes out. Versions differ a lot in the number and order of tales. Do not confuse this book with Sindbad the Sailor.",
+   "borrow": "Two sides can trade stories under a countdown, and a single moment at the end decides the outcome.",
+   "closest": [
+    "story-duel-countdown",
+    "branch-and-bottleneck"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Britannica: Seven Wise Masters",
+     "url": "https://britannica.com/topic/Seven-Wise-Masters"
+    },
+    {
+     "title": "Wikipedia: Seven Wise Masters",
+     "url": "https://en.wikipedia.org/wiki/Seven_Wise_Masters"
+    },
+    {
+     "title": "Persian Literature in Translation: Book of Sindibad",
+     "url": "https://persian.packhum.org/bio?anum=0203"
+    },
+    {
+     "title": "Seven Sages of Rome database: Seven Viziers",
+     "url": "https://db.seven-sages-of-rome.org/Seven_Viziers"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "s",
+      "x": 15,
+      "y": 60,
+      "kind": "start",
+      "label": "Accusation"
+     },
+     {
+      "id": "w",
+      "x": 50,
+      "y": 25,
+      "kind": "player-a",
+      "label": "Her tale"
+     },
+     {
+      "id": "g",
+      "x": 50,
+      "y": 95,
+      "kind": "player-b",
+      "label": "Sage's tale"
+     },
+     {
+      "id": "d",
+      "x": 95,
+      "y": 60,
+      "kind": "state",
+      "label": "Days left"
+     },
+     {
+      "id": "p",
+      "x": 135,
+      "y": 60,
+      "kind": "gate",
+      "label": "Day 7"
+     },
+     {
+      "id": "sp",
+      "x": 175,
+      "y": 30,
+      "kind": "node",
+      "label": "He speaks"
+     },
+     {
+      "id": "e",
+      "x": 175,
+      "y": 95,
+      "kind": "end",
+      "label": "Truth"
+     }
+    ],
+    "edges": [
+     {
+      "from": "s",
+      "to": "w",
+      "kind": "flow"
+     },
+     {
+      "from": "w",
+      "to": "g",
+      "kind": "cross-player"
+     },
+     {
+      "from": "g",
+      "to": "d",
+      "kind": "state-write"
+     },
+     {
+      "from": "d",
+      "to": "w",
+      "kind": "loop"
+     },
+     {
+      "from": "d",
+      "to": "p",
+      "kind": "state-read"
+     },
+     {
+      "from": "p",
+      "to": "sp",
+      "kind": "gate"
+     },
+     {
+      "from": "sp",
+      "to": "e",
+      "kind": "flow"
+     }
+    ],
+    "groups": [],
+    "caption": "Each day the accuser tells a tale and a sage answers with one. The days count down until the prince can speak."
+   },
+   "cautions": "",
+   "review": false
+  },
+  {
+   "id": "kishotenketsu",
+   "name": "Kishōtenketsu / qǐ chéng zhuǎn hé (four-part structure)",
+   "original": "起承転結",
+   "originalLang": "ja",
+   "region": "China, then Japan (Chinese 起承轉合; Korean 기승전결, form not confirmed here)",
+   "era": "Described by Fan Heng (1272–1330) for Chinese quatrains",
+   "plain": "Four parts: introduction, development, turn and conclusion. It comes from four-line Chinese poems, where the third line usually brings a turn of thought. It is a sequence, not a branching shape. It is often called 'without conflict', but stories in this form can and often do contain conflict.",
+   "borrow": "Use the four beats as a template for one short scene or storylet, where the third beat is a sideways shift. Many such units can be mixed in a pool.",
+   "closest": [
+    "four-beat-turn",
+    "linear-sequence"
+   ],
+   "confidence": "partly-sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: Kishōtenketsu",
+     "url": "https://en.wikipedia.org/wiki/Kish%C5%8Dtenketsu"
+    },
+    {
+     "title": "Wikipedia: Qijue",
+     "url": "https://en.wikipedia.org/wiki/Qijue"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "k",
+      "x": 20,
+      "y": 60,
+      "kind": "start",
+      "label": "Ki"
+     },
+     {
+      "id": "s",
+      "x": 65,
+      "y": 60,
+      "kind": "node",
+      "label": "Shō"
+     },
+     {
+      "id": "t",
+      "x": 110,
+      "y": 60,
+      "kind": "node",
+      "label": "Ten"
+     },
+     {
+      "id": "z",
+      "x": 165,
+      "y": 60,
+      "kind": "end",
+      "label": "Ketsu"
+     },
+     {
+      "id": "r",
+      "x": 135,
+      "y": 100,
+      "kind": "knowledge",
+      "label": "New view"
+     }
+    ],
+    "edges": [
+     {
+      "from": "k",
+      "to": "s",
+      "kind": "flow"
+     },
+     {
+      "from": "s",
+      "to": "t",
+      "kind": "flow"
+     },
+     {
+      "from": "t",
+      "to": "z",
+      "kind": "flow"
+     },
+     {
+      "from": "t",
+      "to": "r",
+      "kind": "state-write"
+     },
+     {
+      "from": "r",
+      "to": "z",
+      "kind": "state-read"
+     }
+    ],
+    "groups": [],
+    "caption": "Four beats in a line. The third beat (ten) turns sideways, and the ending is read in its new light."
+   },
+   "cautions": "",
+   "review": false
+  },
+  {
+   "id": "renku",
+   "name": "Renga and renku (linked verse)",
+   "original": "連句",
+   "originalLang": "ja",
+   "region": "Japan",
+   "era": "Renga from the medieval period; renku in the Edo period and still practised today",
+   "plain": "Several poets write one poem together, one verse at a time. Each new verse links to the verse just before it, and must move clearly away from the verse before that one. So every pair of neighbours makes a scene, but the poem never follows one plot. Only the first verse, the hokku, stands alone. Today groups such as The Haiku Foundation run weekly online sessions where a leader picks one verse from many offers.",
+   "borrow": "A scene can share one thing with the scene before it and nothing with the scene two steps back. Many can offer the next part, and one person chooses.",
+   "cautions": "Renku is a living art with its own poetics, such as seasonal words. Describe the linking rule together with that poetry, not only as a rule.",
+   "closest": [
+    "link-and-shift-chain",
+    "relay-story",
+    "counterpoint"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "World Haiku Review: Anatomy of renku",
+     "url": "https://sites.google.com/site/worldhaikureview2/whr-archives/anatomy-of-renku"
+    },
+    {
+     "title": "Wikipedia: Renku",
+     "url": "https://en.wikipedia.org/wiki/Renku"
+    },
+    {
+     "title": "Wikipedia: Renga",
+     "url": "https://en.wikipedia.org/wiki/Renga"
+    },
+    {
+     "title": "The Haiku Foundation: The Renku Sessions",
+     "url": "https://thehaikufoundation.org/the-renku-sessions-pilgrims-stride-27/"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "v1",
+      "x": 15,
+      "y": 80,
+      "kind": "start",
+      "label": "Hokku"
+     },
+     {
+      "id": "v2",
+      "x": 45,
+      "y": 40,
+      "kind": "node",
+      "label": "Verse 2"
+     },
+     {
+      "id": "v3",
+      "x": 75,
+      "y": 80,
+      "kind": "node",
+      "label": "Verse 3"
+     },
+     {
+      "id": "v4",
+      "x": 105,
+      "y": 40,
+      "kind": "node",
+      "label": "Verse 4"
+     },
+     {
+      "id": "v5",
+      "x": 135,
+      "y": 80,
+      "kind": "node",
+      "label": "Verse 5"
+     },
+     {
+      "id": "v6",
+      "x": 165,
+      "y": 40,
+      "kind": "end",
+      "label": "Verse 6"
+     },
+     {
+      "id": "l",
+      "x": 105,
+      "y": 105,
+      "kind": "hub",
+      "label": "Leader"
+     }
+    ],
+    "edges": [
+     {
+      "from": "v1",
+      "to": "v2",
+      "kind": "flow"
+     },
+     {
+      "from": "v2",
+      "to": "v3",
+      "kind": "flow"
+     },
+     {
+      "from": "v3",
+      "to": "v4",
+      "kind": "flow"
+     },
+     {
+      "from": "v4",
+      "to": "v5",
+      "kind": "flow"
+     },
+     {
+      "from": "v5",
+      "to": "v6",
+      "kind": "flow"
+     },
+     {
+      "from": "v1",
+      "to": "v3",
+      "kind": "gate"
+     },
+     {
+      "from": "v2",
+      "to": "v4",
+      "kind": "gate"
+     },
+     {
+      "from": "v3",
+      "to": "v5",
+      "kind": "gate"
+     },
+     {
+      "from": "l",
+      "to": "v5",
+      "kind": "select"
+     }
+    ],
+    "groups": [],
+    "caption": "Solid lines: each verse links to the one before. Gate lines: each verse must move away from the one two steps back. A leader picks among offered verses."
+   },
+   "review": false
+  },
+  {
+   "id": "chain-novel",
+   "name": "Chain novel (relay writing)",
+   "original": "",
+   "originalLang": "",
+   "region": "Many countries; best-known example from the United Kingdom",
+   "era": "20th century onward",
+   "plain": "Several writers write one novel in turn. Each writer continues the plot and sees only what is written so far. Nobody knows what will happen next except the next writer. The Floating Admiral (1931) had 13 authors. Chinese relay novels (接龙小说) are often mentioned online, but no source was found for them.",
+   "borrow": "Players or co-writers can each add one part without a shared plan, and the story grows from what each one inherits.",
+   "closest": [
+    "relay-story",
+    "constructive-hypertext"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: Chain novel",
+     "url": "https://en.wikipedia.org/wiki/Chain_novel"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "w1",
+      "x": 20,
+      "y": 55,
+      "kind": "start",
+      "label": "Author 1"
+     },
+     {
+      "id": "w2",
+      "x": 60,
+      "y": 55,
+      "kind": "node",
+      "label": "Author 2"
+     },
+     {
+      "id": "w3",
+      "x": 100,
+      "y": 55,
+      "kind": "node",
+      "label": "Author 3"
+     },
+     {
+      "id": "w4",
+      "x": 140,
+      "y": 55,
+      "kind": "node",
+      "label": "Author 4"
+     },
+     {
+      "id": "e",
+      "x": 180,
+      "y": 55,
+      "kind": "end",
+      "label": "Solution"
+     },
+     {
+      "id": "t",
+      "x": 80,
+      "y": 100,
+      "kind": "state",
+      "label": "Text so far"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w1",
+      "to": "w2",
+      "kind": "flow"
+     },
+     {
+      "from": "w2",
+      "to": "w3",
+      "kind": "flow"
+     },
+     {
+      "from": "w3",
+      "to": "w4",
+      "kind": "flow"
+     },
+     {
+      "from": "w4",
+      "to": "e",
+      "kind": "flow"
+     },
+     {
+      "from": "w1",
+      "to": "t",
+      "kind": "state-write"
+     },
+     {
+      "from": "w2",
+      "to": "t",
+      "kind": "state-write"
+     },
+     {
+      "from": "t",
+      "to": "w3",
+      "kind": "state-read"
+     }
+    ],
+    "groups": [],
+    "caption": "Each author adds a part and passes on the text so far. No one sees a plan for the ending."
+   },
+   "cautions": "",
+   "review": false
+  },
+  {
+   "id": "keitai-shosetsu",
+   "name": "Cell-phone novels",
+   "original": "携帯小説",
+   "originalLang": "ja",
+   "region": "Japan",
+   "era": "2000s",
+   "plain": "Novels written and read on mobile phones, published chapter by chapter on sites such as Mahō no i-Rando. Many writers were young women writing for women, and ordinary users became authors. Koizora drew about 12 million online views and sold 1.2 million printed copies. People often say reader feedback shaped later chapters, but this was not confirmed.",
+   "borrow": "Short installments sized for a phone screen are a useful model for pacing mobile stories.",
+   "closest": [
+    "linear-sequence"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: Cell phone novel",
+     "url": "https://en.wikipedia.org/wiki/Cell_phone_novel"
+    },
+    {
+     "title": "Wikipedia: Koizora",
+     "url": "https://en.wikipedia.org/wiki/Koizora"
+    },
+    {
+     "title": "PAJLS (Brandeis) article on cell-phone novels",
+     "url": "https://journals.library.brandeis.edu/index.php/PAJLS/article/download/1329/720"
+    }
+   ],
+   "cautions": "",
+   "review": false,
+   "diagram": null
+  },
+  {
+   "id": "anansesem",
+   "name": "Anansesɛm (Akan spider stories)",
+   "original": "Anansesɛm",
+   "originalLang": "ak",
+   "region": "Akan peoples, Ghana",
+   "era": "Living tradition",
+   "plain": "A tale opens with a set formula and an audience reply. During the tale, listeners may comment, ask questions, dance or sing short songs called mmoguo (also spelled mboguo). The teller may pause the story for them. At the end the teller invites a listener to tell the next story.",
+   "borrow": "Listeners can add songs or comments at any point, and the story then returns to its main line. The end of one story can pass the teller's role to someone else.",
+   "cautions": "Anansesɛm are a living practice with social and spiritual meaning. Name the Akan people and language, and do not treat the tales as free game content. The exact Twi formulas need checking by Akan speakers.",
+   "review": true,
+   "closest": [
+    "string-of-pearls",
+    "relay-story"
+   ],
+   "confidence": "partly-sourced",
+   "sources": [
+    {
+     "title": "Story-Telling in the Akan Tradition (IJELLS 2016)",
+     "url": "https://archive.aessweb.com/index.php/5019/article/view/595"
+    },
+    {
+     "title": "Performance techniques in Akan storytelling (IJELLS 2014, IDEAS record)",
+     "url": "https://ideas.repec.org/a/asi/ijells/v3y2014i4p311-340id678.html"
+    },
+    {
+     "title": "IU ScholarWorks PDF",
+     "url": "https://scholarworks.iu.edu/iuswrrest/api/core/bitstreams/12f3d3cc-0426-4a21-9e6e-ecfcfb309d08/content"
+    },
+    {
+     "title": "Cambridge, African Theatre 18: Orality and the folktale",
+     "url": "https://cambridge.org/core/books/african-theatre-18/orality-the-folktale-reflections-on-anansesem-its-metaphysical-content/9017470A658220A2D87F6B042827F6FA"
+    }
+   ],
+   "diagram": null
+  },
+  {
+   "id": "sunjata-jeli",
+   "name": "Jeli (jali) performance of the Sunjata epic",
+   "original": "jeli / jali; naamu",
+   "originalLang": "man",
+   "region": "Mande peoples: Mali, Guinea, the Gambia, Senegal",
+   "era": "Epic set in the 13th century; living oral tradition",
+   "plain": "Jeli (also jali; many in the community prefer these words to the French 'griot') perform their own version of the Sunjata story at ceremonies, and the epic changes each time it is told. A second person, the naamu-sayer, answers almost every sentence with 'naamu' (yes, indeed). This keeps the rhythm and makes the performance a dialogue. One scholar notes that even when the text is almost fixed, the live performance is an event shared by many people.",
+   "borrow": "A second voice can answer every line without changing the plot, which gives a two-voice rhythm. In a two-player game, one player can tell and the other can respond.",
+   "cautions": "The jeli role is hereditary and has social duties such as praise, genealogy and mediation. The Sunjata epic is history and identity for Mande peoples, not folklore content. Original-language terms need checking by Mande speakers.",
+   "review": true,
+   "closest": [
+    "responder-line"
+   ],
+   "confidence": "partly-sourced",
+   "sources": [
+    {
+     "title": "Metropolitan Museum: Sahel, Sunjata stories and songs",
+     "url": "https://www.metmuseum.org/perspectives/sahel-sunjata-stories-songs"
+    },
+    {
+     "title": "Brandeis: Mali resources",
+     "url": "https://www.brandeis.edu/compact/programs/global-community-engagement/2024-2025/mali-resources.html"
+    },
+    {
+     "title": "Leiden University: Jansen, ethnography of Kela",
+     "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A3146278/view"
+    },
+    {
+     "title": "Leiden University repository (Jansen)",
+     "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A3146000/view"
+    },
+    {
+     "title": "Indiana University: The Epic of Son-Jara (Johnson)",
+     "url": "https://folklore.indiana.edu/research/publications/emeriti-publications/2003-son-jara.html"
+    }
+   ],
+   "diagram": null
+  },
+  {
+   "id": "dilemma-tales",
+   "name": "Dilemma tales",
+   "original": "",
+   "originalLang": "",
+   "region": "Many African peoples (William Bascom gathered 168 tales)",
+   "era": "Oral tradition; Bascom's collection published in 1975",
+   "plain": "The story ends without a firm conclusion. It closes with a question, for example which character was most deserving, wisest or bravest. The audience debates the answer. Unlike a riddle, there is no correct solution.",
+   "borrow": "End on an open question and let players argue. In a game for several players, collect and show their verdicts instead of choosing one.",
+   "cautions": "Avoid speaking of 'Africa' as one tradition. Name the people and language of each tale you use.",
+   "closest": [
+    "open-question-ending",
+    "final-choice-fork"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: Dilemma story",
+     "url": "https://en.wikipedia.org/wiki/Dilemma_story"
+    },
+    {
+     "title": "Bascom, African Dilemma Tales (1975), library record",
+     "url": "https://libcat.library.tamu.edu/Record/in00000606255/Description"
+    },
+    {
+     "title": "Cambridge: review of African oral traditions and literature (PDF)",
+     "url": "https://cambridge.org/core/services/aop-cambridge-core/content/view/3535C7E0D8938BB326FC782CF332705E/S0002020600012087a.pdf/review_of_african_oral_traditions_and_literature.pdf"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "s",
+      "x": 15,
+      "y": 60,
+      "kind": "start",
+      "label": "Tale"
+     },
+     {
+      "id": "m",
+      "x": 55,
+      "y": 60,
+      "kind": "node",
+      "label": "Trouble"
+     },
+     {
+      "id": "q",
+      "x": 100,
+      "y": 60,
+      "kind": "hub",
+      "label": "Question"
+     },
+     {
+      "id": "d",
+      "x": 130,
+      "y": 100,
+      "kind": "node",
+      "label": "Debate"
+     },
+     {
+      "id": "a",
+      "x": 170,
+      "y": 20,
+      "kind": "end",
+      "label": "View 1"
+     },
+     {
+      "id": "b",
+      "x": 180,
+      "y": 60,
+      "kind": "end",
+      "label": "View 2"
+     },
+     {
+      "id": "c",
+      "x": 170,
+      "y": 100,
+      "kind": "end",
+      "label": "View 3"
+     }
+    ],
+    "edges": [
+     {
+      "from": "s",
+      "to": "m",
+      "kind": "flow"
+     },
+     {
+      "from": "m",
+      "to": "q",
+      "kind": "flow"
+     },
+     {
+      "from": "q",
+      "to": "d",
+      "kind": "flow"
+     },
+     {
+      "from": "d",
+      "to": "q",
+      "kind": "loop"
+     },
+     {
+      "from": "q",
+      "to": "a",
+      "kind": "choice"
+     },
+     {
+      "from": "q",
+      "to": "b",
+      "kind": "choice"
+     },
+     {
+      "from": "q",
+      "to": "c",
+      "kind": "choice"
+     }
+    ],
+    "groups": [],
+    "caption": "One line of story ends in a question. The listeners argue, and each view is a way out. None is the right one."
+   },
+   "review": false
+  },
+  {
+   "id": "songlines",
+   "name": "Songlines (Aboriginal Australian)",
+   "original": "",
+   "originalLang": "",
+   "region": "Aboriginal Australia",
+   "era": "Living tradition",
+   "plain": "Songlines are paths across land, and sometimes sky, that mark the routes of creator beings. They are held in song cycles, stories, dance and art, and they often support ceremony. A sequence of songs follows the route, and different groups are responsible for different parts. Songlines have been used as evidence in land claims. They are a knowledge system held by custodians.",
+   "borrow": "In general terms only: a story can be tied to places, so that moving through a space plays the story. Do not copy or imitate any songline, Dreaming story or sacred design.",
+   "cautions": "Songlines are sacred and include restricted knowledge. Their content belongs to custodians. We do not draw any route. Use custodian-led sources such as the National Museum of Australia, and seek review by Aboriginal and Torres Strait Islander people before publishing. These are living traditions, so do not describe them in the past tense.",
+   "review": true,
+   "closest": [],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "National Museum of Australia: Songlines, Tracking the Seven Sisters",
+     "url": "https://nma.gov.au/exhibitions/songlines/about"
+    },
+    {
+     "title": "Margo Neale (ed.), Songlines: Tracking the Seven Sisters (2017)",
+     "url": "https://ikbe-library.unimelb.edu.au/bibliography/HNKN9IEJ"
+    },
+    {
+     "title": "Britannica: song cycle",
+     "url": "https://www.britannica.com/art/song-cycle"
+    },
+    {
+     "title": "Wikipedia: Songline",
+     "url": "https://en.wikipedia.org/wiki/Songline"
+    },
+    {
+     "title": "Maynooth University paper (2020)",
+     "url": "https://mural.maynoothuniversity.ie/16388/1/s11196-020-09748-z.pdf"
+    }
+   ],
+   "diagram": null
+  },
+  {
+   "id": "ho-chunk-trickster-cycle",
+   "name": "Trickster cycle (Ho-Chunk, recorded by Paul Radin)",
+   "original": "Wakdjunkaga",
+   "originalLang": "win",
+   "region": "Ho-Chunk (Winnebago) Nation, North America",
+   "era": "Published by Radin in 1956",
+   "plain": "Radin's book presents a Winnebago (Ho-Chunk) Trickster cycle as numbered episodes around one figure. The text was written down in a syllabary from dictation, not recorded live, so it may not show the order of a real telling. Among the Ho-Chunk the Trickster is described as a sacred character.",
+   "borrow": "We suggest no borrowing from this cycle. It is listed for context.",
+   "cautions": "Trickster narratives are sacred for some nations, and many nations limit when they may be told; this was not checked for the Ho-Chunk here. Prefer sources from the nations themselves, and do not treat these stories as general 'trickster mechanics'.",
+   "review": true,
+   "closest": [],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Radin, The Winnebago Trickster Cycle (course copy, PDF)",
+     "url": "https://eclass-b.uoa.gr/modules/document/file.php/ENL603/radin__the_winnebago_trickster_cycle.pdf"
+    },
+    {
+     "title": "SDSU Humanities Hub record",
+     "url": "https://humanitieshub.sdsu.edu/omeka/items/show/786"
+    },
+    {
+     "title": "University of Michigan dissertation (Deep Blue)",
+     "url": "https://deepblue.lib.umich.edu/handle/2027.42/160463?show=full"
+    },
+    {
+     "title": "Sullivan, CJNS article (PDF)",
+     "url": "https://cjns.brandonu.ca/wp-content/uploads/2-2-sullivan.pdf"
+    }
+   ],
+   "diagram": null
+  },
+  {
+   "id": "talanoa",
+   "name": "Talanoa",
+   "original": "talanoa",
+   "originalLang": "to",
+   "region": "Tonga, Samoa and Fiji",
+   "era": "Living practice; described as a research method by Vaioleti (2006)",
+   "plain": "Talanoa is open conversation without a rigid framework, formal or informal. 'Tala' means talk or tell, and 'noa' means nothing in particular, or balance. Vaioleti presents it as a Pacific research method. Some critics say it needs clearer steps. The sources describe it as a way of talking together, not as a story shape.",
+   "borrow": "It suggests a principle for dialogue scenes: shared, unhurried talk that puts the relationship first.",
+   "cautions": "Talanoa is a living Pacific practice. It is not a plot structure. Seek review by Pasifika people before publishing.",
+   "review": true,
+   "closest": [],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Vaioleti, Talanoa (Waikato Journal of Education, PDF)",
+     "url": "https://library.alnap.org/system/files/content/resource/files/main/Vaioleti%20Talanoa.pdf"
+    },
+    {
+     "title": "Waikato Research Commons",
+     "url": "https://researchcommons.waikato.ac.nz/handle/10289/6199"
+    },
+    {
+     "title": "Health Quality and Safety Commission NZ: Pacific models for engagement",
+     "url": "https://www.hqsc.govt.nz/assets/Consumer-hub/Publications-resources/Pacific-models-for-engagement_Talanoa_final.pdf"
+    }
+   ],
+   "diagram": null
+  },
+  {
+   "id": "wayang-kulit",
+   "name": "Wayang kulit (shadow puppetry): lakon pokok and lakon carangan",
+   "original": "wayang kulit; lakon carangan",
+   "originalLang": "jv",
+   "region": "Java and Bali, Indonesia",
+   "era": "Living tradition",
+   "plain": "The puppeteer (dalang) performs stories (lakon) from the Mahabharata and Ramayana. Lakon carangan are branch stories that dalang create themselves. They use mostly the same characters and keep the same overall outcomes, but tell of intrigues that the stricter retellings do not have. The lakon is often chosen by the person who hires the performance, shortly before it starts. The form has a fixed structure, but improvisation plays a large part.",
+   "borrow": "New side stories may invent their own events, but they must not change the known outcomes. The host can choose the episode before the performance begins.",
+   "cautions": "Wayang has ritual uses as well as entertainment. Name dalang and communities, and do not describe the dalang as a 'game master'.",
+   "review": true,
+   "closest": [
+    "canon-preserving-side-story",
+    "sponsor-chosen-episode"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "SOAS ePrint on wayang (PDF)",
+     "url": "https://eprints.soas.ac.uk/29236/1/10731331.pdf"
+    },
+    {
+     "title": "Sedana, University of Georgia PhD (2002, PDF)",
+     "url": "https://getd.libs.uga.edu/pdfs/sedana_i_nyoman_200205_phd.pdf"
+    },
+    {
+     "title": "Leiden University repository: glossary",
+     "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A2960582/view"
+    },
+    {
+     "title": "Nugroho, Harmonia journal",
+     "url": "https://journal.unnes.ac.id/nju/harmonia/article/download/45759/15344"
+    },
+    {
+     "title": "Wiratama, From Samarkand to Spain (Puppetry International Research)",
+     "url": "https://pirjournal.commons.gc.cuny.edu/?p=2847"
+    }
+   ],
+   "diagram": null
+  },
+  {
+   "id": "yakshagana",
+   "name": "Yakshagana",
+   "original": "ಯಕ್ಷಗಾನ",
+   "originalLang": "kn",
+   "region": "Karnataka, India",
+   "era": "Living tradition",
+   "plain": "A narrator-singer, the bhagavata, sings each scene. The sung text gives only the barest outline, and the actors make up their dialogue from their knowledge of the epics and Puranas. The sponsor chooses the episode (prasanga) for the night. The Ramayana, for example, is played as separate episodes.",
+   "borrow": "The player or host can choose tonight's episode before play, and the performers adapt within it.",
+   "cautions": "Yakshagana is tied to temple and devotional settings. Seek review by Kannada-speaking scholars or performers.",
+   "review": true,
+   "closest": [
+    "sponsor-chosen-episode"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Sahapedia: Yakshagana, the performance",
+     "url": "https://www.sahapedia.org/yakshagana-the-performance"
+    },
+    {
+     "title": "Wikipedia: Yakshagana",
+     "url": "https://en.wikipedia.org/wiki/Yakshagana"
+    },
+    {
+     "title": "Wikipedia: List of Yakshagana plays in the Kannada language",
+     "url": "https://en.wikipedia.org/wiki/List_of_Yakshagana_plays_in_the_Kannada_language"
+    }
+   ],
+   "diagram": null
+  },
+  {
+   "id": "kathakali",
+   "name": "Kathakali",
+   "original": "കഥകളി",
+   "originalLang": "ml",
+   "region": "Kerala, India",
+   "era": "Living tradition",
+   "plain": "Traditional performances ran all night and reached their high point at dawn. Shows today last two to three hours and often join scenes from three different plays (attakatha). The play texts let actors improvise a great deal; one such gestural addition is called ilakiyattam. The master Kalamandalam Gopi calls improvisation 'an earned privilege'.",
+   "borrow": "An evening can be built from scenes of several stories, and skilled performers may add their own passages inside a fixed text.",
+   "cautions": "Kathakali is linked to temple and devotional settings. Seek review by Malayalam-speaking scholars or performers.",
+   "review": true,
+   "closest": [],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: Kathakali",
+     "url": "https://en.wikipedia.org/wiki/Kathakali"
+    },
+    {
+     "title": "Wikipedia: Aattakatha",
+     "url": "https://en.wikipedia.org/wiki/Aattakatha_(performance)"
+    },
+    {
+     "title": "UAB master's thesis (Spanish, PDF)",
+     "url": "https://ddd.uab.cat/pub/trerecpro/2015/222280/ArielAndrea_TFM2015.pdf"
+    }
+   ],
+   "diagram": null
+  },
+  {
+   "id": "pingshu",
+   "name": "Pingshu (Chinese storytelling)",
+   "original": "评书",
+   "originalLang": "zh",
+   "region": "China (also shuoshu 说书 and southern pinghua 评话)",
+   "era": "Roots in Tang and Song dynasty storytelling; radio serials in the 1980s",
+   "plain": "One performer tells the story without music, standing behind a table with a folded fan and a gavel. The gavel quiets the audience at the start or during breaks. Performers add their own comments. Stories come from classic novels, and in the 1980s long radio serials reached huge audiences.",
+   "borrow": "A long story can be cut into sessions, and the teller's comments can sit beside the plot without changing it.",
+   "cautions": "This is a living art. The well-known chapter-ending phrase ('to know what happens next, listen to the next session') was not confirmed by the sources read.",
+   "closest": [
+    "linear-sequence"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: Pingshu",
+     "url": "https://en.wikipedia.org/wiki/Pingshu"
+    },
+    {
+     "title": "The World of Chinese: To be continued",
+     "url": "https://www.theworldofchinese.com/2018/12/to-be-continued/"
+    },
+    {
+     "title": "China Daily on Shan Tianfang",
+     "url": "https://global.chinadaily.com.cn/a/201809/18/WS5ba03987a31033b4f46568e8_2.html"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "s1",
+      "x": 15,
+      "y": 75,
+      "kind": "start",
+      "label": "Session 1"
+     },
+     {
+      "id": "s2",
+      "x": 70,
+      "y": 75,
+      "kind": "node",
+      "label": "Session 2"
+     },
+     {
+      "id": "s3",
+      "x": 125,
+      "y": 75,
+      "kind": "node",
+      "label": "Session 3"
+     },
+     {
+      "id": "e",
+      "x": 180,
+      "y": 75,
+      "kind": "end",
+      "label": "Novel ends"
+     },
+     {
+      "id": "c1",
+      "x": 40,
+      "y": 30,
+      "kind": "node",
+      "label": "Comment"
+     },
+     {
+      "id": "c2",
+      "x": 100,
+      "y": 30,
+      "kind": "node",
+      "label": "Comment"
+     }
+    ],
+    "edges": [
+     {
+      "from": "s1",
+      "to": "s2",
+      "kind": "flow"
+     },
+     {
+      "from": "s2",
+      "to": "s3",
+      "kind": "flow"
+     },
+     {
+      "from": "s3",
+      "to": "e",
+      "kind": "flow"
+     },
+     {
+      "from": "s1",
+      "to": "c1",
+      "kind": "optional"
+     },
+     {
+      "from": "c1",
+      "to": "s1",
+      "kind": "return"
+     },
+     {
+      "from": "s2",
+      "to": "c2",
+      "kind": "optional"
+     },
+     {
+      "from": "c2",
+      "to": "s2",
+      "kind": "return"
+     }
+    ],
+    "groups": [],
+    "caption": "A long novel told in many sessions. The teller steps aside to comment and then goes on."
+   },
+   "review": false
+  },
+  {
+   "id": "naqqali",
+   "name": "Naqqāli (Iranian dramatic storytelling)",
+   "original": "نقالی",
+   "originalLang": "fa",
+   "region": "Iran",
+   "era": "UNESCO Urgent Safeguarding List, 2011",
+   "plain": "UNESCO calls naqqāli the oldest form of dramatic performance in Iran. The naqqāl tells stories in verse or prose with gestures, sometimes with music and painted scrolls. It needs a strong memory and the ability to improvise. It was performed in coffeehouses, nomad tents and caravanserais.",
+   "borrow": "A teller can keep a fixed epic but shape each telling to the room, with pictures as prompts.",
+   "cautions": "Naqqāli is on UNESCO's list of heritage in urgent need of safeguarding. Its link to prompt scrolls (tumar) was not confirmed here.",
+   "closest": [],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "UNESCO ICH: Naqqāli, Iranian dramatic story-telling",
+     "url": "https://ich.unesco.org/en/USL/naqqali-iranian-dramatic-story-telling-00535"
+    },
+    {
+     "title": "Encyclopaedia Iranica",
+     "url": "https://www.iranicaonline.org/?p=45230"
+    }
+   ],
+   "review": false,
+   "diagram": null
+  },
+  {
+   "id": "meddah",
+   "name": "Meddah (public storytellers)",
+   "original": "meddah",
+   "originalLang": "tr",
+   "region": "Turkey and the former Ottoman lands",
+   "era": "UNESCO proclamation 2003; Representative List 2008",
+   "plain": "The meddah tells stories to small audiences, for example in coffeehouses. A telling has no fixed length. Its quality depends on the mood between teller and listeners, and on imitations, jokes and improvisation, often about current events.",
+   "borrow": "A story can respond to its audience and to the news of the day, while the teller stays in control.",
+   "cautions": "This is recognised living heritage. Describe it with UNESCO and Turkish sources.",
+   "closest": [],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "UNESCO ICH: Arts of the Meddah",
+     "url": "https://ich.unesco.org/en/RL/arts-of-the-meddah-public-storytellers-00037"
+    },
+    {
+     "title": "Wikipedia: Meddah",
+     "url": "https://en.wikipedia.org/wiki/Meddah"
+    }
+   ],
+   "review": false,
+   "diagram": null
+  },
+  {
+   "id": "rakugo-sandaibanashi",
+   "name": "Rakugo and sandaibanashi",
+   "original": "落語 / 三題噺",
+   "originalLang": "ja",
+   "region": "Japan",
+   "era": "Edo period to today; sandaibanashi from the early 19th century",
+   "plain": "A rakugo telling has three parts: makura (an opening used to read the room), hondai (the main story) and ochi (the punchline). In sandaibanashi, the audience gives three themes and the performer tells one improvised story that uses all three and ends with an ochi. Sanshōtei Karaku I introduced it in the early 19th century, and San'yūtei Enchō I also performed it.",
+   "borrow": "Three prompts from players can be a rule for building one scene. An opening that reads the audience can come before the main story.",
+   "closest": [
+    "three-prompt-story"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Tokyo Metropolitan Library: Great-Edo Entertainment, rakugo",
+     "url": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/english/rakugo/page2-1.html"
+    },
+    {
+     "title": "Project MUSE article",
+     "url": "https://muse.jhu.edu/article/813492"
+    },
+    {
+     "title": "Rikkyo University (PDF)",
+     "url": "https://rikkyo.repo.nii.ac.jp/record/17183/files/AA12691425_06_02.pdf"
+    },
+    {
+     "title": "Wikipedia: Rakugo",
+     "url": "https://en.wikipedia.org/wiki/Rakugo"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "m",
+      "x": 15,
+      "y": 60,
+      "kind": "start",
+      "label": "Makura"
+     },
+     {
+      "id": "w1",
+      "x": 50,
+      "y": 20,
+      "kind": "knowledge",
+      "label": "Theme 1"
+     },
+     {
+      "id": "w2",
+      "x": 110,
+      "y": 20,
+      "kind": "knowledge",
+      "label": "Theme 2"
+     },
+     {
+      "id": "w3",
+      "x": 80,
+      "y": 105,
+      "kind": "knowledge",
+      "label": "Theme 3"
+     },
+     {
+      "id": "h",
+      "x": 80,
+      "y": 60,
+      "kind": "node",
+      "label": "Hondai"
+     },
+     {
+      "id": "g",
+      "x": 130,
+      "y": 60,
+      "kind": "gate",
+      "label": "All 3 used"
+     },
+     {
+      "id": "o",
+      "x": 180,
+      "y": 60,
+      "kind": "end",
+      "label": "Ochi"
+     }
+    ],
+    "edges": [
+     {
+      "from": "m",
+      "to": "h",
+      "kind": "flow"
+     },
+     {
+      "from": "w1",
+      "to": "h",
+      "kind": "state-read"
+     },
+     {
+      "from": "w2",
+      "to": "h",
+      "kind": "state-read"
+     },
+     {
+      "from": "w3",
+      "to": "h",
+      "kind": "state-read"
+     },
+     {
+      "from": "h",
+      "to": "g",
+      "kind": "flow"
+     },
+     {
+      "from": "g",
+      "to": "o",
+      "kind": "gate"
+     }
+    ],
+    "groups": [],
+    "caption": "After the opening, the main story must use all three themes from the audience before the punchline."
+   },
+   "cautions": "",
+   "review": false
+  },
+  {
+   "id": "cordel-pelejas",
+   "name": "Literatura de cordel and pelejas",
+   "original": "literatura de cordel; peleja",
+   "originalLang": "pt-BR",
+   "region": "Northeast Brazil",
+   "era": "Printed pamphlet tradition; 'virtual pelejas' online today",
+   "plain": "Cordel pamphlets take much of their verse from cantoria, the improvised sung poetry of repentistas. A peleja (also desafio) is a printed version, real or invented, of a sung contest between two poets who answer each other. One example is Leandro Gomes de Barros's Peleja de Manoel Riachão com o Diabo. Today some pelejas take place by email and on social networks.",
+   "borrow": "Two players can take turns, each verse answering and trying to top the last one.",
+   "closest": [
+    "story-duel-countdown",
+    "two-player-interleave",
+    "counterpoint"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Kunz, eScholarship (University of California, PDF)",
+     "url": "https://escholarship.org/content/qt0m48p68n/qt0m48p68n.pdf?t=r3wjdh"
+    },
+    {
+     "title": "Biblionline: study of pelejas (UFPB)",
+     "url": "https://periodicos.ufpb.br/index.php/biblio/article/download/16790/10166/32139"
+    },
+    {
+     "title": "Amorim, PUC-SP thesis",
+     "url": "https://tede.pucsp.br/bitstream/handle/4415/1/Maria%20Alice%20Amorim.pdf"
+    },
+    {
+     "title": "Falas Breves (UFPA)",
+     "url": "https://falasbreves.ufpa.br/index.php/revista-falas-breves/article/download/224/208"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "a1",
+      "x": 25,
+      "y": 25,
+      "kind": "player-a",
+      "label": "Poet 1"
+     },
+     {
+      "id": "b1",
+      "x": 55,
+      "y": 95,
+      "kind": "player-b",
+      "label": "Poet 2"
+     },
+     {
+      "id": "a2",
+      "x": 85,
+      "y": 25,
+      "kind": "player-a",
+      "label": "Poet 1"
+     },
+     {
+      "id": "b2",
+      "x": 115,
+      "y": 95,
+      "kind": "player-b",
+      "label": "Poet 2"
+     },
+     {
+      "id": "a3",
+      "x": 145,
+      "y": 25,
+      "kind": "player-a",
+      "label": "Poet 1"
+     },
+     {
+      "id": "e",
+      "x": 180,
+      "y": 70,
+      "kind": "end",
+      "label": "Pamphlet"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a1",
+      "to": "b1",
+      "kind": "cross-player"
+     },
+     {
+      "from": "b1",
+      "to": "a2",
+      "kind": "cross-player"
+     },
+     {
+      "from": "a2",
+      "to": "b2",
+      "kind": "cross-player"
+     },
+     {
+      "from": "b2",
+      "to": "a3",
+      "kind": "cross-player"
+     },
+     {
+      "from": "a3",
+      "to": "e",
+      "kind": "flow"
+     }
+    ],
+    "groups": [
+     {
+      "label": "Poet 1",
+      "x": 12,
+      "y": 12,
+      "w": 146,
+      "h": 26,
+      "kind": "player-a"
+     },
+     {
+      "label": "Poet 2",
+      "x": 42,
+      "y": 82,
+      "w": 86,
+      "h": 26,
+      "kind": "player-b"
+     }
+    ],
+    "caption": "Two poets answer each other verse by verse. The contest is later printed as a pamphlet."
+   },
+   "cautions": "",
+   "review": false
+  },
+  {
+   "id": "rayuela",
+   "name": "Rayuela (Hopscotch)",
+   "original": "Rayuela",
+   "originalLang": "es",
+   "region": "Argentina and Paris",
+   "era": "1963, by Julio Cortázar",
+   "plain": "A 'Table of Instructions' offers two readings. You can read chapters 1 to 56 in order and stop. Or you can follow a hopscotch order that starts at chapter 73 and jumps across the whole book. That order skips chapter 55 and ends in a loop between chapters 58 and 131. Most sources count 155 chapters; some say 153.",
+   "borrow": "An author can give two curated paths through one set of chapters, a short one and a long one, and one path can end in a loop.",
+   "closest": [
+    "two-reading-orders",
+    "douglas-cycle",
+    "trail"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: Hopscotch (Cortázar novel)",
+     "url": "https://en.wikipedia.org/wiki/Hopscotch_(Cort%C3%A1zar_novel)"
+    },
+    {
+     "title": "LA Review of Books: How to Win at Hopscotch",
+     "url": "https://lareviewofbooks.org/article/how-to-win-at-hopscotch-the-50th-anniversary-of-julio-cortazars-novel/"
+    },
+    {
+     "title": "EBSCO Research Starter: Hopscotch",
+     "url": "https://ebsco.com/research-starters/literature-and-writing/hopscotch-julio-cortazar"
+    },
+    {
+     "title": "ELO directory entry",
+     "url": "https://directory.eliterature.org/node/533"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "a1",
+      "x": 20,
+      "y": 25,
+      "kind": "start",
+      "label": "Ch 1"
+     },
+     {
+      "id": "a2",
+      "x": 80,
+      "y": 25,
+      "kind": "node",
+      "label": "Ch 2-55"
+     },
+     {
+      "id": "a3",
+      "x": 150,
+      "y": 25,
+      "kind": "end",
+      "label": "Ch 56"
+     },
+     {
+      "id": "b1",
+      "x": 20,
+      "y": 95,
+      "kind": "start",
+      "label": "Ch 73"
+     },
+     {
+      "id": "b2",
+      "x": 70,
+      "y": 70,
+      "kind": "node",
+      "label": "Jumps"
+     },
+     {
+      "id": "c58",
+      "x": 130,
+      "y": 95,
+      "kind": "node",
+      "label": "Ch 58"
+     },
+     {
+      "id": "c131",
+      "x": 180,
+      "y": 95,
+      "kind": "node",
+      "label": "Ch 131"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a1",
+      "to": "a2",
+      "kind": "flow"
+     },
+     {
+      "from": "a2",
+      "to": "a3",
+      "kind": "flow"
+     },
+     {
+      "from": "b1",
+      "to": "b2",
+      "kind": "optional"
+     },
+     {
+      "from": "b2",
+      "to": "a2",
+      "kind": "optional"
+     },
+     {
+      "from": "a2",
+      "to": "c58",
+      "kind": "optional"
+     },
+     {
+      "from": "c58",
+      "to": "c131",
+      "kind": "loop"
+     },
+     {
+      "from": "c131",
+      "to": "c58",
+      "kind": "loop"
+     }
+    ],
+    "groups": [],
+    "caption": "Top: the first reading, chapters 1 to 56. Bottom: the hopscotch reading, which starts at 73, jumps through the book and ends looping between 58 and 131."
+   },
+   "cautions": "",
+   "review": false
+  },
+  {
+   "id": "dictionary-of-the-khazars",
+   "name": "Dictionary of the Khazars",
+   "original": "Хазарски речник",
+   "originalLang": "sr",
+   "region": "Serbia (then Yugoslavia)",
+   "era": "1984, by Milorad Pavić",
+   "plain": "A 'lexicon novel' in three cross-referenced books, Christian, Islamic and Hebrew, about the debate over the Khazars' conversion. You can read the entries in many orders. It was published in a male and a female edition that differ in one passage, in an entry of the Hebrew book. Sources describe the difference as seventeen lines or as one paragraph.",
+   "borrow": "Two players can each get almost the same text, different in one place, and must compare to find it. Several books can tell the same events from different sides.",
+   "closest": [
+    "paired-editions",
+    "rashomon",
+    "network"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: Dictionary of the Khazars",
+     "url": "https://en.wikipedia.org/wiki/Dictionary_of_the_Khazars"
+    },
+    {
+     "title": "khazars.com: difference between male and female version",
+     "url": "https://khazars.com/index.php/en/catalog/i-grupa/difference-between-male-and-female-version-of-dictionary-of-the-khazars.html"
+    },
+    {
+     "title": "Electronic Book Review: Cover to Cover",
+     "url": "https://electronicbookreview.com/publications/cover-to-cover-paratextual-play-in-milorad-pavics-dictionary-of-the-khazars/"
+    },
+    {
+     "title": "Cambridge, European Review: Male or female time",
+     "url": "https://cambridge.org/core/journals/european-review/article/male-or-female-time-milorad-pavics-dictionary-of-the-khazars-and-gabriel-garcia-marquezs-one-hundred-years-of-solitude/181B3FAD40ADBC4A3BF58A5A3B11F6D8"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "r",
+      "x": 30,
+      "y": 25,
+      "kind": "node",
+      "label": "Book 1"
+     },
+     {
+      "id": "g",
+      "x": 100,
+      "y": 25,
+      "kind": "node",
+      "label": "Book 2"
+     },
+     {
+      "id": "y",
+      "x": 170,
+      "y": 25,
+      "kind": "node",
+      "label": "Book 3"
+     },
+     {
+      "id": "ev",
+      "x": 100,
+      "y": 70,
+      "kind": "knowledge",
+      "label": "Same debate"
+     },
+     {
+      "id": "m",
+      "x": 140,
+      "y": 100,
+      "kind": "node",
+      "label": "Edition A"
+     },
+     {
+      "id": "f",
+      "x": 185,
+      "y": 100,
+      "kind": "node",
+      "label": "Edition B"
+     }
+    ],
+    "edges": [
+     {
+      "from": "r",
+      "to": "g",
+      "kind": "search"
+     },
+     {
+      "from": "g",
+      "to": "y",
+      "kind": "search"
+     },
+     {
+      "from": "y",
+      "to": "r",
+      "kind": "search"
+     },
+     {
+      "from": "r",
+      "to": "ev",
+      "kind": "flow"
+     },
+     {
+      "from": "g",
+      "to": "ev",
+      "kind": "flow"
+     },
+     {
+      "from": "y",
+      "to": "ev",
+      "kind": "flow"
+     },
+     {
+      "from": "y",
+      "to": "m",
+      "kind": "choice"
+     },
+     {
+      "from": "y",
+      "to": "f",
+      "kind": "choice"
+     }
+    ],
+    "groups": [],
+    "caption": "Three books point to each other and tell the same debate. Two editions differ in one passage."
+   },
+   "cautions": "",
+   "review": false
+  },
+  {
+   "id": "garden-of-forking-paths",
+   "name": "The Garden of Forking Paths",
+   "original": "El jardín de senderos que se bifurcan",
+   "originalLang": "es",
+   "region": "Argentina",
+   "era": "1941, by Jorge Luis Borges",
+   "plain": "A short story about an imagined novel that is also a labyrinth. In an ordinary novel a character chooses one way. In this imagined book the character chooses all of them at once, and each result starts further forks. The story is widely cited as an inspiration for hypertext fiction, for example Stuart Moulthrop's Victory Garden (dated 1987 or 1991 in different sources).",
+   "borrow": "Showing many outcomes side by side, instead of hiding the ones not chosen, is a design choice of its own.",
+   "closest": [
+    "time-cave"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: The Garden of Forking Paths",
+     "url": "https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths"
+    },
+    {
+     "title": "EBSCO Research Starter: The Garden of Forking Paths",
+     "url": "https://www.ebsco.com/research-starters/literature-and-writing/garden-forking-paths-jorge-luis-borges"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "s",
+      "x": 20,
+      "y": 60,
+      "kind": "start",
+      "label": "Fork"
+     },
+     {
+      "id": "a",
+      "x": 70,
+      "y": 30,
+      "kind": "node",
+      "label": "Way 1"
+     },
+     {
+      "id": "b",
+      "x": 70,
+      "y": 90,
+      "kind": "node",
+      "label": "Way 2"
+     },
+     {
+      "id": "aa",
+      "x": 135,
+      "y": 15,
+      "kind": "end",
+      "label": "Result"
+     },
+     {
+      "id": "ab",
+      "x": 135,
+      "y": 45,
+      "kind": "end",
+      "label": "Result"
+     },
+     {
+      "id": "ba",
+      "x": 135,
+      "y": 75,
+      "kind": "end",
+      "label": "Result"
+     },
+     {
+      "id": "bb",
+      "x": 135,
+      "y": 105,
+      "kind": "end",
+      "label": "Result"
+     }
+    ],
+    "edges": [
+     {
+      "from": "s",
+      "to": "a",
+      "kind": "flow"
+     },
+     {
+      "from": "s",
+      "to": "b",
+      "kind": "flow"
+     },
+     {
+      "from": "a",
+      "to": "aa",
+      "kind": "flow"
+     },
+     {
+      "from": "a",
+      "to": "ab",
+      "kind": "flow"
+     },
+     {
+      "from": "b",
+      "to": "ba",
+      "kind": "flow"
+     },
+     {
+      "from": "b",
+      "to": "bb",
+      "kind": "flow"
+     }
+    ],
+    "groups": [],
+    "caption": "Every fork is taken at once, so all branches exist together. The lines are flows, not choices."
+   },
+   "cautions": "",
+   "review": false
+  },
+  {
+   "id": "book-of-sand",
+   "name": "The Book of Sand",
+   "original": "El libro de arena",
+   "originalLang": "es",
+   "region": "Argentina",
+   "era": "1975, by Jorge Luis Borges",
+   "plain": "A story about a book with endless pages. No page is the first or the last, and the narrator can never find the same page twice.",
+   "borrow": "A collection with no fixed order or addresses: each visit gives a new page that cannot be found again.",
+   "closest": [
+    "combinatorial-shuffle"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: The Book of Sand",
+     "url": "https://en.wikipedia.org/wiki/The_Book_of_Sand"
+    },
+    {
+     "title": "Kenyon Review: Infinite, Borges's Book of Sand",
+     "url": "https://kenyonreview.org/2013/11/infinite-pt-1-borgess-book-sand/"
+    }
+   ],
+   "cautions": "",
+   "review": false,
+   "diagram": null
+  },
+  {
+   "id": "maqama",
+   "name": "Maqāma (rhymed-prose episodes)",
+   "original": "مقامة",
+   "originalLang": "ar",
+   "region": "Arabic-speaking world",
+   "era": "Al-Hamadhānī (died 1008); later al-Ḥarīrī",
+   "plain": "Al-Hamadhānī's book has 52 episodes. In each one the narrator, ʿĪsā ibn Hishām, meets the clever, eloquent rogue Abū al-Fatḥ al-Iskandarī. Each episode is complete in itself. The text is rhymed prose mixed with verse. The genre became more popular after al-Ḥarīrī's Maqāmāt a century later.",
+   "borrow": "The same pair of characters can meet again in many short, complete episodes.",
+   "closest": [
+    "hub-and-spoke"
+   ],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: Maqamat Badi' az-Zaman al-Hamadhani",
+     "url": "https://en.wikipedia.org/wiki/Maqamat_Badi%27_az-Zaman_al-Hamadhani"
+    },
+    {
+     "title": "Britannica: al-Hamadhani",
+     "url": "https://www.britannica.com/biography/al-Hamadhani"
+    },
+    {
+     "title": "Wikipedia: Badi' al-Zaman al-Hamadani",
+     "url": "https://en.wikipedia.org/wiki/Badi%27_al-Zaman_al-Hamadani"
+    }
+   ],
+   "diagram": {
+    "width": 200,
+    "height": 120,
+    "nodes": [
+     {
+      "id": "n",
+      "x": 20,
+      "y": 60,
+      "kind": "hub",
+      "label": "Narrator"
+     },
+     {
+      "id": "e1",
+      "x": 90,
+      "y": 20,
+      "kind": "node",
+      "label": "Episode 1"
+     },
+     {
+      "id": "e2",
+      "x": 90,
+      "y": 60,
+      "kind": "node",
+      "label": "Episode 2"
+     },
+     {
+      "id": "e3",
+      "x": 90,
+      "y": 100,
+      "kind": "node",
+      "label": "Episode 3"
+     },
+     {
+      "id": "r",
+      "x": 165,
+      "y": 60,
+      "kind": "state",
+      "label": "Same rogue"
+     }
+    ],
+    "edges": [
+     {
+      "from": "n",
+      "to": "e1",
+      "kind": "optional"
+     },
+     {
+      "from": "n",
+      "to": "e2",
+      "kind": "optional"
+     },
+     {
+      "from": "n",
+      "to": "e3",
+      "kind": "optional"
+     },
+     {
+      "from": "r",
+      "to": "e1",
+      "kind": "state-read"
+     },
+     {
+      "from": "r",
+      "to": "e2",
+      "kind": "state-read"
+     },
+     {
+      "from": "r",
+      "to": "e3",
+      "kind": "state-read"
+     }
+    ],
+    "groups": [],
+    "caption": "The narrator meets the same rogue in each episode. Every episode is complete."
+   },
+   "cautions": "",
+   "review": false
+  },
+  {
+   "id": "yijing",
+   "name": "Yìjīng (I Ching, Book of Changes)",
+   "original": "易經",
+   "originalLang": "zh",
+   "region": "China",
+   "era": "Zhou-era core, with later commentaries",
+   "plain": "Six lines, each broken or unbroken, make 64 hexagrams. When a hexagram is cast, each line may be moving or fixed, and moving lines change to make a second hexagram. This gives 4,096 possible results. The reader then applies the text to their own situation. It is a philosophical and divinatory knowledge system.",
+   "borrow": "It shows how a few simple two-way parts multiply into many outcomes. Design your own system instead of reusing the hexagrams.",
+   "cautions": "The Yìjīng is a living practice for many people. Describe its combinations accurately and do not present it as 'just a random table'.",
+   "review": true,
+   "closest": [],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "Wikipedia: I Ching",
+     "url": "https://en.wikipedia.org/wiki/I_Ching"
+    },
+    {
+     "title": "Wikipedia: King Wen sequence",
+     "url": "https://en.wikipedia.org/wiki/King_Wen_sequence"
+    },
+    {
+     "title": "Stanford Encyclopedia of Philosophy: Chinese Philosophy of Change (Yijing)",
+     "url": "https://plato.stanford.edu/archives/spr2025/entries/chinese-change/"
+    }
+   ],
+   "diagram": null
+  },
+  {
+   "id": "ifa",
+   "name": "Ifá divination system",
+   "original": "Ifá",
+   "originalLang": "yo",
+   "region": "Yoruba people of Nigeria, Benin and Togo, and the diaspora",
+   "era": "Living religion; UNESCO Representative List 2008 (proclaimed 2005)",
+   "plain": "The Ifá body of knowledge has 256 parts called odù. Each holds many verses (ẹsẹ), and their number is unknown and growing. A priest, the babaláwo, finds the odù with sacred palm nuts or a divination chain. UNESCO calls the verses the most important part of Ifá; they are chanted in poetic language and passed on by mouth.",
+   "borrow": "We suggest no game borrowing from Ifá. For stories chosen as precedents, see the shape 'story told as an argument', which comes from literary works.",
+   "cautions": "Ifá is a living religious practice of the Yoruba and of orisha religions in Cuba, Brazil and elsewhere. It is a knowledge system, not a game mechanic. Do not use odù names, verses or rituals as game content. Seek review by Yoruba scholars or practitioners.",
+   "review": true,
+   "closest": [],
+   "confidence": "sourced",
+   "sources": [
+    {
+     "title": "UNESCO ICH: Ifa divination system",
+     "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146"
+    },
+    {
+     "title": "Wikipedia: Odu Ifá",
+     "url": "https://en.wikipedia.org/wiki/Odu_If%C3%A1"
+    },
+    {
+     "title": "Finnegan, Oral Literature in Africa (Open Book Publishers)",
+     "url": "https://books.openbookpublishers.com/10.11647/obp.0025/index.xhtml"
+    }
+   ],
+   "diagram": null
+  }
+ ],
+ "scenes": [
+  {
+   "id": "russian-if",
+   "language": "Russian",
+   "lang": "ru",
+   "region": "Russia and the Russian-speaking world",
+   "plain": "Russian interactive fiction is a hobby scene built on its own tools: URQ, QSP, INSTEAD and RTADS. Many games are choice-based or mix choices with typed commands. The community judges its yearly contests, KRIL and ZOK, by public vote.",
+   "platforms": [
+    "URQ (and its dialects FireURQ, UrqW, PolyQuest)",
+    "QSP (Quest Soft Player, editor QGen)",
+    "INSTEAD (Lua)",
+    "RTADS",
+    "RInform"
+   ],
+   "communities": [
+    "ifiction.ru forum",
+    "ifwiki.ru",
+    "IFhub (ifhub.club)",
+    "Discord channel IFня",
+    "KRIL (КРИЛ) competition",
+    "ZOK (ЗОК) winter competition"
+   ],
+   "works": [
+    {
+     "title": "Возвращение квантового кота (Returning the Quantum Cat), P. Kosyh",
+     "note": "An INSTEAD game listed in the IF Archive; no description of its structure was found."
+    }
+   ],
+   "terms": [
+    {
+     "term": "интерактивная литература",
+     "meaning": "interactive literature; the community's own name, as in the KRIL competition"
+    },
+    {
+     "term": "текстовые игры",
+     "meaning": "text games"
+    },
+    {
+     "term": "текстовые приключенческие игры",
+     "meaning": "text adventure games"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IFWiki: Russian",
+     "url": "https://www.ifwiki.org/Russian"
+    },
+    {
+     "title": "IFWiki: URQ",
+     "url": "https://www.ifwiki.org/URQ"
+    },
+    {
+     "title": "IFWiki: QSP",
+     "url": "https://ifwiki.org/QSP"
+    },
+    {
+     "title": "IFWiki: INSTEAD",
+     "url": "https://www.ifwiki.org/INSTEAD"
+    },
+    {
+     "title": "Habr: KRIL 2011 announcement",
+     "url": "https://habr.com/en/articles/122377"
+    },
+    {
+     "title": "DTF: ZOK 2026",
+     "url": "https://dtf.ru/4507572-konkurs-tekstovyh-igr-zok-2026-s-prizami"
+    }
+   ]
+  },
+  {
+   "id": "chinese-if",
+   "language": "Chinese (Simplified)",
+   "lang": "zh-Hans",
+   "region": "Mainland China",
+   "plain": "The Orange Light (橙光) tool, from the 66RPG forum, lets people make choice games without code. Its audience is mostly women, and its in-game currency, 'flowers', unlocks story, buys save slots and raises characters' affection. Live-action interactive film-games (互动影游) are now a separate market.",
+   "platforms": [
+    "Orange Light (橙光), formerly 66RPG",
+    "Steam (live-action film-games)"
+   ],
+   "communities": [
+    "66RPG / Orange Light site",
+    "Bilibili player guides"
+   ],
+   "works": [
+    {
+     "title": "隐形守护者 (The Invisible Guardian)",
+     "note": "A live-action remake of an Orange Light game. Guides list over a hundred branching storylines, many chapter endings and three main endings."
+    },
+    {
+     "title": "《完蛋！我被美女包围了！》 (2023)",
+     "note": "A first-person live-action game with six love interests; dialogue choices open different branches and endings."
+    },
+    {
+     "title": "《清宫计》",
+     "note": "The palace-intrigue hit that turned Orange Light toward a female audience; no structural detail was found."
+    }
+   ],
+   "terms": [
+    {
+     "term": "互动小说",
+     "meaning": "interactive fiction (Orange Light's own description)"
+    },
+    {
+     "term": "互动影游",
+     "meaning": "interactive film-game"
+    },
+    {
+     "term": "分支剧情",
+     "meaning": "branching storylines"
+    },
+    {
+     "term": "结局",
+     "meaning": "ending"
+    },
+    {
+     "term": "世界线",
+     "meaning": "world line; used in guides for a route of The Invisible Guardian"
+    },
+    {
+     "term": "真结局 / TE",
+     "meaning": "true end"
+    },
+    {
+     "term": "好感度",
+     "meaning": "affection level"
+    },
+    {
+     "term": "存档",
+     "meaning": "save; Orange Light sells save slots"
+    },
+    {
+     "term": "共通线",
+     "meaning": "common route (likely, but not confirmed on a sourced page)"
+    },
+    {
+     "term": "个人线",
+     "meaning": "individual route (likely, but not confirmed on a sourced page)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gcores (机核) on 66RPG and Orange Light",
+     "url": "https://www.gcores.com/articles/119154"
+    },
+    {
+     "title": "App Store: 橙光",
+     "url": "https://apps.apple.com/tw/app/%E6%A9%99%E5%85%89-%E5%8E%9F%E5%88%9B%E8%A8%80%E6%83%85%E4%BA%92%E5%8A%A8%E7%A5%9E%E5%99%A8/id1036121038"
+    },
+    {
+     "title": "Bilibili: The Invisible Guardian endings",
+     "url": "https://www.bilibili.com/video/av44661633/?p=5"
+    },
+    {
+     "title": "The Paper (澎湃) on live-action film-games",
+     "url": "https://www.thepaper.cn/newsDetail_forward_26991306"
+    },
+    {
+     "title": "Moegirlpedia: True End",
+     "url": "https://zh.moegirl.org.cn/True_End"
+    }
+   ]
+  },
+  {
+   "id": "japanese-if",
+   "language": "Japanese",
+   "lang": "ja",
+   "region": "Japan",
+   "plain": "Japan has a long line of 'novel games' (ノベルゲーム). Chunsoft's sound novels of the early 1990s set two habits: replays that open new choices, and mystery trees full of bad endings. Visual novels and their route words (common route, individual route, flags) grew from there. A gamebook boom in the 1980s lasted only five or six years.",
+   "platforms": [
+    "Sound novels (Chunsoft)",
+    "Visual novels (PC and consoles)",
+    "Gamebooks (Shakai Shisōsha)"
+   ],
+   "communities": [
+    "VNDB tags",
+    "Famitsu coverage"
+   ],
+   "works": [
+    {
+     "title": "弟切草 (Otogirisō, 1992)",
+     "note": "Each replay shows new choices. After all 10 endings, the bookmark turns pink."
+    },
+    {
+     "title": "かまいたちの夜 (Kamaitachi no Yoru, 1994)",
+     "note": "A snowbound mystery with many branches and many bad endings; the player types the culprit's name."
+    },
+    {
+     "title": "428 〜封鎖された渋谷で〜 (2008)",
+     "note": "Five stories run side by side, joined by a 'JUMP' system between characters."
+    },
+    {
+     "title": "火吹山の魔法使い (The Warlock of Firetop Mountain, 1982 Japanese edition)",
+     "note": "Began the Fighting Fantasy line at Shakai Shisōsha."
+    }
+   ],
+   "terms": [
+    {
+     "term": "ノベルゲーム",
+     "meaning": "novel game; the umbrella term"
+    },
+    {
+     "term": "サウンドノベル",
+     "meaning": "sound novel (Chunsoft's trademark)"
+    },
+    {
+     "term": "ビジュアルノベル",
+     "meaning": "visual novel"
+    },
+    {
+     "term": "選択肢",
+     "meaning": "choices"
+    },
+    {
+     "term": "分岐",
+     "meaning": "branching"
+    },
+    {
+     "term": "共通ルート",
+     "meaning": "common route, shared before the split"
+    },
+    {
+     "term": "個別ルート",
+     "meaning": "individual route, after the split"
+    },
+    {
+     "term": "フラグ",
+     "meaning": "flag; tracks which route opens"
+    },
+    {
+     "term": "周回",
+     "meaning": "repeat playthrough"
+    },
+    {
+     "term": "ゲームブック",
+     "meaning": "gamebook"
+    },
+    {
+     "term": "トゥルーエンド",
+     "meaning": "true end (standard, but not confirmed on a sourced page)"
+    },
+    {
+     "term": "フローチャート",
+     "meaning": "flowchart (standard, but not confirmed on a sourced page)"
+    },
+    {
+     "term": "ザッピング",
+     "meaning": "zapping, switching between characters' stories (standard, but not confirmed on a sourced page)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Japanese Wikipedia: ノベルゲーム",
+     "url": "https://ja.wikipedia.org/wiki/ノベルゲーム"
+    },
+    {
+     "title": "Famitsu: Otogirisō",
+     "url": "https://www.famitsu.com/news/202303/07294885.html"
+    },
+    {
+     "title": "Famitsu: Kamaitachi no Yoru 30th anniversary",
+     "url": "https://www.famitsu.com/article/202411/24915"
+    },
+    {
+     "title": "Steam: 428 Shibuya Scramble",
+     "url": "https://store.steampowered.com/app/648580/428_Shibuya_Scramble/"
+    },
+    {
+     "title": "Game Watch: gamebooks",
+     "url": "https://game.watch.impress.co.jp/docs/review/rev1/1337913.html"
+    },
+    {
+     "title": "VNDB tag listing",
+     "url": "https://vndb.org/g1733?f=&m=0&p=5"
+    },
+    {
+     "title": "Light.vn terms (wikiwiki.jp)",
+     "url": "https://wikiwiki.jp/lightvn/terms"
+    }
+   ]
+  },
+  {
+   "id": "korean-if",
+   "language": "Korean",
+   "lang": "ko",
+   "region": "South Korea",
+   "plain": "The Korean scene is mostly mobile apps: romance choice stories, multi-ending visual novels and chat-format otome games. Mystic Messenger runs its story through chatrooms that open at real-world times.",
+   "platforms": [
+    "Mobile apps (iOS and Android)"
+   ],
+   "communities": [
+    "App store choice-story apps such as 스플 (for web-novel and webtoon creators)"
+   ],
+   "works": [
+    {
+     "title": "수상한 메신저 (Mystic Messenger, Cheritz, 2016)",
+     "note": "Character routes (sources say 6 or 7) told through chatrooms that open at real-world times."
+    },
+    {
+     "title": "Lovelife: 로맨스 연애 스토리",
+     "note": "A multi-ending visual novel app."
+    },
+    {
+     "title": "러브 어페어즈 (Love Affairs)",
+     "note": "An otome romance app with weekly new stories."
+    }
+   ],
+   "terms": [
+    {
+     "term": "인터랙티브 스토리",
+     "meaning": "interactive story"
+    },
+    {
+     "term": "선택형 스토리",
+     "meaning": "choice-type story"
+    },
+    {
+     "term": "스토리 게임",
+     "meaning": "story game"
+    },
+    {
+     "term": "멀티엔딩",
+     "meaning": "multi-ending"
+    },
+    {
+     "term": "비주얼 노블",
+     "meaning": "visual novel"
+    },
+    {
+     "term": "공통 루트 / 개별 루트",
+     "meaning": "common route / individual route (not found on a sourced page)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "App Store: Lovelife",
+     "url": "https://apps.apple.com/kr/app/lovelife-%EB%A1%9C%EB%A7%A8%EC%8A%A4-%EC%97%B0%EC%95%A0-%EC%8A%A4%ED%86%A0%EB%A6%AC/id6661020454"
+    },
+    {
+     "title": "App Store: 스플",
+     "url": "https://apps.apple.com/kr/app/%EC%8A%A4%ED%86%A0%EB%A6%AC%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%9D%B8%ED%84%B0%EB%A0%89%ED%8B%B0%EB%B8%8C-%EA%B2%8C%EC%9E%84%ED%98%95-%EC%8A%A4%ED%86%A0%EB%A6%AC/id1537547936"
+    },
+    {
+     "title": "Wikipedia: Mystic Messenger",
+     "url": "https://en.wikipedia.org/wiki/Mystic_Messenger"
+    },
+    {
+     "title": "Mystic Messenger wiki: Chatroom timings",
+     "url": "https://mystic-messenger.fandom.com/wiki/Chatroom_Timings"
+    }
+   ]
+  },
+  {
+   "id": "spanish-if",
+   "language": "Spanish",
+   "lang": "es",
+   "region": "Spain and Latin America",
+   "plain": "The Spanish-language scene grew from parser text adventures, which it calls 'aventuras conversacionales'. Its main community is the Club de Aventuras AD (CAAD). The Premios Hispanos awards began in 2001, named for the growing number of South American authors.",
+   "platforms": [
+    "Superglús",
+    "Inform (Glulx, Z-code)"
+   ],
+   "communities": [
+    "Club de Aventuras AD (CAAD, caad.club)",
+    "Premios Hispanos",
+    "CAAD awards (revived 2024)"
+   ],
+   "works": [
+    {
+     "title": "Ofrenda a la Pincoya (Incanus)",
+     "note": "Best story, Premios Hispanos 2008; appears to draw on Chilote (Chilean) folklore. No structural detail found."
+    },
+    {
+     "title": "Gamer viejo (Strollersoft)",
+     "note": "Won the community vote for best interactive story at the 2024 CAAD awards."
+    }
+   ],
+   "terms": [
+    {
+     "term": "aventura conversacional",
+     "meaning": "parser text adventure (community term)"
+    },
+    {
+     "term": "ficción interactiva",
+     "meaning": "interactive fiction"
+    },
+    {
+     "term": "relato interactivo",
+     "meaning": "interactive story"
+    },
+    {
+     "term": "librojuego",
+     "meaning": "gamebook (term proposed by Fundéu)"
+    },
+    {
+     "term": "elige tu propia aventura",
+     "meaning": "choose your own adventure"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IFWiki: Club de Aventuras AD",
+     "url": "https://www.ifwiki.org/Club_de_Aventuras_AD"
+    },
+    {
+     "title": "IFWiki: Premios Hispanos",
+     "url": "https://www.ifwiki.org/Premios_Hispanos"
+    },
+    {
+     "title": "SPAC magazine (IF Archive)",
+     "url": "https://ifarchive.org/if-archive/magazines/SPAC/SPAC_03.pdf"
+    },
+    {
+     "title": "Strollersoft devlog: Gamer viejo",
+     "url": "https://strollersoft.itch.io/gamer-viejo/devlog/889264/gamer-viejo-se-lleva-el-mejor-relato-interactivo-en-los-premios-caad-2024"
+    },
+    {
+     "title": "UCM Transmedia Lab: gamebook workshop",
+     "url": "https://www.ucm.es/transmedialab/file/taller-de-creación-de-gamebooks"
+    }
+   ]
+  },
+  {
+   "id": "french-if",
+   "language": "French",
+   "lang": "fr",
+   "region": "France and the French-speaking world",
+   "plain": "Fiction-interactive.fr is the main French community, with a Discord server since 2017. Its yearly contest, running since 2005, accepts parser games, choice games and visual novels, with themes chosen by vote.",
+   "platforms": [
+    "Inform 7",
+    "Choice-based tools",
+    "Visual novel tools"
+   ],
+   "communities": [
+    "fiction-interactive.fr",
+    "Concours de Fiction Interactive Francophone"
+   ],
+   "works": [
+    {
+     "title": "Le comte et la communiste (deBeauharnais)",
+     "note": "Winner of the 2025 contest; an Inform 7 parser game. No structural detail found."
+    }
+   ],
+   "terms": [
+    {
+     "term": "fiction interactive",
+     "meaning": "interactive fiction"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IFWiki: Fiction-FR",
+     "url": "https://ifwiki.org/Fiction-FR"
+    },
+    {
+     "title": "IFWiki: Concours de Fiction Interactive Francophone",
+     "url": "https://www.ifwiki.org/Concours_de_Fiction_Interactive_Francophone"
+    }
+   ]
+  },
+  {
+   "id": "german-if",
+   "language": "German",
+   "lang": "de",
+   "region": "Germany, Austria and Switzerland",
+   "plain": "The German-language IF Grand Prix is held every year. Games must be playable within 90 minutes, include a walkthrough and be new. Recent winners are parser games.",
+   "platforms": [
+    "Inform (Glulx)"
+   ],
+   "communities": [
+    "IF Grand Prix",
+    "ifwizz.de",
+    "textfire.de"
+   ],
+   "works": [
+    {
+     "title": "Staub (IkeC)",
+     "note": "Grand Prix winner 2024; parser game."
+    },
+    {
+     "title": "Gefeuert (Olaf Nowacki)",
+     "note": "Grand Prix winner 2025; parser game."
+    }
+   ],
+   "terms": [
+    {
+     "term": "Textadventure",
+     "meaning": "text adventure"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IFWiki: Grand Prix",
+     "url": "https://www.ifwiki.org/Grand_Prix"
+    },
+    {
+     "title": "IFWiki: German",
+     "url": "https://ifwiki.org/German"
+    }
+   ]
+  },
+  {
+   "id": "italian-if",
+   "language": "Italian",
+   "lang": "it",
+   "region": "Italy",
+   "plain": "'Librogame' is the Italian word for gamebook. It comes from a series by the Trieste publisher Edizioni EL that started with Lone Wolf. After about fifteen years away from shops, librogame are back. Hobby groups keep Italian text adventures alive.",
+   "platforms": [
+    "Printed gamebooks",
+    "Text adventure tools"
+   ],
+   "communities": [
+    "Terra d'IF magazine",
+    "librogame.net"
+   ],
+   "works": [
+    {
+     "title": "Samurai Kan (Pierdomenico Baccalario, EL, 2025)",
+     "note": "A new librogame from the publisher that named the form."
+    }
+   ],
+   "terms": [
+    {
+     "term": "librogame",
+     "meaning": "gamebook (originally a series name)"
+    },
+    {
+     "term": "avventura testuale",
+     "meaning": "text adventure"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Artribune on librogame",
+     "url": "https://www.artribune.com/?p=709692"
+    },
+    {
+     "title": "Tom's Hardware Italia: the return of librogame",
+     "url": "https://www.tomshw.it/culturapop/duri-a-morire-il-ritorno-esplosivo-dei-librogame/"
+    },
+    {
+     "title": "Terra d'IF #4 (IF Archive)",
+     "url": "https://ifarchive.org/if-archive/magazines/Terra/tdif_004.pdf"
+    }
+   ]
+  },
+  {
+   "id": "polish-gamebooks",
+   "language": "Polish",
+   "lang": "pl",
+   "region": "Poland",
+   "plain": "Polish has several words for gamebooks, which are defined as a mix of a literary work and a role-playing game. The numbered sections are called 'paragrafy'. The first Polish ones appeared around 1984, and a 1985 magazine reprint of Steve Jackson's Starship Traveller was the breakthrough.",
+   "platforms": [
+    "Magazines and printed gamebooks"
+   ],
+   "communities": [
+    "Gamebook fans and researchers"
+   ],
+   "works": [
+    {
+     "title": "Kosmolot Podróżnik (Starship Traveller), 1985",
+     "note": "Reprinted in the monthly Fikcje; the breakthrough gamebook in Poland."
+    }
+   ],
+   "terms": [
+    {
+     "term": "gra paragrafowa / paragrafówka",
+     "meaning": "gamebook (literally 'paragraph game')"
+    },
+    {
+     "term": "gra książkowa",
+     "meaning": "gamebook (literally 'book game')"
+    },
+    {
+     "term": "fantasolo",
+     "meaning": "early Polish name for gamebooks"
+    },
+    {
+     "term": "paragraf",
+     "meaning": "numbered section of a gamebook"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Antyweb: the magic of gamebooks",
+     "url": "https://antyweb.pl/zdecyduj-co-zrobisz-z-ksiezniczka-czyli-magia-gier-paragrafowych"
+    },
+    {
+     "title": "Bernacki, Folia Bibliologica (UMCS)",
+     "url": "https://reshistorica.journals.umcs.pl/fb/article/download/6068/5272"
+    }
+   ]
+  },
+  {
+   "id": "brazilian-if",
+   "language": "Portuguese (Brazil)",
+   "lang": "pt-BR",
+   "region": "Brazil",
+   "plain": "The visible Brazilian scene is built around game jams on itch.io, often linked to university courses. Researchers also study and teach interactive fiction with Twine.",
+   "platforms": [
+    "itch.io",
+    "Twine"
+   ],
+   "communities": [
+    "XPTXT25 text-game jam",
+    "University courses"
+   ],
+   "works": [
+    {
+     "title": "O que fazer?",
+     "note": "A Twine game made for the Game Jam Antifascista."
+    }
+   ],
+   "terms": [
+    {
+     "term": "jogo de texto",
+     "meaning": "text game (itch.io tag)"
+    },
+    {
+     "term": "ficção interativa",
+     "meaning": "interactive fiction"
+    }
+   ],
+   "sources": [
+    {
+     "title": "itch.io: XPTXT25",
+     "url": "https://itch.io/jam/xptxt25-1"
+    },
+    {
+     "title": "UnB dissertation (2023)",
+     "url": "https://repositorio.unb.br/bitstream/10482/47496/1/SofiaGuedesLopes_DISSERT.pdf"
+    },
+    {
+     "title": "SBC paper on teaching IF with Twine",
+     "url": "https://sol.sbc.org.br/index.php/ctrle/article/download/17598/17433"
+    }
+   ]
+  },
+  {
+   "id": "indonesian-filipino",
+   "language": "Indonesian and Filipino",
+   "lang": "id",
+   "region": "Indonesia and the Philippines",
+   "plain": "There is no large organised IF community here, but there are notable narrative games. Indonesia's Toge Productions made Coffee Talk. Filipino studios make visual novels, and small Filipino-language visual novels exist, though players describe them as rare.",
+   "platforms": [
+    "Ren'Py",
+    "itch.io",
+    "Consoles and PC"
+   ],
+   "communities": [
+    "Independent studios"
+   ],
+   "works": [
+    {
+     "title": "Coffee Talk (Toge Productions, Indonesia)",
+     "note": "Mostly reading dialogue, broken up by a drink-making minigame."
+    },
+    {
+     "title": "Until Then (Polychroma Games, Philippines)",
+     "note": "Draws on its makers' childhood in the Philippines and mixes Tagalog and English."
+    },
+    {
+     "title": "Memorya",
+     "note": "A small Filipino-language Ren'Py visual novel."
+    }
+   ],
+   "terms": [],
+   "sources": [
+    {
+     "title": "Wikipedia: Coffee Talk",
+     "url": "https://en.wikipedia.org/wiki/Coffee_Talk_(video_game)"
+    },
+    {
+     "title": "Digital Trends: Until Then",
+     "url": "https://digitaltrends.com/gaming/until-then-cultural-references"
+    },
+    {
+     "title": "GMA News: Pinoy-made visual novels",
+     "url": "https://www.gmanetwork.com/news/scitech/technology/721857/explore-love-work-and-death-in-pinoy-made-visual-novels-deadline-and-do-not-love/story"
+    },
+    {
+     "title": "itch.io: Memorya",
+     "url": "https://xlyn.itch.io/memorya"
+    }
+   ]
+  },
+  {
+   "id": "indian-languages",
+   "language": "Hindi, Bengali and Tamil",
+   "lang": "hi",
+   "region": "India and the diaspora",
+   "plain": "Pratilipi, the largest Indian-language self-publishing app, is for linear reading; no choice feature was found. Single Bengali games exist on itch.io. No community words for story structure were found, so the terms below are literal translations offered to help search.",
+   "platforms": [
+    "Pratilipi (linear reading)",
+    "Twine",
+    "itch.io"
+   ],
+   "communities": [
+    "Individual creators"
+   ],
+   "works": [
+    {
+     "title": "Ajana Path",
+     "note": "A short Bengali-language horror game made in Twine."
+    },
+    {
+     "title": "This is a Story of a Girl (Suditi Sircar)",
+     "note": "Based on the Bengali Shakchunni ghost; in development."
+    },
+    {
+     "title": "Venba (Visai Games, 2023)",
+     "note": "About a Tamil family in Canada; in English and mostly linear, not branching."
+    }
+   ],
+   "terms": [
+    {
+     "term": "शाखा (shākhā)",
+     "meaning": "branch (literal translation)"
+    },
+    {
+     "term": "विकल्प (vikalp)",
+     "meaning": "choice (literal translation)"
+    },
+    {
+     "term": "अंत (ant)",
+     "meaning": "ending (literal translation)"
+    },
+    {
+     "term": "चक्र (chakra)",
+     "meaning": "loop or cycle (literal translation)"
+    },
+    {
+     "term": "শাখা (shākhā)",
+     "meaning": "branch, Bengali (literal translation)"
+    },
+    {
+     "term": "বিকল্প (bikalpa)",
+     "meaning": "choice, Bengali (literal translation)"
+    },
+    {
+     "term": "পথ (path)",
+     "meaning": "route, Bengali (literal translation)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "YourStory review of Pratilipi",
+     "url": "https://yourstory.com/2022/11/app-review-storytelling-pratilipi-writing-books-audio-self-publishing"
+    },
+    {
+     "title": "itch.io: Ajana Path",
+     "url": "https://sumana.itch.io/ajana-path"
+    },
+    {
+     "title": "itch.io: This is a story of a girl",
+     "url": "https://suditi-sircar.itch.io/this-is-a-story-of-a-girl"
+    },
+    {
+     "title": "Wikipedia: Venba",
+     "url": "https://en.wikipedia.org/wiki/Venba_(video_game)"
+    }
+   ]
+  },
+  {
+   "id": "arabic-if",
+   "language": "Arabic",
+   "lang": "ar",
+   "region": "Arab world",
+   "plain": "The main documented problem is tools: many IF tools do not support right-to-left text, and one Inform user reported an error with an Arabic object name. A few Arabic works are on itch.io, and some Arab writers publish interactive fiction in English.",
+   "platforms": [
+    "itch.io",
+    "Twine (suggested for adaptation)",
+    "Gamebooks"
+   ],
+   "communities": [
+    "Heritage game jams such as Turath Gameathon"
+   ],
+   "works": [
+    {
+     "title": "لــصّ الــرحيق (Nectar Thief, Arabic edition)",
+     "note": "A short web writing game."
+    },
+    {
+     "title": "The Dragon and the Djinn (Athar Fikry, Egypt, 2022)",
+     "note": "A 710,000-word Choice of Games story; chapter 2 opens in one of four places, and a central choice has three ways."
+    }
+   ],
+   "terms": [],
+   "sources": [
+    {
+     "title": "Emily Short: a request for Arabic-language IF tools",
+     "url": "https://emshort.blog/2018/06/11/mailbag-a-request-for-arabic-language-if-tools/"
+    },
+    {
+     "title": "intfiction.org: IF system for UTF-8 RTL languages",
+     "url": "https://intfiction.org/t/interactive-fiction-system-for-utf-8-rtl-languages/13165"
+    },
+    {
+     "title": "itch.io: Nectar Thief (Arabic)",
+     "url": "https://alexclay.itch.io/nectar-thief-cycle-a-ar"
+    },
+    {
+     "title": "Choice of Games: interview with Athar Fikry",
+     "url": "https://www.choiceofgames.com/2022/07/author-interview-athar-fikry-the-dragon-and-the-djinn/"
+    }
+   ]
+  }
+ ]
+}

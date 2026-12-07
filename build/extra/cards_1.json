@@ -1,0 +1,2861 @@
+{
+  "linear-sequence": {
+    "plain": "The player goes through the story one scene after another in a fixed order, like reading a book, with no choice about where to go next.",
+    "alsoCalled": [
+      {
+        "name": "Sequence",
+        "by": "Mark Bernstein"
+      },
+      {
+        "name": "Linear chain of events",
+        "by": "Alfieri and Madison (Blooloop)"
+      },
+      {
+        "name": "Canyon",
+        "by": "Millard, Hargood, Jewell and Weal"
+      },
+      {
+        "name": "Obstacle course",
+        "by": "theme-park design"
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "low",
+      "growth": "flat",
+      "note": "You write each scene once and every player reads all of them. Nothing is wasted."
+    },
+    "keepSmall": "Put your effort into small choices inside each scene, such as what to say, so the player still feels involved without new scenes.",
+    "sample": {
+      "title": "The Bread Run",
+      "setting": "Early morning streets in Lagos, Nigeria",
+      "nodes": {
+        "a": "Tunde loads warm loaves onto his bicycle before the sun is up.",
+        "b": "First stop: the tailor, who always pays in coins and a joke.",
+        "c": "Next, the school gate, where the guard saves him a cup of tea.",
+        "d": "The busy junction. He waits patiently for the traffic to clear.",
+        "e": "Last stop: Mama Bisi's shop. She asks after his exams.",
+        "f": "The basket is empty. Tunde rides home for his own breakfast."
+      },
+      "edges": {
+        "a>b": "Ride to the tailor",
+        "b>c": "On to the school",
+        "c>d": "On to the junction",
+        "d>e": "Cross to the shop",
+        "e>f": "Ride home"
+      },
+      "path": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ]
+    }
+  },
+  "deadly-gauntlet": {
+    "plain": "The story runs along one main path; at each step a wrong choice ends the story early or sends the player back, and only careful choices reach the end.",
+    "alsoCalled": [
+      {
+        "name": "Gauntlet",
+        "by": "Sam Kabo Ashwell"
+      },
+      {
+        "name": "Single-threaded spine",
+        "by": "Christian Swinehart"
+      }
+    ],
+    "tags": [
+      "The story only branches when the player makes a mistake"
+    ],
+    "cost": {
+      "level": "low",
+      "growth": "linear",
+      "note": "Each step adds one main scene and one short failure scene. Failure scenes can be very short."
+    },
+    "keepSmall": "Keep failure scenes to a few lines and make them teach the player something, so they feel fair rather than random.",
+    "sample": {
+      "title": "The Ice Bridge",
+      "setting": "A glacier path high in the Andes, Peru",
+      "nodes": {
+        "s": "Guide-in-training Rosa leads two hikers onto the glacier at dawn.",
+        "n1": "A rope bridge crosses a crack in the ice. One rope looks worn.",
+        "n2": "Clouds roll in. The trail markers are hard to see.",
+        "n3": "One hiker feels dizzy from the thin air.",
+        "n4": "The stone hut is in sight. The last slope is steep but clear.",
+        "e1": "You reach the hut at sunrise and boil tea for everyone.",
+        "e2": "You wait for the hikers to rest, then reach the hut together at noon.",
+        "d1": "The worn rope snaps. You climb back safely, but the trip is over.",
+        "d2": "You lose the trail and must call for help. The trip ends here.",
+        "d3": "You keep climbing, and the hiker must be carried down. You turn back."
+      },
+      "edges": {
+        "s>n1": "Walk onto the glacier",
+        "n1>n2": "Test the rope and cross slowly",
+        "n1>d1": "Run across quickly",
+        "n2>n3": "Wait for the clouds to pass",
+        "n2>d2": "Guess the way forward",
+        "n3>n4": "Rest and drink water",
+        "n3>d3": "Keep going",
+        "n4>e1": "Push on to the hut",
+        "n4>e2": "Rest first, then climb"
+      },
+      "path": [
+        "s",
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "e2"
+      ]
+    }
+  },
+  "friendly-gauntlet": {
+    "plain": "The story follows one main path; at each step a side choice leads to a short detour that soon returns to the main path instead of ending the story.",
+    "alsoCalled": [],
+    "tags": [],
+    "cost": {
+      "level": "low",
+      "growth": "linear",
+      "note": "Each step adds one main scene and one short detour. Because detours rejoin quickly, nothing grows out of control."
+    },
+    "keepSmall": "Make each detour a single short scene that rejoins right away, and let a remembered detail carry its effect forward if you want one.",
+    "sample": {
+      "title": "First Day at the Office",
+      "setting": "A design office in Seoul, South Korea",
+      "nodes": {
+        "s": "Ji-woo arrives early for her first day at a design studio.",
+        "a": "The manager gives her a desk and a stack of logins.",
+        "b": "Team meeting. Everyone shares one idea for a new poster.",
+        "c": "Lunch time. The team goes to a noodle place nearby.",
+        "d": "Afternoon: her first real task, a draft for a client.",
+        "e": "At six, the manager says, 'Good first day.' She smiles all the way home.",
+        "a1": "She gets lost looking for the printer, and a colleague kindly shows her around.",
+        "b1": "She says nothing in the meeting, then shares her idea quietly afterwards.",
+        "c1": "She eats at her desk, and a colleague brings her a coffee."
+      },
+      "edges": {
+        "s>a": "Go upstairs",
+        "a>b": "Set up the desk",
+        "a>a1": "Look for the printer",
+        "a1>b": "Back to the meeting room",
+        "b>c": "Share an idea out loud",
+        "b>b1": "Stay quiet",
+        "b1>c": "Go to lunch",
+        "c>d": "Join the team for noodles",
+        "c>c1": "Eat at your desk",
+        "c1>d": "Start the afternoon",
+        "d>e": "Finish the draft"
+      },
+      "path": [
+        "s",
+        "a",
+        "a1",
+        "b",
+        "c",
+        "c1",
+        "d",
+        "e"
+      ]
+    }
+  },
+  "string-of-pearls": {
+    "plain": "There is one main story, and at points along it the player can take optional side trips that come back to where they left without changing the plot.",
+    "alsoCalled": [
+      {
+        "name": "Vector with side branches",
+        "by": "Marie-Laure Ryan"
+      },
+      {
+        "name": "Foldback",
+        "by": "Bronwin Patrickson; Chris Crawford"
+      }
+    ],
+    "tags": [
+      "Linear story with optional side content"
+    ],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "The main line is written once. Each side trip adds its own scenes, but they never multiply because they all return."
+    },
+    "keepSmall": "Start with the main line only, then add side trips one at a time as time allows; the story works even with none.",
+    "sample": {
+      "title": "The Wedding Week",
+      "setting": "A family home in Dhaka, Bangladesh",
+      "nodes": {
+        "s": "Nadia comes home from university for her cousin's wedding.",
+        "p1": "The house is full of relatives and boxes of decorations.",
+        "p2": "The day of the ceremony. Everyone hurries to get ready.",
+        "p3": "The evening dinner. Music, speeches and too much food.",
+        "e": "Late at night, Nadia and her cousin share tea on the roof.",
+        "o1": "Nadia helps her aunt paint henna on the bride's hands.",
+        "o2": "Her aunt tells the story of her own wedding, long ago.",
+        "o3": "Nadia finds the groom's little brother hiding, nervous, and calms him.",
+        "o4": "An old neighbour asks Nadia to help find his reading glasses.",
+        "o5": "They find them in the rice pot. He laughs for a full minute."
+      },
+      "edges": {
+        "s>p1": "Arrive home",
+        "p1>p2": "Next day: the ceremony",
+        "p2>p3": "Evening comes",
+        "p3>e": "Climb to the roof",
+        "p1>o1": "Help with the henna",
+        "o1>o2": "Listen to your aunt",
+        "o2>p1": "Back to the busy house",
+        "p2>o3": "Look for the missing boy",
+        "o3>p2": "Return to the ceremony",
+        "p3>o4": "Help the neighbour",
+        "o4>o5": "Search the kitchen",
+        "o5>p3": "Back to the dinner"
+      },
+      "path": [
+        "s",
+        "p1",
+        "o1",
+        "o2",
+        "p1",
+        "p2",
+        "p3",
+        "e"
+      ]
+    }
+  },
+  "predetermined-arc-variations": {
+    "plain": "The story always goes through the same stages in the same order; the player chooses how to handle each stage, and failing one means trying it again.",
+    "alsoCalled": [
+      {
+        "name": "Variations within a partly pre-defined story",
+        "by": "Marie-Laure Ryan"
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "Each stage needs a few versions of how it can be solved, but the stages themselves never multiply."
+    },
+    "keepSmall": "Give each stage two ways to solve it, not five, and reuse the same next stage for both.",
+    "sample": {
+      "title": "The Keeper's Test",
+      "setting": "A lighthouse on the coast of Norway",
+      "nodes": {
+        "s": "Ingrid must pass a two-part test to become the lighthouse keeper.",
+        "q1": "Task one: the great lamp will not light.",
+        "v1": "She cleans the dirty fuel line by hand.",
+        "v2": "She asks the old keeper for advice and follows it.",
+        "q2": "Task two: a storm arrives, and a small boat needs guidance.",
+        "v3": "She flashes the signal code from the lamp.",
+        "v4": "She radios the boat and talks them in.",
+        "e": "The boat reaches the harbour. Ingrid gets the keys to the lighthouse.",
+        "f": "She sends the wrong signal. The boat turns away. She must try again."
+      },
+      "edges": {
+        "s>q1": "Climb the tower",
+        "q1>v1": "Fix it yourself",
+        "q1>v2": "Ask for advice",
+        "v1>q2": "The lamp shines",
+        "v2>q2": "The lamp shines",
+        "q2>v3": "Use the light signal",
+        "q2>v4": "Use the radio",
+        "v3>e": "The boat follows the light",
+        "v4>e": "The boat follows her voice",
+        "q2>f": "Signal in a hurry",
+        "f>q2": "Try again"
+      },
+      "path": [
+        "s",
+        "q1",
+        "v2",
+        "q2",
+        "f",
+        "q2",
+        "v4",
+        "e"
+      ]
+    }
+  },
+  "scripted-trajectory-gated-problems": {
+    "plain": "The story has a fixed route blocked by puzzles; solving each puzzle opens the next part, and there are only two or three possible endings.",
+    "alsoCalled": [],
+    "tags": [
+      "The usual model for classic text adventures where the player types commands"
+    ],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "The plot is written once, but each puzzle needs careful design, hints and testing so players do not get stuck."
+    },
+    "keepSmall": "Use few puzzles, make each one fair with clear clues nearby, and keep the number of endings to two.",
+    "sample": {
+      "title": "Locked in the Archive",
+      "setting": "A university library in Cairo, Egypt, after closing time",
+      "nodes": {
+        "s": "Student Karim looks up from his notes. The library lights go off. He is locked in.",
+        "g1": "Puzzle lock: the door to the stairs needs a four-digit code.",
+        "g2": "Puzzle lock: the lift needs a key card, and the card reader is dusty.",
+        "g3": "Puzzle lock: the main door opens only from the guard's desk.",
+        "e1": "Karim calls the guard, who laughs and drives him home.",
+        "e2": "Karim walks out alone, with the rare book he needed under his arm, properly signed out.",
+        "f1": "On a desk he finds a calendar with one date circled: the code?",
+        "f2": "In a drawer he finds an old key card with tape on it.",
+        "f3": "He finds the guard's phone number on a note by the switchboard."
+      },
+      "edges": {
+        "s>g1": "Find the stairs",
+        "g1>g2": "Enter the code",
+        "g2>g3": "Use the key card",
+        "g3>e1": "Call the guard",
+        "g3>e2": "Open the door yourself",
+        "g1>f1": "Search the reading room",
+        "f1>g1": "Try the date",
+        "g2>f2": "Search the office",
+        "f2>g2": "Try the old card",
+        "g3>f3": "Look around the desk",
+        "f3>g3": "Back to the door"
+      },
+      "path": [
+        "s",
+        "g1",
+        "f1",
+        "g1",
+        "g2",
+        "f2",
+        "g2",
+        "g3",
+        "e1"
+      ]
+    }
+  },
+  "expressive-choice-spine": {
+    "plain": "The story follows one path, but the player chooses how the characters feel and speak, which changes the tone and is remembered, not where the story goes.",
+    "alsoCalled": [],
+    "tags": [
+      "Choices change the tone, not the outcome"
+    ],
+    "cost": {
+      "level": "low",
+      "growth": "flat",
+      "note": "Each choice adds a short alternative line or two, and every path returns at once to the shared scene."
+    },
+    "keepSmall": "Write the alternatives as one or two lines each and let a single remembered value colour a few later lines.",
+    "sample": {
+      "title": "Calling Lola",
+      "setting": "A small flat in Manila, the Philippines, on a video call",
+      "nodes": {
+        "s": "Paolo calls his grandmother to tell her he is moving abroad for work.",
+        "n1": "Lola answers, smiling. 'You look tired. What is the news?'",
+        "n2": "Lola is quiet. Then she asks when he will leave.",
+        "e": "They agree to call every Sunday. The call ends with both of them waving.",
+        "o1": "Paolo tells her straight away, proudly.",
+        "o2": "Paolo talks about the weather first, then tells her slowly.",
+        "o3": "He promises to come home every Christmas.",
+        "o4": "He admits he is scared, and she laughs kindly.",
+        "v": "Warmth of the call (a record of how gently or boldly Paolo spoke; later lines change to match)."
+      },
+      "edges": {
+        "s>n1": "The call connects",
+        "n1>o1": "Say it proudly",
+        "n1>o2": "Say it gently",
+        "o1>n2": "Wait for her answer",
+        "o2>n2": "Wait for her answer",
+        "n2>o3": "Make a promise",
+        "n2>o4": "Admit you are scared",
+        "o3>e": "Say goodbye",
+        "o4>e": "Say goodbye",
+        "o1>v": "Remembered as bold",
+        "o2>v": "Remembered as gentle",
+        "o3>v": "Remembered as hopeful",
+        "o4>v": "Remembered as honest"
+      },
+      "path": [
+        "s",
+        "n1",
+        "o2",
+        "n2",
+        "o4",
+        "e"
+      ]
+    }
+  },
+  "vignette-structure": {
+    "plain": "The story is told in chapters; choices branch only inside a chapter, and each chapter ends at the same point, remembering only the few things that matter later.",
+    "alsoCalled": [
+      {
+        "name": "Chapter structure",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "Branches stay inside one chapter, so the work grows with the number of chapters, not with every choice."
+    },
+    "keepSmall": "Decide at the start which two or three things each chapter will remember, and ignore everything else between chapters.",
+    "sample": {
+      "title": "A Year at Kilima School",
+      "setting": "A village primary school in Kenya, over one school year",
+      "nodes": {
+        "a1": "Term one. New teacher Achieng meets a noisy class of forty children.",
+        "a2": "She makes a seating chart and keeps strict rules.",
+        "a3": "She asks the head teacher for help, and they plan lessons together.",
+        "b1": "Term two. The school garden needs work before the rains.",
+        "b2": "She lets the children run the garden themselves.",
+        "b3": "She and the head teacher dig beside the children all week.",
+        "c1": "Term three. Exam week arrives. The results are read out.",
+        "c2": "The class does well. Achieng is asked to stay another year.",
+        "c3": "The class does well, and the head teacher asks Achieng to lead the school garden project for the whole district.",
+        "v": "Friendship with the head teacher (remembered between chapters; it grows when they work together)."
+      },
+      "edges": {
+        "a1>a2": "Set strict rules",
+        "a1>a3": "Ask for help",
+        "a2>b1": "Term two begins",
+        "a3>b1": "Term two begins",
+        "b1>b2": "Let the children lead",
+        "b1>b3": "Work beside them",
+        "b2>c1": "Term three begins",
+        "b3>c1": "Term three begins",
+        "c1>c2": "If the friendship is small",
+        "c1>c3": "If the friendship is strong",
+        "a3>v": "Friendship grows",
+        "b3>v": "Friendship grows",
+        "v>c1": "The ending checks the friendship"
+      },
+      "path": [
+        "a1",
+        "a3",
+        "b1",
+        "b3",
+        "c1",
+        "c3"
+      ]
+    }
+  },
+  "cut-scene-alternation": {
+    "plain": "The player plays a short section, then watches a scene they cannot control that moves the plot forward, then plays again, and so on.",
+    "alsoCalled": [
+      {
+        "name": "Cut scenes",
+        "by": "Marie-Laure Ryan"
+      }
+    ],
+    "tags": [
+      "Sometimes jokingly called a 'constipated story', because the plot only moves in the non-playable scenes"
+    ],
+    "cost": {
+      "level": "low",
+      "growth": "flat",
+      "note": "The plot is written once as fixed scenes. Play sections add activities but not new story branches."
+    },
+    "keepSmall": "Keep the fixed scenes short and let the play sections reuse the same place with small optional activities.",
+    "sample": {
+      "title": "Parcel for Dome Seven",
+      "setting": "A farming colony on Mars, in the far future",
+      "nodes": {
+        "s": "The game begins on courier day.",
+        "c1": "Scene (watch only): The supply ship lands. A sealed parcel is marked 'urgent'.",
+        "p1": "You drive the rover across the red plain toward Dome Seven.",
+        "q1": "You stop to help a farmer fix a water pump, then drive on.",
+        "c2": "Scene (watch only): The parcel holds seeds of a plant thought lost. The farmers cheer.",
+        "p2": "You help plant the seeds in the new greenhouse.",
+        "q2": "You take photos of the first green shoots for the colony news.",
+        "e": "The courier day is over. The dome glows green at night."
+      },
+      "edges": {
+        "s>c1": "The scene plays",
+        "c1>p1": "Take control",
+        "p1>q1": "Stop to help",
+        "q1>p1": "Drive on",
+        "p1>c2": "Reach the dome",
+        "c2>p2": "Take control",
+        "p2>q2": "Take photos",
+        "q2>p2": "Back to planting",
+        "p2>e": "Finish the day"
+      },
+      "path": [
+        "s",
+        "c1",
+        "p1",
+        "q1",
+        "p1",
+        "c2",
+        "p2",
+        "e"
+      ]
+    }
+  },
+  "time-cave": {
+    "plain": "Every choice splits the story into new paths that never meet again, so the player reaches one of many very different endings.",
+    "alsoCalled": [
+      {
+        "name": "Tree",
+        "by": "Marie-Laure Ryan; Mark Bernstein"
+      },
+      {
+        "name": "Decision tree",
+        "by": "Marie-Laure Ryan"
+      },
+      {
+        "name": "CYOA branching (Choose Your Own Adventure style)",
+        "by": "Emily Short"
+      },
+      {
+        "name": "Multi-branching tree",
+        "by": "Alfieri and Madison (Blooloop)"
+      },
+      {
+        "name": "Map of Many Endings",
+        "by": "Alfieri and Madison (Blooloop)"
+      },
+      {
+        "name": "Branching trees",
+        "by": "Chris Crawford"
+      },
+      {
+        "name": "Garden of forking paths",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "very-high",
+      "growth": "exponential",
+      "note": "Every choice doubles the number of scenes you must write. Three choices deep already needs eight endings."
+    },
+    "keepSmall": "Keep it only three or four choices deep, and make the scenes short so many endings stay possible to write.",
+    "sample": {
+      "title": "The Runaway Kite",
+      "setting": "Rooftops in Ahmedabad, India, during the kite festival",
+      "nodes": {
+        "r": "Meera's kite string breaks, and her best kite floats away over the city.",
+        "a": "She runs down the stairs into the crowded street.",
+        "b": "She climbs across to the neighbour's roof.",
+        "c": "The kite lands in a tree outside a temple.",
+        "d": "A group of boys has already caught it in the lane.",
+        "e": "From the roof she sees it stuck on a water tank.",
+        "f": "The neighbour's grandmother is on the roof, knitting.",
+        "l1": "A priest helps her shake it free. She flies it again by evening.",
+        "l2": "The kite tears in the branches. She keeps one piece as a souvenir.",
+        "l3": "She trades sweets for the kite, and the boys join her flying it.",
+        "l4": "She argues, and the boys run off with it. She goes home empty-handed.",
+        "l5": "She slips on the tank ladder and decides it is not worth it. She goes home.",
+        "l6": "She reaches it carefully and flies it from the highest roof on the street.",
+        "l7": "Grandmother scolds her for climbing. Meera spends the day indoors.",
+        "l8": "Grandmother gives her a new kite she made herself. It flies higher than any."
+      },
+      "edges": {
+        "r>a": "Run down to the street",
+        "r>b": "Climb to the next roof",
+        "a>c": "Follow it to the temple",
+        "a>d": "Follow the shouting",
+        "b>e": "Look across the roofs",
+        "b>f": "Say hello to the neighbour",
+        "c>l1": "Ask the priest for help",
+        "c>l2": "Climb the tree",
+        "d>l3": "Offer a trade",
+        "d>l4": "Demand it back",
+        "e>l5": "Hurry up the ladder",
+        "e>l6": "Climb slowly",
+        "f>l7": "Run past her",
+        "f>l8": "Stop and talk"
+      },
+      "path": [
+        "r",
+        "b",
+        "f",
+        "l8"
+      ]
+    }
+  },
+  "delta": {
+    "plain": "From one starting point the story keeps spreading out into more and more optional places or scenes, like a river splitting into many streams, and none of them must be visited.",
+    "alsoCalled": [],
+    "tags": [
+      "Common in location-based stories that the reader walks through in real places"
+    ],
+    "cost": {
+      "level": "medium",
+      "growth": "branching",
+      "note": "Each new branch adds scenes, but because they are optional and short, you can stop adding whenever you like."
+    },
+    "keepSmall": "Write the first three streams fully, then add small optional scenes only where a reader would naturally want more.",
+    "sample": {
+      "title": "Hills of Colour",
+      "setting": "A walking story in the hills of Valparaíso, Chile",
+      "nodes": {
+        "s": "You stand in the square at the bottom of the hills. Three stairways lead up.",
+        "a": "The blue stairway. Houses painted like the sea.",
+        "b": "The yellow stairway. A man sells fresh bread from a window.",
+        "c": "The red stairway. An old funicular lift creaks up the slope.",
+        "a1": "A mural of a whale covers a whole wall.",
+        "a2": "A painter is working on a new mural and explains it.",
+        "b1": "A small museum of sailors' letters.",
+        "c1": "A view of the whole harbour from the top.",
+        "c2": "A café where poets once met.",
+        "d1": "The painter's studio, full of half-finished ideas.",
+        "d2": "One letter in the museum is from a sailor to his daughter. You read it slowly."
+      },
+      "edges": {
+        "s>a": "Climb the blue stairs",
+        "s>b": "Climb the yellow stairs",
+        "s>c": "Take the red stairs",
+        "a>a1": "See the whale mural",
+        "a>a2": "Watch the painter",
+        "b>b1": "Visit the museum",
+        "c>c1": "Look at the view",
+        "c>c2": "Stop at the café",
+        "a2>d1": "Visit the studio",
+        "b1>d2": "Read a letter"
+      },
+      "path": [
+        "s",
+        "a",
+        "a2",
+        "d1"
+      ]
+    }
+  },
+  "sieve": {
+    "plain": "A few layers of choices sort each player into one of several sections, and the player then reads the section that fits the choices they made.",
+    "alsoCalled": [],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "branching",
+      "note": "Choices branch, but some lead to the same section, so you write fewer sections than paths."
+    },
+    "keepSmall": "Let different paths lead to the same section where possible, so you have only three or four sections to write.",
+    "sample": {
+      "title": "Choosing a Club",
+      "setting": "A secondary school in Jakarta, Indonesia",
+      "nodes": {
+        "s": "New student Putri must choose an after-school club this week.",
+        "a": "She likes being outside. Her friends suggest active clubs.",
+        "b": "She likes quiet rooms. Her friends suggest calm clubs.",
+        "c1": "The hiking club plans a trip to a volcano crater.",
+        "c2": "The photography club meets both inside and outside.",
+        "c3": "The chess club meets in the library.",
+        "x1": "Putri joins hiking and sees the sunrise from the crater rim.",
+        "x2": "Putri joins photography and wins a small prize for a picture of rain.",
+        "x3": "Putri joins chess and beats the teacher once, by surprise."
+      },
+      "edges": {
+        "s>a": "I like the outdoors",
+        "s>b": "I like quiet rooms",
+        "a>c1": "Try hiking",
+        "a>c2": "Try photography",
+        "b>c2": "Try photography",
+        "b>c3": "Try chess",
+        "c1>x1": "Join the club",
+        "c2>x2": "Join the club",
+        "c3>x3": "Join the club"
+      },
+      "path": [
+        "s",
+        "b",
+        "c2",
+        "x2"
+      ]
+    }
+  },
+  "final-choice-fork": {
+    "plain": "The whole story is shared by every player until one last decision at the end, which picks one of several endings.",
+    "alsoCalled": [
+      {
+        "name": "Final Choice",
+        "by": "Sam Kabo Ashwell"
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "low",
+      "growth": "flat",
+      "note": "You write one story plus a few endings. The cost is small, but players may feel earlier choices did not matter."
+    },
+    "keepSmall": "Make the final choice grow out of what happened in the story, so that a few endings feel earned.",
+    "sample": {
+      "title": "The Last Night at Casa Rosa",
+      "setting": "A family restaurant in Lima, Peru",
+      "nodes": {
+        "s": "Don Ernesto announces he will retire from the restaurant he opened forty years ago.",
+        "a": "His daughter Lucía, a chef in another city, comes home to help.",
+        "b": "Old customers fill the restaurant to say thank you.",
+        "c": "After closing, Ernesto hands Lucía the keys. 'You decide.'",
+        "e1": "Lucía stays and runs Casa Rosa, keeping her father's recipes.",
+        "e2": "Lucía gives the keys to the young cook who has worked there for years.",
+        "e3": "Lucía sells the building. The family keeps the recipes in a notebook."
+      },
+      "edges": {
+        "s>a": "Lucía arrives",
+        "a>b": "The farewell week",
+        "b>c": "The last night",
+        "c>e1": "Keep the restaurant",
+        "c>e2": "Give it to the cook",
+        "c>e3": "Sell it"
+      },
+      "path": [
+        "s",
+        "a",
+        "b",
+        "c",
+        "e2"
+      ]
+    }
+  },
+  "branch-and-bottleneck": {
+    "plain": "The story splits into different paths and then joins again at key events everyone experiences, while the game remembers earlier choices to change what comes later.",
+    "alsoCalled": [
+      {
+        "name": "Flowchart",
+        "by": "Marie-Laure Ryan"
+      },
+      {
+        "name": "Directed network",
+        "by": "Marie-Laure Ryan"
+      },
+      {
+        "name": "Branch and merge",
+        "by": ""
+      },
+      {
+        "name": "Branch-and-rejoin",
+        "by": ""
+      },
+      {
+        "name": "Sieves and funnels",
+        "by": "Christian Swinehart"
+      },
+      {
+        "name": "Foldback",
+        "by": "Chris Crawford"
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "Branches are short and always rejoin, so the work grows steadily. Remembered values let you show differences without writing whole new paths."
+    },
+    "keepSmall": "Keep each branch to one or two scenes before it rejoins, and show consequences through a few changed lines in the shared scenes.",
+    "sample": {
+      "title": "Opening Night",
+      "setting": "A small theatre company in Kraków, Poland",
+      "nodes": {
+        "s": "Director Zofia has one week before her new play opens.",
+        "a1": "She rehearses strictly, every scene, every day.",
+        "a2": "She lets the actors try their own ideas.",
+        "b1": "Shared event: the lead actor falls ill two days before the show.",
+        "c1": "She takes the role herself.",
+        "c2": "She gives the role to the understudy.",
+        "c3": "She rewrites the play so the role is smaller, with the cast's help.",
+        "b2": "Shared event: opening night. The curtain rises.",
+        "e1": "The show works, but the cast seems tired. Polite applause.",
+        "e2": "The cast plays with joy. The audience stands and cheers.",
+        "v": "Cast spirit (a number that rises when Zofia trusts the actors)."
+      },
+      "edges": {
+        "s>a1": "Rehearse strictly",
+        "s>a2": "Let actors experiment",
+        "a1>b1": "Two days before",
+        "a2>b1": "Two days before",
+        "b1>c1": "Play the role yourself",
+        "b1>c2": "Trust the understudy",
+        "b1>c3": "Rewrite together",
+        "c1>b2": "Opening night",
+        "c2>b2": "Opening night",
+        "c3>b2": "Opening night",
+        "b2>e1": "If cast spirit is low",
+        "b2>e2": "If cast spirit is high",
+        "a2>v": "Cast spirit rises",
+        "c3>v": "Cast spirit rises",
+        "v>b2": "Opening night checks cast spirit"
+      },
+      "path": [
+        "s",
+        "a2",
+        "b1",
+        "c3",
+        "b2",
+        "e2"
+      ]
+    }
+  },
+  "split-join": {
+    "plain": "One choice splits the story into two short paths, which then meet again at the same scene; it is a small building block used inside bigger stories.",
+    "alsoCalled": [
+      {
+        "name": "Diamond",
+        "by": "Strayspark"
+      },
+      {
+        "name": "Branch-and-rejoin unit",
+        "by": ""
+      },
+      {
+        "name": "Foldbacks",
+        "by": "Hargood, Hunt, Weal and Millard"
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "low",
+      "growth": "linear",
+      "note": "Each split adds a second short path, but both end at the same place, so the cost stays small."
+    },
+    "keepSmall": "Keep both paths the same length and make them reach the joining scene in a similar mood, so one scene fits both.",
+    "sample": {
+      "title": "Two Ways to Market",
+      "setting": "Old Quarter streets in Hanoi, Vietnam",
+      "nodes": {
+        "n": "Grandfather Minh needs fresh herbs before the shops close at noon.",
+        "a1": "He rides his motorbike through the busy main road.",
+        "a2": "Traffic is slow, so he chats with a fruit seller at a red light.",
+        "b1": "He walks through the narrow back lanes.",
+        "b2": "He stops to watch two old friends play a board game.",
+        "j": "He reaches the market just as the herb seller is packing up.",
+        "m": "She saves him the last bunch of basil, as she always does."
+      },
+      "edges": {
+        "n>a1": "Take the motorbike",
+        "n>b1": "Walk the back lanes",
+        "a1>a2": "Wait in traffic",
+        "a2>j": "Arrive at the market",
+        "b1>b2": "Stop to watch",
+        "b2>j": "Arrive at the market",
+        "j>m": "Ask for herbs"
+      },
+      "path": [
+        "n",
+        "b1",
+        "b2",
+        "j",
+        "m"
+      ]
+    }
+  },
+  "invisible-bottleneck": {
+    "plain": "The story splits into separate paths that never join again, but each path is written to reach a similar situation and similar choices, so they feel connected.",
+    "alsoCalled": [],
+    "tags": [
+      "Exquisite-corpse bottleneck: separate branches written to feel alike (named after a drawing game where each person adds a part)"
+    ],
+    "cost": {
+      "level": "high",
+      "growth": "branching",
+      "note": "Every path is written in full, because nothing is shared. Matching their shapes helps planning but does not reduce the writing."
+    },
+    "keepSmall": "Use the same outline for each path and change only the details, so you can write the second path quickly from the first.",
+    "sample": {
+      "title": "The Phone on the Seat",
+      "setting": "A rainy evening in Mumbai, India",
+      "nodes": {
+        "s": "Office worker Farah finds a stranger's phone left on a bench at the station.",
+        "a1": "She takes the local train toward the owner's last message address.",
+        "a2": "On the crowded train, the phone rings. A worried voice answers.",
+        "a3": "The owner asks her to meet at the next station, or to leave it with a guard.",
+        "ae": "Farah meets the owner, an old music teacher, who thanks her with a song.",
+        "b1": "She takes a taxi through the rain instead.",
+        "b2": "In the taxi, a message appears: 'Please, it has my mother's photos.'",
+        "b3": "The owner asks her to meet at a café, or to leave it with the café owner.",
+        "be": "Farah leaves it at the café and later gets a thank-you photo of a smiling family."
+      },
+      "edges": {
+        "s>a1": "Take the train",
+        "s>b1": "Take a taxi",
+        "a1>a2": "The phone rings",
+        "a2>a3": "Answer the call",
+        "a3>ae": "Meet at the station",
+        "b1>b2": "A message arrives",
+        "b2>b3": "Reply to the message",
+        "b3>be": "Leave it with the café owner"
+      },
+      "path": [
+        "s",
+        "a1",
+        "a2",
+        "a3",
+        "ae"
+      ]
+    }
+  },
+  "sorting-hat": {
+    "plain": "Everyone starts on a shared opening; near its end one decision sends the player onto one of several separate routes, each mostly a straight story.",
+    "alsoCalled": [
+      {
+        "name": "Common route and character routes",
+        "by": "Towards the End Sky"
+      },
+      {
+        "name": "Route split",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "high",
+      "growth": "linear",
+      "note": "Each route is almost a full short story of its own, so the work grows with every route you add."
+    },
+    "keepSmall": "Start with two routes, not five, and keep each route a straight line without further branches.",
+    "sample": {
+      "title": "Steps in Time",
+      "setting": "A university dance club in Johannesburg, South Africa",
+      "nodes": {
+        "s": "First-year student Lerato joins the dance club to make friends.",
+        "a1": "She partners with Sipho, who is serious about every step.",
+        "a2": "She partners with Thandi, who laughs through every mistake.",
+        "j": "The club announces a competition. Teams of two are needed.",
+        "h": "Lerato must choose: a duet with Sipho, with Thandi, or a solo.",
+        "r1a": "Sipho's route: early practice before lectures.",
+        "r1b": "They argue about the music, then find a song they both love.",
+        "r1c": "They dance the final round in perfect time.",
+        "r2a": "Thandi's route: practice in Thandi's family's yard.",
+        "r2b": "Thandi's little brothers join in and become the audience.",
+        "r2c": "They do not win, but the crowd sings along.",
+        "r3a": "Solo route: Lerato practises alone in the empty hall.",
+        "r3b": "She invents a dance based on her grandmother's songs.",
+        "r3c": "She dances alone on stage, and her grandmother is in the front row."
+      },
+      "edges": {
+        "s>a1": "Dance with Sipho",
+        "s>a2": "Dance with Thandi",
+        "a1>j": "The announcement",
+        "a2>j": "The announcement",
+        "j>h": "Time to decide",
+        "h>r1a": "Duet with Sipho",
+        "h>r2a": "Duet with Thandi",
+        "h>r3a": "Dance alone",
+        "r1a>r1b": "Weeks of practice",
+        "r1b>r1c": "Competition day",
+        "r2a>r2b": "Weeks of practice",
+        "r2b>r2c": "Competition day",
+        "r3a>r3b": "Weeks of practice",
+        "r3b>r3c": "Competition day"
+      },
+      "path": [
+        "s",
+        "a2",
+        "j",
+        "h",
+        "r3a",
+        "r3b",
+        "r3c"
+      ]
+    }
+  },
+  "vn-early-branching": {
+    "plain": "After a short shared opening, the story splits early into very different routes that keep splitting and never meet again.",
+    "alsoCalled": [],
+    "tags": [],
+    "cost": {
+      "level": "high",
+      "growth": "branching",
+      "note": "Most of the story lives in separate routes, so almost every scene is written for only some players."
+    },
+    "keepSmall": "Keep each route short and limit later splits to one quick choice between a good and a bad ending.",
+    "sample": {
+      "title": "Deck Assignment",
+      "setting": "A generation starship travelling between stars",
+      "nodes": {
+        "s": "On her sixteenth birthday, Ama receives her work assignment.",
+        "c1": "She may choose: the engine decks or the garden decks.",
+        "a1": "Engine decks: hot, loud, and full of patient old engineers.",
+        "a2": "She learns to listen to the engines and hears a fault early.",
+        "a3": "She ignores a strange noise because her shift is ending.",
+        "ae": "Her report saves the ship a long repair. She is made junior engineer.",
+        "ax": "The fault grows, and she is moved to cleaning duty while others fix it.",
+        "b1": "Garden decks: green, quiet, and full of bees.",
+        "b2": "She learns to grow beans in low gravity.",
+        "b3": "She lets the bees out of their area by mistake.",
+        "be": "Her beans feed the whole deck at the harvest festival.",
+        "bx": "The bees escape into the corridors. She spends a month catching them."
+      },
+      "edges": {
+        "s>c1": "Open the message",
+        "c1>a1": "Choose the engines",
+        "c1>b1": "Choose the gardens",
+        "a1>a2": "Listen carefully",
+        "a1>a3": "Finish the shift",
+        "a2>ae": "Report the fault",
+        "a3>ax": "The noise grows",
+        "b1>b2": "Tend the beans",
+        "b1>b3": "Open the bee door",
+        "b2>be": "Harvest day",
+        "b3>bx": "The bees fly out"
+      },
+      "path": [
+        "s",
+        "c1",
+        "b1",
+        "b2",
+        "be"
+      ]
+    }
+  },
+  "vn-late-branching": {
+    "plain": "Most of the story is shared by everyone; small choices along the way add up quietly, and only at the very end do they decide which ending the player gets.",
+    "alsoCalled": [],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "flat",
+      "note": "The long shared story is written once. Only the endings are separate, plus small reactions to choices along the way."
+    },
+    "keepSmall": "Track just one or two numbers through the shared story and write one ending for each likely result.",
+    "sample": {
+      "title": "Summer on the Tea Hills",
+      "setting": "A family tea farm in the hills of Sri Lanka",
+      "nodes": {
+        "s": "Dinuk spends the school holiday at his grandmother's tea farm.",
+        "c1": "His cousins Nimali and Kasun both want help with their summer projects.",
+        "c2": "The rains come. Someone must help repair the drying shed.",
+        "c3": "Grandmother asks who will carry the lanterns at the village festival.",
+        "c4": "The last evening of summer. Everyone gathers on the porch.",
+        "e1": "Nimali asks Dinuk to visit again at New Year to finish their bird book.",
+        "e2": "Kasun gives Dinuk the cricket bat they fixed together.",
+        "e3": "Grandmother teaches Dinuk her secret way to taste the tea.",
+        "v": "Closeness (points for each cousin and for Grandmother, earned by small choices of whom to help)."
+      },
+      "edges": {
+        "s>c1": "Arrive at the farm",
+        "c1>c2": "Help one cousin",
+        "c2>c3": "Choose who to work with",
+        "c3>c4": "Carry the lanterns",
+        "c1>v": "Closeness changes",
+        "c2>v": "Closeness changes",
+        "c3>v": "Closeness changes",
+        "v>c4": "The last evening reads the totals",
+        "c4>e1": "Closest to Nimali",
+        "c4>e2": "Closest to Kasun",
+        "c4>e3": "Closest to Grandmother"
+      },
+      "path": [
+        "s",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "e3"
+      ]
+    }
+  },
+  "ladder-structure": {
+    "plain": "The main story runs from start to finish; at points along it the player can leave onto a side route with its own ending, or keep going to the final ending.",
+    "alsoCalled": [],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "The main line is written once, and each side route adds a short separate ending. Work grows steadily as you add rungs."
+    },
+    "keepSmall": "Make each side route a short epilogue of two or three scenes rather than a full story.",
+    "sample": {
+      "title": "The Tango Case",
+      "setting": "Buenos Aires, Argentina, in the 1920s",
+      "nodes": {
+        "s": "Detective Clara Ruiz is hired to find a stolen violin.",
+        "t1": "She questions the orchestra. The cellist, Tomás, offers to help.",
+        "t2": "The trail leads to the harbour. Her old friend Inés runs a shipping office there.",
+        "t3": "At a dance hall, the violinist herself admits she hid the violin.",
+        "fin": "Clara returns the violin, and the concert goes ahead. She takes the next case alone.",
+        "r1": "Clara leaves the case to Tomás and goes to dinner with him instead.",
+        "r1e": "The case is never solved, but a friendship begins.",
+        "r2": "Clara helps Inés with a problem at the office instead.",
+        "r2e": "They open a small detective agency together.",
+        "r3": "Clara agrees to keep the violinist's secret.",
+        "r3e": "The violinist plays one last concert under a new name, and Clara is in the audience."
+      },
+      "edges": {
+        "s>t1": "Visit the orchestra",
+        "t1>t2": "Follow the trail",
+        "t2>t3": "Go to the dance hall",
+        "t3>fin": "Close the case",
+        "t1>r1": "Accept the dinner",
+        "r1>r1e": "Some months later",
+        "t2>r2": "Help Inés",
+        "r2>r2e": "Some months later",
+        "t3>r3": "Keep her secret",
+        "r3>r3e": "Some months later"
+      },
+      "path": [
+        "s",
+        "t1",
+        "t2",
+        "r2",
+        "r2e"
+      ]
+    }
+  },
+  "act-split-mirrored": {
+    "plain": "Midway, one big choice splits the story into two different campaigns that run side by side to two separate endings, often in the same places but with different events.",
+    "alsoCalled": [],
+    "tags": [
+      "The two halves mirror each other"
+    ],
+    "cost": {
+      "level": "high",
+      "growth": "linear",
+      "note": "After the split you write two large sections, so the second half costs twice as much."
+    },
+    "keepSmall": "Reuse the same places and characters in both halves, and change only whose side you are on.",
+    "sample": {
+      "title": "The Water Vote",
+      "setting": "A mining colony on the Moon",
+      "nodes": {
+        "a1": "Engineer Kofi arrives on the Moon base, which is running low on water.",
+        "c": "The miners and the farmers both ask him to join their side before the vote.",
+        "A2": "With the miners: he helps them find ice deep under the crater.",
+        "B2": "With the farmers: he helps them recycle every drop in the greenhouses.",
+        "A3": "The miners present their plan at the base meeting.",
+        "B3": "The farmers present their plan at the base meeting.",
+        "eA": "The vote goes to the miners. New ice flows, and the base grows.",
+        "eB": "The vote goes to the farmers. The base stays small but green.",
+        "v": "Memory of the vote (remembered for a later story about the base)."
+      },
+      "edges": {
+        "a1>c": "Meet both groups",
+        "c>A2": "Join the miners",
+        "c>B2": "Join the farmers",
+        "A2>A3": "Prepare for the meeting",
+        "B2>B3": "Prepare for the meeting",
+        "A3>eA": "The vote",
+        "B3>eB": "The vote",
+        "A3>v": "The game remembers your side",
+        "B3>v": "The game remembers your side"
+      },
+      "path": [
+        "a1",
+        "c",
+        "B2",
+        "B3",
+        "eB"
+      ]
+    }
+  },
+  "quest": {
+    "plain": "The player chooses between a few separate routes, each made of small connected scenes, and the routes later come together toward one or a few winning endings.",
+    "alsoCalled": [],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "branching",
+      "note": "Each route is its own small cluster of scenes, but routes rejoin before the end, so the endings are shared."
+    },
+    "keepSmall": "Use two routes that meet at one shared final scene, and put most variety inside each small cluster.",
+    "sample": {
+      "title": "The Missing Recipe Book",
+      "setting": "The old market of Tunis, Tunisia",
+      "nodes": {
+        "s": "Pastry cook Yasmine's grandmother's recipe book has gone missing from the shop.",
+        "a1": "She asks the spice sellers, who saw a boy with a red notebook.",
+        "a2": "One spice seller remembers the boy's school uniform.",
+        "a3": "At the school, a teacher recognises the description.",
+        "b1": "She checks the shop's back door instead.",
+        "b2": "She finds flour footprints leading toward the bookbinder's shop.",
+        "b3": "The bookbinder says a boy brought him a book to repair.",
+        "x1": "She chases the wrong boy through the market and loses the trail for good.",
+        "c1": "All clues point to the same boy, her neighbour's son, Adam.",
+        "c2": "Adam admits he borrowed the book to copy a cake for his mother.",
+        "c3": "The book comes back, freshly repaired by the bookbinder.",
+        "e": "Yasmine and Adam bake the cake together, and she adds a new page to the book."
+      },
+      "edges": {
+        "s>a1": "Ask in the market",
+        "s>b1": "Check the shop",
+        "a1>a2": "Ask more questions",
+        "a1>a3": "Go to the school",
+        "a2>a3": "Go to the school",
+        "a3>c1": "Follow the clue",
+        "b1>b2": "Follow the footprints",
+        "b1>b3": "Visit the bookbinder",
+        "b2>b3": "Visit the bookbinder",
+        "b3>c1": "Follow the clue",
+        "b2>x1": "Chase a running boy",
+        "c1>c2": "Talk to Adam",
+        "c1>c3": "Go to the bookbinder first",
+        "c2>c3": "Collect the book",
+        "c2>e": "Bake together",
+        "c3>e": "Bake together"
+      },
+      "path": [
+        "s",
+        "b1",
+        "b2",
+        "b3",
+        "c1",
+        "c2",
+        "e"
+      ]
+    }
+  },
+  "funnel": {
+    "plain": "The player starts with many different options, but the paths narrow step by step until everyone arrives at the same single ending.",
+    "alsoCalled": [
+      {
+        "name": "Convergent ending structure",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "Only the early part is varied. Paths merge quickly, and the ending is written once."
+    },
+    "keepSmall": "Put the variety at the start, merge paths after one or two scenes, and spend your effort on the shared ending.",
+    "sample": {
+      "title": "To the Final",
+      "setting": "Match day in Accra, Ghana",
+      "nodes": {
+        "s": "Kwame must get his whole family to the football final before kick-off.",
+        "a": "He hires a minibus for everyone.",
+        "b": "He takes the children by bicycle.",
+        "c": "He walks with his grandfather, slowly.",
+        "d": "He asks his neighbour for a lift.",
+        "m1": "The road group meets at the stadium car park.",
+        "m2": "The slow group meets at the side gate.",
+        "f": "The whole family finds their seats, just in time.",
+        "e": "The match begins. Everyone sings together."
+      },
+      "edges": {
+        "s>a": "Hire a minibus",
+        "s>b": "Take the bicycles",
+        "s>c": "Walk with Grandfather",
+        "s>d": "Ask the neighbour",
+        "a>m1": "Arrive by road",
+        "b>m1": "Arrive by road",
+        "c>m2": "Arrive on foot",
+        "d>m2": "Arrive at the side gate",
+        "m1>f": "Find the seats",
+        "m2>f": "Find the seats",
+        "f>e": "Kick-off"
+      },
+      "path": [
+        "s",
+        "c",
+        "m2",
+        "f",
+        "e"
+      ]
+    }
+  },
+  "hourglass": {
+    "plain": "The story opens with several paths, then all of them pass through one shared central event, and after it the story spreads out again into several endings.",
+    "alsoCalled": [
+      {
+        "name": "Waist structure",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "The opening and the endings each have a few branches, but the shared middle keeps them from multiplying."
+    },
+    "keepSmall": "Make the middle event strong enough that it can follow any opening, so you only need to write it once.",
+    "sample": {
+      "title": "Deadline Night",
+      "setting": "A local newspaper office in Guadalajara, Mexico",
+      "nodes": {
+        "s": "Reporter Daniela has one evening to finish her story on the new city park.",
+        "a": "She interviews the park's gardeners.",
+        "b": "She reads the city's budget papers.",
+        "c": "She talks to the children who use the park.",
+        "w": "Shared event: at 10 p.m. the editor asks for the story in one hour.",
+        "d": "She writes a warm story about the people.",
+        "f1": "She writes a careful story about the numbers.",
+        "f": "She asks for one more day.",
+        "e1": "Her story is on the front page, with a photo of the gardeners.",
+        "e2": "Her story leads the city to plant more trees.",
+        "e3": "The editor gives her space to another reporter. She learns to plan earlier."
+      },
+      "edges": {
+        "s>a": "Visit the gardeners",
+        "s>b": "Read the papers",
+        "s>c": "Talk to the children",
+        "a>w": "Back to the office",
+        "b>w": "Back to the office",
+        "c>w": "Back to the office",
+        "w>d": "Write about people",
+        "w>f1": "Write about numbers",
+        "w>f": "Ask for more time",
+        "d>e1": "Print",
+        "f1>e2": "Print",
+        "f>e3": "The page closes without her"
+      },
+      "path": [
+        "s",
+        "c",
+        "w",
+        "d",
+        "e1"
+      ]
+    }
+  },
+  "overview-and-tour": {
+    "plain": "The player picks between a short summary path and a longer detailed path that cover the same ground, and both arrive at the same next scene.",
+    "alsoCalled": [],
+    "tags": [],
+    "cost": {
+      "level": "low",
+      "growth": "linear",
+      "note": "You write the same content twice, once short and once long. Both end at the same place."
+    },
+    "keepSmall": "Write the long tour first, then make the overview by keeping one sentence from each part.",
+    "sample": {
+      "title": "Getting Around",
+      "setting": "A newcomer's first week in Vienna, Austria",
+      "nodes": {
+        "n": "Sami has just moved to Vienna to study. He needs to learn the trams.",
+        "o1": "Quick version: a friend draws him a map on a napkin: 'Ring tram, then U-Bahn, done.'",
+        "t1": "Full tour: they start at the ring road and ride the tram all the way around.",
+        "t2": "They stop to buy a monthly ticket and learn how to stamp it.",
+        "t3": "They take the underground to his university.",
+        "t4": "They walk home through the market, learning the short cuts.",
+        "j": "Sami arrives at his first lecture on time, feeling at home."
+      },
+      "edges": {
+        "n>o1": "Just tell me quickly",
+        "n>t1": "Show me everything",
+        "o1>j": "Try it alone next morning",
+        "t1>t2": "Get a ticket",
+        "t2>t3": "Go underground",
+        "t3>t4": "Walk back",
+        "t4>j": "Next morning"
+      },
+      "path": [
+        "n",
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "j"
+      ]
+    }
+  },
+  "delayed-branching": {
+    "plain": "Choices do not change the story right away; instead they quietly change numbers in the background, and those numbers decide how a later moment turns out.",
+    "alsoCalled": [],
+    "tags": [
+      "Consequences carried by stats (numbers the game keeps) instead of immediate branches"
+    ],
+    "cost": {
+      "level": "medium",
+      "growth": "flat",
+      "note": "The scenes are mostly shared. The extra work is in the later moments that must check the numbers and show different results."
+    },
+    "keepSmall": "Use one or two numbers and only check them at a few big moments, not in every scene.",
+    "sample": {
+      "title": "The Noodle Stall",
+      "setting": "A hawker centre in Singapore",
+      "nodes": {
+        "s": "Mei inherits her uncle's noodle stall and its loyal customers.",
+        "n1": "A regular customer asks for credit until payday.",
+        "n2": "The stall next door asks to borrow her gas cylinder.",
+        "n3": "A food blogger offers free promotion if Mei changes the recipe.",
+        "v": "Goodwill (a number that rises when Mei is kind to customers and neighbours).",
+        "d": "Decision point: the hawker centre votes on who keeps the corner stall.",
+        "e1": "Few votes. Mei must move to a smaller stall at the back.",
+        "e2": "Everyone votes for Mei. She keeps the corner and her uncle's sign."
+      },
+      "edges": {
+        "s>n1": "Open the stall",
+        "n1>n2": "Give credit or say no",
+        "n2>n3": "Lend the gas or not",
+        "n3>d": "Keep or change the recipe",
+        "n1>v": "Goodwill changes",
+        "n2>v": "Goodwill changes",
+        "n3>v": "Goodwill changes",
+        "v>d": "The vote reads goodwill",
+        "d>e1": "If goodwill is low",
+        "d>e2": "If goodwill is high"
+      },
+      "path": [
+        "s",
+        "n1",
+        "n2",
+        "n3",
+        "d",
+        "e2"
+      ]
+    }
+  },
+  "hub-and-spoke": {
+    "plain": "The player returns again and again to one central place and from there picks which short adventure to go on next, in any order.",
+    "alsoCalled": [
+      {
+        "name": "Spoke and hub",
+        "by": "Sam Kabo Ashwell; David E. Millard"
+      },
+      {
+        "name": "Sea anemone",
+        "by": "Marie-Laure Ryan"
+      },
+      {
+        "name": "Star",
+        "by": ""
+      },
+      {
+        "name": "Radial structure",
+        "by": ""
+      },
+      {
+        "name": "Hub structure",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "Each spoke is a separate short story, so work grows with every spoke you add. They do not multiply each other."
+    },
+    "keepSmall": "Write each spoke as a short self-contained scene, and do not let the order of spokes matter.",
+    "sample": {
+      "title": "Evening Call-In",
+      "setting": "A community radio station in a town in Zambia",
+      "nodes": {
+        "s": "Host Mwila opens the evening show. The phone lines light up.",
+        "h": "The studio desk. Six callers are waiting on the line.",
+        "sp1": "A farmer asks when the rains will come. Mwila reads the forecast.",
+        "sp2": "A schoolgirl reads a poem she wrote about her town.",
+        "sp3": "A man has lost his goat and describes it in great detail.",
+        "sp4": "A grandmother wants to dedicate a song to her new grandson.",
+        "sp5": "A nurse reminds everyone about the free clinic day.",
+        "sp6": "A boy asks for help with a maths question, and listeners call to help.",
+        "e": "The hour ends. Mwila plays the closing song and switches off the lights."
+      },
+      "edges": {
+        "s>h": "Go on air",
+        "h>sp1": "Take the farmer's call",
+        "h>sp2": "Take the schoolgirl's call",
+        "h>sp3": "Take the goat call",
+        "h>sp4": "Take the grandmother's call",
+        "h>sp5": "Take the nurse's call",
+        "h>sp6": "Take the boy's call",
+        "sp1>h": "Back to the desk",
+        "sp2>h": "Back to the desk",
+        "sp3>h": "Back to the desk",
+        "sp4>h": "Back to the desk",
+        "sp5>h": "Back to the desk",
+        "sp6>h": "Back to the desk",
+        "h>e": "After enough calls, end the show"
+      },
+      "path": [
+        "s",
+        "h",
+        "sp3",
+        "h",
+        "sp2",
+        "h",
+        "e"
+      ]
+    }
+  },
+  "hub-final-exam": {
+    "plain": "The player chooses optional missions from a central base; at the end, a final sequence checks which missions were done and decides, person by person, how the finale turns out.",
+    "alsoCalled": [
+      {
+        "name": "Suicide-mission structure",
+        "by": ""
+      }
+    ],
+    "tags": [
+      "Deferred survival matrix: each optional task decides, one character at a time, who comes through the finale",
+      "Point of no return before the finale"
+    ],
+    "cost": {
+      "level": "high",
+      "growth": "linear",
+      "note": "Each mission is its own story, and the finale must have different versions for every helper depending on what was done."
+    },
+    "keepSmall": "Use three or four helpers, give each one mission, and write each helper's finale moment in two versions only: ready or not ready.",
+    "sample": {
+      "title": "The Big Performance",
+      "setting": "A youth theatre in Nairobi, Kenya, the week before a festival",
+      "nodes": {
+        "h": "The director's office. Four performers each need help before the festival.",
+        "m1": "Help the singer, Wanjiru, get over her stage fright.",
+        "m2": "Help the drummer find a new drum skin in the city.",
+        "m3": "Help the actor, Otieno, learn his lines with his little sister's help.",
+        "m4": "Help the dancer fix her costume.",
+        "v": "Ready list (a list of which performers you helped; each one counts in the finale).",
+        "f1": "Point of no return: the festival begins. Each performer goes on stage in turn.",
+        "f2": "The big final scene. Every performer must play their part at once.",
+        "f3": "The show runs perfectly. The theatre wins the festival prize.",
+        "x1": "Someone was not ready. The scene stops halfway, and the group bows anyway, promising to try again next year."
+      },
+      "edges": {
+        "h>m1": "Help the singer",
+        "h>m2": "Help the drummer",
+        "h>m3": "Help the actor",
+        "h>m4": "Help the dancer",
+        "m1>h": "Back to the office",
+        "m2>h": "Back to the office",
+        "m3>h": "Back to the office",
+        "m4>h": "Back to the office",
+        "m1>v": "Singer is ready",
+        "m3>v": "Actor is ready",
+        "m4>v": "Dancer is ready",
+        "h>f1": "Start the festival (no going back)",
+        "f1>f2": "The final scene",
+        "f2>f3": "Everyone performs",
+        "f2>x1": "If someone was not ready",
+        "v>f1": "Each performance checks the list",
+        "v>f2": "The final scene checks the list"
+      },
+      "path": [
+        "h",
+        "m1",
+        "h",
+        "m3",
+        "h",
+        "m4",
+        "h",
+        "f1",
+        "f2",
+        "x1"
+      ]
+    }
+  },
+  "open-acts-one-way-gates": {
+    "plain": "The story has a few large areas to explore freely, one per act; when the player passes the door to the next area, they cannot go back.",
+    "alsoCalled": [],
+    "tags": [
+      "Points of no return between acts"
+    ],
+    "cost": {
+      "level": "high",
+      "growth": "linear",
+      "note": "Each act is a small open area full of optional scenes. Because doors are one-way, you never need to handle a return to an old act."
+    },
+    "keepSmall": "Use two or three acts with three optional scenes each, and warn the player clearly before each one-way door.",
+    "sample": {
+      "title": "Three Seasons in the Sand",
+      "setting": "An archaeology dig in the desert of Jordan",
+      "nodes": {
+        "h1": "Act 1: the base camp. Student Layla can explore the tents.",
+        "p1": "She sorts pottery pieces with the senior archaeologist.",
+        "p2": "She learns to fly the mapping drone.",
+        "g1": "One-way door: the team leaves for the valley site. Camp will close behind them.",
+        "u": "One-way door: Layla goes ahead early with the drone team.",
+        "h2": "Act 2: the valley site. A buried wall appears.",
+        "q1": "She brushes sand from an old carved stone.",
+        "q2": "She interviews a local guide about family stories of the valley.",
+        "g2": "One-way door: the team moves to the high cave. The valley is filled in again to protect it.",
+        "h3": "Act 3: the high cave. Paintings cover the walls.",
+        "r1": "She photographs every painting carefully.",
+        "r2": "She sits quietly and sketches one by hand.",
+        "e": "The season ends. Layla's sketch goes on the cover of the team report."
+      },
+      "edges": {
+        "h1>p1": "Visit the pottery tent",
+        "h1>p2": "Try the drone",
+        "p1>h1": "Back to camp",
+        "p2>h1": "Back to camp",
+        "h1>g1": "Leave with the team",
+        "h1>u": "Go ahead early",
+        "g1>h2": "Arrive at the valley",
+        "u>h2": "Arrive at the valley",
+        "h2>q1": "Clean the stone",
+        "h2>q2": "Talk to the guide",
+        "q1>h2": "Back to the site",
+        "q2>h2": "Back to the site",
+        "h2>g2": "Move to the cave",
+        "g2>h3": "Climb to the cave",
+        "h3>r1": "Photograph",
+        "h3>r2": "Sketch",
+        "r1>h3": "Back to the cave entrance",
+        "r2>h3": "Back to the cave entrance",
+        "h3>e": "End the season"
+      },
+      "path": [
+        "h1",
+        "p2",
+        "h1",
+        "g1",
+        "h2",
+        "q2",
+        "h2",
+        "g2",
+        "h3",
+        "e"
+      ]
+    }
+  },
+  "anthology-hub": {
+    "plain": "The player moves through a frame place, such as a house, and each room opens a small self-contained story that ends by returning to the frame.",
+    "alsoCalled": [
+      {
+        "name": "Anthology",
+        "by": ""
+      },
+      {
+        "name": "Frame with vignettes",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "Each small story is separate and short, so the work grows one story at a time."
+    },
+    "keepSmall": "Write each inner story as two or three scenes, and use the frame to connect them with one simple thread.",
+    "sample": {
+      "title": "The Stairwell Stories",
+      "setting": "An old apartment building in Tbilisi, Georgia",
+      "nodes": {
+        "s": "Young Nino is collecting stories for a school project about her building.",
+        "r1": "The first floor. Mr Giorgi opens his door, holding a chessboard.",
+        "r2": "The second floor. The Beridze sisters invite her in for bread.",
+        "r3": "The top floor. A painter's door is open, smelling of oil paint.",
+        "e": "Nino writes all the stories down and reads them at the building's yearly dinner.",
+        "v1": "Mr Giorgi tells of a chess game he played by post with a stranger for ten years.",
+        "v1b": "They finally met, and became best friends.",
+        "v2": "The sisters tell of the winter they baked bread for the whole street.",
+        "v2b": "Neighbours still knock on their door every New Year.",
+        "v3": "The painter tells of painting the building's courtyard every spring.",
+        "v3b": "She shows Nino the forty paintings, one for each year."
+      },
+      "edges": {
+        "s>r1": "Climb the stairs",
+        "r1>r2": "Go up a floor",
+        "r2>r3": "Go up a floor",
+        "r3>e": "Go home and write",
+        "r1>v1": "Listen to Mr Giorgi",
+        "v1>v1b": "Hear the end",
+        "v1b>r1": "Back to the stairwell",
+        "r2>v2": "Listen to the sisters",
+        "v2>v2b": "Hear the end",
+        "v2b>r2": "Back to the stairwell",
+        "r3>v3": "Listen to the painter",
+        "v3>v3b": "See the paintings",
+        "v3b>r3": "Back to the stairwell"
+      },
+      "path": [
+        "s",
+        "r1",
+        "v1",
+        "v1b",
+        "r1",
+        "r2",
+        "r3",
+        "e"
+      ]
+    }
+  },
+  "loop-and-grow": {
+    "plain": "The story keeps coming back to the same point, like a day or a routine, but each time around something has changed, so new options open and old ones close.",
+    "alsoCalled": [
+      {
+        "name": "Spiral",
+        "by": ""
+      },
+      {
+        "name": "Cycle with growth",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "The same few scenes are reused on every loop. The extra work is writing what changes as the remembered values grow."
+    },
+    "keepSmall": "Use one short loop of three or four scenes and change only a line or two in each scene per pass.",
+    "sample": {
+      "title": "Night Shift at the Bakery",
+      "setting": "A small bakery in Glasgow, Scotland",
+      "nodes": {
+        "s": "Callum starts work as a night baker's helper.",
+        "a": "Midnight: he mixes the dough.",
+        "b": "Two o'clock: he shapes the loaves. The head baker watches.",
+        "c": "Four o'clock: the bread goes in the oven.",
+        "d": "Six o'clock: the shop opens, and he goes home to sleep.",
+        "v": "Baking skill (a number that grows a little each night he shapes the loaves).",
+        "g": "Lock: only a skilled baker is allowed to try his own recipe.",
+        "e": "One morning his own oat bread sells out first. The head baker shakes his hand."
+      },
+      "edges": {
+        "s>a": "First night",
+        "a>b": "Shape the loaves",
+        "b>c": "Into the oven",
+        "c>d": "The shop opens",
+        "d>a": "The next night",
+        "b>v": "Skill grows",
+        "d>v": "Skill grows",
+        "v>g": "The lock reads his skill",
+        "b>g": "Ask to try his own recipe",
+        "g>c": "His bread goes in the oven too",
+        "c>e": "When his recipe is ready"
+      },
+      "path": [
+        "s",
+        "a",
+        "b",
+        "c",
+        "d",
+        "a",
+        "b",
+        "g",
+        "c",
+        "e"
+      ]
+    }
+  },
+  "ouroboros": {
+    "plain": "The story is a circle: each scene leads to the next, and the last leads back to the first, so the player rereads it and sees it differently.",
+    "alsoCalled": [
+      {
+        "name": "Circle",
+        "by": ""
+      },
+      {
+        "name": "Circular narrative",
+        "by": ""
+      },
+      {
+        "name": "Cycle",
+        "by": ""
+      },
+      {
+        "name": "Ring",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "low",
+      "growth": "flat",
+      "note": "There is only one fixed chain of scenes. The hard part is making the ending fit perfectly onto the beginning."
+    },
+    "keepSmall": "Write the first and last scenes together, so the join between them is clear and the reader feels the circle.",
+    "sample": {
+      "title": "The Two-Dollar Coin",
+      "setting": "Shops and streets of Montreal, Canada",
+      "nodes": {
+        "n1": "A girl gets a two-dollar coin as change at a bakery.",
+        "n2": "She gives it to a street musician for his song.",
+        "n3": "The musician buys a coffee with it.",
+        "n4": "The coffee shop gives it as change to a bus driver.",
+        "n5": "The bus driver drops it, and a boy finds it.",
+        "n6": "The boy puts it in his grandmother's birthday card.",
+        "n7": "The grandmother uses it to buy bread for the family.",
+        "n8": "The baker puts it in the till, ready to give as change."
+      },
+      "edges": {
+        "n1>n2": "Give it away",
+        "n2>n3": "Buy a coffee",
+        "n3>n4": "Change for the driver",
+        "n4>n5": "It falls",
+        "n5>n6": "A gift",
+        "n6>n7": "Buy bread",
+        "n7>n8": "Into the till",
+        "n8>n1": "The next customer is the same girl"
+      },
+      "path": [
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "n7",
+        "n8",
+        "n1"
+      ]
+    }
+  },
+  "cycle": {
+    "plain": "The player comes back to a scene they have already seen, and then this time leaves it along a new path that was not open before.",
+    "alsoCalled": [],
+    "tags": [],
+    "cost": {
+      "level": "low",
+      "growth": "flat",
+      "note": "Scenes are reused on the return trip. You only add the new way out and perhaps a changed line."
+    },
+    "keepSmall": "Make the second visit to a scene different by one clear detail, so the player notices the new way out.",
+    "sample": {
+      "title": "The Tram Loop",
+      "setting": "Old tram line in Lisbon, Portugal",
+      "nodes": {
+        "s": "Retired Senhor Alves boards the tram, as he does every morning.",
+        "a": "The tram passes the cathedral.",
+        "b": "It climbs the steep hill past the laundry lines.",
+        "c": "It stops by the viewpoint over the river.",
+        "d": "It rolls down to the square and starts the loop again.",
+        "x": "Lock: on the second time around, he notices a sign: 'Chess club, open today.'",
+        "e": "He gets off at the viewpoint and joins the chess club. A new routine begins."
+      },
+      "edges": {
+        "s>a": "The tram starts",
+        "a>b": "Up the hill",
+        "b>c": "To the viewpoint",
+        "c>d": "Down to the square",
+        "d>a": "Ride around again",
+        "c>x": "Look out of the window",
+        "x>e": "Get off this time"
+      },
+      "path": [
+        "s",
+        "a",
+        "b",
+        "c",
+        "d",
+        "a",
+        "b",
+        "c",
+        "x",
+        "e"
+      ]
+    }
+  },
+  "joyces-cycle": {
+    "plain": "The player goes back over a path already read, and the words are exactly the same, but what they learned the first time makes those words mean something different.",
+    "alsoCalled": [],
+    "tags": [],
+    "cost": {
+      "level": "low",
+      "growth": "flat",
+      "note": "The scenes are written only once and read twice. The skill is in writing lines that change meaning after a discovery."
+    },
+    "keepSmall": "Plan one key discovery first, then write the earlier scenes so a few lines read differently once it is known.",
+    "sample": {
+      "title": "My Mother's Letter",
+      "setting": "A family apartment in Tehran, Iran",
+      "nodes": {
+        "s": "Sara finds a letter her mother wrote her before she left for her studies.",
+        "a": "'You will be far away. The house will be quiet.'",
+        "b": "'I have planted the pomegranate tree you always wanted.'",
+        "c": "'When it gives fruit, you will know what to do.'",
+        "d": "At the end of the letter: a small key, taped to the paper.",
+        "k": "What Sara now knows: the key opens the garden box under the tree.",
+        "x": "Lock: Sara can only act on the letter once she knows about the key.",
+        "e": "Sara opens the garden box and finds her mother's recipe book, with a note: 'Cook for me when you return.'"
+      },
+      "edges": {
+        "s>a": "Read the letter",
+        "a>b": "Keep reading",
+        "b>c": "Keep reading",
+        "c>d": "Turn the page",
+        "d>a": "Read it again from the start",
+        "d>k": "She learns about the key",
+        "k>c": "The same line now reads as an instruction",
+        "c>x": "Understand the line",
+        "x>e": "Go to the garden"
+      },
+      "path": [
+        "s",
+        "a",
+        "b",
+        "c",
+        "d",
+        "a",
+        "b",
+        "c",
+        "x",
+        "e"
+      ]
+    }
+  },
+  "douglas-cycle": {
+    "plain": "Near the end, the player enters a small circle of scenes with no way out; going around it again signals that the story, or this part of it, is finished.",
+    "alsoCalled": [],
+    "tags": [],
+    "cost": {
+      "level": "low",
+      "growth": "flat",
+      "note": "It needs only a few short scenes that link in a ring. The work is making the loop feel calm and final."
+    },
+    "keepSmall": "Use three or four very short scenes for the final circle and let their quiet repetition do the work.",
+    "sample": {
+      "title": "Harbour at Dusk",
+      "setting": "A small fishing harbour in Hokkaido, Japan",
+      "nodes": {
+        "s": "Old fisherman Kenji brings his boat in for the last time before he retires.",
+        "a": "He ties the rope, slowly, with a knot his father taught him.",
+        "b": "His granddaughter waves from the pier.",
+        "r4": "The lighthouse blinks once.",
+        "r1": "The waves touch the boat.",
+        "r2": "The gulls settle on the roofs.",
+        "r3": "The harbour lights come on, one by one."
+      },
+      "edges": {
+        "s>a": "Tie the boat",
+        "a>b": "Look up",
+        "b>r4": "Evening falls",
+        "r4>r1": "Listen",
+        "r1>r2": "Watch",
+        "r2>r3": "Wait",
+        "r3>r4": "Again, the lighthouse blinks"
+      },
+      "path": [
+        "s",
+        "a",
+        "b",
+        "r4",
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    }
+  },
+  "web-ring": {
+    "plain": "Several whole stories or sites are linked in a big circle, each with one link in and one out, so readers can travel around them all.",
+    "alsoCalled": [],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "Each piece in the ring is a full work of its own, but the links between them are simple. Often several authors share the work."
+    },
+    "keepSmall": "Invite other writers to each make one piece, and agree on one small shared theme to link them.",
+    "sample": {
+      "title": "The Recipe Ring",
+      "setting": "Six home cooks' websites across the Caribbean",
+      "nodes": {
+        "w1": "Rosa in Puerto Rico writes about her grandmother's rice with beans. A link at the bottom says 'Next kitchen'.",
+        "w2": "Marcus in Jamaica writes about cooking fish on the beach with his sons.",
+        "w3": "Anne-Marie in Haiti writes about the pumpkin soup her family shares on New Year's Day.",
+        "w4": "Devika in Trinidad writes about learning to roll flatbread from her aunt.",
+        "w5": "Luis in Cuba writes about the slow Sunday stew his whole street smells.",
+        "w6": "Grace in Barbados writes about the flying-fish sandwich she sells at the market."
+      },
+      "edges": {
+        "w1>w2": "Next kitchen",
+        "w2>w3": "Next kitchen",
+        "w3>w4": "Next kitchen",
+        "w4>w5": "Next kitchen",
+        "w5>w6": "Next kitchen",
+        "w6>w1": "Back to the first kitchen"
+      },
+      "path": [
+        "w1",
+        "w2",
+        "w3",
+        "w4",
+        "w5",
+        "w6",
+        "w1"
+      ]
+    }
+  },
+  "contour": {
+    "plain": "The story forms small clusters of closely linked scenes where the player moves freely, with only a few links between one cluster and the next.",
+    "alsoCalled": [],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "Each cluster is a small group of scenes. Links inside a cluster must make sense in any order, which takes some planning."
+    },
+    "keepSmall": "Build each cluster around one place or topic and use only one link to move between clusters.",
+    "sample": {
+      "title": "Winter at the Station",
+      "setting": "A research station in Antarctica",
+      "nodes": {
+        "a": "Scientist Aroha starts the long winter at the station. The living area is warm.",
+        "b": "The kitchen, where the cook plays music every evening.",
+        "c": "The common room with a big window over the ice.",
+        "d": "The bunk room, where her roommate reads letters from home.",
+        "e": "The lab cluster: the ice-core lab, cold and quiet.",
+        "f": "The weather room, full of screens.",
+        "g": "The workshop, where everyone fixes broken equipment.",
+        "h": "The observation dome, where she watches the southern lights."
+      },
+      "edges": {
+        "a>b": "Go to the kitchen",
+        "b>c": "Carry tea to the common room",
+        "c>a": "Back to the entrance",
+        "c>d": "Go to the bunks",
+        "d>a": "Back to the entrance",
+        "c>e": "Put on boots and go to the lab",
+        "e>f": "Check the weather",
+        "f>g": "Fix a sensor",
+        "g>e": "Back to the lab",
+        "g>h": "Climb to the dome",
+        "h>e": "Back down to the lab"
+      },
+      "path": [
+        "a",
+        "b",
+        "c",
+        "e",
+        "f",
+        "g",
+        "h",
+        "e"
+      ]
+    }
+  },
+  "mobius-loop": {
+    "plain": "The story loops twice through the same events: the second time the player sees the other side of them, such as another character's view, and then returns to the first side.",
+    "alsoCalled": [
+      {
+        "name": "Twisted loop",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "flat",
+      "note": "You write each event twice, once from each side. The two sides must fit together exactly."
+    },
+    "keepSmall": "Use only three or four events and write both sides of each at the same time, so they match.",
+    "sample": {
+      "title": "The Washing-Up Argument",
+      "setting": "A shared flat in Berlin, Germany",
+      "nodes": {
+        "l2": "Lena comes home tired and sees the sink full of dishes.",
+        "l1": "She leaves an angry note on the fridge for her flatmate, Amir.",
+        "x": "The moment they meet in the kitchen. Both speak at once.",
+        "l3": "Lena, back on her side, now sees the note differently and makes tea for two.",
+        "r3": "Now from Amir's side: he reads the note after a long night shift.",
+        "r2": "He remembers he planned to wash up but fell asleep.",
+        "r1": "He buys Lena's favourite biscuits on the way home, to say sorry."
+      },
+      "edges": {
+        "l2>l1": "Write the note",
+        "l1>x": "Meet in the kitchen",
+        "x>r3": "Turn to Amir's side",
+        "r3>r2": "He remembers",
+        "r2>r1": "He decides",
+        "r1>x": "Meet in the kitchen again",
+        "x>l3": "Back to Lena's side",
+        "l3>l2": "Another day begins"
+      },
+      "path": [
+        "l2",
+        "l1",
+        "x",
+        "r3",
+        "r2",
+        "r1",
+        "x",
+        "l3"
+      ]
+    }
+  },
+  "carousel": {
+    "plain": "The story repeats on a timer, like a school term: the player chooses short scenes each week, and at the end a final scene closes the term and starts the timer again.",
+    "alsoCalled": [
+      {
+        "name": "Term cycle",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "pool",
+      "note": "You write a pool of small scenes for the term plus a few final scenes. You can add more scenes to the pool at any time."
+    },
+    "keepSmall": "Start with one scene per week and two final scenes, and add more weekly scenes later if players want variety.",
+    "sample": {
+      "title": "Term at the Conservatory",
+      "setting": "A music school in São Paulo, Brazil",
+      "nodes": {
+        "s": "Violin student Beatriz begins a new term.",
+        "t1": "Week one: she chooses which teacher's class to join.",
+        "t2": "Week two: she practises in the small room or the big hall.",
+        "t3": "Week three: she helps a younger student or practises alone.",
+        "t4": "Week four: recital week. Her options depend on how much she practised.",
+        "f1": "Final scene: she plays a solo at the recital. Then a new term begins.",
+        "f2": "Final scene: she plays in a duet with the younger student. Then a new term begins.",
+        "v": "Practice hours (a number that rises every week and resets when the term ends)."
+      },
+      "edges": {
+        "s>t1": "Start the term",
+        "t1>t2": "Next week",
+        "t2>t3": "Next week",
+        "t3>t4": "Recital week",
+        "t4>f1": "Play a solo",
+        "t4>f2": "Play a duet",
+        "f1>t1": "A new term starts",
+        "f2>t1": "A new term starts",
+        "t1>v": "Practice hours rise",
+        "t2>v": "Practice hours rise",
+        "t3>v": "Practice hours rise",
+        "v>t4": "Recital options read the hours",
+        "f1>v": "The timer resets",
+        "f2>v": "The timer resets"
+      },
+      "path": [
+        "s",
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "f2",
+        "t1"
+      ]
+    }
+  },
+  "knowledge-gated-time-loop": {
+    "plain": "The world restarts after a set time, and everything goes back to how it was, except what the player has learned; knowing more is the only way forward.",
+    "alsoCalled": [
+      {
+        "name": "Time loop",
+        "by": ""
+      },
+      {
+        "name": "Metroidbrainia loop",
+        "by": "Andrew Plotkin"
+      }
+    ],
+    "tags": [
+      "Knowledge works like an upgrade: learning a fact opens the way, instead of gaining an item"
+    ],
+    "cost": {
+      "level": "high",
+      "growth": "linear",
+      "note": "The world is reused on every loop, but each scene must react to many combinations of what the player might already know."
+    },
+    "keepSmall": "Make the world small, with three or four key facts to learn, and let each fact open exactly one new door.",
+    "sample": {
+      "title": "Twenty Minutes Under the Sea",
+      "setting": "An underwater research town, in the near future",
+      "nodes": {
+        "s": "Diver Tavita wakes in her bunk. In twenty minutes, the town's power will fail and the day will restart.",
+        "w1": "She goes to the control room. The engineer is busy and will not talk.",
+        "w2": "She goes to the canteen. The cook mentions a strange humming in the pipes.",
+        "w3": "In the control room, she sees the code for the backup switch on a screen.",
+        "w4": "In the pipes, she finds the humming comes from a loose valve.",
+        "k": "What Tavita knows (kept after every restart): the backup code and where the loose valve is.",
+        "fg": "Lock: the power can only be saved by someone who knows both facts.",
+        "e": "She tightens the valve, enters the code, and the lights stay on. Tomorrow finally comes.",
+        "t": "Twenty minutes pass. The lights go out, and she wakes in her bunk again."
+      },
+      "edges": {
+        "s>w1": "Go to the control room",
+        "s>w2": "Go to the canteen",
+        "w1>w3": "Look at the screens",
+        "w2>w4": "Follow the humming",
+        "w3>k": "Remember the code",
+        "w4>k": "Remember the valve",
+        "k>fg": "The lock checks what she knows",
+        "w3>fg": "Try to save the power",
+        "fg>e": "Use both facts",
+        "w4>t": "Time runs out",
+        "t>s": "The day restarts"
+      },
+      "path": [
+        "s",
+        "w2",
+        "w4",
+        "t",
+        "s",
+        "w1",
+        "w3",
+        "fg",
+        "e"
+      ]
+    }
+  },
+  "knowledge-only-loop": {
+    "plain": "A small situation, such as one evening, keeps repeating; only the main character and the player remember earlier loops, and new choices open when they know something new.",
+    "alsoCalled": [
+      {
+        "name": "Groundhog Day loop",
+        "by": "All The Tropes"
+      }
+    ],
+    "tags": [
+      "Only the hero keeps memories across loops; the world forgets"
+    ],
+    "cost": {
+      "level": "medium",
+      "growth": "flat",
+      "note": "The scene set is small and reused, but each scene needs extra lines for what the player may know."
+    },
+    "keepSmall": "Keep the loop to a few scenes in one place, and write one new line per scene for each important fact.",
+    "sample": {
+      "title": "The Same Dinner",
+      "setting": "A family dinner in Amman, Jordan",
+      "nodes": {
+        "s": "Bushra arrives at her parents' house for Friday dinner. It is the same dinner again; only she remembers.",
+        "a": "She sits with her brother, who is unusually quiet.",
+        "b": "She helps her mother in the kitchen, who keeps checking her phone.",
+        "c": "Dessert. Her brother leaves early, upset. The evening ends badly and starts again.",
+        "k": "What Bushra remembers: her brother lost his job, and her mother is waiting for news from him.",
+        "g": "Lock: she can only change the evening once she knows both secrets.",
+        "e1": "She gently brings her brother and mother together. They talk, and the family stays late.",
+        "e2": "She speaks to her brother alone on the balcony and promises to help him find work."
+      },
+      "edges": {
+        "s>a": "Sit with your brother",
+        "s>b": "Help in the kitchen",
+        "a>c": "Dessert",
+        "b>c": "Dessert",
+        "a>s": "The evening restarts",
+        "b>s": "The evening restarts",
+        "c>s": "The evening restarts",
+        "a>k": "She learns his secret",
+        "b>k": "She learns her mother's worry",
+        "k>g": "The lock checks what she knows",
+        "c>g": "Speak up at dessert",
+        "g>e1": "Bring them together",
+        "g>e2": "Talk to him alone"
+      },
+      "path": [
+        "s",
+        "a",
+        "s",
+        "b",
+        "c",
+        "g",
+        "e1"
+      ]
+    }
+  },
+  "timed-schedule-loop": {
+    "plain": "The story repeats the same few days, with characters following fixed schedules; when time runs out the player starts again, but keeps a few permanent things gained before.",
+    "alsoCalled": [],
+    "tags": [
+      "Like an exploration game where you unlock time instead of places"
+    ],
+    "cost": {
+      "level": "high",
+      "growth": "linear",
+      "note": "Every character needs a full timetable, and scenes must make sense at many different times of day."
+    },
+    "keepSmall": "Use three characters with three time slots each, and keep the permanent unlocks to two or three items.",
+    "sample": {
+      "title": "Three Days of the Fair",
+      "setting": "A harvest fair in Cochabamba, Bolivia",
+      "nodes": {
+        "s": "Teenager Mateo has three days to win back the prize llama-wool blanket his family lost at the fair.",
+        "a1": "Day one, morning: the weaver Doña Elsa sets up her stall.",
+        "a2": "Day two: Doña Elsa teaches a free weaving lesson. Mateo learns a pattern.",
+        "a3": "Day three: the weaving contest. Mateo's pattern is not quite finished.",
+        "b1": "Day one: the radio host announces the fair games.",
+        "b2": "Day two: Mateo wins a ticket at the games.",
+        "b3": "Day three: the ticket wins him a bag of corn. Not the blanket.",
+        "c1": "Day one: the old judge drinks coffee at the corner café.",
+        "c2": "Day two: the judge tells Mateo which pattern she loves.",
+        "c3": "Day three: the fair closes. Time runs out, and the three days start again.",
+        "v": "Permanent unlocks (things Mateo keeps after each restart: the weaving pattern and the judge's favourite design)."
+      },
+      "edges": {
+        "s>a1": "Visit the weaver",
+        "s>b1": "Go to the games",
+        "s>c1": "Visit the café",
+        "a1>a2": "Next day",
+        "a2>a3": "Next day",
+        "b1>b2": "Next day",
+        "b2>b3": "Next day",
+        "c1>c2": "Next day",
+        "c2>c3": "Next day",
+        "a3>s": "The fair starts again",
+        "c3>s": "The fair starts again",
+        "a2>v": "Keep the pattern",
+        "c3>v": "Keep the judge's favourite"
+      },
+      "path": [
+        "s",
+        "c1",
+        "c2",
+        "c3",
+        "s",
+        "a1",
+        "a2",
+        "a3"
+      ]
+    }
+  },
+  "collective-rule-loop": {
+    "plain": "A small community repeats the same days, and if anyone breaks a shared rule everything starts over; the best ending needs the player to investigate the most.",
+    "alsoCalled": [],
+    "tags": [
+      "Sin-reset loop: any single broken rule restarts the whole cycle"
+    ],
+    "cost": {
+      "level": "high",
+      "growth": "linear",
+      "note": "Every villager needs their own story and secret, and each one can trigger a reset, so there is a lot to track."
+    },
+    "keepSmall": "Use four villagers, give each one secret, and make only two of them able to break the rule.",
+    "sample": {
+      "title": "The Island That Does Not Lie",
+      "setting": "A floating island village, in an imagined world",
+      "nodes": {
+        "s": "Traveller Noa washes up on an island where one rule holds: no one may tell a lie.",
+        "h": "The village square. Four villagers go about their day.",
+        "n1": "The fisherman shows Noa how the island floats on giant roots.",
+        "n2": "The baker says her bread is the best in the world. A lie. The island shakes and the day restarts.",
+        "n3": "The teacher shares an old book about why the rule began.",
+        "n4": "The mayor hides a letter, then denies it. A lie. The day restarts.",
+        "v": "Clues (what Noa has learned about why people lie here).",
+        "e1": "Best ending: Noa helps the mayor tell the truth, and the island is free to sail again.",
+        "e2": "Noa leaves the island on the next tide, still wondering.",
+        "e3": "Noa decides to stay and live by the rule."
+      },
+      "edges": {
+        "s>h": "Walk into the village",
+        "h>n1": "Talk to the fisherman",
+        "h>n2": "Talk to the baker",
+        "h>n3": "Talk to the teacher",
+        "h>n4": "Talk to the mayor",
+        "n1>h": "Back to the square",
+        "n3>h": "Back to the square",
+        "n2>s": "A lie: the day restarts",
+        "n4>s": "A lie: the day restarts",
+        "n3>v": "Learn a clue",
+        "n4>v": "Learn a clue",
+        "v>e1": "The best ending needs all the clues",
+        "h>e1": "Help the mayor",
+        "h>e2": "Leave",
+        "h>e3": "Stay"
+      },
+      "path": [
+        "s",
+        "h",
+        "n3",
+        "h",
+        "n4",
+        "s",
+        "h",
+        "e1"
+      ]
+    }
+  },
+  "space-time-grid-loop": {
+    "plain": "One day is split into time periods across several places; the day keeps repeating, and over many tries the player plans one perfect route through places and times.",
+    "alsoCalled": [
+      {
+        "name": "Golden loop structure",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "high",
+      "growth": "branching",
+      "note": "You need a scene for many place-and-time pairs, and they must connect in ways that make sense."
+    },
+    "keepSmall": "Use three places and four time periods at most, and leave some pairs empty with a short 'nothing happens here' line.",
+    "sample": {
+      "title": "Invitations Before Sunset",
+      "setting": "Four neighbourhoods of Kuala Lumpur, Malaysia, over one day",
+      "nodes": {
+        "s": "Aisyah must hand-deliver wedding invitations to five relatives before sunset. The day keeps repeating until she does.",
+        "a1": "Morning, Chinatown: her aunt is at the flower market.",
+        "a2": "Morning, Bangsar: her cousin is at the gym.",
+        "a3": "Morning, Kampung Baru: her grandfather is at the mosque.",
+        "b1": "Midday, Bangsar: the cousin's office. Only open if she met him in the morning.",
+        "b2": "Midday, city centre: the train is crowded. She makes a note of the times.",
+        "b3": "Midday, Kampung Baru: the uncle's food stall. Only open after his lunch rush.",
+        "c1": "Afternoon: the cousin drives her across town.",
+        "c2": "Afternoon: the uncle sends her to his daughter's school.",
+        "c3": "Afternoon: she waits too long at a shopping centre.",
+        "d1": "Sunset: she reaches her grandmother's house with all invitations.",
+        "d2": "Sunset: she is still two invitations short.",
+        "d3": "Sunset: the day ends with one invitation left. The day starts again.",
+        "v": "Route notes (what Aisyah writes down about who is where, and when)."
+      },
+      "edges": {
+        "s>a1": "Go to Chinatown",
+        "s>a2": "Go to Bangsar",
+        "s>a3": "Go to Kampung Baru",
+        "a1>b2": "Take the train",
+        "a2>b1": "Follow the cousin",
+        "a2>b3": "Cross town",
+        "a3>b2": "Take the train",
+        "b1>c1": "If the office is open",
+        "b2>c3": "Stop to shop",
+        "b3>c2": "If the rush is over",
+        "c1>d2": "Drive to the suburbs",
+        "c2>d1": "Hurry to Grandmother",
+        "c2>d3": "Stay to help at the school",
+        "c3>d2": "Go home",
+        "d3>s": "The day restarts",
+        "b2>v": "Write down the train times"
+      },
+      "path": [
+        "s",
+        "a2",
+        "b3",
+        "c2",
+        "d1"
+      ]
+    }
+  },
+  "roguelite-narrative-loop": {
+    "plain": "Each time the player fails a run, they return to a home base, and the story moves forward through conversations there that depend on what has happened so far.",
+    "alsoCalled": [
+      {
+        "name": "Death-driven narrative",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "high",
+      "growth": "pool",
+      "note": "You write a large pool of short home-base conversations, each matched to different situations, so players keep seeing new ones."
+    },
+    "keepSmall": "Write a few conversations for each of a handful of situations, plus one general fallback line for each character.",
+    "sample": {
+      "title": "The Dream Diver",
+      "setting": "A sleep clinic in a future city",
+      "nodes": {
+        "s": "Dream diver Jun enters patients' dreams to help them sleep peacefully.",
+        "h": "The clinic waiting room. Jun wakes here after each dive and talks with the staff.",
+        "r1": "Jun dives into a patient's dream of a stormy sea.",
+        "r2": "Deeper in: a lighthouse with no door. Jun can climb or wait.",
+        "r3": "Deepest: the patient's childhood kitchen, calm and bright.",
+        "p": "A pool of waiting-room conversations, chosen by what Jun has seen in the dreams.",
+        "v": "Dream notes (what Jun has learned about the patient on each dive).",
+        "g": "Lock: the patient can only be helped once Jun knows enough.",
+        "e": "Jun guides the patient to the kitchen, and the patient sleeps peacefully at last."
+      },
+      "edges": {
+        "s>h": "Report for work",
+        "h>r1": "Start a dive",
+        "r1>r2": "Swim toward the light",
+        "r2>r3": "Climb the wall",
+        "r2>h": "The dream collapses: wake in the clinic",
+        "r3>h": "The dream collapses: wake in the clinic",
+        "r2>v": "Write a note",
+        "r3>v": "Write a note",
+        "v>p": "Notes decide which talks are offered",
+        "p>h": "A new conversation in the waiting room",
+        "v>g": "The lock checks the notes",
+        "r3>g": "Try to guide the patient",
+        "g>e": "Wake the patient gently"
+      },
+      "path": [
+        "s",
+        "h",
+        "r1",
+        "r2",
+        "h",
+        "r1",
+        "r2",
+        "r3",
+        "g",
+        "e"
+      ]
+    }
+  },
+  "re-encounter-loop": {
+    "plain": "Each round of the story replays the same setup, but how the last round ended changes what happens in the next one.",
+    "alsoCalled": [
+      {
+        "name": "Template loop",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "The same setup scenes are reused, but each round needs new versions that respond to past endings."
+    },
+    "keepSmall": "Plan three rounds only, and change one clear detail in the setup each round.",
+    "sample": {
+      "title": "The Autumn Visitor",
+      "setting": "A village tea house in rural Japan, inspired by folk tales",
+      "nodes": {
+        "c1": "Every autumn a quiet stranger in a red scarf visits Hana's tea house.",
+        "c2a": "Hana serves the stranger tea and asks nothing.",
+        "c2b": "Hana is too busy and serves the stranger last.",
+        "c2c": "Hana asks the stranger where she comes from.",
+        "c3a": "The stranger leaves a single maple leaf on the table.",
+        "c3b": "The stranger smiles and says she is a fox from the hill.",
+        "lq": "Winter. Hana thinks about the visit until the next autumn.",
+        "v": "Memory of past visits (each ending changes how the stranger greets Hana next year).",
+        "e": "In the final autumn, the stranger brings her own tea to share. They become friends."
+      },
+      "edges": {
+        "c1>c2a": "Serve quietly",
+        "c1>c2b": "Serve her last",
+        "c1>c2c": "Ask her a question",
+        "c2a>c3a": "She finishes her tea",
+        "c2c>c3b": "She answers",
+        "c3a>lq": "Autumn ends",
+        "c2b>lq": "Autumn ends",
+        "c3b>lq": "Autumn ends",
+        "lq>c1": "Next autumn",
+        "lq>v": "The visit is remembered",
+        "v>e": "The final visit reads the memories",
+        "lq>e": "When enough trust is built"
+      },
+      "path": [
+        "c1",
+        "c2a",
+        "c3a",
+        "lq",
+        "c1",
+        "c2c",
+        "c3b",
+        "lq",
+        "e"
+      ]
+    }
+  },
+  "reset-to-earlier": {
+    "plain": "When the player reaches a bad ending, the story does not stop; it sends them back to an earlier point so they can try again.",
+    "alsoCalled": [
+      {
+        "name": "Reset",
+        "by": "Christian Swinehart"
+      },
+      {
+        "name": "Retry loop",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "low",
+      "growth": "linear",
+      "note": "Bad endings are short and send the player back, so you add only one small scene per mistake."
+    },
+    "keepSmall": "Keep each bad ending to a few lines that hint at a better choice, then send the player back.",
+    "sample": {
+      "title": "The Driving Test",
+      "setting": "A driving test in Dublin, Ireland",
+      "nodes": {
+        "s": "Siobhán sits in the driving school car for her test.",
+        "a": "The examiner asks her to drive out of the test centre.",
+        "b": "A roundabout ahead, with busy traffic.",
+        "c": "The last task: parking between two cars.",
+        "e": "She parks perfectly. The examiner says, 'Congratulations, you passed.'",
+        "x1": "She forgets to signal. The examiner asks her to go around again.",
+        "x2": "She bumps the curb. The test is over; she books another one."
+      },
+      "edges": {
+        "s>a": "Start the engine",
+        "a>b": "Drive out",
+        "b>c": "Signal and enter",
+        "b>x1": "Enter without signalling",
+        "x1>a": "Go back and try again",
+        "c>e": "Park slowly",
+        "c>x2": "Park quickly",
+        "x2>s": "Start a new test"
+      },
+      "path": [
+        "s",
+        "a",
+        "b",
+        "x1",
+        "a",
+        "b",
+        "c",
+        "e"
+      ]
+    }
+  },
+  "complete-graph": {
+    "plain": "Every scene links directly to every other scene, so the player can move anywhere at any time in any order.",
+    "alsoCalled": [
+      {
+        "name": "Fully connected graph",
+        "by": "mathematics"
+      }
+    ],
+    "tags": [
+      "A world where every place connects to every other place"
+    ],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "Each scene is written once, but every scene must make sense no matter which scene came before it."
+    },
+    "keepSmall": "Write each scene so it stands alone, and use only a few scenes, because the links grow fast as you add more.",
+    "sample": {
+      "title": "Grandmother's Photo Album",
+      "setting": "A family home in Cape Town, South Africa",
+      "nodes": {
+        "a": "Zanele opens her late grandmother's photo album. Any photo can lead to any other.",
+        "b": "A wedding photo from 1970, everyone laughing in the rain.",
+        "c": "Grandmother as a young teacher, in front of her first class.",
+        "d": "A picnic on Table Mountain with five cousins.",
+        "e": "A baby photo of Zanele's mother.",
+        "f": "The last photo: Grandmother and Zanele baking bread together."
+      },
+      "edges": {
+        "a>b": "Open the wedding photo",
+        "a>c": "Open the classroom photo",
+        "a>d": "Open the picnic photo",
+        "a>e": "Open the baby photo",
+        "a>f": "Open the last photo",
+        "b>c": "The same smile, years later",
+        "b>d": "The same cousins",
+        "b>e": "One year later",
+        "b>f": "The same rainy day feeling",
+        "c>d": "Her students came too",
+        "c>e": "After the school year",
+        "c>f": "She taught Zanele too",
+        "d>e": "The baby at the next picnic",
+        "d>f": "The same picnic basket",
+        "e>f": "The baby grew up"
+      },
+      "path": [
+        "a",
+        "b",
+        "d",
+        "f"
+      ]
+    }
+  },
+  "network": {
+    "plain": "Scenes are linked freely, with loops and several ways to reach the same place, so no single route controls the order in which the player meets things.",
+    "alsoCalled": [
+      {
+        "name": "Unrestricted graph",
+        "by": "Marie-Laure Ryan"
+      },
+      {
+        "name": "Hypertext network",
+        "by": "hypertext research"
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "Each scene is written once, but you must check that every route through the links still makes sense."
+    },
+    "keepSmall": "Draw your links on paper first and give each scene a clear purpose, so the reader never feels lost.",
+    "sample": {
+      "title": "Who Painted the Mural?",
+      "setting": "A neighbourhood in Chicago, USA",
+      "nodes": {
+        "s": "Overnight, a huge mural appears on the laundromat wall. Reporter Dev wants to find the artist.",
+        "b": "The laundromat owner saw paint on a boy's shoes.",
+        "c": "The corner shop sells spray paint, mostly to one customer.",
+        "d": "The community centre runs a free art class.",
+        "e": "The art teacher says a student was painting late at night.",
+        "f": "A bus driver saw someone on a ladder at 3 a.m.",
+        "g": "The high school art room has sketches of the mural.",
+        "h": "The student, Marisol, admits she painted it, with her grandmother's help."
+      },
+      "edges": {
+        "s>b": "Ask the owner",
+        "s>c": "Visit the shop",
+        "b>d": "Ask about local artists",
+        "c>d": "Follow the customer",
+        "d>f": "Ask about late nights",
+        "d>e": "Talk to the teacher",
+        "e>c": "Check the shop again",
+        "f>g": "Visit the school",
+        "g>d": "Back to the centre",
+        "g>h": "Find the student",
+        "e>g": "Visit the school",
+        "h>f": "Check her story with the driver"
+      },
+      "path": [
+        "s",
+        "c",
+        "d",
+        "e",
+        "g",
+        "h"
+      ]
+    }
+  },
+  "maze": {
+    "plain": "The player looks for a way out among dead ends and loops, so moving through the story feels like solving a puzzle.",
+    "alsoCalled": [
+      {
+        "name": "Labyrinth",
+        "by": ""
+      },
+      {
+        "name": "Solvable maze",
+        "by": "Janet Murray"
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "medium",
+      "growth": "linear",
+      "note": "Each room is short, but the maze must be designed and tested so it is hard yet fair."
+    },
+    "keepSmall": "Use about ten short rooms, give each a memorable detail, and add small clues pointing toward the exit.",
+    "sample": {
+      "title": "Power Cut in the Basement",
+      "setting": "The basement of an old school in Prague, Czech Republic",
+      "nodes": {
+        "s": "The lights go out while caretaker Pavel is fixing a pipe in the basement.",
+        "a": "With a small torch, he finds three corridors.",
+        "b": "A corridor full of old desks.",
+        "c": "A dead end: a locked storeroom. He must give up and wait for help.",
+        "d": "The boiler room, warm and humming.",
+        "f": "A narrow passage behind the boiler.",
+        "g": "The old gym store, full of balls and ropes.",
+        "h": "A crossroads with a faded painted arrow.",
+        "i": "A dead end: the coal chute, too steep to climb. He waits for help.",
+        "j": "A corridor with a draught of cold air.",
+        "k": "A room of old school photos on the walls.",
+        "l": "A stairway, and above it a thin line of daylight.",
+        "ex": "Pavel pushes open the door into the schoolyard. The children cheer."
+      },
+      "edges": {
+        "s>a": "Turn on the torch",
+        "a>b": "Take the left corridor",
+        "a>d": "Take the middle corridor",
+        "a>g": "Take the right corridor",
+        "b>c": "Go to the end",
+        "d>f": "Squeeze behind the boiler",
+        "f>g": "Follow the passage",
+        "g>h": "Go through the store",
+        "h>i": "Follow the arrow",
+        "h>j": "Follow the cold air",
+        "j>k": "Keep going",
+        "k>l": "Keep going",
+        "l>h": "Wrong stairs: back to the crossroads",
+        "l>ex": "Climb toward the daylight"
+      },
+      "path": [
+        "s",
+        "a",
+        "d",
+        "f",
+        "g",
+        "h",
+        "j",
+        "k",
+        "l",
+        "ex"
+      ]
+    }
+  },
+  "open-map": {
+    "plain": "The story takes place across a fixed set of places that the player can travel between in any direction, as often as they like, while working toward a goal.",
+    "alsoCalled": [
+      {
+        "name": "Open world",
+        "by": ""
+      },
+      {
+        "name": "True open-world map",
+        "by": "Alfieri and Madison (Blooloop)"
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "high",
+      "growth": "linear",
+      "note": "Each place is written once, but it must respond to visits in any order and many repeat visits."
+    },
+    "keepSmall": "Use five or six places, and give each place one main scene plus a short line for repeat visits.",
+    "sample": {
+      "title": "Island Rounds",
+      "setting": "A group of islands in Fiji, linked by small boats",
+      "nodes": {
+        "l1": "Nurse Litia starts at the main island clinic with a bag of medicine.",
+        "l2": "The fishing island, where an old man needs his eye drops.",
+        "l3": "The school island, where the children need check-ups.",
+        "l4": "The farming island, where a mother is expecting a baby soon.",
+        "l5": "The market island, where the boat captains meet.",
+        "l6": "The far island, where a boy has a fever.",
+        "v": "Boat captain's trust (a value that rises when Litia helps at the market).",
+        "e": "Lock: the far island's storm route opens only with a trusted captain. Litia reaches the boy, and he recovers."
+      },
+      "edges": {
+        "l1>l2": "Boat to the fishing island",
+        "l2>l1": "Back to the clinic",
+        "l2>l3": "Boat to the school island",
+        "l3>l2": "Back to the fishing island",
+        "l1>l4": "Boat to the farm island",
+        "l4>l1": "Back to the clinic",
+        "l4>l5": "Boat to the market",
+        "l5>l4": "Back to the farm island",
+        "l2>l5": "Boat to the market",
+        "l5>l2": "Back to the fishing island",
+        "l5>l6": "Boat to the far island",
+        "l6>l5": "Back to the market",
+        "l3>l6": "Boat to the far island",
+        "l6>l3": "Back to the school island",
+        "l5>v": "Help the captains",
+        "v>e": "The storm route checks the trust",
+        "l3>e": "Ask for the storm route"
+      },
+      "path": [
+        "l1",
+        "l4",
+        "l5",
+        "l2",
+        "l3",
+        "e"
+      ]
+    }
+  },
+  "action-space": {
+    "plain": "The player wanders an open world of places, each with its own small adventures, and there is no single main plot tying them together.",
+    "alsoCalled": [
+      {
+        "name": "Epic wandering",
+        "by": "Marie-Laure Ryan"
+      },
+      {
+        "name": "Story-world",
+        "by": "Marie-Laure Ryan"
+      },
+      {
+        "name": "Sandbox",
+        "by": ""
+      }
+    ],
+    "tags": [],
+    "cost": {
+      "level": "high",
+      "growth": "linear",
+      "note": "Each place needs its own adventures, and there is no main plot to reuse. You can keep adding places for as long as you like."
+    },
+    "keepSmall": "Start with three or four places with one short adventure each, and add new ones only after the first set works.",
+    "sample": {
+      "title": "The Belt Trader",
+      "setting": "Space stations in an asteroid belt, in the far future",
+      "nodes": {
+        "h1": "Ice Station: trader Rahel docks her small ship to buy water.",
+        "h2": "Garden Station: green domes full of fruit trees.",
+        "h3": "Old Mine Station: half empty, full of echoes.",
+        "h4": "Market Station: busy, noisy, and full of deals.",
+        "ep1": "At Ice Station, she helps a child find a lost robot cat.",
+        "ep2": "At Garden Station, she judges a contest for the biggest melon.",
+        "ep3": "At Old Mine Station, she listens to the last miner's songs.",
+        "ep4": "At Market Station, she helps two cooks settle an argument over a spice."
+      },
+      "edges": {
+        "h1>h2": "Fly to Garden Station",
+        "h2>h1": "Fly to Ice Station",
+        "h2>h3": "Fly to Old Mine Station",
+        "h3>h2": "Fly to Garden Station",
+        "h1>h4": "Fly to Market Station",
+        "h4>h1": "Fly to Ice Station",
+        "h4>h3": "Fly to Old Mine Station",
+        "h3>h4": "Fly to Market Station",
+        "h1>ep1": "Help the child",
+        "ep1>h1": "Back to the dock",
+        "h2>ep2": "Judge the contest",
+        "ep2>h2": "Back to the dock",
+        "h3>ep3": "Listen to the miner",
+        "ep3>h3": "Back to the dock",
+        "h4>ep4": "Settle the argument",
+        "ep4>h4": "Back to the dock"
+      },
+      "path": [
+        "h1",
+        "ep1",
+        "h1",
+        "h4",
+        "ep4",
+        "h4",
+        "h3",
+        "ep3"
+      ]
+    }
+  }
+}

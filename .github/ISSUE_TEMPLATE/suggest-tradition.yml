@@ -1,0 +1,40 @@
+name: Suggest a tradition or a scene
+description: A storytelling tradition, or an interactive-fiction community in any language, that the guide should include.
+title: "[Tradition] "
+labels: ["tradition or scene"]
+body:
+  - type: markdown
+    attributes:
+      value: We especially want help from people who belong to the traditions and communities we describe. You may write in any language.
+  - type: input
+    id: name
+    attributes:
+      label: Name of the tradition, form or community
+      description: In its own language and script too, if possible.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Region, language and time
+  - type: textarea
+    id: shape
+    attributes:
+      label: How are its stories arranged?
+      description: Do stories nest, branch, repeat, answer each other, or depend on the audience or the occasion?
+    validations:
+      required: true
+  - type: textarea
+    id: care
+    attributes:
+      label: Anything we should be careful about?
+      description: Is any of it sacred, restricted or living practice? Who should be asked before it is described?
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Writing by people from the tradition is most welcome.
+  - type: input
+    id: credit
+    attributes:
+      label: How should we credit you?

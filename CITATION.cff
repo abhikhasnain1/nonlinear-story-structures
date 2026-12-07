@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this guide, please cite it as below."
+title: "Field Guide to Nonlinear Story Structures"
+type: dataset
+authors:
+  - alias: abhikhasnain1
+  - name: "Field Guide contributors"
+url: "https://abhikhasnain1.github.io/nonlinear-story-structures/"
+repository-code: "https://github.com/abhikhasnain1/nonlinear-story-structures"
+license: CC-BY-4.0
+date-released: 2026-12-07
+keywords:
+  - interactive fiction
+  - branching narrative
+  - narrative design
+  - storylets
+  - hypertext

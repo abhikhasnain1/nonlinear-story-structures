@@ -1,0 +1,32 @@
+name: Improve a translation
+description: Fix or improve the Spanish, Chinese, Hindi or Bengali text, or offer a new language.
+title: "[Translation] "
+labels: ["translation"]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - Español
+        - 简体中文
+        - हिन्दी
+        - বাংলা
+        - A new language
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where is the text? (page link)
+  - type: textarea
+    id: fix
+    attributes:
+      label: Current text and your better version
+      description: Terms used by your local interactive-fiction or visual-novel community are especially useful.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: How should we credit you?

@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+build/recipes/.work/
+node_modules/

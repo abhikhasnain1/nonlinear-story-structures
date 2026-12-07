@@ -1,0 +1,1076 @@
+{
+ "sources": {
+  "ashwell2015": {
+   "access": "free",
+   "url": "https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/",
+   "archived": "http://web.archive.org/web/20261202165823/https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/",
+   "about": "The best-known practical catalogue of choice-game shapes (time cave, gauntlet, branch and bottleneck, quest, open map, sorting hat, floating modules, loop and grow), each with a diagram and examples.",
+   "level": "beginner",
+   "kind": "essay"
+  },
+  "short2016": {
+   "access": "free",
+   "url": "https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/",
+   "archived": "http://web.archive.org/web/20260928234603/https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/",
+   "about": "Defines quality-based, salience-based and waypoint narrative as alternatives to branching, explaining how each chooses what content to show next.",
+   "level": "intermediate",
+   "kind": "essay"
+  },
+  "short2019": {
+   "access": "free",
+   "url": "https://emshort.blog/2019/11/29/storylets-you-want-them/",
+   "archived": "http://web.archive.org/web/20260922171248/https://emshort.blog/2019/11/29/storylets-you-want-them/",
+   "about": "An overview of storylets: small self-contained pieces of story with prerequisites, and why and how to structure a game around them.",
+   "level": "intermediate",
+   "kind": "essay"
+  },
+  "short2020": {
+   "access": "free",
+   "url": "https://emshort.blog/2020/01/21/pacing-storylet-structures/",
+   "archived": "http://web.archive.org/web/20260806132353/https://emshort.blog/2020/01/21/pacing-storylet-structures/",
+   "about": "Practical ways to control pacing and progression in storylet games so a loose pool of content still builds toward something.",
+   "level": "intermediate",
+   "kind": "essay"
+  },
+  "short2009": {
+   "access": "free",
+   "url": "https://emshort.blog/2009/08/08/conversational-analysis-studies/",
+   "archived": "http://web.archive.org/web/20250605232222/https://emshort.blog/2009/08/08/conversational-analysis-studies/",
+   "about": "Short case studies of how individual IF works model conversation, comparing menu, topic and quip systems.",
+   "level": "intermediate",
+   "kind": "essay"
+  },
+  "short2013": {
+   "access": "free",
+   "url": "https://emshort.blog/2013/02/26/versu/",
+   "archived": "",
+   "about": "Explains how Versu handles turn-taking, topic salience, character moods and per-character evaluations in conversation.",
+   "level": "intermediate",
+   "kind": "essay"
+  },
+  "evans2014": {
+   "access": "free",
+   "url": "https://www.cs.uky.edu/~sgware/reading/papers/evans2014versu.pdf",
+   "archived": "",
+   "about": "The academic paper on Versu, a simulation-driven storytelling system where characters act through social practices instead of a scripted tree.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "conley-tc": {
+   "access": "free",
+   "url": "https://rileypb.github.io/I7extdocs/10.1/Extensions/Chris%20Conley/Threaded%20Conversation-eg3.html",
+   "archived": "",
+   "about": "Documentation and worked examples for an Inform 7 extension that models conversation as threaded quips with prerequisites.",
+   "level": "intermediate",
+   "kind": "docs"
+  },
+  "fabulich2011": {
+   "access": "free",
+   "url": "https://www.choiceofgames.com/2011/07/by-the-numbers-how-to-write-a-long-interactive-novel-that-doesnt-suck/",
+   "archived": "",
+   "about": "Choice of Games' advice on keeping long branching novels manageable, with the arithmetic of how branching cost grows.",
+   "level": "beginner",
+   "kind": "essay"
+  },
+  "strongmorse2010": {
+   "access": "free",
+   "url": "https://choiceofgames.com/2010/01/vignette-structure-as-a-means-of-controlling-branching",
+   "archived": "",
+   "about": "Explains the vignette structure: self-contained episodes whose outcomes are carried forward as stats rather than as separate branches.",
+   "level": "beginner",
+   "kind": "essay"
+  },
+  "cogforum": {
+   "access": "free",
+   "url": "https://forum.choiceofgames.com/t/structures-of-interactive-games/7118",
+   "archived": "",
+   "about": "A forum discussion in which authors compare the structures they use for choice-based games and the trade-offs of re-merging.",
+   "level": "beginner",
+   "kind": "forum"
+  },
+  "failbetter2010a": {
+   "access": "free",
+   "url": "https://www.failbettergames.com/echo-bazaar-narrative-structures-part-one",
+   "archived": "",
+   "about": "Failbetter's first post on Echo Bazaar (Fallen London) structures, introducing qualities, storylets and patterns such as the Venture and Midnight Staircase.",
+   "level": "intermediate",
+   "kind": "essay"
+  },
+  "failbetter2010b": {
+   "access": "free",
+   "url": "https://www.failbettergames.com/echo-bazaar-narrative-structures-part-two",
+   "archived": "",
+   "about": "Second Echo Bazaar structures post, with further quality-driven storylet patterns and diagrams.",
+   "level": "intermediate",
+   "kind": "essay"
+  },
+  "failbetter2010c": {
+   "access": "free",
+   "url": "https://www.failbettergames.com/news/echo-bazaar-narrative-structures-part-three",
+   "archived": "",
+   "about": "Third Echo Bazaar structures post, continuing the catalogue of quality-based narrative patterns.",
+   "level": "intermediate",
+   "kind": "essay"
+  },
+  "failbetter-new": {
+   "access": "free",
+   "url": "https://www.failbettergames.com/news/new-narrative-structures",
+   "archived": "http://web.archive.org/web/20260313142948/https://www.failbettergames.com/news/new-narrative-structures",
+   "about": "Failbetter (Aug 2010) names and defines the Carousel, Midnight Buffet and Grandfather Clock storylet structures.",
+   "level": "intermediate",
+   "kind": "essay"
+  },
+  "ink": {
+   "access": "free",
+   "url": "https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md",
+   "archived": "",
+   "about": "The official guide to the ink scripting language, covering knots, stitches, weaves, diverts and state as used in inkle's games.",
+   "level": "beginner",
+   "kind": "docs"
+  },
+  "blooloop2021": {
+   "access": "free",
+   "url": "https://blooloop.com/theme-park/opinion/multi-branching-narrative/",
+   "archived": "http://web.archive.org/web/20260921164901/https://blooloop.com/theme-park/opinion/multi-branching-narrative/",
+   "about": "A theme-park industry opinion piece describing branching-narrative models (linear chain, string of pearls and others) for attractions.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "patrickson2021": {
+   "access": "free",
+   "url": "https://conferences.au.dk/fileadmin/conferences/2021/ELO2021/Full_papers/Bronwin_Patrickson_What_Do_We_Call_This-2___143.pdf",
+   "archived": "",
+   "about": "A conference paper examining the inconsistent vocabulary used for interactive narrative forms and proposing terms.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "crawford2005": {
+   "access": "paywalled",
+   "url": "https://www.oreilly.com/library/view/chris-crawford-on/0321278909/ch07.html",
+   "archived": "http://web.archive.org/web/20250831175017/https://www.oreilly.com/library/view/chris-crawford-on/0321278909/ch07.html",
+   "about": "Crawford's book chapter on branching and foldback schemes and why foldback undermines meaningful choice; the O'Reilly online copy needs a subscription.",
+   "level": "intermediate",
+   "kind": "book"
+  },
+  "ryan2001": {
+   "access": "print-only",
+   "url": "https://immersive-design.gitbook.io/immersive-design/-LVZotDI37V2-xJeHLYj/related-materials",
+   "archived": "",
+   "about": "Ryan's book (2001; 2nd ed. 2015) with nine diagrams of interactive architectures; the linked page is a free secondary summary listing them.",
+   "level": "academic",
+   "kind": "book"
+  },
+  "ryan2001gs": {
+   "access": "free",
+   "url": "http://web.archive.org/web/2023/http://www.gamestudies.org/0101/ryan/",
+   "archived": "",
+   "about": "Ryan's Game Studies essay on whether and how digital media can tell stories, including tree-shaped interactive structures.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "ryan2005": {
+   "access": "free",
+   "url": "https://marilaur.info/onion.htm",
+   "archived": "",
+   "about": "Ryan's own free essay on layers of interactivity, defining the tree, flowchart, network/maze and sea anemone structures in her words.",
+   "level": "academic",
+   "kind": "essay"
+  },
+  "ryan2008": {
+   "access": "free",
+   "url": "https://companions.digitalhumanities.org/DH/content/9781405103213_chapter_28.html",
+   "archived": "",
+   "about": "Ryan's chapter on multivariant narratives in A Companion to Digital Literary Studies, covering trees, networks and parallel tracks.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "ryan-plot": {
+   "access": "login",
+   "url": "https://www.academia.edu/11929989/Interactive_Narrative_Plot_Types_and_Interpersonal_Relations",
+   "archived": "http://web.archive.org/web/20251004071005/https://www.academia.edu/11929989/Interactive_Narrative_Plot_Types_and_Interpersonal_Relations",
+   "about": "Ryan's paper relating interactive narrative architectures to plot types and character relations; Academia.edu requires an account to download.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "bernstein1998": {
+   "access": "free",
+   "url": "https://www.eastgate.com/patterns/Print.html",
+   "archived": "http://web.archive.org/web/20261202171543/http://www.eastgate.com/patterns/Print.html",
+   "about": "The founding catalogue of hypertext patterns (cycle, Joyce's and Douglas's cycles, counterpoint, mirrorworld, tangle, sieve, montage and more).",
+   "level": "intermediate",
+   "kind": "paper"
+  },
+  "aarseth1997": {
+   "access": "print-only",
+   "url": "https://doi.org/10.56021/9780801855788",
+   "archived": "",
+   "about": "Aarseth's book defining ergodic literature and cybertext, with a typology of textual machines; the earlier link was an unauthorised full-text copy, replaced with the publisher record.",
+   "level": "academic",
+   "kind": "book"
+  },
+  "joyce-koskimaa": {
+   "access": "free",
+   "url": "https://users.jyu.fi/~koskimaa/thesis/chapter3.htm",
+   "archived": "",
+   "about": "A thesis chapter explaining Michael Joyce's distinction between exploratory and constructive hypertext.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "murray1997": {
+   "access": "broken",
+   "url": "https://scalar.case.edu/aiqs-workbook-spring-2025/janet-murrays-agency",
+   "archived": "",
+   "about": "Course-workbook notes on Murray's Hamlet on the Holodeck chapter on agency (the solvable maze and the tangled rhizome); the book itself is print-only.",
+   "level": "beginner",
+   "kind": "book"
+  },
+  "koenitz2018": {
+   "access": "paywalled",
+   "url": "https://doi.org/10.1007/978-3-030-04028-4_8",
+   "archived": "",
+   "about": "Koenitz's ICIDS 2018 chapter presenting the System-Process-Product model for analysing interactive digital narrative; the Springer chapter is paywalled.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "koenitz2021": {
+   "access": "free",
+   "url": "https://conferences.au.dk/fileadmin/conferences/2021/ELO2021/Full_papers/Hartmut_Koenitz__Mirjam_Eladhari__Sandy_Louchart_and_Frank_Nack_Solving_the_Babylonian_Confusion__an_Encyclopedia_for_Interactive_Digital_Narrative__197.pdf",
+   "archived": "",
+   "about": "Describes a shared encyclopedia project to fix conflicting terms in interactive digital narrative research.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "carstensdottir2019": {
+   "access": "paywalled",
+   "url": "https://doi.org/10.1145/3337722.3337730",
+   "archived": "",
+   "about": "FDG 2019 paper analysing how narrative games structure player interaction and progression mechanics; the ACM version is not open access.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "partlan2018": {
+   "access": "free",
+   "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/13019",
+   "archived": "http://web.archive.org/web/20260221202905/https://ojs.aaai.org/index.php/AIIDE/article/view/13019",
+   "about": "AIIDE 2018 paper that automatically analyses many interactive narratives' graphs to measure structural features such as branching and merging.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "swinehart": {
+   "access": "free",
+   "url": "https://samizdat.co/cyoa/",
+   "archived": "http://web.archive.org/web/20261109045650/https://samizdat.co/cyoa/",
+   "about": "Interactive visual maps of classic Choose Your Own Adventure books, showing how their branching, merging and endings actually look.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "millard2022": {
+   "access": "free",
+   "url": "https://eprints.soton.ac.uk/458014/1/Strange_Patterns.pdf",
+   "archived": "http://web.archive.org/web/20240709060949/https://eprints.soton.ac.uk/458014/1/Strange_Patterns.pdf",
+   "about": "Millard's survey chapter indexing micro, meso and macro patterns from hypertext and IDN literature in large tables, plus a post-structuralist critique.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "millard2022nht": {
+   "access": "free",
+   "url": "https://nht.ecs.soton.ac.uk/2022/papers/millardNHT.pdf",
+   "archived": "",
+   "about": "Short workshop paper on authoring with IDN structural patterns at micro, meso and macro scale.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "millard2013": {
+   "access": "free",
+   "url": "https://eprints.soton.ac.uk/349937/",
+   "archived": "http://web.archive.org/web/20250520092025/https://eprints.soton.ac.uk/349937/1/hypertext13.pdf",
+   "about": "HT'13 paper defining canyons (fixed sequences), deltas (branching trees) and plains (open sets) for location-based sculptural hypertext.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "hargood2016": {
+   "access": "free",
+   "url": "https://eprints.soton.ac.uk/390748/",
+   "archived": "http://web.archive.org/web/20240803192450/https://eprints.soton.ac.uk/390748/1/hargood-ht16.pdf",
+   "about": "HT'16 paper analysing 40 student location-based stories and defining seven patterns: Parallel Threads, Gating, Concurrent Nodes, Alternative Nodes, Foldbacks, Phasing and Unlocking.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "tiree2017": {
+   "access": "free",
+   "url": "https://eprints.bournemouth.ac.uk/29301/1/HT17.pdf",
+   "archived": "",
+   "about": "HT'17 case study of a location-based story on Tiree, showing phasing and other sculptural patterns in practice.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "spawforth2018": {
+   "access": "free",
+   "url": "https://nht.ecs.soton.ac.uk/2022/papers/millardNHT.pdf",
+   "archived": "",
+   "about": "Story-specific 'uncommon' patterns (e.g. flashback) as reported in Millard's NHT'22 paper; the original workshop paper is not linked.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "kreminski2018": {
+   "access": "free",
+   "url": "https://mkremins.github.io/publications/Storylets_SketchingAMap.pdf",
+   "archived": "",
+   "about": "Maps the design space of storylet systems: how storylets are selected, gated and sequenced.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "riedl2011": {
+   "access": "free",
+   "url": "https://faculty.cc.gatech.edu/~riedl/pubs/aiide11.pdf",
+   "archived": "",
+   "about": "AIIDE 2011 paper on authoring multiplayer story experiences that adapt to several players' actions.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  "freed2014": {
+   "access": "free",
+   "url": "https://www.gamedeveloper.com/design/branching-conversation-systems-and-the-working-writer-part-2-design-considerations",
+   "archived": "",
+   "about": "A working game writer compares hub-and-spoke and waterfall conversation structures and other design choices for branching dialogue.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "freed2014c": {
+   "access": "broken",
+   "url": "https://www.gamedeveloper.com/design/branching-conversation-systems-and-the-working-writer-part-3-building-a-conversation-tree",
+   "archived": "http://web.archive.org/web/20260123051846/https://www.alexanderfreed.com/2014/09/17/branching-conversation-systems-and-the-working-writer-part-3-building-a-conversation-tree/",
+   "about": "How to build a branching conversation in practice: tools, the critical path as backbone, and keeping trees reviewable.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "strayspark": {
+   "access": "free",
+   "url": "https://www.strayspark.studio/blog/designing-dialogue-trees-branching-narrative",
+   "archived": "",
+   "about": "A short studio blog post on dialogue-tree design that mentions the diamond shape without defining it.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "ruskin2012": {
+   "access": "free",
+   "url": "https://www.gdcvault.com/play/1015528/AI-driven-Dynamic-Dialog-through",
+   "archived": "",
+   "about": "Valve's GDC talk on choosing dialogue lines by matching rules against world state (the system behind Left 4 Dead's barks); free in GDC Vault.",
+   "level": "intermediate",
+   "kind": "talk"
+  },
+  "yarn": {
+   "access": "free",
+   "url": "https://docs.yarnspinner.dev/write-yarn-scripts/advanced-scripting/storylets-and-saliency-a-primer",
+   "archived": "",
+   "about": "Yarn Spinner's primer on storylets and saliency, explaining how content is chosen from a pool by conditions and scores.",
+   "level": "beginner",
+   "kind": "docs"
+  },
+  "heavensvault": {
+   "access": "free",
+   "url": "https://www.gamedeveloper.com/business/ideas-and-dynamic-conversation-in-heaven-s-vault",
+   "archived": "",
+   "about": "inkle's article on Heaven's Vault's idea-driven conversation system, where topics come from what the player has learned.",
+   "level": "intermediate",
+   "kind": "article"
+  },
+  "disco2016": {
+   "access": "free",
+   "url": "https://discoelysium.com/devblog/2016/09/19/on-skill-checks",
+   "archived": "",
+   "about": "Disco Elysium devblog post explaining passive skill checks and how skills interject in dialogue.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "disco2016b": {
+   "access": "free",
+   "url": "https://discoelysium.com/devblog/2016/10/06/active-skill-checks",
+   "archived": "",
+   "about": "Disco Elysium devblog post on active (white and red) skill checks: retryable and one-shot checks.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "oxenfree": {
+   "access": "free",
+   "url": "https://gamesradar.com/interrupt-dialogue-in-oxenfree-makes-conversations-feel-natural",
+   "archived": "",
+   "about": "A games-press piece on Oxenfree's interruptible walk-and-talk dialogue.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "firewatch": {
+   "access": "free",
+   "url": "https://media.gdcvault.com/gdc2019/GameNarrativeReview/Aimee%20Zhang_Firewatch%20GDC%20Game%20Narrative%20Review.pdf",
+   "archived": "",
+   "about": "A GDC Game Narrative Review paper on Firewatch, including its always-available radio dialogue with Delilah.",
+   "level": "intermediate",
+   "kind": "paper"
+  },
+  "hades-gd": {
+   "access": "free",
+   "url": "https://gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death",
+   "archived": "",
+   "about": "How Supergiant chose Hades' dialogue from prioritised pools of eligible conversations across repeated runs.",
+   "level": "intermediate",
+   "kind": "article"
+  },
+  "hades-inlander": {
+   "access": "free",
+   "url": "https://inlander.com/culture/hades-writer-greg-kasavin-on-how-he-made-video-game-deaths-drive-a-feel-good-story-22725237",
+   "archived": "",
+   "about": "An interview with Greg Kasavin on writing Hades so that dying advances the story.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "frangie2023": {
+   "access": "free",
+   "url": "https://media.gdcvault.com/gdc2023/GNR/Frangie+Paper+(1).pdf",
+   "archived": "",
+   "about": "A GDC Game Narrative Review paper analysing Mass Effect's narrative design.",
+   "level": "intermediate",
+   "kind": "paper"
+  },
+  "techraptor-me": {
+   "access": "free",
+   "url": "https://techraptor.net/content/bullet-points-mass-effects-dialogue-wheel",
+   "archived": "http://web.archive.org/web/20190921134236/https://techraptor.net/content/bullet-points-mass-effects-dialogue-wheel",
+   "about": "A short games-press explainer on Mass Effect's dialogue wheel and its paraphrase-and-tone layout.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "telltale-gb": {
+   "access": "free",
+   "url": "https://gamesbeat.com/the-illusion-of-player-choice-in-the-walking-dead/",
+   "archived": "",
+   "about": "A GamesBeat piece on the illusion of choice in Telltale's The Walking Dead and why it still works.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "aceattorney": {
+   "access": "free",
+   "url": "https://strategywiki.org/wiki/Phoenix_Wright%3A_Ace_Attorney/Gameplay",
+   "archived": "http://web.archive.org/web/20260626011940/https://strategywiki.org/wiki/Phoenix_Wright:_Ace_Attorney/Gameplay",
+   "about": "A StrategyWiki page describing Ace Attorney's investigation and cross-examination gameplay loop.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "endsky2022": {
+   "access": "free",
+   "url": "https://towardstheendsky.blogspot.com/2022/07/the-anatomy-of-visual-novels-common-route.html",
+   "archived": "",
+   "about": "A blog essay on the visual-novel common route: the shared opening before character routes split.",
+   "level": "beginner",
+   "kind": "essay"
+  },
+  "endsky2023": {
+   "access": "free",
+   "url": "https://towardstheendsky.blogspot.com/2023/03/the-true-ending-anatomy-of-visual-novels.html",
+   "archived": "",
+   "about": "A blog essay on visual-novel true endings and routes that unlock only after others are finished.",
+   "level": "beginner",
+   "kind": "essay"
+  },
+  "fuwanovel": {
+   "access": "free",
+   "url": "https://forums.fuwanovel.moe/topic/19305-true-routes",
+   "archived": "",
+   "about": "A 2017 fan forum thread debating what true routes add to (or take from) a visual novel's other routes.",
+   "level": "beginner",
+   "kind": "forum"
+  },
+  "typemoon": {
+   "access": "free",
+   "url": "https://typemoon.fandom.com/wiki/Unlimited_Blade_Works_%28route%29",
+   "archived": "http://web.archive.org/web/20260812063702/https://typemoon.fandom.com/wiki/Unlimited_Blade_Works_(route)",
+   "about": "A fan wiki page on the Unlimited Blade Works route of Fate/stay night, an example of a locked, sequenced route.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "vlr-gd": {
+   "access": "free",
+   "url": "https://www.gamedeveloper.com/design/virtue-s-last-reward-the-art-of-correcting-mistakes",
+   "archived": "",
+   "about": "Game Developer analysis of Virtue's Last Reward's flowchart, where the player jumps back to earlier branch points with knowledge.",
+   "level": "intermediate",
+   "kind": "article"
+  },
+  "wiki-428": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/428:_Shibuya_Scramble",
+   "archived": "",
+   "about": "Wikipedia article on 428: Shibuya Scramble, whose parallel protagonists' choices affect each other on a shared timeline.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "zarf2025": {
+   "access": "free",
+   "url": "https://www.blog.zarfhome.com/2025/04/whence-metroidvania",
+   "archived": "",
+   "about": "Andrew Plotkin traces where the 'metroidvania' idea of knowledge- or ability-gated exploration came from.",
+   "level": "intermediate",
+   "kind": "essay"
+  },
+  "outerwilds-gd": {
+   "access": "free",
+   "url": "https://gamedeveloper.com/design/outer-wilds-critical-analysis",
+   "archived": "",
+   "about": "A critical analysis of Outer Wilds' knowledge-gated time loop.",
+   "level": "intermediate",
+   "kind": "article"
+  },
+  "echoweaver": {
+   "access": "free",
+   "url": "https://unity.com/blog/echo-weaver-time-loop-unity",
+   "archived": "",
+   "about": "A Unity blog post on building a time-loop 'metroidbrainia' game.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "slay-gd": {
+   "access": "free",
+   "url": "https://gamedeveloper.com/design/deep-dive-player-centered-narrative-design-in-slay-the-princess",
+   "archived": "",
+   "about": "How Black Tabby structured Slay the Princess' looping, player-reactive narrative.",
+   "level": "intermediate",
+   "kind": "article"
+  },
+  "wiki-nier": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Nier:_Automata",
+   "archived": "",
+   "about": "Wikipedia article on NieR: Automata, whose story continues across successive playthroughs from new perspectives.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "undertale-wiki": {
+   "access": "free",
+   "url": "https://undertale.wiki/w/Reset",
+   "archived": "",
+   "about": "Fan wiki page on Undertale's SAVE/RESET mechanics and how the game remembers resets.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "witcher2-gp": {
+   "access": "free",
+   "url": "https://www.gamepressure.com/thewitcher2assassinsofkings/act-3/z92ca3",
+   "archived": "",
+   "about": "A game guide to The Witcher 2's Act 3, showing how the Act 2 Roche/Iorveth split carries forward.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "detroit-ps": {
+   "access": "free",
+   "url": "https://www.pushsquare.com/news/2018/08/david_cage_offers_behind_the_scenes_look_at_detroit_become_humans_complex_branching_narrative",
+   "archived": "",
+   "about": "News piece showing David Cage's behind-the-scenes look at Detroit: Become Human's branching flowcharts.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "ingold2017": {
+   "access": "free",
+   "url": "https://accelerator.xsolla.com/blog/narrative-sorcery-coherent-storytelling-in-an-open-world",
+   "archived": "",
+   "about": "A summary of Jon Ingold's GDC 2017 talk on keeping an open-world story (Sorcery!) coherent using state.",
+   "level": "intermediate",
+   "kind": "article"
+  },
+  "wiki-herstory": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Her_Story_(video_game)",
+   "archived": "",
+   "about": "Wikipedia article on Her Story, a database narrative searched by keyword.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-tellinglies": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Telling_Lies_(video_game)",
+   "archived": "",
+   "about": "Wikipedia article on Telling Lies, a video-database narrative.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-obradinn": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn",
+   "archived": "",
+   "about": "Wikipedia article on Return of the Obra Dinn and its deduction ledger confirmed in sets of three.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-goldenidol": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/The_Case_of_the_Golden_Idol",
+   "archived": "",
+   "about": "Wikipedia article on The Case of the Golden Idol and its fill-in-the-blank deduction screens.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-majora": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Majora%27s_Mask",
+   "archived": "",
+   "about": "Wikipedia article on Majora's Mask and its repeating three-day cycle.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-12min": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/12_Minutes",
+   "archived": "",
+   "about": "Wikipedia article on Twelve Minutes, a short repeating time loop.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-forgottencity": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/The_Forgotten_City",
+   "archived": "",
+   "about": "Wikipedia article on The Forgotten City and its time loop governed by a collective rule.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-deathloop": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Deathloop",
+   "archived": "",
+   "about": "Wikipedia article on Deathloop's day-long loop split into districts and time periods.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-steinsgate": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Steins;Gate",
+   "archived": "",
+   "about": "Wikipedia article on Steins;Gate, whose story moves between world lines that can be undone.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-ddlc": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club!",
+   "archived": "",
+   "about": "Wikipedia article on Doki Doki Literature Club!, which manipulates its own files and restarts.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-inscryption": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Inscryption",
+   "archived": "",
+   "about": "Wikipedia article on Inscryption's nested, genre-shifting acts.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-me2": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Mass_Effect_2",
+   "archived": "",
+   "about": "Wikipedia article on Mass Effect 2's hub, loyalty missions and suicide-mission finale.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-untildawn": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Until_Dawn",
+   "archived": "",
+   "about": "Wikipedia article on Until Dawn, where any of eight characters can live or die.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-heavyrain": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Heavy_Rain",
+   "archived": "",
+   "about": "Wikipedia article on Heavy Rain's four playable characters and branching outcomes.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-detroit": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Detroit:_Become_Human",
+   "archived": "",
+   "about": "Wikipedia article on Detroit: Become Human's three braided protagonists and flowcharts.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-stanley": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/The_Stanley_Parable",
+   "archived": "",
+   "about": "Wikipedia article on The Stanley Parable, its many endings, resets and narrator.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-edithfinch": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/What_Remains_of_Edith_Finch",
+   "archived": "",
+   "about": "Wikipedia article on What Remains of Edith Finch, a house of self-contained vignettes.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-krz": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Kentucky_Route_Zero",
+   "archived": "",
+   "about": "Wikipedia article on Kentucky Route Zero, a mostly linear story with expressive dialogue choices.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-pentiment": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Pentiment_(video_game)",
+   "archived": "",
+   "about": "Wikipedia article on Pentiment, where the player accuses a suspect each act without confirmation.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-bg3": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Baldur%27s_Gate_3",
+   "archived": "",
+   "about": "Wikipedia article on Baldur's Gate 3's three acts tied to large explorable areas.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "wiki-80days": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/80_Days_(2014_video_game)",
+   "archived": "",
+   "about": "Wikipedia article on 80 Days, a travel-graph narrative written in ink.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "atropes-groundhog": {
+   "access": "free",
+   "url": "https://allthetropes.org/wiki/Groundhog_Day_Loop",
+   "archived": "http://web.archive.org/web/20260308200811/https://allthetropes.org/wiki/Groundhog_Day_Loop",
+   "about": "A trope-wiki entry on the Groundhog Day loop, with examples across media.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "rimworld-wiki": {
+   "access": "free",
+   "url": "https://rimworldwiki.com/wiki/AI_storytellers",
+   "archived": "",
+   "about": "Fan wiki page on RimWorld's AI storytellers, which pace events by difficulty curves.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "darkpictures": {
+   "access": "free",
+   "url": "https://pcgamer.com/your-friend-might-get-you-killed-in-man-of-medans-co-op-mode",
+   "archived": "",
+   "about": "PC Gamer preview of Man of Medan's two-player Shared Story mode, where each player's choices affect the other.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "darkpictures-bn": {
+   "access": "free",
+   "url": "https://en.bandainamcoent.eu/news/the-dark-pictures-man-of-medan-multiplayer-walkthrough-shared-story",
+   "archived": "",
+   "about": "The publisher's walkthrough of Man of Medan's online Shared Story mode.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "awayout": {
+   "access": "free",
+   "url": "https://digitaltrends.com/gaming/a-way-out-review",
+   "archived": "http://web.archive.org/web/20251219060719/https://www.digitaltrends.com/gaming/a-way-out-review/",
+   "about": "A review of A Way Out discussing its always-split-screen two-player story.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "hazelight": {
+   "access": "free",
+   "url": "https://www.theringer.com/platform/amp/2021/4/22/22396763/josef-fares-it-takes-two-interview-co-op-gaming",
+   "archived": "",
+   "about": "An interview with Josef Fares about designing co-op-only story games like It Takes Two.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "asym-coop": {
+   "access": "free",
+   "url": "https://murdermysteryfor2.com/blog/asymmetric-information-coop-games/",
+   "archived": "",
+   "about": "A blog explainer on asymmetric-information co-op games, where each player knows something the other doesn't.",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "wiki-elsewhere": {
+   "access": "free",
+   "url": "https://en.wikipedia.org/wiki/Elsewhere_Electric",
+   "archived": "",
+   "about": "Wikipedia article on Elsewhere Electric, a co-op game splitting roles between VR and mobile players.",
+   "level": "beginner",
+   "kind": "wiki"
+  },
+  "taylorlaird2016": {
+   "access": "free",
+   "url": "https://www.youtube.com/watch?v=_Xrsn2HBs6w",
+   "archived": "http://web.archive.org/web/20220816070605/https://www.gdcvault.com/play/1023443/contactUs",
+   "about": "Free GDC 2016 talk on drawing story maps to analyse interactive narratives; chapters include Choose Your Own Adventure, The Diamond, Loops, The Zipper and a Lock and Key template.",
+   "level": "intermediate",
+   "kind": "talk"
+  },
+  "medium-bifurcation": {
+   "access": "free",
+   "url": "https://medium.com/narrative-and-new-media/narrative-bifurcation-27671a314686",
+   "archived": "http://web.archive.org/web/20240810181053/https://medium.com/narrative-and-new-media/narrative-bifurcation-27671a314686",
+   "about": "Filimowicz (2023) summarises Ryan-style structures (linear, cyclical, vector with side branches, parallel, branching, foldback, maze, network, sea anemone/fractal).",
+   "level": "beginner",
+   "kind": "article"
+  },
+  "pmc-nexus": {
+   "access": "free",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9978239/",
+   "archived": "",
+   "about": "An open-access review of reality-based story games that quotes Ryan's complete-graph structure (2001, p. 247).",
+   "level": "academic",
+   "kind": "paper"
+  }
+ },
+ "newSources": [
+  {
+   "id": "bush1945",
+   "author": "Vannevar Bush",
+   "title": "As We May Think",
+   "year": 1945,
+   "url": "https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/",
+   "access": "free",
+   "archived": "http://web.archive.org/web/20260921194435/https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/",
+   "about": "The essay that imagined the Memex and 'trails': reader-made sequences through documents that others can follow and reuse.",
+   "level": "beginner",
+   "kind": "essay"
+  },
+  {
+   "id": "hargood2012",
+   "author": "Hargood, Millard, Taylor, Davies and Brooker",
+   "title": "Exploring (the Poetics of) Strange (and Fractal) Hypertexts (HT'12)",
+   "year": 2012,
+   "url": "https://eprints.soton.ac.uk/338870/",
+   "access": "free",
+   "archived": "http://web.archive.org/web/20250624103706/https://eprints.soton.ac.uk/338870/1/hargoodht12.pdf",
+   "about": "Defines Fractal Narratives, where any two consecutive nodes can have an optional node inserted between them, recursively, and reports a writing study with them.",
+   "level": "academic",
+   "kind": "paper"
+  },
+  {
+   "id": "suckling-walton2012",
+   "author": "Maurice Suckling and Marek Walton",
+   "title": "Video Game Writing: From Macro to Micro",
+   "year": 2012,
+   "url": "https://openlibrary.org/works/OL16671347W",
+   "access": "print-only",
+   "about": "A game-writing textbook that distinguishes 'modular' choices (which return to a core path) from 'fractal' choices (which keep expanding the story), as cited by Millard 2022.",
+   "level": "beginner",
+   "kind": "book",
+   "archived": ""
+  },
+  {
+   "id": "short2009moods",
+   "author": "Emily Short",
+   "title": "Moods in conversation",
+   "year": 2009,
+   "url": "https://emshort.blog/2009/12/10/moods-in-conversation/",
+   "access": "free",
+   "about": "How Alabaster maps two hidden numbers onto eight named NPC moods that colour her replies, and when gating conversation on mood is fair.",
+   "level": "intermediate",
+   "kind": "essay",
+   "archived": ""
+  },
+  {
+   "id": "short2019emotion",
+   "author": "Emily Short",
+   "title": "Emotional Mechanics",
+   "year": 2019,
+   "url": "https://emshort.blog/2019/03/12/39385/",
+   "access": "free",
+   "about": "Design goals for NPC emotional-state systems, including that some regions of an NPC's emotional state should trigger story progression.",
+   "level": "intermediate",
+   "kind": "essay",
+   "archived": ""
+  },
+  {
+   "id": "farkouh2020",
+   "author": "Chris Farkouh",
+   "title": "The Emotional State Machine",
+   "year": 2020,
+   "url": "https://chris.farkouh.net/blog/emotional-state-machine",
+   "access": "free",
+   "about": "A designer's blog proposal for a looping system where a tracked player emotional state selects NPC dialogue and the story events that follow.",
+   "level": "beginner",
+   "kind": "essay",
+   "archived": ""
+  },
+  {
+   "id": "alexandrian2010",
+   "author": "Justin Alexander (The Alexandrian)",
+   "title": "Node-Based Scenario Design, Part 5: Layer Cake and Funnel",
+   "year": 2010,
+   "url": "https://thealexandrian.net/creations/misc/node-design/node-design5.html",
+   "access": "free",
+   "about": "Tabletop scenario structures: the funnel (open areas each narrowing to a funnel point that leads on), the layer cake, dead ends and loops.",
+   "level": "beginner",
+   "kind": "essay",
+   "archived": ""
+  },
+  {
+   "id": "transverse-gallery",
+   "author": "UCSB Transverse Reading Project (Jeremy Douglass)",
+   "title": "Transverse Gallery: concepts",
+   "year": null,
+   "url": "https://jeremydouglass.github.io/transverse-gallery/concepts.html",
+   "access": "free",
+   "about": "Vocabulary for reading graphs of hundreds of gamebooks: merge nodes as local funnels, loopbacks, shortcuts, false endings and convergent endings.",
+   "level": "intermediate",
+   "kind": "article",
+   "archived": ""
+  }
+ ],
+ "upgrades": [
+  {
+   "pattern": "gating",
+   "newConfidence": "sourced",
+   "namedBy": [
+    {
+     "source": "hargood2016",
+     "term": "Gating"
+    },
+    {
+     "source": "millard2022",
+     "term": "Gating (meso pattern 9)"
+    }
+   ],
+   "definitionNote": "Hargood et al. define Gating as a sub-pattern of Parallel Threads: the threads depend on each other, so the next node in one thread only becomes available once the reader has visited a particular node in another thread. Staged release (a second thread starting only once the first reaches a point) is a simple form of gating. It lets the author make the reader catch up on one thread before another moves on. Millard 2022 summarises it as Parallel Threads where progress in one thread is unlocked by progress in the other. The guide's current wording (any condition or state lock) is broader than the source: the source ties the gate to reading a node in another thread.",
+   "evidence": "http://web.archive.org/web/20240803192450/https://eprints.soton.ac.uk/390748/1/hargood-ht16.pdf"
+  },
+  {
+   "pattern": "concurrent-nodes",
+   "newConfidence": "sourced",
+   "namedBy": [
+    {
+     "source": "hargood2016",
+     "term": "Concurrent Nodes"
+    },
+    {
+     "source": "millard2022",
+     "term": "Concurrent Nodes (meso pattern 10)"
+    }
+   ],
+   "definitionNote": "More than one node is active at the same time. The client software may list them for the reader to choose or show them side by side (then like Bernstein's Montage). In location-based stories the nodes must satisfy the narrative rules and also share a location. Millard 2022 defines it as multiple nodes with the same set of constraints.",
+   "evidence": "http://web.archive.org/web/20240803192450/https://eprints.soton.ac.uk/390748/1/hargood-ht16.pdf"
+  },
+  {
+   "pattern": "alternative-nodes",
+   "newConfidence": "sourced",
+   "namedBy": [
+    {
+     "source": "hargood2016",
+     "term": "Alternative Nodes"
+    },
+    {
+     "source": "millard2022",
+     "term": "Alternative Nodes (meso pattern 11)"
+    }
+   ],
+   "definitionNote": "A set of nodes available at one point in the story that do not appear together: each covers one outcome of a state check. For example, one is valid on Saturday, one on Sunday and one on any other day. Usually driven by context the reader does not control (time, weather). Structurally a localised Bernstein Split/Join, used for contextual variation rather than interactivity. Millard 2022: a set of nodes that covers every possibility for a subset of variables. Correction for the guide: the source does not say that reading one hides the others. They are mutually exclusive because of the condition, not because of the reader's choice.",
+   "evidence": "http://web.archive.org/web/20240803192450/https://eprints.soton.ac.uk/390748/1/hargood-ht16.pdf"
+  },
+  {
+   "pattern": "parallel-threads",
+   "newConfidence": "sourced",
+   "namedBy": [
+    {
+     "source": "hargood2016",
+     "term": "Parallel Threads"
+    },
+    {
+     "source": "millard2022",
+     "term": "Parallel Threads (meso pattern 8)"
+    }
+   ],
+   "definitionNote": "Parallel subplots that can progress at different rates. At any time one node from each thread is available, and visiting it moves that subplot forward. The effect is like Bernstein's Counterpoint, but the threads are independent, so a reader may finish one before starting another. The observed stories used 2-3 linear threads, but any number of linear or branching threads is possible. The threads can open all at once (open introduction) or one after another (staged release).",
+   "evidence": "http://web.archive.org/web/20240803192450/https://eprints.soton.ac.uk/390748/1/hargood-ht16.pdf"
+  },
+  {
+   "pattern": "trail",
+   "newConfidence": "sourced",
+   "namedBy": [
+    {
+     "source": "millard2022",
+     "term": "Trails (micro pattern)"
+    },
+    {
+     "source": "bush1945",
+     "term": "trail"
+    }
+   ],
+   "definitionNote": "Millard lists Trails as a micro pattern: a sequence of linked lexia. He traces them to Bush's Memex, where readers lay down sequences of documents that others can reuse. In his FOHM model a trail is an association whose endpoints carry an order (a position in a list) rather than a direction, and its items can depend on context (e.g. the last item differs for adult and child viewers).",
+   "evidence": "http://web.archive.org/web/20240709060949/https://eprints.soton.ac.uk/458014/1/Strange_Patterns.pdf"
+  },
+  {
+   "pattern": "carousel",
+   "newConfidence": "sourced",
+   "namedBy": [
+    {
+     "source": "failbetter-new",
+     "term": "Carousel"
+    },
+    {
+     "source": "millard2022",
+     "term": "A Carousel (meso pattern 17)"
+    }
+   ],
+   "definitionNote": "Failbetter (Aug 2010): a timing quality (e.g. the Society Calendar) advances with each storylet in a chunk of content, locking some content and unlocking other content. Any of the final storylets resets the timer to zero, so the player cycles back through the early content. This matches the guide's definition. Millard's table describes it differently, as a Python with several phases and several possible exit nodes, so cite Failbetter for the definition.",
+   "evidence": "https://www.failbettergames.com/news/new-narrative-structures"
+  },
+  {
+   "pattern": "fractal-nested",
+   "newConfidence": "partly-sourced",
+   "namedBy": [
+    {
+     "source": "hargood2012",
+     "term": "Fractal Narratives"
+    },
+    {
+     "source": "suckling-walton2012",
+     "term": "fractal choices (vs modular), via Millard 2022"
+    },
+    {
+     "source": "medium-bifurcation",
+     "term": "\"sea anemone\" or fractal structure"
+    }
+   ],
+   "definitionNote": "Hargood et al. (HT'12) name and define Fractal Narratives: between any two consecutive text nodes an optional node can be inserted, and applying this recursively lets the reader drill down to any level of detail. It is stored as a binary tree between fixed start and end nodes. This is self-similar recursion, but by subdivision, not the guide's 'macro diamond made of mini diamonds'. Suckling and Walton's 'fractal' choices (as Millard 2022 reports them) are ones that keep expanding the story, and Filimowicz describes a fractal or sea-anemone structure of sub-worlds that keep branching. All three name 'fractal' structure, but none defines nested diamonds.",
+   "evidence": "http://web.archive.org/web/20250624103706/https://eprints.soton.ac.uk/338870/1/hargoodht12.pdf"
+  },
+  {
+   "pattern": "emotional-state-machine",
+   "newConfidence": "partly-sourced",
+   "namedBy": [
+    {
+     "source": "short2009moods",
+     "term": "moods (eight named moods from two numeric axes)"
+    },
+    {
+     "source": "short2019emotion",
+     "term": "NPC's emotional state space"
+    },
+    {
+     "source": "farkouh2020",
+     "term": "emotional state machine"
+    },
+    {
+     "source": "short2013",
+     "term": "character moods (Versu)"
+    }
+   ],
+   "definitionNote": "Short (2009): in Alabaster, each player remark moves two hidden values (how scary or pathetic, how friendly or angry), and each move maps them to one of eight named moods. In that game the moods were cosmetic (they changed wording, not paths), and she discusses mood-gating as fair only when the mood is easy to shift. Short (2019): some regions of an NPC's emotional state space should trigger story progression (anger, leaving, revealing information). Farkouh (2020) uses the exact name 'emotional state machine', but for a tracked player emotion that selects NPC dialogue and the next story events. Together these support the shape, but no single source defines mood nodes whose option sets differ by mood.",
+   "evidence": "https://emshort.blog/2009/12/10/moods-in-conversation/"
+  }
+ ]
+}

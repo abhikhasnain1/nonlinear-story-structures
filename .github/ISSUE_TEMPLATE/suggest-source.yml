@@ -1,0 +1,28 @@
+name: Suggest a source
+description: An essay, talk, paper, book or video that names or explains a shape.
+title: "[Source] "
+labels: ["source"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link or full reference
+    validations:
+      required: true
+  - type: input
+    id: shapes
+    attributes:
+      label: Which shapes does it name or explain?
+  - type: dropdown
+    id: access
+    attributes:
+      label: Can people read it for free?
+      options:
+        - "Yes, free"
+        - "No, paywalled or needs a login"
+        - "It is a printed book"
+        - "Not sure"
+  - type: input
+    id: credit
+    attributes:
+      label: How should we credit you?

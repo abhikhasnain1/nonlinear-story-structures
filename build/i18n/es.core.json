@@ -1,0 +1,2409 @@
+{
+ "ui": {
+  "Sourced": "Con fuentes",
+  "Partly sourced": "Con fuentes parciales",
+  "Unverified": "Sin verificar",
+  "Low writing cost": "Costo de escritura bajo",
+  "Medium writing cost": "Costo de escritura medio",
+  "High writing cost": "Costo de escritura alto",
+  "Very high writing cost": "Costo de escritura muy alto",
+  "More in the glossary": "Más en el glosario",
+  "Diagram of {name}": "Diagrama de {name}",
+  "Text description of the diagram": "Descripción en texto del diagrama",
+  "Points": "Puntos",
+  "Connections": "Conexiones",
+  "How to read the diagrams": "Cómo leer los diagramas",
+  "Field Guide to Nonlinear Story Structures": "Guía de campo de estructuras narrativas no lineales",
+  "Every recurring shape found in branching interactive fiction, games and dialogue, drawn as points and arrows. Each card explains the shape in plain words, shows what it costs to write, plays a tiny sample story, and tells you where the name comes from.": "Todas las formas recurrentes de la ficción interactiva ramificada, los juegos y los diálogos, dibujadas como puntos y flechas. Cada ficha explica la forma con palabras sencillas, muestra cuánto cuesta escribirla, presenta una breve historia de ejemplo que se puede jugar e indica de dónde viene el nombre.",
+  "New here? Start here": "¿Eres nuevo? Empieza aquí",
+  "Which shapes fit my story?": "¿Qué formas sirven para mi historia?",
+  "Glossary": "Glosario",
+  "patterns": "patrones",
+  "families": "familias",
+  "classification axes": "ejes de clasificación",
+  "sources": "fuentes",
+  "sourced": "con fuentes",
+  "partly": "parcial",
+  "unverified": "sin verificar",
+  "Search names, other names, games…": "Busca nombres, otros nombres, juegos…",
+  "Search patterns": "Buscar patrones",
+  "Filter by evidence": "Filtrar por evidencia",
+  "Any evidence": "Cualquier evidencia",
+  "Filter by scale": "Filtrar por escala",
+  "Any scale": "Cualquier escala",
+  "Whole work (macro)": "Obra completa (macro)",
+  "Part of a work (meso)": "Parte de una obra (meso)",
+  "Building block (micro)": "Pieza básica (micro)",
+  "Filter by writing cost": "Filtrar por costo de escritura",
+  "Any writing cost": "Cualquier costo de escritura",
+  "Families": "Familias",
+  "All": "Todas",
+  "{n} patterns": "{n} patrones",
+  "No pattern matches. Clear the search or pick another family.": "Ningún patrón coincide. Borra la búsqueda o elige otra familia.",
+  "Close": "Cerrar",
+  "Compare": "Comparar",
+  "Build it": "Constrúyelo",
+  "Copy link": "Copiar enlace",
+  "Also called": "También llamado",
+  "Names in other languages": "Nombres en otros idiomas",
+  "Features": "Características",
+  "Sample story": "Historia de ejemplo",
+  "What it costs to write": "Cuánto cuesta escribirlo",
+  "Grows: {g}": "Crece: {g}",
+  "Keep it small:": "Mantenlo pequeño:",
+  "Structure": "Estructura",
+  "State and memory": "Estado y memoria",
+  "How it plays": "Cómo se juega",
+  "Strengths": "Puntos fuertes",
+  "Weaknesses": "Puntos débiles",
+  "For two players": "Para dos jugadores",
+  "Build it in a free tool": "Constrúyelo en una herramienta gratuita",
+  "Examples": "Ejemplos",
+  "Seen in these works": "Aparece en estas obras",
+  "Where the name comes from": "De dónde viene el nombre",
+  "No published source found so far names this shape.": "Hasta ahora no se ha encontrado ninguna fuente publicada que nombre esta forma.",
+  "What this means": "Qué significa",
+  "Classification": "Clasificación",
+  "Related shapes": "Formas relacionadas",
+  "Go to {n}": "Ir a {n}",
+  "The story ends here.": "La historia termina aquí.",
+  "Back": "Atrás",
+  "Start again": "Empezar de nuevo",
+  "Stop": "Detener",
+  "Play the suggested path": "Reproducir el camino sugerido",
+  "Step {n}": "Paso {n}",
+  "This page is being written.": "Esta página se está escribiendo.",
+  "Start here": "Empieza aquí",
+  "How branching stories are built": "Cómo se construyen las historias ramificadas",
+  "Five parts make every shape": "Cinco partes forman cada forma",
+  "Every pattern in this guide is a different mix of the same five parts. Learn these and every card becomes readable.": "Cada patrón de esta guía es una combinación distinta de las mismas cinco partes. Si las aprendes, podrás leer cualquier ficha.",
+  "Part {n}": "Parte {n}",
+  "Example:": "Ejemplo:",
+  "How to read a card": "Cómo leer una ficha",
+  "Classification axes": "Ejes de clasificación",
+  "Scale: macro, meso, micro": "Escala: macro, meso, micro",
+  "How sure we are: evidence levels": "Qué tan seguros estamos: niveles de evidencia",
+  "Good shapes to look at first": "Buenas formas para empezar",
+  "Browse all patterns": "Ver todos los patrones",
+  "Build one in a free tool": "Construye uno en una herramienta gratuita",
+  "works as a whole structure": "funciona como estructura completa",
+  "made for conversations": "pensado para conversaciones",
+  "a building block you can drop into a scene": "una pieza básica que puedes poner dentro de una escena",
+  "built for more than one player": "pensado para más de un jugador",
+  "cheap to write": "barato de escribir",
+  "fits a medium budget": "se ajusta a un presupuesto medio",
+  "rewards a large budget": "aprovecha un presupuesto grande",
+  "gives replays something new": "ofrece algo nuevo al volver a jugar",
+  "satisfying in one reading": "satisface en una sola lectura",
+  "matches how much storyline is shared": "coincide con cuánta historia se comparte",
+  "the reader picks": "el lector elige",
+  "the game picks fitting scenes": "el juego elige las escenas adecuadas",
+  "free exploration": "exploración libre",
+  "time repeats": "el tiempo se repite",
+  "good for mysteries": "bueno para misterios",
+  "good for relationships": "bueno para relaciones",
+  "good for journeys": "bueno para viajes",
+  "Choose a shape": "Elige una forma",
+  "Answer any of these questions. Skip the ones you are unsure about. Suggestions update as you go, with the reasons for each one.": "Responde cualquiera de estas preguntas. Omite las que no tengas claras. Las sugerencias se actualizan a medida que respondes, con las razones de cada una.",
+  "Not sure": "No estoy seguro",
+  "Suggestions": "Sugerencias",
+  "Answer a question to see suggestions.": "Responde una pregunta para ver sugerencias.",
+  "Why:": "Por qué:",
+  "Real works": "Obras reales",
+  "Lesson:": "Lección:",
+  "Shapes it combines": "Formas que combina",
+  "Sources": "Fuentes",
+  "How real works combine shapes": "Cómo combinan formas las obras reales",
+  "Few works use a single shape. These breakdowns show which shapes a work mixes and what a new author can learn from the mix.": "Pocas obras usan una sola forma. Estos análisis muestran qué formas mezcla una obra y qué puede aprender de esa mezcla un autor nuevo.",
+  "Tested": "Probada",
+  "Checked against docs": "Comprobada con la documentación",
+  "Workaround": "Solución alternativa",
+  "Copy code": "Copiar código",
+  "No recipe for this tool.": "No hay receta para esta herramienta.",
+  "Used to build": "Sirve para construir",
+  "Build these shapes in free tools": "Construye estas formas en herramientas gratuitas",
+  "Small recipes for the building blocks most shapes are made of, in six free tools. Each pattern card lists the recipes that build it. Badges say whether a recipe was run in the real tool or checked against its documentation.": "Recetas breves para las piezas básicas con las que se hacen la mayoría de las formas, en seis herramientas gratuitas. Cada ficha de patrón indica las recetas que la construyen. Las insignias indican si una receta se ejecutó en la herramienta real o se comprobó con su documentación.",
+  "Tool": "Herramienta",
+  "Traditions": "Tradiciones",
+  "Story traditions from around the world": "Tradiciones narrativas de todo el mundo",
+  "This page is being researched.": "Esta página se está investigando.",
+  "What you can borrow:": "Lo que puedes tomar:",
+  "Care:": "Cuidado:",
+  "Tools and platforms:": "Herramientas y plataformas:",
+  "Communities:": "Comunidades:",
+  "Older traditions with nonlinear shapes": "Tradiciones antiguas con formas no lineales",
+  "Interactive fiction around the world": "La ficción interactiva en el mundo",
+  "Every term used in this guide, in plain words. Dotted-underlined words on pattern cards link here.": "Todos los términos de esta guía, con palabras sencillas. Las palabras con subrayado punteado en las fichas de patrones enlazan aquí.",
+  "Search the glossary": "Buscar en el glosario",
+  "See also:": "Ver también:",
+  "No term matches.": "Ningún término coincide.",
+  "Free to read": "Lectura gratuita",
+  "Paywalled": "De pago",
+  "Needs login": "Requiere iniciar sesión",
+  "Book or print": "Libro o impreso",
+  "Link broken": "Enlace roto",
+  "Not checked": "Sin comprobar",
+  "Reading list": "Lecturas",
+  "Every source this guide draws on, marked by whether you can read it for free.": "Todas las fuentes en las que se basa esta guía, marcadas según si se pueden leer gratis.",
+  "Any access": "Cualquier acceso",
+  "Any level": "Cualquier nivel",
+  "Beginner": "Principiante",
+  "Intermediate": "Intermedio",
+  "Academic": "Académico",
+  "cited by {n} patterns": "citada por {n} patrones",
+  "Archived copy": "Copia archivada",
+  "Open the full card": "Abrir la ficha completa",
+  "Compare two shapes": "Comparar dos formas",
+  "First shape": "Primera forma",
+  "Second shape": "Segunda forma",
+  "Where they differ": "En qué se diferencian",
+  "Highlighted rows differ.": "Las filas resaltadas son distintas.",
+  "Axis": "Eje",
+  "Contribute": "Colaborar",
+  "Help improve this guide": "Ayuda a mejorar esta guía",
+  "This guide grows when writers share what they know: a shape it is missing, a source, a tradition, a correction or a better translation.": "Esta guía crece cuando los escritores comparten lo que saben: una forma que falta, una fuente, una tradición, una corrección o una traducción mejor.",
+  "Use a simple form": "Usa un formulario sencillo",
+  "No account needed. Tell us about a shape, a source, a tradition or a mistake.": "No necesitas una cuenta. Cuéntanos sobre una forma, una fuente, una tradición o un error.",
+  "Open the form": "Abrir el formulario",
+  "Suggest on GitHub": "Sugerir en GitHub",
+  "If you have a GitHub account, these forms go straight to the project.": "Si tienes una cuenta de GitHub, estos formularios van directamente al proyecto.",
+  "Suggest a new shape": "Sugerir una forma nueva",
+  "Suggest a tradition or a scene": "Sugerir una tradición o una comunidad",
+  "Suggest a source": "Sugerir una fuente",
+  "Report a mistake": "Informar de un error",
+  "Improve a translation": "Mejorar una traducción",
+  "How to cite": "Cómo citar",
+  "Copy citation": "Copiar cita",
+  "Credits": "Créditos",
+  "The shapes in this guide were named and described by the writers, designers and researchers listed in the reading list. Their names appear on every card that uses their work.": "Las formas de esta guía fueron nombradas y descritas por los escritores, diseñadores e investigadores que aparecen en las lecturas. Sus nombres aparecen en cada ficha que usa su trabajo.",
+  "Contributors will be listed here.": "Aquí aparecerán las personas que colaboren.",
+  "About": "Acerca de",
+  "About this guide": "Acerca de esta guía",
+  "License": "Licencia",
+  "Text, data and diagrams are shared under Creative Commons Attribution 4.0 (CC BY 4.0): you may copy, adapt and use them, including commercially, as long as you credit this guide. The site code and build scripts are under the MIT License.": "Los textos, los datos y los diagramas se comparten con la licencia Creative Commons Atribución 4.0 (CC BY 4.0): puedes copiarlos, adaptarlos y usarlos, también con fines comerciales, siempre que menciones esta guía. El código del sitio y los scripts de compilación tienen la licencia MIT.",
+  "Changes": "Cambios",
+  "Copied": "Copiado",
+  "Menu": "Menú",
+  "Sections": "Secciones",
+  "Language": "Idioma",
+  "This translation is a draft made with machine help and has not yet been reviewed by a native speaker.": "Esta traducción es un borrador hecho con ayuda de una máquina y todavía no la ha revisado un hablante nativo.",
+  "Help improve it": "Ayuda a mejorarla",
+  "Text, data and diagrams: CC BY 4.0. Code: MIT.": "Textos, datos y diagramas: CC BY 4.0. Código: MIT.",
+  "Source on GitHub": "Código fuente en GitHub",
+  "Suggest a change": "Sugerir un cambio",
+  "Last updated {d}.": "Última actualización: {d}.",
+  "Patterns": "Patrones",
+  "Choose": "Elegir",
+  "Reading": "Lecturas",
+  "What are you designing?": "¿Qué estás diseñando?",
+  "How many people play together?": "¿Cuántas personas juegan juntas?",
+  "How much can you write?": "¿Cuánto puedes escribir?",
+  "Should readers play more than once?": "¿Los lectores deberían jugar más de una vez?",
+  "Should everyone share one main storyline?": "¿Todos deberían compartir una misma historia principal?",
+  "Who or what picks what comes next?": "¿Quién o qué elige lo que viene después?",
+  "Should time repeat or loop?": "¿El tiempo debería repetirse o volver al inicio?",
+  "What is your story mostly about?": "¿De qué trata sobre todo tu historia?",
+  "A whole story or game": "Una historia o un juego completo",
+  "A conversation": "Una conversación",
+  "A small part inside a scene": "Una parte pequeña dentro de una escena",
+  "One": "Una",
+  "Two or more": "Dos o más",
+  "A short piece, alone": "Una pieza corta, en solitario",
+  "A medium project": "Un proyecto mediano",
+  "A large project, maybe with a team": "Un proyecto grande, quizá con un equipo",
+  "Yes, each time should show something new": "Sí, cada vez debería mostrar algo nuevo",
+  "Once is enough": "Una vez es suficiente",
+  "Yes": "Sí",
+  "Partly": "En parte",
+  "No, each reader's story can be very different": "No, la historia de cada lector puede ser muy distinta",
+  "The reader picks a choice": "El lector elige una opción",
+  "The game picks scenes that fit the situation": "El juego elige escenas que encajan con la situación",
+  "The reader explores or searches freely": "El lector explora o busca libremente",
+  "No": "No",
+  "Finding out what happened": "Averiguar qué pasó",
+  "Relationships between people": "Las relaciones entre personas",
+  "Surviving or travelling through a world": "Sobrevivir o viajar por un mundo",
+  "growth-cycles": "growth-cycles",
+  "player-pick-gated": "player-pick-gated",
+  "The five parts": "Las cinco partes",
+  "Using this guide": "Cómo usar esta guía",
+  "Evidence levels": "Niveles de evidencia",
+  "Scale": "Escala",
+  "Diagram points": "Puntos del diagrama",
+  "Diagram arrows": "Flechas del diagrama",
+  "Craft terms": "Términos del oficio",
+  "Systems and research": "Sistemas e investigación",
+  "Tools, forms and genres": "Herramientas, formas y géneros",
+  "macro": "macro",
+  "meso": "meso",
+  "micro": "micro",
+  "flat": "plano",
+  "linear": "lineal",
+  "branching": "ramificado",
+  "exponential": "exponencial",
+  "pool": "conjunto",
+  "beginner": "principiante",
+  "intermediate": "intermedio",
+  "academic": "académico",
+  "essay": "ensayo",
+  "talk": "charla",
+  "paper": "artículo académico",
+  "book": "libro",
+  "docs": "documentación",
+  "wiki": "wiki",
+  "article": "artículo",
+  "forum": "foro"
+ },
+ "patterns": {
+  "linear-sequence": {
+   "name": "Secuencia lineal",
+   "plain": "El jugador recorre la historia escena tras escena en un orden fijo, como al leer un libro, sin poder elegir adónde ir después.",
+   "costNote": "Escribes cada escena una vez y todos los jugadores las leen todas. No se desperdicia nada.",
+   "keepSmall": "Pon tu esfuerzo en pequeñas elecciones dentro de cada escena, como qué decir, para que el jugador se sienta implicado sin escenas nuevas."
+  },
+  "deadly-gauntlet": {
+   "name": "Recorrido de pruebas mortal",
+   "plain": "La historia avanza por un camino principal. En cada paso, una elección equivocada termina la historia antes de tiempo o hace volver al jugador, y solo las elecciones cuidadosas llegan al final.",
+   "costNote": "Cada paso añade una escena principal y una escena breve de fracaso. Las escenas de fracaso pueden ser muy cortas.",
+   "keepSmall": "Limita las escenas de fracaso a unas pocas líneas y haz que enseñen algo al jugador, para que se sientan justas y no arbitrarias."
+  },
+  "friendly-gauntlet": {
+   "name": "Recorrido de pruebas amable",
+   "plain": "La historia sigue un camino principal. En cada paso, una elección secundaria lleva a un desvío corto que pronto vuelve al camino principal, en lugar de terminar la historia.",
+   "costNote": "Cada paso añade una escena principal y un desvío corto. Como los desvíos se reúnen pronto, nada crece sin control.",
+   "keepSmall": "Haz que cada desvío sea una sola escena corta que se reúna enseguida, y deja que un detalle recordado lleve su efecto hacia adelante si lo quieres."
+  },
+  "string-of-pearls": {
+   "name": "Collar de perlas (vector con ramas laterales)",
+   "plain": "Hay una historia principal y, en algunos puntos, el jugador puede hacer excursiones laterales opcionales que vuelven al lugar donde las dejó sin cambiar la trama.",
+   "costNote": "La línea principal se escribe una vez. Cada excursión lateral añade sus propias escenas, pero nunca se multiplican porque todas vuelven.",
+   "keepSmall": "Empieza solo con la línea principal y luego añade excursiones laterales de una en una según el tiempo que tengas; la historia funciona incluso sin ninguna."
+  },
+  "predetermined-arc-variations": {
+   "name": "Arco predeterminado con variaciones",
+   "plain": "La historia pasa siempre por las mismas etapas en el mismo orden. El jugador elige cómo afrontar cada etapa, y si fracasa en una, la vuelve a intentar.",
+   "costNote": "Cada etapa necesita unas pocas versiones de cómo se puede resolver, pero las etapas mismas nunca se multiplican.",
+   "keepSmall": "Da a cada etapa dos maneras de resolverla, no cinco, y usa la misma etapa siguiente para las dos."
+  },
+  "scripted-trajectory-gated-problems": {
+   "name": "Trayectoria guionizada con problemas que bloquean el paso",
+   "plain": "La historia tiene un recorrido fijo bloqueado por acertijos. Resolver cada acertijo abre la parte siguiente, y solo hay dos o tres finales posibles.",
+   "costNote": "La trama se escribe una vez, pero cada acertijo necesita un diseño cuidadoso, pistas y pruebas para que los jugadores no se atasquen.",
+   "keepSmall": "Usa pocos acertijos, haz que cada uno sea justo con pistas claras cerca y limita los finales a dos."
+  },
+  "expressive-choice-spine": {
+   "name": "Elección expresiva sobre una columna lineal",
+   "plain": "La historia sigue un solo camino, pero el jugador elige cómo se sienten y hablan los personajes. Eso cambia el tono y se recuerda, pero no cambia adónde va la historia.",
+   "costNote": "Cada elección añade una o dos líneas alternativas cortas, y todos los caminos vuelven enseguida a la escena compartida.",
+   "keepSmall": "Escribe cada alternativa en una o dos líneas y deja que un solo valor recordado dé color a unas pocas líneas posteriores."
+  },
+  "vignette-structure": {
+   "name": "Estructura de viñetas",
+   "plain": "La historia se cuenta en capítulos. Las elecciones solo se ramifican dentro de un capítulo, y cada capítulo termina en el mismo punto, recordando solo las pocas cosas que importan después.",
+   "costNote": "Las ramas se quedan dentro de un capítulo, así que el trabajo crece con el número de capítulos, no con cada elección.",
+   "keepSmall": "Decide al principio qué dos o tres cosas recordará cada capítulo e ignora todo lo demás entre capítulos."
+  },
+  "cut-scene-alternation": {
+   "name": "Alternancia con escenas cinemáticas",
+   "plain": "El jugador juega una sección corta, luego ve una escena que no puede controlar y que hace avanzar la trama, después vuelve a jugar, y así sucesivamente.",
+   "costNote": "La trama se escribe una vez como escenas fijas. Las secciones de juego añaden actividades, pero no ramas nuevas de la historia.",
+   "keepSmall": "Mantén cortas las escenas fijas y deja que las secciones de juego reutilicen el mismo lugar con pequeñas actividades opcionales."
+  },
+  "time-cave": {
+   "name": "Cueva del tiempo (árbol ramificado)",
+   "plain": "Cada elección divide la historia en caminos nuevos que nunca vuelven a encontrarse, así que el jugador llega a uno de muchos finales muy distintos.",
+   "costNote": "Cada elección duplica el número de escenas que debes escribir. Con solo tres niveles de elecciones ya necesitas ocho finales.",
+   "keepSmall": "Limítala a tres o cuatro niveles de elecciones y haz escenas cortas para que muchos finales sigan siendo posibles de escribir."
+  },
+  "delta": {
+   "name": "Delta",
+   "plain": "Desde un punto de partida, la historia se extiende cada vez más hacia lugares o escenas opcionales, como un río que se divide en muchos brazos, y ninguno es obligatorio.",
+   "costNote": "Cada rama nueva añade escenas, pero como son opcionales y cortas, puedes dejar de añadir cuando quieras.",
+   "keepSmall": "Escribe por completo los tres primeros brazos y luego añade pequeñas escenas opcionales solo donde un lector querría naturalmente más."
+  },
+  "sieve": {
+   "name": "Criba",
+   "plain": "Unas pocas capas de elecciones clasifican a cada jugador en una de varias secciones, y luego el jugador lee la sección que corresponde a sus elecciones.",
+   "costNote": "Las elecciones se ramifican, pero algunas llevan a la misma sección, así que escribes menos secciones que caminos.",
+   "keepSmall": "Haz que caminos distintos lleven a la misma sección cuando sea posible, para tener solo tres o cuatro secciones que escribir."
+  },
+  "final-choice-fork": {
+   "name": "Bifurcación en la elección final",
+   "plain": "Todos los jugadores comparten la historia completa hasta una última decisión al final, que elige uno de varios finales.",
+   "costNote": "Escribes una historia más unos pocos finales. El costo es bajo, pero los jugadores pueden sentir que las elecciones anteriores no importaron.",
+   "keepSmall": "Haz que la elección final surja de lo que pasó en la historia, para que unos pocos finales se sientan merecidos."
+  },
+  "branch-and-bottleneck": {
+   "name": "Rama y cuello de botella",
+   "plain": "La historia se divide en caminos distintos y luego se une otra vez en sucesos clave que todos viven, mientras el juego recuerda las elecciones anteriores para cambiar lo que viene después.",
+   "costNote": "Las ramas son cortas y siempre se reúnen, así que el trabajo crece de forma constante. Los valores recordados te permiten mostrar diferencias sin escribir caminos enteros nuevos.",
+   "keepSmall": "Limita cada rama a una o dos escenas antes de que se reúna, y muestra las consecuencias con unas pocas líneas cambiadas en las escenas compartidas."
+  },
+  "split-join": {
+   "name": "División y unión (diamante)",
+   "plain": "Una elección divide la historia en dos caminos cortos que luego se encuentran otra vez en la misma escena. Es una pieza básica pequeña que se usa dentro de historias más grandes.",
+   "costNote": "Cada división añade un segundo camino corto, pero los dos terminan en el mismo lugar, así que el costo sigue siendo bajo.",
+   "keepSmall": "Haz que los dos caminos tengan la misma longitud y lleguen a la escena de unión con un ánimo parecido, para que una sola escena sirva para ambos."
+  },
+  "invisible-bottleneck": {
+   "name": "Cuello de botella invisible",
+   "plain": "La historia se divide en caminos separados que nunca vuelven a unirse, pero cada camino está escrito para llegar a una situación y a unas elecciones parecidas, así que se sienten conectados.",
+   "costNote": "Cada camino se escribe completo, porque no se comparte nada. Hacer coincidir sus formas ayuda a planificar, pero no reduce la escritura.",
+   "keepSmall": "Usa el mismo esquema para cada camino y cambia solo los detalles, para poder escribir rápido el segundo camino a partir del primero."
+  },
+  "sorting-hat": {
+   "name": "Sombrero seleccionador (ruta común hacia rutas de personajes)",
+   "plain": "Todos empiezan con una apertura compartida. Cerca de su final, una decisión envía al jugador a una de varias rutas separadas, cada una casi una historia en línea recta.",
+   "costNote": "Cada ruta es casi una historia corta completa, así que el trabajo crece con cada ruta que añades.",
+   "keepSmall": "Empieza con dos rutas, no cinco, y mantén cada ruta como una línea recta sin más ramas."
+  },
+  "vn-early-branching": {
+   "name": "Línea recta con ramificación temprana",
+   "plain": "Tras una apertura compartida corta, la historia se divide pronto en rutas muy distintas que siguen dividiéndose y nunca vuelven a encontrarse.",
+   "costNote": "La mayor parte de la historia está en rutas separadas, así que casi cada escena se escribe solo para algunos jugadores.",
+   "keepSmall": "Mantén cortas las rutas y limita las divisiones posteriores a una elección rápida entre un final bueno y uno malo."
+  },
+  "vn-late-branching": {
+   "name": "Línea recta con ramificación tardía",
+   "plain": "Casi toda la historia es común a todos. Las pequeñas elecciones del camino se suman en silencio, y solo al final deciden qué final recibe el jugador.",
+   "costNote": "La larga historia compartida se escribe una vez. Solo los finales son distintos, más pequeñas reacciones a las elecciones del camino.",
+   "keepSmall": "Sigue solo uno o dos números a lo largo de la historia compartida y escribe un final para cada resultado probable."
+  },
+  "ladder-structure": {
+   "name": "Estructura en escalera",
+   "plain": "La historia principal va del principio al final. En algunos puntos, el jugador puede salir hacia una ruta lateral con su propio final, o seguir hasta el final principal.",
+   "costNote": "La línea principal se escribe una vez, y cada ruta lateral añade un final corto aparte. El trabajo crece de forma constante a medida que añades peldaños.",
+   "keepSmall": "Haz que cada ruta lateral sea un epílogo corto de dos o tres escenas, no una historia completa."
+  },
+  "act-split-mirrored": {
+   "name": "División por actos con actos paralelos",
+   "plain": "A mitad de la historia, una gran elección la divide en dos campañas distintas que avanzan en paralelo hacia dos finales separados, a menudo en los mismos lugares pero con sucesos distintos.",
+   "costNote": "Después de la división escribes dos secciones grandes, así que la segunda mitad cuesta el doble.",
+   "keepSmall": "Reutiliza los mismos lugares y personajes en las dos mitades, y cambia solo el bando en el que estás."
+  },
+  "quest": {
+   "name": "Búsqueda",
+   "plain": "El jugador elige entre unas pocas rutas separadas, cada una formada por escenas pequeñas conectadas, y después las rutas se juntan hacia uno o unos pocos finales de victoria.",
+   "costNote": "Cada ruta es su propio grupo pequeño de escenas, pero las rutas se reúnen antes del final, así que los finales se comparten.",
+   "keepSmall": "Usa dos rutas que se encuentren en una escena final compartida, y pon la mayor variedad dentro de cada grupo pequeño."
+  },
+  "funnel": {
+   "name": "Embudo",
+   "plain": "El jugador empieza con muchas opciones distintas, pero los caminos se estrechan paso a paso hasta que todos llegan al mismo final único.",
+   "costNote": "Solo la primera parte es variada. Los caminos se juntan pronto, y el final se escribe una vez.",
+   "keepSmall": "Pon la variedad al principio, junta los caminos después de una o dos escenas y dedica tu esfuerzo al final compartido."
+  },
+  "hourglass": {
+   "name": "Reloj de arena",
+   "plain": "La historia empieza con varios caminos, luego todos pasan por un suceso central compartido, y después la historia se abre otra vez en varios finales.",
+   "costNote": "La apertura y los finales tienen unas pocas ramas cada uno, pero la parte central compartida evita que se multipliquen.",
+   "keepSmall": "Haz que el suceso central sea lo bastante fuerte para seguir a cualquier apertura, así solo tendrás que escribirlo una vez."
+  },
+  "overview-and-tour": {
+   "name": "Resumen y recorrido",
+   "plain": "El jugador elige entre un camino de resumen corto y un camino más largo y detallado que cubren lo mismo, y los dos llegan a la misma escena siguiente.",
+   "costNote": "Escribes el mismo contenido dos veces, una corta y otra larga. Los dos terminan en el mismo lugar.",
+   "keepSmall": "Escribe primero el recorrido largo y luego haz el resumen conservando una frase de cada parte."
+  },
+  "delayed-branching": {
+   "name": "Ramificación diferida",
+   "plain": "Las elecciones no cambian la historia enseguida. En cambio, modifican números en segundo plano, y esos números deciden cómo resulta un momento posterior.",
+   "costNote": "Las escenas son casi todas compartidas. El trabajo extra está en los momentos posteriores, que deben revisar los números y mostrar resultados distintos.",
+   "keepSmall": "Usa uno o dos números y revísalos solo en unos pocos momentos importantes, no en cada escena."
+  },
+  "hub-and-spoke": {
+   "name": "Centro y radios (anémona de mar)",
+   "plain": "El jugador vuelve una y otra vez a un lugar central y desde allí elige qué aventura corta hacer después, en cualquier orden.",
+   "costNote": "Cada radio es una historia corta aparte, así que el trabajo crece con cada radio que añades. Los radios no se multiplican entre sí.",
+   "keepSmall": "Escribe cada radio como una escena corta e independiente, y no dejes que importe el orden de los radios."
+  },
+  "hub-final-exam": {
+   "name": "Centro con examen final convergente",
+   "plain": "El jugador elige misiones opcionales desde una base central. Al final, una secuencia final comprueba qué misiones se hicieron y decide, persona por persona, cómo resulta el desenlace.",
+   "costNote": "Cada misión es una historia propia, y el desenlace necesita versiones distintas para cada aliado según lo que se hizo.",
+   "keepSmall": "Usa tres o cuatro aliados, da una misión a cada uno y escribe el momento final de cada aliado en solo dos versiones: preparado o no preparado."
+  },
+  "open-acts-one-way-gates": {
+   "name": "Actos abiertos con compuertas de un solo sentido",
+   "plain": "La historia tiene unas pocas zonas grandes para explorar libremente, una por acto. Cuando el jugador cruza la puerta hacia la zona siguiente, ya no puede volver.",
+   "costNote": "Cada acto es una pequeña zona abierta llena de escenas opcionales. Como las puertas son de un solo sentido, nunca tienes que gestionar el regreso a un acto anterior.",
+   "keepSmall": "Usa dos o tres actos con tres escenas opcionales cada uno, y avisa claramente al jugador antes de cada puerta de un solo sentido."
+  },
+  "anthology-hub": {
+   "name": "Centro de antología (viñetas dentro de un marco)",
+   "plain": "El jugador se mueve por un lugar que sirve de marco, como una casa, y cada habitación abre una pequeña historia independiente que termina volviendo al marco.",
+   "costNote": "Cada historia pequeña es separada y corta, así que el trabajo crece de historia en historia.",
+   "keepSmall": "Escribe cada historia interior en dos o tres escenas y usa el marco para conectarlas con un hilo sencillo."
+  },
+  "loop-and-grow": {
+   "name": "Bucle que crece (espiral)",
+   "plain": "La historia vuelve una y otra vez al mismo punto, como un día o una rutina, pero en cada vuelta algo ha cambiado, así que se abren opciones nuevas y se cierran otras.",
+   "costNote": "Las mismas pocas escenas se reutilizan en cada vuelta. El trabajo extra es escribir lo que cambia a medida que crecen los valores recordados.",
+   "keepSmall": "Usa un bucle corto de tres o cuatro escenas y cambia solo una o dos líneas de cada escena en cada pasada."
+  },
+  "ouroboros": {
+   "name": "Uróboros (ciclo cerrado)",
+   "plain": "La historia es un círculo: cada escena lleva a la siguiente y la última vuelve a la primera, así que el jugador la relee y la ve de otra manera.",
+   "costNote": "Solo hay una cadena fija de escenas. Lo difícil es que el final encaje perfectamente con el principio.",
+   "keepSmall": "Escribe juntas la primera y la última escena, para que la unión entre ellas sea clara y el lector sienta el círculo."
+  },
+  "cycle": {
+   "name": "Ciclo",
+   "plain": "El jugador vuelve a una escena que ya ha visto y, esta vez, sale de ella por un camino nuevo que antes no estaba abierto.",
+   "costNote": "Las escenas se reutilizan en el regreso. Solo añades la nueva salida y quizá una línea cambiada.",
+   "keepSmall": "Haz que la segunda visita a una escena sea distinta por un detalle claro, para que el jugador note la nueva salida."
+  },
+  "joyces-cycle": {
+   "name": "Ciclo de Joyce",
+   "plain": "El jugador vuelve a recorrer un camino ya leído, y las palabras son exactamente las mismas, pero lo que aprendió la primera vez hace que signifiquen otra cosa.",
+   "costNote": "Las escenas se escriben una sola vez y se leen dos. La habilidad está en escribir líneas que cambian de sentido después de un descubrimiento.",
+   "keepSmall": "Planifica primero un descubrimiento clave y luego escribe las escenas anteriores para que algunas líneas se lean distinto cuando ya se conoce."
+  },
+  "douglas-cycle": {
+   "name": "Ciclo de Douglas",
+   "plain": "Cerca del final, el jugador entra en un pequeño círculo de escenas sin salida. Dar otra vuelta indica que la historia, o esta parte de ella, ha terminado.",
+   "costNote": "Solo necesita unas pocas escenas cortas enlazadas en anillo. El trabajo está en que el bucle se sienta tranquilo y definitivo.",
+   "keepSmall": "Usa tres o cuatro escenas muy cortas para el círculo final y deja que su repetición tranquila haga el trabajo."
+  },
+  "web-ring": {
+   "name": "Anillo web (webring)",
+   "plain": "Varias historias o sitios completos se enlazan en un gran círculo, cada uno con un enlace de entrada y otro de salida, para que los lectores puedan recorrerlos todos.",
+   "costNote": "Cada pieza del anillo es una obra completa, pero los enlaces entre ellas son sencillos. A menudo varios autores se reparten el trabajo.",
+   "keepSmall": "Invita a otros escritores a hacer una pieza cada uno y acuerden un pequeño tema común para enlazarlas."
+  },
+  "contour": {
+   "name": "Contorno",
+   "plain": "La historia forma pequeños grupos de escenas muy enlazadas donde el jugador se mueve libremente, con solo unos pocos enlaces entre un grupo y el siguiente.",
+   "costNote": "Cada grupo es un conjunto pequeño de escenas. Los enlaces dentro de un grupo deben tener sentido en cualquier orden, lo que requiere cierta planificación.",
+   "keepSmall": "Construye cada grupo en torno a un lugar o un tema y usa un solo enlace para pasar de un grupo a otro."
+  },
+  "mobius-loop": {
+   "name": "Bucle de Möbius",
+   "plain": "La historia recorre dos veces los mismos sucesos: la segunda vez el jugador ve su otra cara, como el punto de vista de otro personaje, y luego vuelve a la primera cara.",
+   "costNote": "Escribes cada suceso dos veces, una desde cada lado. Los dos lados deben encajar con exactitud.",
+   "keepSmall": "Usa solo tres o cuatro sucesos y escribe los dos lados de cada uno al mismo tiempo, para que coincidan."
+  },
+  "carousel": {
+   "name": "Carrusel",
+   "plain": "La historia se repite según un calendario, como un trimestre escolar: el jugador elige escenas cortas cada semana y, al final, una escena final cierra el trimestre y vuelve a empezar el calendario.",
+   "costNote": "Escribes un conjunto de escenas pequeñas para el trimestre más unas pocas escenas finales. Puedes añadir más escenas al conjunto en cualquier momento.",
+   "keepSmall": "Empieza con una escena por semana y dos escenas finales, y añade más escenas semanales después si los jugadores quieren variedad."
+  },
+  "knowledge-gated-time-loop": {
+   "name": "Bucle temporal con compuertas de conocimiento",
+   "plain": "El mundo se reinicia después de un tiempo fijo y todo vuelve a como estaba, excepto lo que el jugador ha aprendido; saber más es la única manera de avanzar.",
+   "costNote": "El mundo se reutiliza en cada bucle, pero cada escena debe reaccionar a muchas combinaciones de lo que el jugador quizá ya sabe.",
+   "keepSmall": "Haz un mundo pequeño, con tres o cuatro hechos clave que aprender, y deja que cada hecho abra exactamente una puerta nueva."
+  },
+  "knowledge-only-loop": {
+   "name": "Bucle de solo conocimiento (bucle del Día de la Marmota)",
+   "plain": "Una situación pequeña, como una tarde, se repite una y otra vez. Solo el personaje principal y el jugador recuerdan los bucles anteriores, y se abren elecciones nuevas cuando saben algo nuevo.",
+   "costNote": "El conjunto de escenas es pequeño y se reutiliza, pero cada escena necesita líneas extra para lo que el jugador pueda saber.",
+   "keepSmall": "Limita el bucle a unas pocas escenas en un solo lugar y escribe una línea nueva por escena para cada hecho importante."
+  },
+  "timed-schedule-loop": {
+   "name": "Bucle con horarios",
+   "plain": "La historia repite los mismos pocos días, y los personajes siguen horarios fijos. Cuando se acaba el tiempo, el jugador vuelve a empezar, pero conserva algunas cosas permanentes que consiguió antes.",
+   "costNote": "Cada personaje necesita un horario completo, y las escenas deben tener sentido en muchos momentos distintos del día.",
+   "keepSmall": "Usa tres personajes con tres franjas horarias cada uno, y limita los desbloqueos permanentes a dos o tres objetos."
+  },
+  "collective-rule-loop": {
+   "name": "Bucle de regla colectiva",
+   "plain": "Una pequeña comunidad repite los mismos días, y si alguien rompe una regla compartida todo vuelve a empezar. El mejor final exige que el jugador investigue a fondo.",
+   "costNote": "Cada habitante necesita su propia historia y su propio secreto, y cualquiera puede provocar un reinicio, así que hay mucho que seguir.",
+   "keepSmall": "Usa cuatro habitantes, da un secreto a cada uno y haz que solo dos puedan romper la regla."
+  },
+  "space-time-grid-loop": {
+   "name": "Bucle de cuadrícula espacio-temporal",
+   "plain": "Un día se divide en franjas de tiempo repartidas en varios lugares. El día se repite una y otra vez y, tras muchos intentos, el jugador planifica un recorrido perfecto por lugares y momentos.",
+   "costNote": "Necesitas una escena para muchos pares de lugar y momento, y deben conectarse de forma coherente.",
+   "keepSmall": "Usa como mucho tres lugares y cuatro franjas de tiempo, y deja vacíos algunos pares con una línea corta de «aquí no pasa nada»."
+  },
+  "roguelite-narrative-loop": {
+   "name": "Bucle narrativo roguelite",
+   "plain": "Cada vez que el jugador fracasa en una partida, vuelve a una base, y la historia avanza mediante conversaciones allí que dependen de lo ocurrido hasta el momento.",
+   "costNote": "Escribes un gran conjunto de conversaciones cortas en la base, cada una asociada a situaciones distintas, para que los jugadores sigan viendo conversaciones nuevas.",
+   "keepSmall": "Escribe unas pocas conversaciones para cada una de un puñado de situaciones, más una línea general de reserva para cada personaje."
+  },
+  "re-encounter-loop": {
+   "name": "Bucle de reencuentro",
+   "plain": "Cada ronda de la historia repite la misma situación inicial, pero cómo terminó la ronda anterior cambia lo que pasa en la siguiente.",
+   "costNote": "Las mismas escenas iniciales se reutilizan, pero cada ronda necesita versiones nuevas que respondan a los finales anteriores.",
+   "keepSmall": "Planifica solo tres rondas y cambia un detalle claro de la situación inicial en cada una."
+  },
+  "reset-to-earlier": {
+   "name": "Reinicio a un punto anterior",
+   "plain": "Cuando el jugador llega a un final malo, la historia no se detiene: lo envía a un punto anterior para que lo intente otra vez.",
+   "costNote": "Los finales malos son cortos y hacen volver al jugador, así que solo añades una escena pequeña por cada error.",
+   "keepSmall": "Limita cada final malo a unas pocas líneas que sugieran una elección mejor y luego envía al jugador de vuelta."
+  },
+  "complete-graph": {
+   "name": "Grafo completo (todo conecta con todo)",
+   "plain": "Cada escena enlaza directamente con todas las demás, así que el jugador puede ir a cualquier lugar, en cualquier momento y en cualquier orden.",
+   "costNote": "Cada escena se escribe una vez, pero debe tener sentido sin importar qué escena vino antes.",
+   "keepSmall": "Escribe cada escena para que se sostenga sola y usa pocas escenas, porque los enlaces crecen rápido a medida que añades más."
+  },
+  "network": {
+   "name": "Red",
+   "plain": "Las escenas se enlazan libremente, con bucles y varias maneras de llegar al mismo lugar, así que ningún recorrido único controla el orden en que el jugador encuentra las cosas.",
+   "costNote": "Cada escena se escribe una vez, pero debes comprobar que cada recorrido por los enlaces siga teniendo sentido.",
+   "keepSmall": "Dibuja primero tus enlaces en papel y da a cada escena un propósito claro, para que el lector nunca se sienta perdido."
+  },
+  "maze": {
+   "name": "Laberinto",
+   "plain": "El jugador busca una salida entre callejones sin salida y bucles, así que moverse por la historia se siente como resolver un acertijo.",
+   "costNote": "Cada sala es corta, pero el laberinto debe diseñarse y probarse para que sea difícil pero justo.",
+   "keepSmall": "Usa unas diez salas cortas, da a cada una un detalle fácil de recordar y añade pequeñas pistas que señalen la salida."
+  },
+  "open-map": {
+   "name": "Mapa abierto",
+   "plain": "La historia ocurre en un conjunto fijo de lugares entre los que el jugador puede viajar en cualquier dirección, tantas veces como quiera, mientras avanza hacia un objetivo.",
+   "costNote": "Cada lugar se escribe una vez, pero debe responder a visitas en cualquier orden y a muchas visitas repetidas.",
+   "keepSmall": "Usa cinco o seis lugares y da a cada uno una escena principal más una línea corta para las visitas repetidas."
+  },
+  "action-space": {
+   "name": "Espacio de acción (vagabundeo épico, mundo narrativo)",
+   "plain": "El jugador recorre un mundo abierto de lugares, cada uno con sus propias aventuras pequeñas, y no hay una trama principal que los una.",
+   "costNote": "Cada lugar necesita sus propias aventuras, y no hay una trama principal que reutilizar. Puedes seguir añadiendo lugares todo el tiempo que quieras.",
+   "keepSmall": "Empieza con tres o cuatro lugares con una aventura corta cada uno, y añade otros nuevos solo cuando el primer grupo funcione."
+  },
+  "plain": {
+   "name": "Llanura",
+   "plain": "Empiezas en un espacio abierto donde todas las escenas cortas están disponibles a la vez. Las visitas en cualquier orden, y ninguna escena lleva a otra.",
+   "costNote": "Cada escena se escribe una vez y se sostiene sola. Añadir una escena añade un texto más y nada más.",
+   "keepSmall": "Empieza con cuatro o cinco escenas que tengan sentido por sí solas, y evita escribir escenas que dependan de otra."
+  },
+  "tangle": {
+   "name": "Maraña (rizoma)",
+   "plain": "Cada página ofrece varios enlaces, pero casi no dan pistas de adónde llevan. Vagas y te sientes perdido, y eso es parte de la experiencia.",
+   "costNote": "Cada página es corta y los enlaces no necesitan una lógica cuidadosa. El verdadero trabajo es que la confusión tenga sentido, no escribir más texto.",
+   "keepSmall": "Usa una maraña pequeña de cinco a ocho páginas dentro de una historia más clara, y da al lector una salida clara."
+  },
+  "neighborhood": {
+   "name": "Vecindario",
+   "plain": "Las páginas se agrupan en zonas pequeñas, como habitaciones o barrios. Cada zona tiene una página principal a la que vuelves, y las páginas principales se conectan entre sí.",
+   "costNote": "Cada página nueva pertenece a una zona y solo enlaza con la página principal de esa zona. Añadir una zona añade una página principal y unas pocas páginas pequeñas.",
+   "keepSmall": "Usa dos o tres zonas con dos o tres páginas cada una, y da a cada zona un aspecto o un tema claro para que los lectores sepan dónde están."
+  },
+  "travel-graph-resource-clock": {
+   "name": "Grafo de viaje con reloj de recursos",
+   "plain": "Viajas por un mapa y eliges cada vez el siguiente lugar. Cada viaje cuesta tiempo y dinero, y el recorrido termina cuando se acaban.",
+   "costNote": "Cada lugar necesita sus propias escenas, y cada escena debe funcionar sin importar de dónde venga el viajero. Un solo recorrido muestra solo una parte pequeña de todo lo escrito.",
+   "keepSmall": "Usa cinco o seis lugares y un solo recurso, como los días que quedan, y escribe cada lugar sin suponer nunca qué pasó antes."
+  },
+  "lattice-grid": {
+   "name": "Retícula (saltos en cuadrícula)",
+   "plain": "La historia avanza paso a paso por filas de escenas. En cada paso te quedas en tu fila o pasas a una fila vecina.",
+   "costNote": "El número de escenas es el número de filas por el de pasos, así que crece de forma constante. Los caminos se cruzan y comparten escenas, lo que ahorra escritura.",
+   "keepSmall": "Usa tres filas y tres o cuatro pasos, y haz que cada fila sea un ánimo o una situación clara para que las escenas compartidas sean fáciles de escribir."
+  },
+  "combinatorial-shuffle": {
+   "name": "Baraja mezclada (impreso combinatorio)",
+   "plain": "La historia es un conjunto de páginas sueltas o cartas que se mezclan antes de leer. Las lees de corrido y el orden es distinto cada vez.",
+   "costNote": "Cada carta se escribe una vez y no hay elecciones. Lo difícil es que cada carta tenga sentido en cualquier posición.",
+   "keepSmall": "Escribe de cinco a ocho cartas cortas, cada una un momento completo, y evita palabras como «luego» o «después» que suponen un orden."
+  },
+  "combinatorial-matrix": {
+   "name": "Selección a partir de una matriz",
+   "plain": "Construyes un texto eligiendo una pieza de cada columna de opciones. Cualquier pieza encaja con cualquier otra, así que unas pocas piezas forman muchos textos distintos.",
+   "costNote": "Solo escribes unas pocas piezas por columna, pero el número de textos posibles se multiplica. Cada pieza debe encajar con todas sus vecinas.",
+   "keepSmall": "Usa tres columnas de tres piezas cada una, y mantén la misma gramática y el mismo ritmo dentro de una columna para que cualquier pieza encaje."
+  },
+  "metroidbrainia": {
+   "name": "Progresión con compuertas de conocimiento (metroidbrainia)",
+   "plain": "Exploras un mundo lleno de lugares cerrados. No se abren porque encuentres una llave, sino porque aprendes algo, como un código o una regla oculta.",
+   "costNote": "Cada zona se escribe una vez, pero cada cerradura y cada pista deben planificarse juntas. Los jugadores pueden aprender las cosas en cualquier orden, así que hay que probar cada pista.",
+   "keepSmall": "Usa dos o tres conocimientos, cada uno de los cuales abre una puerta, y anota dónde está cada pista y qué puerta abre."
+  },
+  "quality-based-narrative": {
+   "name": "Narrativa basada en cualidades (fragmentos narrativos, módulos flotantes)",
+   "plain": "No hay un camino fijo. La historia está formada por muchas escenas pequeñas, y cada una aparece en tu menú solo cuando tus números, como habilidades o confianza, son lo bastante altos.",
+   "costNote": "Cada escena pequeña es barata, pero una historia satisfactoria necesita muchas. También debes llevar la cuenta de qué números abren qué escenas.",
+   "keepSmall": "Usa solo dos o tres números, escribe de diez a quince escenas pequeñas y añade una escena nueva cada vez que un número alcance un nivel nuevo."
+  },
+  "salience-based": {
+   "name": "Selección por relevancia",
+   "plain": "Es el juego, no tú, quien elige lo que dice un personaje. Observa lo que está pasando y elige la línea que mejor encaja con el momento.",
+   "costNote": "Escribes muchas líneas cortas, cada una con condiciones. Unas pocas líneas generales cubren la mayoría de los momentos, y las líneas especiales se añaden poco a poco con el tiempo.",
+   "keepSmall": "Escribe primero las líneas generales para que siempre haya algo que decir, y luego añade unas pocas líneas muy específicas que premien a los jugadores atentos."
+  },
+  "waypoint-narrative": {
+   "name": "Narrativa de puntos de paso",
+   "plain": "En una conversación, un personaje lleva poco a poco la charla hacia algo que quiere decir. Puedes desviar la charla, pero siempre encuentra el modo de volver.",
+   "costNote": "Escribes temas y puentes cortos entre ellos. Cada tema nuevo añade unos pocos enlaces, pero también necesitas líneas de reserva para cuando la charla se desvía.",
+   "keepSmall": "Usa de seis a ocho temas y un tema objetivo, y da a cada tema al menos un puente que acerque al objetivo."
+  },
+  "goal-pathfinding-selection": {
+   "name": "Búsqueda de fragmentos narrativos guiada por objetivos (especificación de historia)",
+   "plain": "La computadora sabe adónde debe llegar la historia. Después de cada una de tus acciones, busca la siguiente escena que todavía lleve hacia ese final.",
+   "costNote": "Escribes un conjunto grande de escenas, cada una con condiciones y resultados claros, además de los objetivos. La búsqueda solo funciona si hay suficientes escenas para formar muchos recorridos.",
+   "keepSmall": "Fija un objetivo, escribe dos recorridos distintos de tres escenas cada uno y comprueba que la computadora siempre pueda llegar al objetivo."
+  },
+  "weighted-deck": {
+   "name": "Baraja ponderada (narrativa de reparto de cartas)",
+   "plain": "Los sucesos de la historia son como cartas de una baraja. Se reparte una carta, la respondes, y tu respuesta cambia qué cartas es probable que salgan después.",
+   "costNote": "Cada carta es corta y tiene dos respuestas. Necesitas muchas cartas para que el reparto siga siendo fresco, además de reglas sobre qué cartas se vuelven más probables.",
+   "keepSmall": "Sigue solo dos números, escribe unas veinte cartas y deja que algunas cartas se vuelvan muy probables cuando un número esté alto o bajo."
+  },
+  "random-selection-pool": {
+   "name": "Conjunto de selección aleatoria",
+   "plain": "En cada paso, el juego elige al azar una escena entre las que están permitidas en ese momento. Nunca sabes qué suceso vendrá después.",
+   "costNote": "Cada escena es corta e independiente. Necesitas suficientes escenas para que las repeticiones sean raras, y cada una debe tener sentido después de cualquier otra.",
+   "keepSmall": "Escribe de diez a quince sucesos cortos con condiciones sencillas, y deja que unos pocos sucesos raros aparezcan solo después de que pase algo concreto."
+  },
+  "drama-manager-beats": {
+   "name": "Gestor dramático con pulsos",
+   "plain": "Un director oculto observa lo que haces y elige la siguiente escena corta para que el drama suba y luego se calme, como en una obra de teatro bien construida.",
+   "costNote": "Escribes muchas escenas pequeñas para cada etapa de tensión, además de las reglas del director. Cada escena debe encajar en muchos momentos distintos.",
+   "keepSmall": "Usa tres etapas (calma, conflicto, alivio), escribe tres escenas para cada una y deja que un solo número de tensión elija entre ellas."
+  },
+  "generative-planner": {
+   "name": "Planificador generativo con reparación de la historia",
+   "plain": "La computadora planifica la trama por delante de ti. Si haces algo que rompe el plan, crea rápidamente un plan nuevo que aún llegue a un final.",
+   "costNote": "Debes describir cada acción, lo que necesita y sus resultados para que la computadora pueda planificar. Escribir para todos los planes nuevos que podría crear es una tarea grande.",
+   "keepSmall": "Planifica un objetivo corto con cuatro pasos y escribe solo uno o dos recorridos de reserva para las formas más probables en que un jugador rompa el plan."
+  },
+  "emergent-simulation": {
+   "name": "Simulación emergente (red de posibilidades de acción)",
+   "plain": "No hay una trama escrita. Las personas y los objetos siguen reglas sencillas, y las historias surgen solas de cómo se afectan entre sí.",
+   "costNote": "Escribes reglas y reacciones cortas en lugar de escenas. Lograr que las reglas produzcan historias que importen a la gente requiere muchas pruebas.",
+   "keepSmall": "Empieza con tres personajes, tres objetos y un número compartido, y escribe una línea corta para cada cosa que pueden hacer."
+  },
+  "ai-storyteller": {
+   "name": "Narrador de IA (director de ritmo sobre una simulación)",
+   "plain": "Un narrador oculto observa cómo va tu mundo y envía sucesos para mantenerlo interesante, alternando momentos tranquilos y momentos difíciles.",
+   "costNote": "Escribes un conjunto de sucesos más las reglas de cuándo se envía cada uno. Cada suceso debe funcionar en muchas situaciones distintas.",
+   "keepSmall": "Escribe unos doce sucesos divididos en fáciles, difíciles y tranquilos, y usa una regla sencilla: después de un suceso difícil, envía uno tranquilo."
+  },
+  "parametrized-storylets": {
+   "name": "Fragmentos narrativos con parámetros (consulta dinámica)",
+   "plain": "Una escena se escribe como una plantilla con huecos. El juego llena los huecos con personajes o cosas de tu mundo, así que una escena se convierte en muchas.",
+   "costNote": "Una plantilla puede producir muchas escenas, lo que ahorra escritura. Pero cada plantilla debe leerse bien con cualquier nombre u objeto posible.",
+   "keepSmall": "Escribe cinco plantillas con uno o dos huecos cada una, y prueba cada plantilla con cada personaje antes de añadir más."
+  },
+  "database-narrative": {
+   "name": "Narrativa de base de datos (archivo con acceso por consultas)",
+   "plain": "Buscas en una colección de grabaciones o documentos escribiendo palabras. Las piezas no están enlazadas; tú armas la historia en tu cabeza.",
+   "costNote": "Cada fragmento se escribe una vez y no hay enlaces que gestionar. Lo difícil es poner las palabras adecuadas en cada fragmento para que las búsquedas lleven a algún sitio.",
+   "keepSmall": "Escribe de quince a veinte fragmentos cortos, anota las palabras clave de cada uno y asegúrate de que cada hecho importante se pueda encontrar con al menos dos palabras."
+  },
+  "deduction-ledger": {
+   "name": "Registro de deducciones con verificación por lotes",
+   "plain": "Exploras escenas del pasado y completas un cuaderno sobre quién hizo qué. El juego solo te avisa cuando varias respuestas son correctas a la vez, así que adivinar no sirve.",
+   "costNote": "Cada escena se escribe una vez, pero cada hecho debe tener pistas claras escondidas en algún lugar. Planificar y probar las pistas lleva la mayor parte del tiempo.",
+   "keepSmall": "Usa seis personas y tres hechos sobre cada una, y anota para cada hecho exactamente qué escena lo demuestra."
+  },
+  "cloze-deduction-board": {
+   "name": "Tablero de deducción para completar huecos",
+   "plain": "En cada caso exploras un momento congelado para reunir palabras y luego llenas los huecos de un relato escrito. Las partes correctas quedan fijas, y un relato terminado abre el caso siguiente.",
+   "costNote": "Cada caso es una escena más un relato con huecos. Los casos van uno detrás de otro, así que la escritura crece de forma constante.",
+   "keepSmall": "Haz que cada relato tenga tres o cuatro frases cortas con dos huecos cada una, y esconde cada palabra necesaria en un solo lugar claro."
+  },
+  "hidden-story": {
+   "name": "Historia oculta (narrativa arqueológica)",
+   "plain": "Una historia ya ocurrió en el pasado. Exploras un lugar en cualquier orden, y cada descubrimiento te muestra una pieza de esa historia pasada.",
+   "costNote": "La historia pasada se escribe una vez, en orden. Luego repartes sus piezas por distintos lugares, lo que requiere planificación pero no mucho texto extra.",
+   "keepSmall": "Escribe primero la historia pasada como cuatro o cinco sucesos cortos y luego esconde un suceso en cada habitación u objeto."
+  },
+  "narrative-architecture": {
+   "name": "Arquitectura narrativa (mundo de relatos ocultos)",
+   "plain": "Exploras un mundo lleno de pequeñas historias ocultas. Cada lugar guarda su propio relato, contado con objetos y detalles en lugar de una gran trama.",
+   "costNote": "Cada lugar y su relato se escriben una vez y no dependen unos de otros. Añadir un lugar añade una historia pequeña.",
+   "keepSmall": "Elige cuatro o cinco lugares y da a cada uno un relato contado con tres objetos o detalles."
+  },
+  "jigsaw-reconstruction": {
+   "name": "Reconstrucción de rompecabezas",
+   "plain": "Lees trozos de una historia fuera de orden temporal. A medida que lees, deduces qué pasó realmente primero, después y al final.",
+   "costNote": "La historia se escribe una vez. El único trabajo extra es elegir un orden de lectura que siga dando suficientes pistas sobre el orden real.",
+   "keepSmall": "Escribe primero de cinco a siete escenas en orden temporal, luego mézclalas y añade a cada una una fecha o una pequeña pista."
+  },
+  "any-order-collection-gate": {
+   "name": "Compuerta de recolección en cualquier orden (reunir y luego acusar)",
+   "plain": "Reúnes varias cosas en el orden que quieras. Solo cuando las tienes todas se abre el paso final.",
+   "costNote": "Cada objeto es una escena pequeña, más una escena final. No necesitas escribir una versión para cada orden, así que sale barato.",
+   "keepSmall": "Usa tres objetos, haz que cada escena funcione por sí sola y lleva una cuenta sencilla de cuántos objetos tiene el jugador."
+  },
+  "unverifiable-judgement": {
+   "name": "Juicio no verificable con consecuencia diferida",
+   "plain": "En cada capítulo investigas con poco tiempo y luego debes culpar a alguien. El juego nunca te dice si acertaste, pero los capítulos posteriores recuerdan tu elección.",
+   "costNote": "Cada acusación debe llevar a un resultado creíble, y los capítulos posteriores deben reaccionar a cada una. El texto crece con cada persona a la que se puede culpar.",
+   "keepSmall": "Permite dos sospechosos por capítulo, y deja que los capítulos posteriores cambien solo unas pocas líneas según a quién culpaste."
+  },
+  "braided-plot": {
+   "name": "Trama trenzada (vías paralelas con cambios)",
+   "plain": "Varios personajes viven los mismos sucesos en paralelo. Puedes cambiar a otro personaje en el mismo momento, pero los sucesos siguen siendo los mismos.",
+   "costNote": "La vía de cada personaje se escribe una vez de principio a fin. Añadir un personaje añade una vía completa.",
+   "keepSmall": "Usa dos o tres personajes y tres o cuatro momentos compartidos, y planifica la cronología compartida antes de escribir."
+  },
+  "parallel-strands-cross-links": {
+   "name": "Hilos paralelos con enlaces cruzados",
+   "plain": "Dos voces cuentan la historia en dos líneas, una junto a otra. Cada pasaje enlaza con su pareja en la otra voz, así que puedes leer de corrido o saltar de un lado a otro.",
+   "costNote": "Escribes dos historias lineales de la misma longitud. Cada pasaje nuevo necesita una pareja en el otro hilo, pero no hay ramificación.",
+   "keepSmall": "Escribe los dos hilos con el mismo número de pasajes y haz que cada pareja se responda o se refleje."
+  },
+  "time-block-braid": {
+   "name": "Trenza de bloques de tiempo con varios protagonistas",
+   "plain": "Varios personajes viven la misma hora. Cambias de uno a otro, y la hora siguiente solo se abre cuando todos la superan sin peligro.",
+   "costNote": "Cada personaje necesita escenas para cada hora, y los enlaces entre ellos deben probarse con cuidado. Cada conexión nueva entre personajes añade casos nuevos que escribir.",
+   "keepSmall": "Usa dos personajes y dos horas, con solo uno o dos momentos en los que un personaje afecta al otro."
+  },
+  "survivor-vector-braid": {
+   "name": "Trenza de varios protagonistas con muerte permanente",
+   "plain": "La historia pasa de uno a otro de varios personajes principales, y cualquiera de ellos puede perderse por el camino. El final depende de quién sigue contigo.",
+   "costNote": "Cada escena posterior debe funcionar con o sin cada personaje. Con muchos personajes, el número de combinaciones crece muy rápido.",
+   "keepSmall": "Usa tres personajes, deja que cada uno pueda salir solo en uno o dos puntos y da a cada uno una línea final corta en lugar de una escena completa."
+  },
+  "counterpoint": {
+   "name": "Contrapunto",
+   "plain": "Dos voces se turnan para contar la historia. Cada parte contesta o responde a la anterior, como en una conversación.",
+   "costNote": "Es una línea recta de pasajes sin elecciones. El oficio está en que cada voz sea clara y cada respuesta tenga sentido.",
+   "keepSmall": "Escribe de seis a diez pasajes cortos y da a cada voz una manera de hablar claramente distinta."
+  },
+  "mirrorworld": {
+   "name": "Mundo espejo",
+   "plain": "Junto a la historia principal corre una segunda historia en otra voz que la repite, la exagera o se burla de ella. Puedes pasar a ella en ciertos puntos.",
+   "costNote": "Escribes la historia principal más una segunda historia más corta. La segunda historia es opcional para los lectores, así que puede ser pequeña.",
+   "keepSmall": "Refleja solo tres o cuatro momentos clave y mantén los pasajes del espejo cortos y juguetones."
+  },
+  "rashomon": {
+   "name": "Rashomon (versiones en torno a un suceso central)",
+   "plain": "Un suceso se cuenta varias veces por distintas personas. Eliges qué versión escuchar, vuelves para elegir otra, y ninguna versión se declara verdadera.",
+   "costNote": "Cada versión es una historia corta sobre el mismo suceso. Añadir un narrador añade una versión y nada más.",
+   "keepSmall": "Usa tres narradores y un suceso pequeño, y haz que cada versión revele un detalle distinto."
+  },
+  "token-net-sync-barriers": {
+   "name": "Red de fichas con barreras de sincronización",
+   "plain": "Cada jugador avanza por sus propias escenas. Una escena compartida empieza solo cuando han llegado suficientes jugadores y se cumplen sus condiciones.",
+   "costNote": "Cada jugador necesita sus propias escenas, y las escenas compartidas deben funcionar para cada manera en que puedan llegar los jugadores. Además, probar con personas reales es lento.",
+   "keepSmall": "Usa dos jugadores, un punto de encuentro compartido y una sola elección después de él."
+  },
+  "matchmaking-then-braid": {
+   "name": "Emparejamiento y luego trenza (sombrero seleccionador para dos jugadores)",
+   "plain": "Dos jugadores empiezan juntos. Lo que cada uno hace al principio decide su papel; luego sus historias se separan y vuelven a encontrarse en escenas compartidas.",
+   "costNote": "Cada papel necesita sus propias escenas, y las escenas compartidas deben funcionar para cada pareja de papeles. Más papeles significa muchas más combinaciones.",
+   "keepSmall": "Usa solo dos papeles, una apertura compartida y una escena de encuentro compartida."
+  },
+  "parallel-split-cross-effects": {
+   "name": "División paralela con efectos cruzados y elecciones ocultas",
+   "plain": "Dos jugadores juegan partes separadas al mismo tiempo. La elección oculta de un jugador puede cambiar lo que le pasa al otro, que quizá no sepa por qué.",
+   "costNote": "Cada jugador tiene su propio camino, y cada efecto cruzado necesita dos versiones de la escena afectada. Estas parejas se acumulan rápido.",
+   "keepSmall": "Usa solo dos o tres efectos cruzados y haz que cada uno cambie un único detalle en la escena del otro jugador."
+  },
+  "two-player-interleave": {
+   "name": "Intercalado para dos jugadores (contrapunto)",
+   "plain": "Dos jugadores se turnan. La parte de cada jugador responde a lo que el otro acaba de hacer, así que la historia va y viene entre ellos.",
+   "costNote": "Es una sola cadena de turnos. Cada turno puede tener unas pocas respuestas, pero la historia no se divide en caminos separados.",
+   "keepSmall": "Usa cinco o seis turnos y da a cada turno dos o tres respuestas cortas que alimenten el turno siguiente."
+  },
+  "faust-tea-party": {
+   "name": "La merienda de Fausto",
+   "plain": "Un jugador invita a otro a hacer algo juntos. Si el otro acepta, los dos ganan o pierden algo; si se niega, no le pasa nada a ninguno.",
+   "costNote": "Cada invitación es una escena pequeña para quien invita y otra para el invitado. La negativa casi no necesita texto.",
+   "keepSmall": "Escribe tres o cuatro invitaciones, cada una con una ganancia clara y un costo claro para los dos jugadores."
+  },
+  "faust-ham-and-eggs": {
+   "name": "La fiesta de jamón con huevos de Fausto",
+   "plain": "Un jugador invita a otro a hacer algo juntos. Invitar le cuesta algo a quien invita, así que si el otro jugador se niega, quien invita pierde igualmente.",
+   "costNote": "Como una invitación simple, pero con un pequeño resultado extra para la negativa. El texto sigue siendo corto.",
+   "keepSmall": "Haz que el costo de quien invita sea pequeño y claro, para que la negativa tenga peso pero no resulte cruel."
+  },
+  "coop-to-adversarial-fork": {
+   "name": "Cooperación convergente que termina en enfrentamiento",
+   "plain": "Dos jugadores colaboran durante casi toda la historia. Al final, la historia los enfrenta, y solo uno sale ganando.",
+   "costNote": "La mayoría de las escenas son compartidas, lo que ahorra escritura. El final necesita una versión para cada ganador.",
+   "keepSmall": "Mantén casi todo compartido y escribe solo dos finales, uno para la victoria de cada jugador."
+  },
+  "asymmetric-information": {
+   "name": "Cooperación con información asimétrica",
+   "plain": "Cada jugador ve algo que el otro no puede ver. Deben hablar y compartir lo que saben antes de poder avanzar juntos.",
+   "costNote": "Escribes dos mitades del mismo acertijo, una para cada jugador. El texto es poco, pero el acertijo debe ser justo para los dos.",
+   "keepSmall": "Haz que cada acertijo necesite exactamente un dato de cada jugador, y pruébalo con dos personas reales que hablen entre sí."
+  },
+  "pass-the-pad": {
+   "name": "Pasar el mando: cada jugador tiene sus personajes",
+   "plain": "Varios jugadores comparten un dispositivo. Cada uno controla ciertos personajes, y el mando pasa a quien controla al personaje de la escena siguiente.",
+   "costNote": "La historia es una sola línea compartida, pero las elecciones de un jugador cambian escenas posteriores para los demás. Cada uno de esos cambios necesita versiones extra.",
+   "keepSmall": "Usa dos personajes y cinco o seis escenas, y deja que solo una o dos elecciones cambien una escena posterior."
+  },
+  "conversation-hub": {
+   "name": "Centro de conversación (diálogo de centro y radios)",
+   "plain": "En una conversación eliges un tema de una lista, escuchas la respuesta y vuelves a la misma lista para elegir otro, hasta que te despides.",
+   "costNote": "Cada tema es una respuesta breve que vuelve a la lista. Añadir un tema añade una respuesta, sin ramificación.",
+   "keepSmall": "Ofrece de cuatro a seis temas, y deja que una respuesta desbloquee un tema nuevo para premiar a los jugadores curiosos."
+  },
+  "waterfall": {
+   "name": "Conversación en cascada",
+   "plain": "La conversación solo avanza. Cada respuesta que eliges lleva al paso siguiente, y no puedes volver a una opción que dejaste pasar.",
+   "costNote": "Cada elección puede abrir líneas nuevas, pero las ramas suelen volver a unirse, lo que mantiene el tamaño bajo control.",
+   "keepSmall": "Deja que las ramas se reúnan después de uno o dos pasos, para escribir reacciones distintas pero el mismo camino principal."
+  },
+  "mass-effect-wheel": {
+   "name": "Rueda de diálogo (cascada con códigos de tono)",
+   "plain": "Una conversación que solo avanza muestra respuestas cortas en posiciones fijas para réplicas amables, neutrales o duras. Un menú lateral permite preguntar más, y algunas respuestas exigen puntos ganados.",
+   "costNote": "Las opciones de tono suelen llevar al mismo paso siguiente con una línea de reacción distinta. Esto añade unas pocas líneas por paso, no ramas nuevas.",
+   "keepSmall": "Escribe tres reacciones de tono por paso, pero haz que todas lleven a la misma línea siguiente."
+  },
+  "nested-hub": {
+   "name": "Centro anidado (submenú de investigación)",
+   "plain": "En una lista de conversación, un tema abre una lista más pequeña propia. Cuando terminas esa lista más pequeña, vuelves a la principal.",
+   "costNote": "Cada tema es una respuesta corta. La lista interior añade unas pocas respuestas opcionales para los jugadores que quieren más detalle.",
+   "keepSmall": "Usa una sola lista interior, para el pasado de los personajes que los jugadores curiosos quieren conocer y los demás pueden saltarse."
+  },
+  "choice-limited-hub": {
+   "name": "Centro con elecciones limitadas (cupo de elecciones)",
+   "plain": "Una lista de conversación te deja elegir solo unos pocos temas antes de que se acabe el tiempo, así que debes decidir qué importa más.",
+   "costNote": "Cada tema es una respuesta corta. El límite añade un pequeño contador, y el final puede cambiar una línea según lo elegido.",
+   "keepSmall": "Ofrece cinco temas, permite dos elecciones y deja que una o dos elecciones cambien la línea final."
+  },
+  "exhaustible-topic-list": {
+   "name": "Lista de temas que se agota (opciones de un solo uso, fijas y de reserva)",
+   "plain": "Algunas opciones de conversación desaparecen cuando las usas, otras se quedan siempre, y cuando no queda nada, la charla termina sola.",
+   "costNote": "Cada opción es una respuesta corta. La reserva es una sola línea extra que cierra la conversación de forma ordenada.",
+   "keepSmall": "Usa tres opciones de un solo uso, una opción fija y una línea de reserva."
+  },
+  "ask-tell-topics": {
+   "name": "Sistema de temas de preguntar y contar",
+   "plain": "Escribes cualquier palabra para preguntarle a un personaje sobre ella. Responde si sabe del tema y da una respuesta general si no.",
+   "costNote": "Cada tema es una respuesta corta. Necesitas muchos temas, porque los jugadores escribirán palabras que no esperabas.",
+   "keepSmall": "Escribe respuestas para diez a quince palabras probables y unas pocas respuestas generales amables para todo lo demás."
+  },
+  "threaded-quips": {
+   "name": "Conversación por hilos (réplicas)",
+   "plain": "En una conversación aparecen opciones nuevas que siguen a lo que se acaba de decir, así que la charla sigue hilos naturales. Algunas preguntas deben responderse antes de poder cambiar de tema.",
+   "costNote": "Cada línea es corta, pero debes marcar qué líneas siguen a cuáles. Más hilos significan más enlaces que revisar.",
+   "keepSmall": "Usa uno o dos hilos de tres líneas cada uno y una sola pregunta que deba responderse."
+  },
+  "versu-social-practice": {
+   "name": "Prácticas sociales con frases elegidas por un planificador",
+   "plain": "Las situaciones sociales cotidianas, como una comida familiar, sugieren lo que la gente podría hacer. Cada personaje, no solo tú, elige qué decir según sus objetivos y sus buenos modales.",
+   "costNote": "Escribes reglas para cada situación social y muchas líneas para cada personaje. La computadora las combina, así que las pruebas llevan mucho tiempo.",
+   "keepSmall": "Usa una situación, tres personajes y cinco o seis acciones sociales, cada una con dos o tres líneas."
+  },
+  "line-level-storylets": {
+   "name": "Fragmentos narrativos a nivel de línea (grupos de líneas y de nodos)",
+   "plain": "Cuando un personaje habla, el juego elige la línea que mejor encaja de un pequeño conjunto, según lo que es cierto en ese momento. Siempre hay una línea sencilla por si nada más encaja.",
+   "costNote": "Escribes unas pocas versiones de un momento, más una línea segura por defecto. Cada versión extra es una línea, no una rama nueva.",
+   "keepSmall": "Empieza con una línea por defecto por momento, y añade versiones especiales solo para las situaciones que los jugadores encuentran más a menudo."
+  },
+  "train-of-thought": {
+   "name": "Hilo de pensamiento guiado por el conocimiento",
+   "plain": "Mientras caminas, el personaje principal habla de lo último que ha descubierto, así que sus pensamientos en voz alta siguen lo que acabas de encontrar.",
+   "costNote": "Cada descubrimiento necesita sus propias líneas, y debes llevar la cuenta de lo que sabe el personaje. El trabajo crece con el número de hechos y lugares.",
+   "keepSmall": "Limita la historia a cinco o seis descubrimientos clave, escribe una línea corta para cada uno y añade unas pocas líneas generales de reserva."
+  },
+  "always-available-companion": {
+   "name": "Canal con un acompañante siempre disponible",
+   "plain": "Exploras libremente y en cualquier momento puedes llamar a un amigo por radio o por teléfono. De lo que habla depende de dónde estás y de lo que ves.",
+   "costNote": "Cada lugar u objeto del que el amigo puede hablar necesita su propia conversación. Más lugares significan más charlas que escribir.",
+   "keepSmall": "Elige un puñado de lugares importantes para conversaciones de verdad, y da a cada otro lugar una respuesta general corta."
+  },
+  "walk-and-talk-interrupt": {
+   "name": "Charla en movimiento con interrupciones",
+   "plain": "Un personaje habla mientras caminan juntos. Puedes responder en cualquier momento e interrumpirlo, o callarte y dejar que termine.",
+   "costNote": "La charla principal es una línea, pero cada punto donde puedes interrumpir necesita una respuesta y una manera de volver. También tienes que gestionar el corte a mitad de frase.",
+   "keepSmall": "Permite interrupciones solo en dos o tres momentos de cada charla, y haz que cada respuesta vuelva a la misma línea siguiente."
+  },
+  "timed-choice": {
+   "name": "Elección con tiempo límite (el silencio como opción)",
+   "plain": "Debes responder antes de que se acabe un temporizador. Si esperas demasiado, tu personaje no dice nada, y ese silencio también cuenta como respuesta.",
+   "costNote": "Cada momento con tiempo añade solo una respuesta extra para el silencio. Las ramas suelen volver a unirse enseguida.",
+   "keepSmall": "Escribe la respuesta del silencio como una reacción corta, y reúne todas las respuestas en la línea siguiente."
+  },
+  "passive-skill-voices": {
+   "name": "Voces de habilidades pasivas (pruebas negras)",
+   "plain": "Durante una conversación, los propios talentos de tu personaje hablan dentro de su cabeza cuando son lo bastante fuertes, y ofrecen cosas extra que puedes decir o guardarte.",
+   "costNote": "Cada voz de habilidad es una línea y una opción extra cortas. Con muchas habilidades, las voces posibles se acumulan rápido.",
+   "keepSmall": "Usa tres o cuatro habilidades, y da a cada conversación solo uno o dos momentos en que pueda aparecer una voz."
+  },
+  "retryable-and-one-shot-checks": {
+   "name": "Pruebas repetibles y pruebas únicas (blancas y rojas)",
+   "plain": "Algunas pruebas de habilidad se pueden volver a intentar después de mejorar. Otras ocurren una sola vez, y aciertes o falles, vives con el resultado.",
+   "costNote": "Cada prueba necesita un texto de éxito y otro de fracaso. Una prueba única también necesita un fracaso duradero, pero nada crece mucho.",
+   "keepSmall": "Usa pruebas únicas solo en unos pocos momentos importantes, y haz que la mayoría de las pruebas sean repetibles para que el fracaso nunca bloquee la historia."
+  },
+  "prioritised-event-pool": {
+   "name": "Conjunto de sucesos con prioridades",
+   "plain": "Cada personaje tiene un montón de cosas que podría decir. El juego elige la más importante que encaja con lo ocurrido, con charla corriente cuando no hay nada nuevo.",
+   "costNote": "Cada charla especial se escribe una vez y se usa una vez, así que necesitas muchas. Un montón de charla corriente llena los huecos.",
+   "keepSmall": "Escribe primero un buen montón de charla corriente, y luego añade charlas especiales solo para los sucesos más importantes de tu historia."
+  },
+  "delayed-consequence-callback": {
+   "name": "Consecuencia diferida («X recordará esto»)",
+   "plain": "Una elección que haces se recuerda. Mucho después, un personaje la menciona o actúa de otra manera por ella, aunque la historia misma no se haya dividido.",
+   "costNote": "La historia se reúne justo después de la elección, así que más tarde solo escribes pequeñas líneas cambiadas. Cada consecuencia es una o dos frases.",
+   "keepSmall": "Sigue solo unas pocas elecciones memorables, y haz que cada una tenga su efecto una vez con una línea corta y clara."
+  },
+  "cross-examination": {
+   "name": "Contrainterrogatorio (presionar y presentar)",
+   "plain": "Un testigo repite su declaración en bucle. Puedes pedir más detalles sobre cualquier línea, y ganas mostrando la prueba correcta en la línea que es falsa.",
+   "costNote": "Cada declaración necesita respuestas para cuando presionas y para cuando presentas la prueba equivocada. Crece con el número de declaraciones y pistas, no con ramas.",
+   "keepSmall": "Limita cada testimonio a cuatro o cinco declaraciones, y usa una sola respuesta compartida para todas las pruebas equivocadas."
+  },
+  "persuasion-ladder": {
+   "name": "Escalera de persuasión",
+   "plain": "Intentas convencer a alguien paso a paso. Cada buen argumento te acerca un paso, y un solo argumento débil puede terminar la charla.",
+   "costNote": "Cada paso es un texto de éxito, y todos los fracasos pueden compartir un final. El costo crece de paso en paso.",
+   "keepSmall": "Usa tres o cuatro pasos y una escena de fracaso compartida."
+  },
+  "emotional-state-machine": {
+   "name": "Máquina de estados emocionales",
+   "plain": "El ánimo de un personaje se muestra abiertamente, por ejemplo tranquilo, cauteloso o enfadado. Lo que dices lo hace pasar de un ánimo a otro, y cada ánimo tiene sus propias respuestas.",
+   "costNote": "Cada ánimo necesita sus propias líneas y opciones. Más ánimos y más maneras de pasar de uno a otro hacen crecer el trabajo rápido.",
+   "keepSmall": "Usa como mucho tres ánimos, y deja que compartan la mayoría de las líneas con pequeños cambios."
+  },
+  "frame-reset-narrator": {
+   "name": "Ramas y reinicio con un narrador que comenta",
+   "plain": "Una historia corta con unas pocas elecciones siempre termina enviándote al principio, y un narrador recuerda lo que hiciste antes y lo comenta.",
+   "costNote": "El árbol es pequeño, pero hay que escribir cada final y cada comentario del narrador para las visitas repetidas. Los comentarios se multiplican con lo que recuerda el narrador.",
+   "keepSmall": "Limita el árbol a dos niveles de elecciones, y da al narrador solo tres o cuatro aperturas basadas en lo que recuerda."
+  },
+  "knowledge-gated-flowchart": {
+   "name": "Diagrama de flujo con compuertas de conocimiento",
+   "plain": "Puedes saltar por un mapa de todas las ramas de la historia. Algunos caminos siguen cerrados hasta que traes una pista aprendida en otro camino.",
+   "costNote": "Muchas ramas deben estar completas, y las pistas deben encajar entre ellas. También tienes que probar cada cerradura.",
+   "keepSmall": "Usa dos ramas y una pista clave, para que todo el acertijo quepa en una página."
+  },
+  "locked-true-route": {
+   "name": "Ruta verdadera bloqueada",
+   "plain": "La historia se divide en varios caminos, y un último camino «verdadero» sigue bloqueado hasta que terminas los demás.",
+   "costNote": "Cada ruta es una historia completa, y la ruta verdadera debe unirlas todas. Eso es mucho texto.",
+   "keepSmall": "Usa dos rutas cortas y una ruta verdadera corta que reutilice sus escenas."
+  },
+  "route-chain": {
+   "name": "Cadena de rutas (orden de rutas fijo)",
+   "plain": "Varias historias comparten la misma apertura, pero debes jugarlas en un orden fijo, y terminar una abre la siguiente.",
+   "costNote": "Cada ruta es una historia completa, pero no hay divisiones descontroladas. El costo crece de ruta en ruta.",
+   "keepSmall": "Mantén corta la apertura compartida, y deja que cada ruta posterior cambie solo unas pocas de sus líneas."
+  },
+  "perspective-shift-ng-plus": {
+   "name": "Nueva partida+ con cambio de perspectiva",
+   "plain": "Juegas la historia más de una vez. La segunda vez ves los mismos sucesos a través de los ojos de otra persona, y el último final solo se abre después de los anteriores.",
+   "costNote": "Escribes los mismos sucesos dos veces, desde dos lados, y luego más. Cada partida es casi una historia completa.",
+   "keepSmall": "Mantén cortos los sucesos compartidos, y cambia solo las escenas que el segundo personaje ve de otra manera."
+  },
+  "in-fiction-memory": {
+   "name": "Memoria dentro de la ficción entre reinicios",
+   "plain": "Los personajes recuerdan lo que hiciste en partidas anteriores, incluso después de empezar una partida nueva, porque parte de la memoria se guarda fuera de la partida guardada normal.",
+   "costNote": "La historia en sí puede ser pequeña, pero cada cosa recordada necesita líneas nuevas en partidas posteriores. Se acumulan con cada recuerdo que sigues.",
+   "keepSmall": "Recuerda solo una o dos cosas entre partidas, y cambia solo las líneas iniciales por ellas."
+  },
+  "meta-restart": {
+   "name": "Meta-reinicio (repetición corrompida)",
+   "plain": "El juego se reinicia solo entre partes e incluso cambia sus propios archivos en tu computadora, así que la memoria de la historia vive fuera de la partida guardada normal.",
+   "costNote": "La historia es casi una línea recta, pero cada reinicio y cada cambio de archivo deben planificarse y probarse con cuidado.",
+   "keepSmall": "Usa un solo archivo de texto sencillo como memoria, y solo dos reinicios."
+  },
+  "genre-shifting-acts": {
+   "name": "Marcos anidados con actos que cambian de género",
+   "plain": "La historia pasa por partes que se juegan cada una como un tipo de juego distinto, con reglas distintas para perder, todo dentro de una historia exterior sobre quién está jugando.",
+   "costNote": "Cada parte es casi un juego aparte con sus propias reglas y contenido. Llevar datos de una parte a otra añade más planificación.",
+   "keepSmall": "Cambia solo una regla entre partes, como lo que pasa cuando pierdes, en lugar de todo el estilo de juego."
+  },
+  "world-line-backtracking": {
+   "name": "Retroceso por líneas de mundo",
+   "plain": "Cambias el pasado, y cada cambio lleva a su propio final. El final verdadero solo llega cuando deshaces tus cambios uno por uno.",
+   "costNote": "Cada cambio abre un final nuevo, y también hay que escribir el deshacer. Las partes están enlazadas, así que planificar lleva tiempo.",
+   "keepSmall": "Usa dos o tres cambios sobre una línea principal, y haz que cada final sea una escena corta."
+  },
+  "island-ending": {
+   "name": "Final isla",
+   "plain": "Un final al que no lleva ninguna elección. Solo puedes encontrarlo hojeando el libro o buscando fuera de las reglas normales.",
+   "costNote": "Es una escena extra. El resto de la historia no cambia en absoluto.",
+   "keepSmall": "Escribe la escena oculta al final, como una pequeña recompensa, y mantenla corta."
+  },
+  "peripheral-interactivity": {
+   "name": "Interactividad periférica",
+   "plain": "Lees una historia fija dentro de una interfaz con menús, mapas o notas. Puedes explorarlos, pero la historia y su orden nunca cambian.",
+   "costNote": "La historia se escribe una vez, en un solo orden. Los extras son notas al margen que añades como quieras.",
+   "keepSmall": "Añade notas al margen solo donde un lector pueda necesitar ayuda, como con nombres y lugares."
+  },
+  "navigational-feint": {
+   "name": "Amago de navegación",
+   "plain": "Se te muestra pronto un lugar o un enlace que todavía no se puede usar. Muestra lo grande que es la historia y sugiere lo que viene después.",
+   "costNote": "Es un enlace visible que se abre más tarde. No escribes nada extra salvo el lugar al que lleva.",
+   "keepSmall": "Muestra el lugar lejano una vez, al principio, y asegúrate de que el camino principal llegue de verdad a él más tarde."
+  },
+  "missing-link": {
+   "name": "Enlace ausente",
+   "plain": "La historia establece un patrón claro y luego omite un enlace a propósito, para que el lector note el silencio y se pregunte por qué.",
+   "costNote": "No escribes nada extra; quitas algo. El trabajo está en establecer el patrón.",
+   "keepSmall": "Construye primero un patrón sencillo y repetido, y luego quita un solo enlace."
+  },
+  "montage": {
+   "name": "Montaje (collage cosido)",
+   "plain": "Varias escenas cortas se muestran una junto a otra al mismo tiempo, y el sentido surge de compararlas.",
+   "costNote": "Cada ventana es una escena pequeña propia. Más ventanas significan más escenas, pero no se ramifican.",
+   "keepSmall": "Usa dos o tres ventanas, con solo dos momentos cortos en cada una."
+  },
+  "holographic": {
+   "name": "Texto holográfico",
+   "plain": "El texto que lees puede desplegarse en el mismo lugar para mostrar capas de detalle más profundas, y luego volver a plegarse, sin llevarte a ningún otro sitio.",
+   "costNote": "Cada capa extra es un trozo pequeño de texto unido a una palabra. El texto principal no cambia.",
+   "keepSmall": "Elige solo unas pocas palabras que escondan algo que valga la pena contar, y añade una capa a cada una."
+  },
+  "constructive-hypertext": {
+   "name": "Hipertexto constructivo (metainteractividad)",
+   "plain": "Los lectores no solo se mueven por la historia: pueden añadir páginas y enlaces nuevos, así que la historia crece a medida que la gente la usa.",
+   "costNote": "El primer autor escribe solo una historia inicial. Los lectores escriben el resto, pero alguien debe cuidar lo que añaden.",
+   "keepSmall": "Empieza con un marco corto y reglas claras sobre lo que los lectores pueden añadir, y revisa las páginas nuevas de vez en cuando."
+  },
+  "fractal-nested": {
+   "name": "Estructura fractal (anidada y semejante a sí misma)",
+   "plain": "La misma forma pequeña, una elección que se divide y luego se vuelve a unir, se repite dentro de sí misma a tamaños mayores y menores, como el dibujo de una hoja.",
+   "costNote": "Cada división se reúne pronto, así que el costo crece con el número de pequeños diamantes, no de forma explosiva.",
+   "keepSmall": "Usa un solo nivel de anidamiento, y limita cada pequeña división a dos escenas cortas."
+  },
+  "reactive-infinite-loop": {
+   "name": "Bucle infinito reactivo",
+   "plain": "El texto cambia solo, sin que el lector haga nada, usando cosas como la hora, el clima o las noticias.",
+   "costNote": "Escribes muchos trozos pequeños de texto para distintas condiciones. El sistema los combina de maneras infinitas.",
+   "keepSmall": "Elige una o dos fuentes externas, como la hora del día, y escribe unas pocas versiones para cada una."
+  },
+  "weave": {
+   "name": "Tejido (opciones y reuniones)",
+   "plain": "Las elecciones dividen la historia en caminos cortos y separados que se reúnen pronto, así que la historia siempre avanza.",
+   "costNote": "Cada elección añade solo unas pocas líneas antes de que los caminos vuelvan a unirse. El crecimiento es constante y fácil de manejar.",
+   "keepSmall": "Reúne los caminos después de cada una o dos líneas, y mantén la historia general en una sola línea principal."
+  },
+  "questicle": {
+   "name": "Minimisión (aventura corta)",
+   "plain": "Una historia pequeña con principio, nudo y desenlace, en la que cada paso suma a un contador de progreso que abre el paso siguiente.",
+   "costNote": "Unas pocas escenas cortas unidas por un contador. Cada paso nuevo es una escena más.",
+   "keepSmall": "Usa un contador y de tres a cinco pasos, y haz que cada paso sea una escena corta."
+  },
+  "mark-of-cain": {
+   "name": "Marca de Caín (cualidad de exilio)",
+   "plain": "Cuando terminas cierta historia, se activa una marca oculta que elimina todas sus escenas, así que esa historia solo se puede jugar una vez.",
+   "costNote": "Añade un marcador a una historia que ya tienes. No hacen falta escenas extra.",
+   "keepSmall": "Úsala para historias especiales de una sola vez, y da al marcador un nombre claro, como 'delivered_lost_letter'."
+  },
+  "midnight-staircase": {
+   "name": "Escalera de medianoche (acumulador)",
+   "plain": "Te preparas paso a paso, y así llenas un contador oculto. Al crecer se abren recompensas mayores, y tú decides cuándo parar y usarlo.",
+   "costNote": "Las escenas de preparación pueden repetirse, y cada recompensa es una escena. El costo crece despacio, paso a paso.",
+   "keepSmall": "Escribe dos escenas de preparación y tres recompensas, y deja que la preparación se repita con pequeños cambios."
+  },
+  "grind": {
+   "name": "Rutina repetitiva (grind)",
+   "plain": "Repites la misma actividad muchas veces para desarrollar una habilidad, hasta que eres lo bastante bueno para superar una prueba y seguir.",
+   "costNote": "Una escena repetible y una prueba. Es barato de escribir, pero a los jugadores puede parecerles lento.",
+   "keepSmall": "Añade pequeños detalles cambiantes a la escena repetida para que se sienta un poco distinta cada vez."
+  },
+  "menace": {
+   "name": "Amenaza (y la rueda de amenaza)",
+   "plain": "Un número indica cuántos problemas tienes. Si sube demasiado, te envían a un lugar desagradable durante un tiempo hasta que te recuperas.",
+   "costNote": "Necesitas la historia normal más una zona de recuperación aparte con sus propias escenas. Esa zona puede ser pequeña, pero debe poder jugarse varias veces.",
+   "keepSmall": "Haz que la zona de recuperación tenga unas pocas escenas cortas y repetibles, y deja que un solo número de problemas lo cubra todo."
+  },
+  "wheel": {
+   "name": "Rueda (sección de baraja en parte aleatoria)",
+   "plain": "Una parte de la historia en la que los sucesos salen de una baraja mezclada. Juegas lo que te toca y sigues robando hasta que aparece una salida.",
+   "costNote": "Escribes un montón de sucesos cortos que pueden llegar en cualquier orden. El montón debe ser lo bastante grande para no sentirse repetitivo.",
+   "keepSmall": "Escribe unas ocho cartas cortas que no dependan unas de otras, más una carta de salida clara."
+  },
+  "square-set-piece": {
+   "name": "Cuadrado (pieza fija)",
+   "plain": "Una escena corta que se juega en un orden fijo y sin elecciones, como una pieza básica dentro de una historia más grande.",
+   "costNote": "Son solo unos pocos párrafos fijos, sin ninguna rama.",
+   "keepSmall": "Usa estas piezas a menudo, para dar descanso al lector entre elecciones más grandes."
+  },
+  "knobbly-square": {
+   "name": "Cuadrado con salientes",
+   "plain": "Dentro de una escena puedes hacer varias cosas pequeñas en cualquier orden, y eliges cuándo estás listo para irte.",
+   "costNote": "Cada acción es un texto corto que vuelve al mismo lugar. Cada acción nueva añade un poco de texto.",
+   "keepSmall": "Ofrece tres acciones, y deja que cada una cambie una cosa pequeña que la escena siguiente pueda mencionar."
+  },
+  "rhombus-aftermath": {
+   "name": "Rombo (consecuencias)",
+   "plain": "Una serie corta y recta de escenas que se vuelven más rápidas y tensas y terminan con un final en suspenso.",
+   "costNote": "Unas pocas escenas cortas en línea recta. No hay ramas.",
+   "keepSmall": "Haz cada paso más corto que el anterior, y detente justo antes de la respuesta."
+  },
+  "cost-element": {
+   "name": "Elemento de costo y elección ligada al costo",
+   "plain": "Para avanzar debes traer algo de otra parte de la historia, y puedes pagar más ahora para tener más posibilidades después.",
+   "costNote": "Añade un recado corto y una elección que cambia un número. Hace falta poco texto extra.",
+   "keepSmall": "Mantén corto el recado, y muestra claramente al jugador cómo el precio cambia sus posibilidades."
+  },
+  "simple-faust": {
+   "name": "Fausto simple",
+   "plain": "Alguien te ofrece un trato: consigues algo bueno, pero a cambio debes renunciar a algo.",
+   "costNote": "Una escena de oferta y dos respuestas. Las escenas posteriores pueden mencionar el precio.",
+   "keepSmall": "Haz que tanto la ganancia como el precio sean marcas o números sencillos que las escenas posteriores puedan revisar."
+  },
+  "fires-in-the-desert": {
+   "name": "Fuegos en el desierto (montaje, estructura de sueño)",
+   "plain": "La historia está hecha de escenas separadas sin caminos entre ellas. Las visitas en tu propio orden y construyes los enlaces en tu cabeza.",
+   "costNote": "Cada escena se sostiene sola, así que puedes añadir tantas como quieras. Lo difícil es que se sientan como una sola historia.",
+   "keepSmall": "Escribe cinco o seis escenas sobre un mismo lugar o una misma familia, y usa un valor sencillo, como la estación del año, para unirlas."
+  },
+  "phasing": {
+   "name": "Fases (capítulos que se cierran y se abren juntos)",
+   "plain": "La historia se divide en capítulos. Todas las escenas del capítulo actual están abiertas, y hacer una escena especial cierra el capítulo y abre el siguiente.",
+   "costNote": "Cada capítulo contiene un conjunto de escenas, y el costo crece con cada escena que añades. Las escenas de un capítulo no dependen mucho unas de otras.",
+   "keepSmall": "Usa tres capítulos con dos o tres escenas cada uno, y una escena de activación clara por capítulo."
+  },
+  "locking-unlocking": {
+   "name": "Bloqueo y desbloqueo",
+   "plain": "Leer una escena abre otra, y leer una escena también puede cerrar otras para siempre.",
+   "costNote": "Añades reglas entre escenas, no escenas nuevas. El trabajo es comprobar que cada bloqueo tenga sentido.",
+   "keepSmall": "Dibuja tus bloqueos en papel y comprueba que el lector nunca pueda quedarse atascado."
+  },
+  "gating": {
+   "name": "Compuertas (un hilo espera a otro)",
+   "plain": "La historia avanza en dos o más hilos, y un hilo no puede seguir hasta que hayas leído cierta escena del otro.",
+   "costNote": "Escribes los hilos que ibas a escribir de todos modos. Cada compuerta añade solo una condición, no escenas nuevas.",
+   "keepSmall": "Usa una o dos compuertas en los momentos en que una revelación de un hilo necesita que el otro hilo haya llegado a cierto punto."
+  },
+  "concurrent-nodes": {
+   "name": "Nodos simultáneos",
+   "plain": "Varias escenas están abiertas al mismo tiempo, y puedes leerlas en cualquier orden antes de que la historia avance.",
+   "costNote": "Cada escena se escribe una vez y se sostiene sola. El costo crece de escena en escena.",
+   "keepSmall": "Haz que cada escena abierta sea independiente, para que el orden nunca importe."
+  },
+  "alternative-nodes": {
+   "name": "Nodos alternativos (versiones según una condición)",
+   "plain": "Un momento se escribe en varias versiones, cada una para una condición distinta, como el día o el clima. Ves la versión que corresponde cuando llegas.",
+   "costNote": "Cada versión es una escena extra completa, pero la historia que sigue es la misma, así que el costo no se multiplica.",
+   "keepSmall": "Escribe versiones solo para los uno o dos momentos en los que el día, el clima o el lugar cambian de verdad la sensación."
+  },
+  "parallel-threads": {
+   "name": "Hilos paralelos",
+   "plain": "Dos o más historias separadas avanzan una junto a otra, y puedes cambiar de una a otra como quieras.",
+   "costNote": "Cada hilo es una línea completa propia. El costo crece con la longitud de cada hilo, sin ramificación.",
+   "keepSmall": "Usa dos hilos cortos y dales un objeto o un momento compartido que los conecte."
+  },
+  "flashback-uncommon-pattern": {
+   "name": "Recuerdo (un patrón poco común)",
+   "plain": "Una estructura hecha para una sola historia y repetida muchas veces dentro de ella. Aquí, un objeto del presente desbloquea un recuerdo, que a su vez desbloquea la vuelta al presente.",
+   "costNote": "Cada uso del patrón necesita una escena del presente, un recuerdo y un regreso. Se repite, así que el costo crece con cada uso.",
+   "keepSmall": "Diseña el patrón una vez en papel y reutiliza siempre las mismas reglas de bloqueo."
+  },
+  "trail": {
+   "name": "Sendero",
+   "plain": "Alguien traza un camino elegido a través de una gran colección de textos, para que un lector pueda seguirlo en orden mientras todo lo demás sigue al alcance.",
+   "costNote": "No escribes textos nuevos. Eliges un orden entre los que ya existen y quizá añades notas cortas.",
+   "keepSmall": "Elige de cinco a siete elementos, y añade una frase que explique por qué cada uno va a continuación."
+  },
+  "conditional-link": {
+   "name": "Enlace condicional",
+   "plain": "Un enlace te lleva a lugares distintos según lo que ya has visto o hecho.",
+   "costNote": "Cada condición añade una escena de destino extra. La historia crece despacio.",
+   "keepSmall": "Usa una condición por enlace, y haz que cada escena de destino tenga sentido por sí sola."
+  },
+  "nested-frame-tale": {
+   "name": "Historia dentro de una historia (relato marco)",
+   "plain": "Una historia se detiene para que un personaje cuente otra historia, y esa historia puede contener una tercera. Cada una termina volviendo a la historia que la contenía.",
+   "costNote": "Cada relato interior se escribe una vez. El trabajo extra está en las uniones: cada regreso debe retomar la historia exterior en la línea correcta.",
+   "keepSmall": "Usa solo dos niveles: un marco y tres o cuatro relatos cortos. Añade un tercer nivel una sola vez, hacia la mitad, como sorpresa."
+  },
+  "argument-by-story": {
+   "name": "Historia contada como argumento",
+   "plain": "Dos personas no están de acuerdo y, en lugar de dar razones, cuentas una historia corta que defiende tu postura. La historia que eliges decide si se ponen de acuerdo.",
+   "costNote": "Cada historia es corta y se puede reutilizar. También necesitas una reacción de cada oyente a cada historia.",
+   "keepSmall": "Escribe una disputa, tres historias cortas y dos resultados. Deja que cada historia cambie la opinión del oyente en una medida distinta."
+  },
+  "story-duel-countdown": {
+   "name": "Duelo de historias con cuenta atrás",
+   "plain": "Dos personas se turnan para contar historias y ganarse a un juez. Después de un número fijo de turnos, el juez decide.",
+   "costNote": "Cada ronda necesita una historia por bando. El veredicto necesita solo dos o tres finales.",
+   "keepSmall": "Usa tres rondas y dos finales. Da a cada bando tres historias para elegir, para que importe el orden de juego."
+  },
+  "present-past-connection": {
+   "name": "Presente, pasado y conexión",
+   "plain": "Algo ocurre hoy, alguien cuenta una historia de hace mucho tiempo y, al final, te dice quién de la historia antigua es quién hoy.",
+   "costNote": "Una escena del presente, una historia del pasado y una revelación corta. La historia del pasado es el trabajo principal de escritura.",
+   "keepSmall": "Limita la escena del presente a unas pocas líneas y la conexión a dos o tres frases. Pon el esfuerzo en la historia del pasado."
+  },
+  "link-and-shift-chain": {
+   "name": "Cadena de enlace y desplazamiento",
+   "plain": "Cada parte de la historia comparte una cosa con la parte inmediatamente anterior, pero nada con la de antes. Así, la historia sigue moviéndose hacia lugares nuevos.",
+   "costNote": "Las unidades son cortas e independientes. El trabajo está en etiquetar cada unidad con lo que comparte, para poder comprobar la regla.",
+   "keepSmall": "Escribe diez escenas cortas, cada una etiquetada con dos o tres imágenes. Juega a mano una cadena de seis antes de construir ningún sistema."
+  },
+  "open-question-ending": {
+   "name": "Final con pregunta abierta",
+   "plain": "La historia termina con una pregunta como «¿Quién tenía razón?». No hay respuesta correcta. Los oyentes discuten y deciden por sí mismos.",
+   "costNote": "Una historia y una pregunta. Opcional: una pantalla que muestre cómo respondieron otros jugadores.",
+   "keepSmall": "Escribe una historia corta con tres personajes que ayudan cada uno de una manera distinta. Termina preguntando quién merece la recompensa."
+  },
+  "responder-line": {
+   "name": "Línea con respuesta del oyente",
+   "plain": "Una persona cuenta la historia, una línea cada vez. Después de cada línea, una segunda persona responde con una palabra corta como «¡Sí!» o «¿De verdad?», y el narrador continúa.",
+   "costNote": "La historia se escribe una vez. Las respuestas son un pequeño conjunto compartido de palabras cortas.",
+   "keepSmall": "Toma una historia de ocho líneas y da a quien responde cuatro respuestas posibles. Deja que una respuesta, como «¡Espera!», haga más lenta la línea siguiente."
+  },
+  "canon-preserving-side-story": {
+   "name": "Historia lateral que respeta el canon",
+   "plain": "Todos saben ya cómo termina la historia principal. Escribes una aventura nueva en medio de ella, con sus propias sorpresas, pero debe terminar donde continúa la historia conocida.",
+   "costNote": "Dentro de la historia lateral, las ramas cuestan lo habitual. Los finales son baratos porque todos los caminos vuelven al canon.",
+   "keepSmall": "Escribe una historia lateral con una elección y dos caminos, y que los dos terminen en el mismo suceso conocido."
+  },
+  "sponsor-chosen-episode": {
+   "name": "Episodio elegido antes de jugar",
+   "plain": "Antes de que empiece la historia, alguien elige qué episodio se jugará esa noche de una lista de episodios conocidos. Luego ese único episodio se juega de principio a fin.",
+   "costNote": "Cada episodio es una historia corta aparte. Añadir un episodio añade solo su propio texto.",
+   "keepSmall": "Escribe tres episodios cortos con los mismos personajes, cada uno completo. Deja que el jugador elija uno al principio."
+  },
+  "three-prompt-story": {
+   "name": "Historia con tres consignas",
+   "plain": "El público dice en voz alta tres cosas al azar, y el narrador debe hacer una historia que use las tres antes del final.",
+   "costNote": "En vivo, no cuesta nada escribirla. En un juego, necesitas plantillas de escena flexibles para muchas consignas posibles.",
+   "keepSmall": "Ofrece una lista pequeña de doce consignas y tres plantillas de escena, cada una con un hueco. Prueba todas las combinaciones a mano."
+  },
+  "paired-editions": {
+   "name": "Ediciones emparejadas que difieren en un pasaje",
+   "plain": "Dos personas leen lo que parece la misma historia, pero un párrafo es distinto en cada copia. Solo lo descubren al compararlas.",
+   "costNote": "Escribes una historia y una versión extra de una sola escena.",
+   "keepSmall": "Haz una historia corta y escribe dos veces su escena más importante, con un hecho cambiado."
+  },
+  "two-reading-orders": {
+   "name": "Dos órdenes de lectura",
+   "plain": "El autor te da dos maneras de leer los mismos capítulos: una corta, de corrido, y una larga, con capítulos extra y saltos, escrita como una lista de números.",
+   "costNote": "Los capítulos extra añaden texto, y cada salto debe tener sentido en los dos órdenes.",
+   "keepSmall": "Escribe seis capítulos principales y tres extra. Haz que el orden largo inserte un capítulo extra entre cada par."
+  },
+  "four-beat-turn": {
+   "name": "Escena de cuatro tiempos con giro",
+   "plain": "Una escena corta en cuatro pasos: mostrar una situación, añadir detalle, mostrar luego algo que parece no tener relación y, por último, conectarlos para que la primera parte se vea distinta.",
+   "costNote": "Cada unidad son cuatro tiempos cortos. Los giros extra para el tercer tiempo añaden un tiempo cada uno.",
+   "keepSmall": "Escribe una unidad con dos giros posibles. Luego escribe tres unidades más y juégalas en cualquier orden."
+  },
+  "relay-story": {
+   "name": "Historia por relevos",
+   "plain": "Un grupo escribe una historia en común, una parte cada persona. Solo ves lo que los demás han escrito hasta ese momento, y nunca sabes adónde la llevarán después.",
+   "costNote": "Cada participante escribe una parte. Quien organiza solo fija la longitud y las reglas.",
+   "keepSmall": "Cuatro jugadores, un párrafo cada uno, y una regla: el cuarto párrafo debe terminar la historia."
+  }
+ },
+ "glossary": {
+  "five-parts": {
+   "term": "Cinco partes",
+   "short": "Unidades, enlaces, compuertas, estado y selector: las cinco partes con las que se construye cada forma de esta guía.",
+   "long": "Todas las formas narrativas de esta guía usan las mismas cinco partes. Las unidades son los trozos de historia. Los enlaces unen unidades, las compuertas bloquean o abren enlaces, el estado recuerda lo que pasó y el selector decide qué viene después. Cuando es otra parte la que sostiene la estructura, obtienes otra familia de formas."
+  },
+  "unit": {
+   "term": "Unidad",
+   "short": "Un trozo de historia que el jugador encuentra en un momento dado, como una escena, un pasaje, una línea de diálogo o una carta.",
+   "long": "La unidad es la primera de las cinco partes. Puede ser una página de un librojuego, un pasaje en Twine, una línea de diálogo o un fragmento narrativo. Piensa en una unidad como una ficha dentro de una caja de fichas. Las otras cuatro partes deciden cómo se conectan las fichas y cuándo aparece cada una."
+  },
+  "scene": {
+   "term": "Escena",
+   "short": "Una unidad de historia situada en un lugar y un momento, que a menudo se usa como unidad en juegos y novelas visuales.",
+   "long": "Muchos autores planifican su obra escena por escena. Una escena puede contener muchas líneas y pequeñas elecciones, pero en un diagrama suele ser una sola caja. Por ejemplo, «la familia cena y discute» puede ser una escena."
+  },
+  "passage": {
+   "term": "Pasaje",
+   "short": "Un bloque de texto que se muestra de una vez; el nombre habitual de una unidad en Twine y otras herramientas de hipertexto.",
+   "long": "En Twine, cada caja del mapa de la historia es un pasaje. Un pasaje contiene algo de texto y los enlaces que salen de él. Leer una historia basada en elecciones consiste sobre todo en pasar de un pasaje al siguiente."
+  },
+  "node": {
+   "term": "Nodo",
+   "short": "Un punto de un mapa de la historia que representa una unidad; los enlaces van de un nodo a otro.",
+   "long": "Nodo es la palabra que se usa al dibujar grafos. Un mapa de la historia está hecho de nodos (puntos o cajas) unidos por aristas (líneas o flechas). Cada nodo representa una unidad, como un pasaje o una escena. En esta guía, el diagrama de cada ficha es un dibujo de nodos y aristas."
+  },
+  "link": {
+   "term": "Enlace",
+   "short": "Una conexión que permite que la historia pase de una unidad a otra; la segunda de las cinco partes.",
+   "long": "Un enlace dice «desde aquí puedes ir allí». En una página web es el texto subrayado en el que haces clic. En un librojuego es «ve a la página 34». Los enlaces pueden ser de un sentido o de dos, y las compuertas pueden bloquearlos."
+  },
+  "edge": {
+   "term": "Arista",
+   "short": "Una línea o flecha entre dos nodos de un mapa de la historia; el dibujo de un enlace.",
+   "long": "Arista es la palabra que se usa al dibujar grafos para referirse a un enlace. Una flecha del nodo A al nodo B significa que la historia puede pasar de A a B. En este sitio, las aristas son de distintos tipos, como elección, flujo y retorno, y cada tipo se dibuja de otra manera."
+  },
+  "choice": {
+   "term": "Elección",
+   "short": "Un momento en el que el jugador elige una de varias opciones, y esa elección decide o matiza lo que viene después.",
+   "long": "La elección es el tipo de enlace más común en la ficción interactiva. Algunas elecciones cambian qué unidad viene después. Otras solo cambian cómo habla un personaje o lo que se recuerda. Por ejemplo, «Abrir la puerta» y «Alejarse» llevan a escenas distintas, pero «Sonreír» y «Fruncir el ceño» pueden llevar a la misma escena."
+  },
+  "gate": {
+   "term": "Compuerta",
+   "short": "Una regla que mantiene cerrado un enlace o una unidad hasta que algo se cumple; la tercera de las cinco partes.",
+   "long": "Una compuerta comprueba una condición antes de dejar pasar al jugador. La condición puede ser una bandera, un número, un lugar o algo que el jugador ha aprendido. Piensa en una puerta que solo se abre si llevas la llave correcta. Con las compuertas, muchas formas controlan el orden sin enlaces fijos."
+  },
+  "lock": {
+   "term": "Cerradura",
+   "short": "Una compuerta que mantiene cerrada una unidad hasta que el jugador ha leído o hecho antes otra unidad; leer también puede cerrar otras unidades.",
+   "long": "En la investigación sobre hipertexto, «bloquear» significa que una unidad solo se abre después de leer otra. Una cerradura también puede funcionar al revés: leer una unidad puede cerrar otras para siempre. Por ejemplo, después de leer la carta, se abre la escena «preguntar por la carta» y se cierra «encontrar la carta»."
+  },
+  "condition": {
+   "term": "Condición (precondición)",
+   "short": "La prueba que hace una compuerta, como «el jugador tiene la llave» o «la confianza es mayor que 3».",
+   "long": "Una condición es una pregunta de sí o no sobre el estado actual. Cuando la respuesta es sí, la compuerta se abre. En los sistemas de fragmentos narrativos, cada fragmento indica sus precondiciones, y solo se pueden elegir los fragmentos cuyas condiciones se cumplen. Por ejemplo: «mostrar esta escena solo si es de noche y la tienda está cerrada»."
+  },
+  "state": {
+   "term": "Estado",
+   "short": "Todo lo que el juego recuerda sobre lo que ha pasado hasta ahora; la cuarta de las cinco partes.",
+   "long": "El estado es la memoria de una historia. Está hecho de variables: banderas, números, objetos y lugares visitados. Las compuertas leen el estado y las elecciones lo escriben. Por ejemplo, el juego recuerda que le mentiste a tu hermana, y una escena posterior cambia por eso."
+  },
+  "variable": {
+   "term": "Variable",
+   "short": "Un valor con nombre que el juego guarda y puede cambiar, como gold = 12 o met_the_guard = true.",
+   "long": "Una variable es una pieza del estado. Tiene un nombre y un valor. Los escritores dan valor a las variables cuando algo ocurre y las comprueban más tarde. Las banderas, las cualidades y los atributos son tipos de variables."
+  },
+  "flag": {
+   "term": "Bandera",
+   "short": "Una variable de sí o no que marca que algo ocurrió, como «vio al fantasma» o «rompió el jarrón».",
+   "long": "Una bandera es el tipo de estado más simple. Está activada o no lo está. Las escenas posteriores comprueban la bandera y cambian una línea o abren una elección. Por ejemplo, si la bandera «ayudó al granjero» está activada, el granjero te saluda en el último capítulo."
+  },
+  "quality": {
+   "term": "Cualidad",
+   "short": "Un número con nombre que describe al jugador o al mundo, y que los sistemas de fragmentos narrativos usan para abrir y cerrar contenido.",
+   "long": "Cualidad (quality) es la palabra de Failbetter Games para una variable. Una cualidad puede ser una habilidad (Persuasivo 5), una cantidad de objetos (Velas 12), el progreso en una historia (Investigando el asesinato 3) o una amenaza (Sospecha 4). Los fragmentos narrativos quedan disponibles cuando las cualidades adecuadas alcanzan los niveles adecuados."
+  },
+  "stat": {
+   "term": "Atributo",
+   "short": "Un número que mide al personaje jugador o una relación, como el valor, el dinero o la confianza.",
+   "long": "En inglés se dice stat, abreviatura de statistic. Muchos juegos basados en elecciones suben y bajan los atributos con cada elección. Más tarde, una prueba sobre los atributos decide qué escena o qué final llega. Por ejemplo, si el valor es 6 o más, saltas; si no, bajas trepando."
+  },
+  "selector": {
+   "term": "Selector",
+   "short": "Quién o qué decide qué unidad viene después: el jugador, el azar, una regla o un sistema; la quinta de las cinco partes.",
+   "long": "En un árbol simple, el selector es el jugador: hace clic en un enlace. En un juego de fragmentos narrativos, el sistema puede elegir por él: al azar, por el mejor encaje o según un plan. Cambiar el selector cambia por completo la sensación de una historia. El eje «Quién decide el siguiente nodo» enumera los tipos de selector."
+  },
+  "effect": {
+   "term": "Efecto",
+   "short": "Lo que una unidad cambia en el estado cuando se juega, como añadir un objeto o subir un número.",
+   "long": "Las unidades no solo muestran texto. También escriben en el estado. Un fragmento narrativo podría decir: al jugarlo, suma 1 a Sospecha y quita la carta. Con los efectos, una unidad deja una marca que una compuerta posterior puede leer."
+  },
+  "trigger": {
+   "term": "Desencadenante",
+   "short": "Un suceso que hace que el sistema busque contenido nuevo, como entrar en una habitación, que termine un temporizador o que acabe una línea.",
+   "long": "Algunos sistemas no esperan un clic. Algo pasa en el mundo, y ese suceso inicia la búsqueda de la unidad adecuada que jugar. Por ejemplo, cuando el jugador toma una foto, el acompañante hace un comentario sobre ella."
+  },
+  "player-character": {
+   "term": "Protagonista (personaje jugador)",
+   "short": "El personaje principal cuyas acciones controla o elige el jugador.",
+   "long": "En la mayor parte de la ficción interactiva, el jugador dirige a un protagonista. Algunas formas dan al jugador varios protagonistas entre los que cambiar. El protagonista no siempre es igual al jugador: un personaje puede olvidar cosas que el jugador recuerda."
+  },
+  "npc": {
+   "term": "PNJ (personaje no jugador)",
+   "short": "Cualquier personaje de la historia que el jugador no controla.",
+   "long": "PNJ significa personaje no jugador (en inglés, NPC). Los tenderos, los amigos y los enemigos suelen ser PNJ. Muchas formas de diálogo describen cómo habla el jugador con los PNJ y cómo eligen los PNJ qué decir."
+  },
+  "shape": {
+   "term": "Forma (patrón)",
+   "short": "Una manera con nombre de organizar las partes de una historia; cada ficha de este sitio describe una forma.",
+   "long": "Una forma es un patrón que escritores o investigadores han observado y nombrado. La guía recoge 170. Algunas son estructuras de juego completas y otras son piezas pequeñas que se usan dentro de otras más grandes. Muchas formas tienen varios nombres, porque distintas comunidades las descubrieron por separado."
+  },
+  "card": {
+   "term": "Ficha",
+   "short": "La caja de este sitio que describe una forma: su diagrama, una frase sencilla, el costo, una historia de ejemplo, otros nombres y la evidencia.",
+   "long": "Cada forma tiene una ficha. La ficha empieza con un pequeño diagrama y una frase sencilla. Debajo encuentras lo que cuesta la forma, una historia de ejemplo corta, otros nombres y una insignia de evidencia. La página «Empieza aquí» explica paso a paso cómo leer una ficha."
+  },
+  "card-diagram": {
+   "term": "Diagrama de la ficha",
+   "short": "El pequeño dibujo de cada ficha que muestra la forma como nodos unidos por aristas.",
+   "long": "Cada diagrama se dibuja sobre la misma cuadrícula pequeña, para que puedas comparar formas una junto a otra. Empieza en el nodo de inicio y sigue las flechas. Cada tipo de nodo y de arista tiene su propio aspecto, y este glosario los nombra todos. Las cajas de color detrás de algunos nodos marcan grupos, como un acto, un conjunto o el carril de un jugador."
+  },
+  "group-box": {
+   "term": "Caja de grupo",
+   "short": "Una caja sombreada detrás de algunos nodos de un diagrama que los marca como un solo grupo: un acto, un bucle, un conjunto o el carril de un jugador.",
+   "long": "Algunos diagramas ponen una caja alrededor de varios nodos. La caja muestra que esos nodos van juntos. Una caja de «acto» es una parte del juego. Una caja de «bucle» es la parte que se repite, una caja de «conjunto» contiene cartas entre las que elige un selector, y las cajas del jugador A y del jugador B muestran el carril propio de cada jugador."
+  },
+  "plain-sentence": {
+   "term": "Frase sencilla",
+   "short": "El resumen de una frase en la parte superior de cada ficha que dice qué es la forma con palabras de todos los días.",
+   "long": "Si lees solo una línea de una ficha, lee esta. Te dice lo que encuentra el jugador, sin palabras técnicas. Por ejemplo, la frase sencilla de Secuencia lineal dice que las escenas llegan una tras otra sin que se pueda elegir el recorrido."
+  },
+  "cost": {
+   "term": "Costo",
+   "short": "La parte de una ficha que dice qué le pide la forma al autor y al jugador, como texto extra o contenido que se pierde.",
+   "long": "Cada forma tiene un precio. Un árbol necesita mucho texto que la mayoría de los jugadores nunca ve. Un sistema de fragmentos narrativos necesita llevar con cuidado las cuentas del estado. La línea de costo te ayuda a elegir una forma que se ajuste a tu tiempo, a tu equipo y a tu historia."
+  },
+  "sample-story": {
+   "term": "Historia de ejemplo",
+   "short": "Una historia de ejemplo muy breve en una ficha que muestra la forma en acción.",
+   "long": "Los diagramas pueden parecer abstractos. La historia de ejemplo te da algo concreto que imaginar: unas pocas escenas, una o dos elecciones y lo que pasa. Úsala como punto de partida y sustitúyela por tu propio mundo y tus propios personajes."
+  },
+  "also-called": {
+   "term": "También llamado",
+   "short": "Otros nombres de la misma forma, usados por otros escritores, investigadores o comunidades.",
+   "long": "La misma forma suele tener muchos nombres. Por ejemplo, «branch and bottleneck», «split/join», «foldback» y «weave and gather» describen ideas muy parecidas. La línea «También llamado» enumera esos otros nombres, para que puedas buscarlos en otros sitios."
+  },
+  "tags": {
+   "term": "Etiquetas",
+   "short": "Rótulos cortos en una ficha, como su familia, su escala o sus valores de eje, que te ayudan a encontrar formas parecidas.",
+   "long": "Las etiquetas te permiten ordenar y filtrar la guía. Una etiqueta como «state: heavy» o «players: two» te dice un dato sobre la forma. Las formas que comparten varias etiquetas suelen funcionar de manera parecida."
+  },
+  "related-shapes": {
+   "term": "Formas relacionadas",
+   "short": "Otras formas del sitio cercanas a esta: una variante, una versión más grande o una compañera habitual.",
+   "long": "Las formas casi nunca están solas. Una ficha puede señalar una pieza básica más pequeña que usa, o una forma más grande de la que forma parte. Seguir estas indicaciones es una buena manera de aprender cómo se combinan las formas."
+  },
+  "two-player-notes": {
+   "term": "Notas para dos jugadores",
+   "short": "Notas en algunas fichas sobre cómo podría funcionar para dos jugadores una forma pensada para uno.",
+   "long": "Muchas formas se crearon para un solo jugador. Algunas fichas añaden una nota corta sobre cómo podría cambiar la forma cuando juegan dos personas juntas. Por ejemplo, un cuello de botella puede convertirse en un punto de encuentro al que ambos jugadores deben llegar antes de que la historia siga."
+  },
+  "family": {
+   "term": "Familia",
+   "short": "Un grupo de formas que tienen su estructura en el mismo lugar, como en los enlaces, los bucles, un centro o un selector.",
+   "long": "La guía ordena sus 170 formas en 13 familias. Las formas de una familia comparten una idea principal. Por ejemplo, todos los centros tienen un punto central del que el jugador sale y al que vuelve, y todos los árboles se dividen una y otra vez. Una forma pertenece a una familia, pero puede tomar ideas de otras."
+  },
+  "family-linear-spines": {
+   "term": "Columnas lineales",
+   "short": "Formas con una línea principal de sucesos que recorren todos los jugadores; las elecciones adornan la línea o se apartan de ella un momento.",
+   "long": "En una columna lineal, todos los jugadores ven la misma historia principal. Las elecciones pueden matar al jugador, enviarlo a una excursión lateral corta o cambiar una línea de texto, pero la historia vuelve pronto a su línea. Una visita guiada a un museo con pequeñas salas laterales es una buena imagen."
+  },
+  "family-trees": {
+   "term": "Árboles",
+   "short": "Formas que se dividen una y otra vez y casi nunca vuelven a unirse, así que cada camino es una historia aparte con su propio final.",
+   "long": "Un árbol empieza en un punto y se divide una y otra vez, como las ramas de un árbol de verdad. Cada camino es una historia distinta. Los árboles ofrecen elecciones fuertes, pero el texto crece muy rápido, y cada jugador ve solo una parte pequeña."
+  },
+  "family-reconverging": {
+   "term": "Ramas que vuelven a unirse",
+   "short": "Formas que se dividen y luego se juntan otra vez en sucesos compartidos, como las rutas de las novelas visuales y las divisiones por actos.",
+   "long": "Estas formas dividen la historia durante un tiempo y luego vuelven a juntar los caminos. Los sucesos compartidos mantienen el texto bajo control, mientras el estado recuerda lo que eligió el jugador. Imagina a unos amigos que toman caminos distintos hacia la misma boda y llegan con historias distintas."
+  },
+  "family-hubs": {
+   "term": "Centros",
+   "short": "Formas con un lugar o un menú central del que el jugador sale y al que vuelve; los radios son misiones, habitaciones o actos.",
+   "long": "Un centro funciona como una base. El jugador sale por un radio, lo termina y vuelve para elegir el siguiente. Una estación de tren con líneas hacia muchos pueblos, a la que siempre vuelves, es una buena imagen."
+  },
+  "family-loops-and-cycles": {
+   "term": "Bucles y ciclos",
+   "short": "Formas en las que el jugador vuelve a pasar por el mismo punto, como los bucles temporales, las partidas roguelite y los reinicios, con algo que se conserva entre pasadas.",
+   "long": "En estas formas el jugador vuelve a un lugar en el que ya estuvo. Lo que importa es lo que cambia la segunda vez: opciones nuevas, conocimientos nuevos o personajes que recuerdan. Un niño que escucha cada noche el mismo cuento pero nota detalles nuevos es una buena imagen."
+  },
+  "family-networks-and-open": {
+   "term": "Redes y espacios abiertos",
+   "short": "Mapas muy enlazados, laberintos y espacios abiertos donde el jugador elige el recorrido y el orden.",
+   "long": "Aquí las unidades están unidas en muchas direcciones, y el jugador vaga. A menudo no hay un único orden correcto. Una ciudad que exploras a pie, eligiendo las calles sobre la marcha, es una buena imagen."
+  },
+  "family-state-driven": {
+   "term": "Selección guiada por el estado",
+   "short": "Formas sin enlaces fijos: un conjunto de unidades y una regla deciden qué viene después.",
+   "long": "En lugar de dibujar flechas, el autor escribe muchas unidades y da condiciones a cada una. Un selector (el jugador, el azar, el mejor encaje, un plan o una simulación) elige entre las unidades que encajan con el estado actual. Una baraja en la que solo algunas cartas se pueden jugar en este momento es una buena imagen."
+  },
+  "family-investigation": {
+   "term": "Investigación y base de datos",
+   "short": "Formas en las que la historia es un conjunto fijo de hechos o fragmentos, y el jugador arma la trama buscando o deduciendo.",
+   "long": "El pasado ya está escrito y no cambia. El jugador encuentra las piezas en cualquier orden, explorando, buscando o razonando. La verdadera trama se construye en la cabeza del jugador. Un detective que lee cartas antiguas para saber qué pasó es una buena imagen."
+  },
+  "family-multi-protagonist": {
+   "term": "Varios protagonistas y perspectivas",
+   "short": "Formas en las que varios personajes, voces o versiones avanzan en paralelo, y el jugador los sigue, cambia de uno a otro o los compara.",
+   "long": "La historia tiene más de un punto de vista. El jugador puede cambiar de personaje en un mismo momento, o leer dos voces que se responden. Una película que muestra una misma noche a través de los ojos de tres vecinos es una buena imagen."
+  },
+  "family-multiplayer": {
+   "term": "Dos jugadores y multijugador",
+   "short": "Formas para más de un jugador: carriles paralelos, puntos de encuentro, efectos cruzados, invitaciones e información oculta.",
+   "long": "Cuando juegan dos o más personas, la estructura debe decir cuándo están juntas, cuándo están separadas y qué puede ver cada una. La elección de un jugador puede cambiar la historia del otro. Dos personas que resuelven un acertijo por teléfono, cada una con la mitad de las pistas, son una buena imagen."
+  },
+  "family-dialogue": {
+   "term": "Diálogo y conversación",
+   "short": "Formas que se usan dentro de una conversación o de un sistema de conversación: centros, cascadas, ruedas, listas de temas, pruebas e interrogatorios.",
+   "long": "Las conversaciones tienen sus propias estructuras pequeñas. Algunas te dejan hacer todas las preguntas en cualquier orden; otras solo avanzan; otras ponen a prueba una habilidad. Estas formas son más pequeñas que las de juego completo y a menudo se colocan dentro de ellas."
+  },
+  "family-meta-and-frame": {
+   "term": "Meta, marco y presentación",
+   "short": "Formas que actúan sobre la propia partida: marcos, reinicios que recuerdan, rutas verdaderas bloqueadas y cambios en los propios archivos del juego.",
+   "long": "Estas formas tratan el acto mismo de jugar como material. El juego puede recordar tus partidas anteriores, bloquear una ruta hasta que termines otras o mostrar la historia mediante una interfaz poco común. Un libro que habla de su propio lector es una buena imagen."
+  },
+  "family-building-blocks": {
+   "term": "Piezas básicas (micro y meso)",
+   "short": "Estructuras pequeñas y reutilizables con las que se construyen formas más grandes: cerraduras, fases, compuertas y patrones de fragmentos narrativos.",
+   "long": "Las formas grandes están hechas de formas pequeñas. Esta familia reúne las piezas pequeñas: una compuerta, una fase, una cadena corta de fragmentos narrativos, un costo que pagar. Aprende unas pocas y las verás dentro de muchas formas más grandes."
+  },
+  "classification-axis": {
+   "term": "Eje de clasificación",
+   "short": "Una pregunta que la guía hace sobre cada forma, como «¿con qué frecuencia se divide?», con un pequeño conjunto de respuestas.",
+   "long": "La guía describe cada forma según 17 ejes. Cada eje es una pregunta, y cada forma recibe una respuesta (un valor) para él. Los ejes permiten comparar formas de familias distintas. Algunas formas omiten un eje que no se les aplica. En las fichas, los valores aparecen en inglés."
+  },
+  "axis-branching": {
+   "term": "Amplitud de ramificación",
+   "short": "Con qué frecuencia y con qué amplitud se divide la estructura en caminos distintos.",
+   "long": "Valores: 'none' significa que la historia nunca se divide. 'Low' significa unas pocas divisiones, 'medium' significa divisiones regulares y 'high' significa que la historia se divide a menudo y mucho. Una línea de tren es 'none'; un árbol genealógico es 'high'."
+  },
+  "axis-remerging": {
+   "term": "Reunión de ramas",
+   "short": "Con qué frecuencia vuelven a juntarse los caminos divididos.",
+   "long": "Valores: 'none' significa que los caminos nunca vuelven a encontrarse. 'Rare' significa que se encuentran una o dos veces. 'Periodic' significa que se encuentran en sucesos compartidos a intervalos regulares. 'Constant' significa que se reúnen casi enseguida, así que las elecciones cambian sobre todo el estado o el matiz."
+  },
+  "axis-state": {
+   "term": "Dependencia del estado",
+   "short": "Cuánto depende la estructura de variables recordadas para llevar las consecuencias.",
+   "long": "Valores: 'none' significa que no se recuerda nada. 'Light' significa que unas pocas banderas cambian algunas líneas. 'Medium' significa que las variables cambian algunas escenas, y 'heavy' significa que deciden muchos resultados. 'Core' significa que el estado es la estructura misma: sin él, no se podría elegir nada."
+  },
+  "axis-reversibility": {
+   "term": "Reversibilidad del movimiento",
+   "short": "Si el jugador puede volver a unidades anteriores.",
+   "long": "Valores: 'one-way' significa que nunca puedes volver, como en un río. 'Partial' significa que a veces o en algunas zonas puedes volver. 'Free' significa que puedes volver a cualquier lugar, como al pasear por un pueblo."
+  },
+  "axis-trunk": {
+   "term": "Tronco central",
+   "short": "Si hay una línea principal que sigue toda partida.",
+   "long": "Valores: 'yes' significa que todos los jugadores recorren la misma línea principal. 'Partial' significa que hay una línea principal, pero grandes partes quedan fuera de ella. 'No' significa que no hay ninguna línea principal, como en un conjunto de fragmentos narrativos."
+  },
+  "axis-selector": {
+   "term": "Quién decide el siguiente nodo",
+   "short": "Quién o qué decide qué unidad viene después.",
+   "long": "Con 'player-link' el jugador hace clic en un enlace, y con 'player-pick-gated' el jugador elige entre las unidades cuyas condiciones se cumplen. 'Random' y 'weighted-random' lo dejan al azar, con algunas unidades más probables en el caso ponderado. 'Salience' elige lo que mejor encaja con el estado actual, 'pathfinding' busca un recorrido hacia un objetivo, 'drama-manager' da forma al drama y 'simulation' deja que la historia surja de personajes que siguen reglas. Con 'query' el jugador escribe una búsqueda, y con 'timer-or-event' el tiempo o un suceso del mundo hacen avanzar las cosas."
+  },
+  "axis-gate": {
+   "term": "Tipo de compuerta",
+   "short": "Qué tipo de condición abre un enlace o una unidad.",
+   "long": "'None' significa que no hay nada cerrado. 'Flag' comprueba un marcador de sí o no, 'quality' comprueba que un número ha alcanzado un nivel y 'knowledge' comprueba lo que ha aprendido el jugador, la persona. 'Location' comprueba que se está en un lugar, en el juego o en el mundo real, y 'query' comprueba una palabra de búsqueda. 'Meta' comprueba algo fuera de la partida actual, como partidas anteriores, y 'player-count' comprueba que hay suficientes jugadores presentes."
+  },
+  "axis-repeatability": {
+   "term": "Repetición de unidades",
+   "short": "Si una unidad se puede jugar más de una vez.",
+   "long": "Valores: 'never' significa que cada unidad se ve una vez. 'Sometimes' significa que algunas unidades se repiten. 'Usually' significa que la mayoría de las unidades pueden repetirse, como las tareas diarias de un juego. 'Author-chosen' significa que el autor marca cada unidad como de un solo uso o repetible."
+  },
+  "axis-cycles": {
+   "term": "Ciclos",
+   "short": "Si el mapa vuelve sobre sí mismo y qué significa ese bucle.",
+   "long": "Valores: 'acyclic' significa que no hay bucles, y 'cycles' significa que el jugador puede volver a una unidad anterior. 'Growth-cycles' significa que cada pasada abre algo nuevo. 'Closure-cycle' significa que el propio bucle te indica que una sección ha terminado. 'Reset-loop' significa que todo el mundo vuelve al principio."
+  },
+  "axis-persistence": {
+   "term": "Capa de persistencia",
+   "short": "Qué se conserva tras un reinicio, un cambio de ruta o una partida nueva.",
+   "long": "Valores: 'within-run' significa que nada se conserva al reiniciar, y 'save-flags' significa que hay marcadores guardados que pasan de una ruta o partida a otra. 'Player-knowledge' significa que solo se conserva lo que recuerda la persona. 'In-fiction-memory' significa que los personajes de la historia recuerdan. 'Meta-file' significa que cambian archivos que están fuera de la partida guardada normal, así que el juego mismo es distinto la próxima vez."
+  },
+  "axis-perspective": {
+   "term": "Multiplicidad de perspectivas",
+   "short": "Cuántas voces o puntos de vista contiene la estructura y cómo se relacionan.",
+   "long": "Valores: 'single' es un solo punto de vista, y 'counterpoint' son dos voces que se turnan y se responden. 'Mirror' es una segunda voz que repite o se burla de la primera. 'Montage' muestra varias piezas a la vez. 'Multi-protagonist' da al jugador varios personajes principales."
+  },
+  "axis-players": {
+   "term": "Jugadores",
+   "short": "Para cuántos jugadores está pensada la forma.",
+   "long": "Valores: 'one', 'two' o 'many' (uno, dos o muchos). La mayoría de las formas son para un jugador. Las formas para dos o más jugadores también deben decidir cuándo se encuentran los jugadores y qué ve cada uno."
+  },
+  "axis-information": {
+   "term": "Información entre jugadores",
+   "short": "Si los jugadores ven el mismo contenido y las elecciones de los demás.",
+   "long": "Valores: 'shared' significa que todos ven lo mismo. 'Hidden-choice' significa que los jugadores comparten una historia pero no pueden ver lo que eligió el otro. 'Asymmetric' significa que cada jugador ve información distinta, así que deben hablar para avanzar."
+  },
+  "axis-control": {
+   "term": "Control autoral frente a generativo",
+   "short": "Cuánto de la historia escriben las personas por adelantado y cuánto crea el sistema.",
+   "long": "Valores: 'authored' significa que las personas escribieron cada unidad y cada enlace. 'Hybrid' significa que las personas escribieron las unidades, pero un sistema las organiza. 'Generative' significa que un sistema construye gran parte de la historia por sí mismo, por ejemplo a partir de una simulación."
+  },
+  "axis-size": {
+   "term": "Tamaño mínimo para funcionar",
+   "short": "Cuánto contenido necesita la forma antes de que los jugadores noten su efecto.",
+   "long": "Valores: 'small' significa que funciona con un puñado de unidades. 'Medium' necesita el contenido de un juego corto. 'Large' necesita mucho contenido antes de que se note la estructura, como ocurre con un gran conjunto de fragmentos narrativos."
+  },
+  "axis-interactivity": {
+   "term": "Tipo de interactividad según Ryan",
+   "short": "Las dos preguntas de Marie-Laure Ryan: ¿el jugador está dentro o fuera del mundo?, ¿y las elecciones cambian la historia o solo la exploran?",
+   "long": "Valores: 'external' significa que el jugador está fuera, como un lector o un dios; 'internal' significa que el jugador es un personaje dentro del mundo. 'Exploratory' significa que las elecciones solo recorren una historia fija; 'ontological' significa que las elecciones cambian lo que pasa. Así, 'internal-ontological' es un personaje jugador cuyas acciones cambian la trama."
+  },
+  "axis-plot-type": {
+   "term": "Tipo de trama según Ryan",
+   "short": "Los tipos de trama de Marie-Laure Ryan: supervivencia en un mundo hostil, relaciones que cambian o investigación.",
+   "long": "Valores: 'epic' es un viaje o una lucha por sobrevivir en un mundo peligroso. 'Dramatic' trata de relaciones cambiantes entre personas. 'Epistemic' trata de averiguar qué pasó, como en un misterio. 'Mixed' combina más de uno."
+  },
+  "scale": {
+   "term": "Escala",
+   "short": "El tamaño de una forma: las formas macro describen una obra completa, las meso una sección y las micro las piezas más pequeñas.",
+   "long": "La guía sigue a David Millard al ordenar las formas por tamaño. Una forma macro es el plan de todo el juego. Una forma meso es una parte hecha para un efecto, y una forma micro es una pieza básica pequeña. Compara el plano de una casa, el diseño de una habitación y la elección de una bisagra de puerta."
+  },
+  "macro": {
+   "term": "Macro",
+   "short": "Una forma que describe la estructura de una obra completa.",
+   "long": "Las formas macro responden a la pregunta «¿cuál es el plan de todo el juego?». Algunos ejemplos son la cueva del tiempo, la rama y cuello de botella, y el centro y radios. La mayoría de las obras tienen una forma macro principal, a veces mezclada con una segunda."
+  },
+  "meso": {
+   "term": "Meso",
+   "short": "Una forma de tamaño medio hecha para producir un efecto dentro de una obra más grande, como una división que vuelve a unirse.",
+   "long": "Meso significa medio. Una forma meso es más grande que un solo enlace, pero más pequeña que el juego completo. Por ejemplo, una división y unión es una división corta que vuelve a unirse, y puede estar en cualquier lugar dentro de una forma más grande."
+  },
+  "micro": {
+   "term": "Micro",
+   "short": "Una pieza básica muy pequeña, a menudo casi invisible para el jugador, como un enlace condicional o un sendero.",
+   "long": "Las formas micro son las piezas más pequeñas: una compuerta, un enlace que cambia de destino, un camino registrado. Los jugadores casi nunca las notan, pero hacen que funcionen las formas más grandes."
+  },
+  "uncommon-pattern": {
+   "term": "Patrón poco común",
+   "short": "Una estructura que aparece en una sola obra pero se repite dentro de ella; la nombraron Millard y sus colegas.",
+   "long": "No toda forma útil la comparten muchas obras. Algunos escritores inventan una estructura pequeña y la usan muchas veces en una misma historia. Millard los llama patrones poco comunes. Ponerle nombre a tu propio patrón poco común puede facilitar la planificación de un proyecto grande."
+  },
+  "evidence-level": {
+   "term": "Nivel de evidencia",
+   "short": "Qué tan respaldados por fuentes publicadas están el nombre y la definición de una forma: con fuentes, con fuentes parciales o sin verificar.",
+   "long": "Cada ficha muestra un nivel de evidencia. Te dice si la guía encontró un escritor o investigador publicado que nombre y describa esta forma. Se refiere al nombre y a la descripción, no a si la forma es buena o existe en los juegos."
+  },
+  "evidence-badge": {
+   "term": "Insignia de evidencia",
+   "short": "La pequeña etiqueta de cada ficha que muestra el nivel de evidencia de la forma.",
+   "long": "La insignia es una señal rápida. «Con fuentes» significa que puedes seguir las fuentes y leer la descripción original. «Con fuentes parciales» y «sin verificar» significan que debes leer las notas de la ficha con más cuidado antes de citar el nombre."
+  },
+  "sourced": {
+   "term": "Con fuentes",
+   "short": "Una fuente publicada nombra esta forma y la describe de una manera que coincide con la ficha.",
+   "long": "La mayoría de las formas de la guía tienen fuentes. Al menos un artículo, libro, charla o página de documentación usa este nombre, u otro de los nombres indicados, para esta estructura. Puedes seguir la fuente para leer las palabras originales."
+  },
+  "partly-sourced": {
+   "term": "Con fuentes parciales",
+   "short": "Las fuentes respaldan parte de la ficha, pero el nombre o la estructura completa son un resumen propio de la guía.",
+   "long": "A veces una fuente describe los hechos de un juego pero no nombra el patrón. A veces existe un nombre, pero su definición es escasa. En estos casos la guía une las piezas y marca la ficha como «con fuentes parciales», para que sepas que una parte es la interpretación propia de la guía."
+  },
+  "unverified": {
+   "term": "Sin verificar",
+   "short": "La guía no encontró ninguna fuente publicada que nombre y defina esta forma; eso no significa que la forma sea falsa.",
+   "long": "Las formas sin verificar son nombres que los escritores usan en conversaciones, blogs o tutoriales, como «reloj de arena», pero que ninguna fuente publicada define como estructura. La forma puede ser real y útil. La guía la conserva, la dibuja y señala las formas con fuentes más cercanas."
+  },
+  "source": {
+   "term": "Fuente (nombrada por)",
+   "short": "El artículo, libro, charla o documentación que nombra por primera vez, o mejor, una forma, junto con su autor.",
+   "long": "Cada ficha indica quién nombró la forma y dónde. La guía usa fuentes de muchas comunidades: investigación sobre hipertexto, crítica de ficción interactiva, escritura para videojuegos, investigación en IA y crítica de novelas visuales. Las distintas fuentes suelen usar nombres distintos para la misma idea."
+  },
+  "kind-start": {
+   "term": "Nodo de inicio",
+   "short": "Donde empieza la historia o la sección; lee el diagrama a partir de aquí.",
+   "long": "La mayoría de los diagramas tienen un nodo de inicio. Sigue las flechas que salen de él. En las formas con bucles, flechas posteriores pueden volver al inicio."
+  },
+  "kind-end": {
+   "term": "Nodo final",
+   "short": "Un final: un lugar donde la historia, o esta partida, termina de forma normal.",
+   "long": "Un diagrama puede tener uno o muchos nodos finales. Muchos nodos finales significan muchos finales. Un nodo final no es un fracaso; los fracasos se dibujan como finales malos."
+  },
+  "kind-bad-end": {
+   "term": "Nodo de final malo",
+   "short": "Un final que detiene la historia antes de tiempo, como una muerte o un fracaso.",
+   "long": "Los finales malos son comunes en los librojuegos y en los recorridos de pruebas. Algunas formas envían al jugador a un punto anterior después de un final malo, en lugar de terminar el libro."
+  },
+  "kind-node": {
+   "term": "Nodo simple",
+   "short": "Una unidad de historia corriente, como una escena o un pasaje, sin un papel especial.",
+   "long": "La mayoría de los nodos de los diagramas son nodos simples. Los tipos de nodo especiales (centro, compuerta, conjunto y otros) marcan unidades que cumplen una función concreta en la forma."
+  },
+  "kind-hub": {
+   "term": "Nodo central",
+   "short": "Una unidad central de la que el jugador sale y a la que vuelve una y otra vez.",
+   "long": "Las flechas salen de un centro hacia los radios y vuelven a él. Un centro puede ser un lugar, como una nave o un hogar, o un menú de temas en una conversación."
+  },
+  "kind-gate": {
+   "term": "Nodo de compuerta",
+   "short": "Un punto donde se comprueba una condición antes de que la historia pueda seguir.",
+   "long": "Un nodo de compuerta suele recibir una flecha de lectura de estado. Muestra dónde comprueba la estructura una bandera, un número o el conocimiento del jugador."
+  },
+  "kind-pool": {
+   "term": "Nodo de conjunto",
+   "short": "Una colección de unidades, como fragmentos narrativos o cartas, entre las que elige un selector.",
+   "long": "Un nodo de conjunto representa muchas unidades a la vez. Las flechas de selección salen del conjunto y señalan la unidad elegida. Los conjuntos son comunes en las formas guiadas por el estado."
+  },
+  "kind-state": {
+   "term": "Nodo de estado",
+   "short": "Un valor o grupo de valores guardados, como una bandera, un número o una lista de finales vistos.",
+   "long": "Los nodos de estado no son lugares que visite el jugador. Las flechas escriben en ellos y leen de ellos, para mostrar cómo el pasado cambia el futuro."
+  },
+  "kind-player-a": {
+   "term": "Nodo del jugador A",
+   "short": "Una unidad que juega el primer jugador en una forma para dos jugadores.",
+   "long": "Los nodos del jugador A y del jugador B se dibujan de forma distinta, para que puedas ver el carril de cada jugador. Las flechas entre jugadores muestran dónde un jugador afecta al otro."
+  },
+  "kind-player-b": {
+   "term": "Nodo del jugador B",
+   "short": "Una unidad que juega el segundo jugador en una forma para dos jugadores.",
+   "long": "Compara el carril del jugador B con el del jugador A. Donde los carriles se encuentran, los dos jugadores comparten una escena."
+  },
+  "kind-knowledge": {
+   "term": "Nodo de conocimiento",
+   "short": "Algo que el jugador ha aprendido, como un hecho o un código, que puede abrir compuertas más tarde.",
+   "long": "Los nodos de conocimiento representan lo que está en la cabeza del jugador, no en la partida guardada. En las formas de bucle temporal y de investigación, el conocimiento suele ser lo único que se conserva."
+  },
+  "edge-choice": {
+   "term": "Arista de elección",
+   "short": "Una flecha que el jugador elige entre otras; la historia va adonde eligió el jugador.",
+   "long": "Cuando varias flechas de elección salen de un nodo, el jugador elige una. Es la flecha de ramificación clásica."
+  },
+  "edge-flow": {
+   "term": "Arista de flujo",
+   "short": "Una flecha que la historia sigue sola, sin elección, de una unidad a la siguiente.",
+   "long": "Las flechas de flujo muestran un orden obligado, como pasar la página de un libro. Una cadena de flechas de flujo es una secuencia lineal."
+  },
+  "edge-return": {
+   "term": "Arista de retorno",
+   "short": "Una flecha que vuelve a una unidad anterior, a menudo un centro, cuando termina un radio o una excursión lateral.",
+   "long": "Las flechas de retorno muestran que el jugador vuelve. Son comunes en los centros, en los menús de conversación y en las excursiones laterales."
+  },
+  "edge-loop": {
+   "term": "Arista de bucle",
+   "short": "Una flecha que reinicia un ciclo, como un bucle temporal que vuelve a su primera mañana.",
+   "long": "Una flecha de bucle significa que la historia vuelve a pasar por el mismo punto. La ficha suele decir qué se conserva cuando el bucle se reinicia."
+  },
+  "edge-optional": {
+   "term": "Arista opcional",
+   "short": "Una flecha hacia contenido que el jugador puede visitar u omitir sin cambiar la línea principal.",
+   "long": "Las flechas opcionales llevan a contenido lateral. Está permitido saltárselo. A menudo vuelven con una flecha de retorno."
+  },
+  "edge-gate": {
+   "term": "Arista de compuerta",
+   "short": "Una flecha que está cerrada hasta que se cumple su condición.",
+   "long": "Una flecha de compuerta es una puerta cerrada con llave. Solo se abre cuando el estado, el conocimiento o el número de jugadores son los adecuados. Busca una flecha de lectura de estado que la alimente."
+  },
+  "edge-state-write": {
+   "term": "Arista de escritura de estado",
+   "short": "Una flecha de una unidad hacia un nodo de estado: jugar la unidad cambia un valor recordado.",
+   "long": "Las flechas de escritura de estado muestran elecciones o escenas que dejan una marca. Puede que la marca no importe enseguida; una compuerta posterior la lee."
+  },
+  "edge-state-read": {
+   "term": "Arista de lectura de estado",
+   "short": "Una flecha de un nodo de estado hacia una unidad o una compuerta: la unidad comprueba un valor recordado.",
+   "long": "Las flechas de lectura de estado muestran dónde vuelve el pasado. Junto con las flechas de escritura de estado, explican las consecuencias diferidas."
+  },
+  "edge-cross-player": {
+   "term": "Arista entre jugadores",
+   "short": "Una flecha de la unidad de un jugador a la unidad del otro jugador: un jugador afecta al otro.",
+   "long": "Las flechas entre jugadores son el corazón de las formas para dos jugadores. Una elección en un carril cambia lo que pasa en el otro carril."
+  },
+  "edge-select": {
+   "term": "Arista de selección",
+   "short": "Una flecha de un conjunto hacia la unidad que un selector elige de él.",
+   "long": "Las flechas de selección sustituyen a los enlaces fijos en las formas guiadas por el estado. La flecha no es un camino que el autor dibujó de antemano; muestra una elección hecha durante el juego."
+  },
+  "edge-search": {
+   "term": "Arista de búsqueda",
+   "short": "Una flecha que se sigue buscando o consultando, como escribir una palabra para encontrar un fragmento de video.",
+   "long": "Las flechas de búsqueda aparecen en las formas de base de datos y de investigación. El jugador llega a un fragmento pidiéndolo, no siguiendo un enlace."
+  },
+  "branch": {
+   "term": "Rama",
+   "short": "Un punto donde la historia se divide en dos o más caminos, o uno de esos caminos.",
+   "long": "Una rama aparece cuando una elección envía a los jugadores a unidades distintas. La palabra también se usa para el camino mismo: «la rama de la traición». Las ramas dan peso a las elecciones, pero cuestan texto extra."
+  },
+  "bottleneck": {
+   "term": "Cuello de botella",
+   "short": "Un suceso compartido por el que deben pasar todas las ramas, donde los caminos divididos vuelven a juntarse.",
+   "long": "Un cuello de botella es como un puente que todos los caminos deben cruzar. Todos los jugadores llegan a él, elijan lo que elijan antes. Los cuellos de botella mantienen una historia ramificada en un tamaño que puedes escribir, mientras el estado recuerda lo que pasó antes."
+  },
+  "rejoin": {
+   "term": "Reunión (fusión)",
+   "short": "Cuando dos o más caminos divididos llevan de nuevo a la misma unidad.",
+   "long": "Después de una división, los caminos pueden reunirse en una escena compartida. Los jugadores que eligieron distinto ven ahora la misma escena, quizá con pequeños cambios según el estado. Reunir caminos es la herramienta principal para mantener la ramificación bajo control."
+  },
+  "spine": {
+   "term": "Columna (hilo conductor)",
+   "short": "La línea principal de sucesos por la que pasan todos los jugadores.",
+   "long": "La columna es la espina dorsal de una historia. Las elecciones pueden añadir, quitar o adornar cosas a su alrededor, pero la columna se mantiene. El eje «Tronco central» indica si una forma la tiene."
+  },
+  "ending": {
+   "term": "Final",
+   "short": "Una unidad final en la que termina una partida de la historia.",
+   "long": "Algunas obras tienen un solo final y otras tienen decenas. Muchos finales pueden hacer que los jugadores quieran volver a jugar, pero cada final requiere escritura. Algunos juegos clasifican sus finales: bueno, malo, normal y verdadero."
+  },
+  "bad-ending": {
+   "term": "Final malo (fin del juego)",
+   "short": "Un final que detiene la historia antes de tiempo, normalmente porque el jugador fracasó, murió o eligió mal.",
+   "long": "Los librojuegos a menudo terminan con «Caes al pozo. Fin». Son finales malos. Algunas formas los usan para castigar las elecciones equivocadas; otras envían al jugador de vuelta para intentarlo otra vez."
+  },
+  "true-ending": {
+   "term": "Final verdadero",
+   "short": "El final que un juego presenta como la conclusión real o completa, al que a menudo solo se llega después de otros finales.",
+   "long": "Muchas novelas visuales y juegos marcan un final como «verdadero». Normalmente necesita conocimientos o banderas de partidas anteriores. La crítica distingue entre un final verdadero, que cierra una ruta, y una ruta verdadera, que concluye toda la obra."
+  },
+  "route": {
+   "term": "Ruta",
+   "short": "Un camino largo a través de una historia, a menudo uno por personaje, que se usa sobre todo en las novelas visuales.",
+   "long": "Una ruta es una rama grande que sigues durante muchas horas. En muchas novelas visuales, cada ruta sigue a un personaje y tiene sus propios finales. Los jugadores suelen jugar todas las rutas para ver la historia completa."
+  },
+  "common-route": {
+   "term": "Ruta común",
+   "short": "La sección inicial compartida de una novela visual que todos los jugadores leen antes de que se dividan las rutas.",
+   "long": "La ruta común presenta el mundo y los personajes. Las elecciones que se hacen en ella, a menudo contadas como puntos con cada personaje, deciden en qué ruta entra el jugador. Una ruta común larga da una división tardía; una corta da una división temprana."
+  },
+  "true-route": {
+   "term": "Ruta verdadera",
+   "short": "Una ruta final que concluye toda la obra, normalmente bloqueada hasta que se terminan las demás rutas.",
+   "long": "En muchas novelas visuales, la ruta verdadera solo se abre después de ver ciertos finales. Responde a las grandes preguntas que dejaron abiertas las otras rutas. El bloqueo suele estar en un registro de finales vistos que no depende de la partida guardada."
+  },
+  "playthrough": {
+   "term": "Partida (pasada)",
+   "short": "Un recorrido completo por un juego o una historia, desde el principio hasta un final.",
+   "long": "Cada vez que juegas desde el principio hasta un final, es una partida. En los roguelites, una partida corta que termina en muerte se llama en inglés run. Muchas formas están diseñadas para entenderse solo a lo largo de varias partidas."
+  },
+  "replay": {
+   "term": "Volver a jugar",
+   "short": "Jugar una historia otra vez desde el principio, normalmente para tomar otras decisiones o ver otro final.",
+   "long": "Las historias ramificadas suelen esperar que se vuelvan a jugar. Algunas formas lo premian con contenido nuevo, una ruta bloqueada o personajes que recuerdan la vez anterior. Otras están hechas para que una sola partida se sienta completa."
+  },
+  "new-game-plus": {
+   "term": "Nueva partida+ (New Game+)",
+   "short": "Un modo para volver a jugar después de terminar, en el que se conserva parte del progreso o del conocimiento.",
+   "long": "En Nueva partida+ empiezas la historia otra vez, pero conservas algunas cosas: objetos, niveles o el conocimiento de los finales. Algunos juegos la usan para contar los mismos sucesos desde el lado de otro personaje."
+  },
+  "save-reload": {
+   "term": "Guardar y cargar",
+   "short": "Guardar el estado actual de un juego y volver a él más tarde, por ejemplo para probar otra elección.",
+   "long": "Guardar permite al jugador volver atrás. Algunas formas lo dan por hecho, otras intentan que no sirva de nada, y algunos juegos guardan un segundo registro fuera de la partida guardada para que cargar no pueda borrarlo todo."
+  },
+  "delayed-consequence": {
+   "term": "Consecuencia diferida",
+   "short": "Una elección cuyo efecto aparece mucho después, no enseguida.",
+   "long": "El juego recuerda una elección como una bandera y la usa horas después. Por ejemplo, compartes pan con un desconocido en el capítulo 1, y en el capítulo 5 el desconocido te ayuda. Las consecuencias diferidas hacen que las elecciones se sientan importantes sin dividir la historia enseguida."
+  },
+  "point-of-no-return": {
+   "term": "Punto sin retorno",
+   "short": "Un paso de un solo sentido después del cual el jugador no puede volver a zonas o elecciones anteriores.",
+   "long": "Los juegos suelen avisar al jugador antes de un punto sin retorno. El contenido que queda atrás se pierde en esta partida. En los juegos abiertos, los actos suelen estar separados por puntos así."
+  },
+  "act": {
+   "term": "Acto",
+   "short": "Una parte grande de una historia, como la primera mitad o el último tercio.",
+   "long": "Muchos juegos y obras de teatro dividen su historia en actos. Algunas formas se dividen a nivel de acto, así que el segundo acto cambia mucho según la elección. Los diagramas de este sitio a veces ponen un acto dentro de una caja."
+  },
+  "chapter": {
+   "term": "Capítulo",
+   "short": "Una sección de una historia que se planifica, y a menudo se escribe y se prueba, como un solo bloque.",
+   "long": "Los capítulos ayudan a los escritores a controlar la ramificación. Si cada capítulo empieza en el mismo lugar, las ramas de un capítulo no pueden crecer sin control. Las variables pueden seguir llevando cambios de un capítulo a otro."
+  },
+  "vignette": {
+   "term": "Viñeta",
+   "short": "Un trozo de historia corto e independiente, a menudo uno de muchos dentro de un marco o de una estructura por capítulos.",
+   "long": "Una viñeta cuenta una historia pequeña, como una escena corta en una película hecha de muchas escenas cortas. Algunos juegos se construyen como un conjunto de viñetas unidas por un lugar que sirve de marco, como las habitaciones de una casa."
+  },
+  "spoke": {
+   "term": "Radio",
+   "short": "Un camino que sale de un centro y vuelve a él, como una misión o una habitación.",
+   "long": "Imagina los radios de la rueda de una bicicleta. Cada uno empieza en el centro y sale hacia fuera. En una forma de centro, el jugador elige un radio, lo juega y vuelve al centro."
+  },
+  "hub": {
+   "term": "Centro",
+   "short": "Un lugar o menú central al que el jugador vuelve entre otras partes de la historia.",
+   "long": "Un centro puede ser una nave, un campamento, un hogar o una lista de temas de conversación. Da al jugador descanso y opciones. La familia «Centros» reúne las formas de centro de juego completo; el diálogo tiene sus propios centros pequeños."
+  },
+  "beat": {
+   "term": "Pulso dramático",
+   "short": "Una unidad muy pequeña de acción dramática, más pequeña que una escena, como un intercambio de frases.",
+   "long": "Los escritores usan «pulso» (en inglés, beat) para el paso más pequeño en el que algo cambia entre los personajes. En el drama interactivo Façade, un gestor dramático elegía el siguiente pulso de un conjunto para mantener la tensión en aumento."
+  },
+  "expressive-choice": {
+   "term": "Elección expresiva",
+   "short": "Una elección que cambia cómo se siente o habla un personaje, no qué escena viene después.",
+   "long": "No toda elección tiene que ramificarse. Elegir una respuesta amable o una fría puede importarle al jugador aunque la trama siga igual. Las elecciones expresivas son baratas de escribir y ayudan a los jugadores a dar forma a su personaje."
+  },
+  "agency": {
+   "term": "Agencia",
+   "short": "La sensación del jugador de que sus elecciones tienen un efecto real en la historia o en el mundo.",
+   "long": "La agencia es una sensación, no una estructura. Una forma sencilla puede dar mucha agencia si el juego muestra los resultados de las elecciones. Una forma ramificada enorme puede sentirse débil si los jugadores nunca notan las diferencias."
+  },
+  "combinatorial-explosion": {
+   "term": "Explosión combinatoria",
+   "short": "El crecimiento muy rápido del texto necesario cuando cada elección crea caminos nuevos que nunca vuelven a unirse.",
+   "long": "Si cada escena ofrece dos elecciones y nada se reúne, diez elecciones seguidas necesitan más de mil finales. Por eso la mayoría de las obras ramificadas usan cuellos de botella, estado o capítulos para controlar el crecimiento."
+  },
+  "once-only-option": {
+   "term": "Opción de un solo uso",
+   "short": "Una elección que desaparece después de que el jugador la elige una vez.",
+   "long": "En un menú de conversación, una pregunta que ya hiciste puede desaparecer para que la lista se acorte. En ink se escriben con '*'. Cuando se han agotado todas las opciones de un solo uso, una reserva puede terminar la conversación."
+  },
+  "sticky-option": {
+   "term": "Opción fija",
+   "short": "Una elección que sigue disponible después de elegirla, así que se puede volver a elegir.",
+   "long": "Una opción como «Irse» o «Preguntar por el tiempo» puede quedarse en la lista. En ink, las opciones fijas se escriben con '+'. Son útiles para acciones repetibles y para salidas."
+  },
+  "fallback": {
+   "term": "Reserva",
+   "short": "Contenido que el sistema usa cuando no encaja nada más específico, como una línea general o una salida automática.",
+   "long": "Una reserva evita que la historia se atasque. Si ninguna línea especial coincide, el personaje dice una línea general. Si se han usado todas las opciones, una elección de reserva oculta hace avanzar la historia."
+  },
+  "topic": {
+   "term": "Tema",
+   "short": "Un asunto que el jugador puede sacar en una conversación, como «el anillo perdido» o «tu hermano».",
+   "long": "Los sistemas de temas permiten al jugador elegir de qué hablar en lugar de elegir líneas exactas. El personaje responde según el tema y según lo que ha pasado. Los temas pueden abrirse y cerrarse a medida que avanza la historia."
+  },
+  "dialogue-tree": {
+   "term": "Árbol de diálogo",
+   "short": "Una conversación construida con líneas y respuestas que se ramifican, donde cada respuesta lleva a opciones nuevas.",
+   "long": "Los árboles de diálogo son la manera más común de escribir conversaciones ramificadas en los juegos. A pesar del nombre, la mayoría se reúnen mucho, usan centros y vuelven a los menús."
+  },
+  "skill-check": {
+   "term": "Prueba de habilidad",
+   "short": "Una prueba de la habilidad de un personaje, a menudo con una tirada de dados, que decide si una acción funciona.",
+   "long": "El juego compara un número de habilidad, más la suerte, con una dificultad. En Disco Elysium, las pruebas blancas se pueden repetir después de mejorar, mientras que las rojas solo se pueden intentar una vez. Las pruebas convierten los atributos en ramas."
+  },
+  "meter": {
+   "term": "Medidor",
+   "short": "Un número visible u oculto que sube y baja durante una escena, como la confianza, la sospecha o la paciencia.",
+   "long": "Los medidores convierten muchas elecciones pequeñas en un solo número. Cuando el medidor cruza un límite, algo pasa: se abre una puerta, termina una discusión, un guardia pide ayuda."
+  },
+  "inventory": {
+   "term": "Inventario",
+   "short": "El conjunto de objetos que lleva el jugador, que a menudo sirven de llave para las compuertas.",
+   "long": "Las aventuras gráficas clásicas cierran las puertas hasta que llevas el objeto correcto. Muchas formas narrativas usan los objetos de la misma manera, como un tipo de estado fácil de ver para el jugador."
+  },
+  "time-loop": {
+   "term": "Bucle temporal",
+   "short": "Una historia en la que el mismo tramo de tiempo se repite, y el protagonista lo vive otra vez.",
+   "long": "El mundo se reinicia, a menudo a la misma hora, pero algo se conserva: el conocimiento del jugador, algunos desbloqueos o la memoria de un personaje. La película Groundhog Day dio a la idea un nombre popular: el Día de la Marmota."
+  },
+  "reset": {
+   "term": "Reinicio",
+   "short": "La vuelta de la historia o del mundo a un estado anterior, como el inicio de un bucle o una partida nueva.",
+   "long": "Un reinicio borra parte del estado. La pregunta de diseño interesante es qué no borra. Algunos juegos hacen que los reinicios formen parte de la ficción, para que los personajes los noten."
+  },
+  "hub-world": {
+   "term": "Mundo central",
+   "short": "Una zona del juego que funciona como centro: el jugador vuelve allí entre misiones, partidas o niveles.",
+   "long": "Un mundo central es un lugar, no solo un menú. Allí viven personajes, y la historia suele avanzar mediante conversaciones en ese lugar. Los roguelites suelen usar un mundo central entre partidas."
+  },
+  "open-world": {
+   "term": "Mundo abierto",
+   "short": "Un gran espacio de juego que el jugador puede explorar libremente, eligiendo el orden de los lugares y de las historias.",
+   "long": "Los mundos abiertos dan libertad de movimiento, lo que hace difícil controlar el orden de la historia. Los escritores suelen usar fragmentos narrativos, compuertas o historias locales independientes para que la historia siga siendo clara."
+  },
+  "flowchart": {
+   "term": "Diagrama de flujo (mapa de rutas)",
+   "short": "Un mapa visible de las ramas de la historia que algunos juegos muestran al jugador, quien puede saltar a cualquier punto.",
+   "long": "Algunos juegos muestran su propio mapa de ramas. El jugador puede volver a una elección pasada y probar otra. Algunas ramas siguen bloqueadas hasta que el jugador aprende algo en otra rama."
+  },
+  "knowledge-gate": {
+   "term": "Compuerta de conocimiento",
+   "short": "Una compuerta que se abre porque el jugador, la persona, sabe algo, no porque el juego haya guardado una bandera.",
+   "long": "En algunos juegos la única llave es entender. Si conoces el código, puedes escribirlo, incluso el primer día. Esto permite que una historia sobreviva a un reinicio completo."
+  },
+  "braid": {
+   "term": "Trenza",
+   "short": "Varias líneas de historia que avanzan en paralelo y se cruzan en momentos compartidos, como los mechones de una trenza.",
+   "long": "En una trenza, cada mechón sigue a un personaje o a un grupo. El jugador puede cambiar de mechón. Donde los mechones se cruzan, los sucesos de uno cambian otro."
+  },
+  "frame": {
+   "term": "Relato marco",
+   "short": "Una historia exterior que contiene historias interiores, como un narrador que cuenta cuentos o una casa con habitaciones.",
+   "long": "El marco se mantiene mientras las historias interiores cambian. Una abuela que cuenta historias cada noche es un marco clásico. Algunos juegos usan un lugar que sirve de marco para contener viñetas cortas."
+  },
+  "metafiction": {
+   "term": "Metaficción (cuarta pared)",
+   "short": "Ficción que muestra que sabe que es ficción, por ejemplo un personaje que habla de la partida guardada.",
+   "long": "La «cuarta pared» es la pared invisible entre la historia y el público. Las formas meta la rompen a propósito, usando la partida, los archivos o al jugador como material de la historia."
+  },
+  "fragment": {
+   "term": "Fragmento",
+   "short": "Un trozo de una historia que se encuentra fuera de orden, como una carta, un fragmento de video o una página.",
+   "long": "Las formas de investigación dan al jugador fragmentos en lugar de escenas en orden. El jugador los ordena en su cabeza para construir la trama. Una caja de fotografías antiguas es una buena imagen."
+  },
+  "affinity": {
+   "term": "Puntos de afinidad",
+   "short": "Puntuaciones ocultas que indican cuánto aprecia cada personaje al jugador, y que a menudo sirven para elegir una ruta.",
+   "long": "En muchas novelas visuales, cada elección suma puntos para un personaje. Al final de la ruta común, la puntuación más alta decide qué ruta se abre. Puede que el jugador no vea los números."
+  },
+  "storylet": {
+   "term": "Fragmento narrativo (storylet)",
+   "short": "Un trozo de historia pequeño e independiente, con condiciones que indican cuándo puede aparecer y efectos sobre el estado.",
+   "long": "Un fragmento narrativo es como una ficha de receta: dice lo que necesitas (condiciones) y lo que cambia (efectos). El juego guarda muchos fragmentos en un conjunto y muestra solo aquellos cuyas condiciones se cumplen. Los fragmentos narrativos permiten a los autores añadir contenido sin volver a dibujar un mapa de enlaces."
+  },
+  "qbn": {
+   "term": "Narrativa basada en cualidades (QBN)",
+   "short": "Un sistema de fragmentos narrativos en el que las cualidades, números guardados, deciden qué fragmentos puede elegir el jugador.",
+   "long": "Failbetter Games creó este enfoque para Fallen London. No hay árbol: cada fragmento narrativo se desbloquea cuando las cualidades adecuadas alcanzan los valores adecuados, y jugarlo cambia las cualidades. Emily Short nombró y describió esta familia de estructuras."
+  },
+  "salience": {
+   "term": "Relevancia",
+   "short": "Elegir la unidad que mejor encaja con la situación actual, a menudo la que tiene las condiciones más específicas.",
+   "long": "En un sistema de relevancia, muchas líneas pueden encajar. El sistema elige la más específica. Por ejemplo, «Está lloviendo» encaja en cualquier momento de lluvia, pero «Está lloviendo el día de tu cumpleaños» gana cuando las dos cosas son ciertas. Si no encaja nada especial, se usa una línea general de reserva."
+  },
+  "waypoint": {
+   "term": "Narrativa de puntos de paso",
+   "short": "Un sistema de conversación en el que un PNJ avanza por un mapa de temas hacia temas objetivo, mientras el jugador tira hacia otro lado.",
+   "long": "Emily Short describió esta estructura. Los temas son puntos de un mapa. El personaje intenta llevar la charla paso a paso hacia un tema al que quiere llegar, y las palabras del jugador la llevan hacia otro lado."
+  },
+  "pathfinding": {
+   "term": "Búsqueda de caminos",
+   "short": "Un sistema que busca un recorrido a través del contenido para llegar a un objetivo, como una aplicación de mapas que encuentra la ruta hacia una dirección.",
+   "long": "Algunos sistemas narrativos planifican por adelantado. Buscan una serie de unidades que lleve del estado actual a un estado objetivo, y luego juegan el primer paso. Si el jugador cambia las cosas, vuelven a buscar."
+  },
+  "drama-manager": {
+   "term": "Gestor dramático",
+   "short": "Un programa que observa el juego y elige la siguiente unidad de historia para mantener el drama en el camino previsto.",
+   "long": "Un gestor dramático es como un director de cine que cambia la escena siguiente mientras los actores siguen actuando. Lee lo que ha hecho el jugador y elige una unidad que encaje con la curva de tensión planificada. El drama interactivo Façade es el ejemplo más conocido."
+  },
+  "ai-director": {
+   "term": "Narrador de IA (director)",
+   "short": "Un sistema que lee una simulación en marcha y elige sucesos para seguir una curva de ritmo.",
+   "long": "El director no escribe líneas. Decide cuándo enviar problemas o calma, por ejemplo un asalto después de un periodo tranquilo. La historia sale de la simulación, moldeada por las decisiones del director."
+  },
+  "planner": {
+   "term": "Planificador",
+   "short": "Un programa que construye una trama como una serie de pasos hacia unos objetivos, y vuelve a planificar cuando el jugador la rompe.",
+   "long": "Los investigadores de IA han construido planificadores de historias. El autor da los objetivos y las acciones posibles; el planificador encuentra una secuencia. Si el jugador bloquea un paso, el planificador busca una secuencia nueva."
+  },
+  "simulation": {
+   "term": "Simulación",
+   "short": "Un conjunto de reglas para personajes y objetos que funciona por sí solo, de modo que los sucesos ocurren sin guion.",
+   "long": "En una simulación, los personajes tienen necesidades, estados de ánimo y relaciones. Actúan según reglas, y la historia es lo que pasa. El autor escribe las reglas, no la trama."
+  },
+  "emergent-narrative": {
+   "term": "Narrativa emergente",
+   "short": "Una historia que surge de reglas y de las acciones del jugador, en lugar de escribirse como escenas fijas.",
+   "long": "Los jugadores suelen contar lo que pasó en un juego de simulación como una historia, aunque ningún escritor la planificó. La narrativa emergente da sorpresa y libertad, pero menos control al autor."
+  },
+  "procedural-narrative": {
+   "term": "Narrativa procedimental",
+   "short": "Contenido narrativo que una computadora arma o genera mediante reglas mientras juegas.",
+   "long": "Procedimental puede referirse a cosas pequeñas, como poner un nombre en una plantilla, o a cosas grandes, como planificar toda una trama. Muchas formas mezclan piezas escritas por autores con una organización procedimental."
+  },
+  "pool": {
+   "term": "Conjunto",
+   "short": "Una colección de unidades, como fragmentos narrativos, de la que un selector elige la siguiente.",
+   "long": "Un conjunto es una caja de cartas sin orden fijo. En cada paso, el selector mira el conjunto, aparta las cartas cuyas condiciones no se cumplen y elige una de las restantes."
+  },
+  "deck": {
+   "term": "Baraja",
+   "short": "Un conjunto de fragmentos narrativos tratados como cartas: el juego roba o reparte algunos, y el jugador elige entre ellos.",
+   "long": "En algunos juegos de fragmentos narrativos robas una mano de cartas de una baraja. El estado puede hacer que algunas cartas sean más probables. Una «rueda» de Failbetter es una sección de juego guiada por una baraja así."
+  },
+  "sculptural-hypertext": {
+   "term": "Hipertexto escultórico",
+   "short": "Un modelo de hipertexto en el que todas las unidades empiezan conectadas y las condiciones quitan enlaces, como un escultor que retira piedra.",
+   "long": "El hipertexto normal añade enlaces uno a uno. El hipertexto escultórico empieza con todo accesible y usa condiciones para quitar conexiones. Investigadores de Southampton lo usaron para historias basadas en la ubicación."
+  },
+  "hypertext": {
+   "term": "Hipertexto",
+   "short": "Texto hecho de piezas enlazadas entre las que el lector se mueve siguiendo enlaces, como en la web.",
+   "long": "La ficción hipertextual creció en las décadas de 1980 y 1990 con herramientas como Storyspace. Investigadores como Mark Bernstein nombraron muchos patrones de hipertexto, como los ciclos, las marañas y el contrapunto. Muchas historias web de hoy son hipertexto."
+  },
+  "lexia": {
+   "term": "Lexía",
+   "short": "Una palabra de la teoría del hipertexto para una unidad de texto a la que el lector llega mediante un enlace.",
+   "long": "Lexía (plural lexías) significa unidad de lectura. Es la palabra de la crítica del hipertexto para lo que Twine llama pasaje."
+  },
+  "weave-gather": {
+   "term": "Tejido y reunión (ink)",
+   "short": "La manera de ink de escribir elecciones que se dividen un momento y luego se juntan de nuevo en un punto de reunión.",
+   "long": "En ink, las elecciones se abren en abanico y una línea de reunión (gather) las une otra vez, así que la historia siempre fluye hacia adelante. Los tejidos pueden anidarse unos dentro de otros. Es una versión a pequeña escala de la rama y cuello de botella."
+  },
+  "petri-net": {
+   "term": "Red de Petri",
+   "short": "Un modelo matemático de lugares y fichas, en el que un paso solo puede ocurrir cuando sus lugares tienen suficientes fichas.",
+   "long": "En el modelo MUSE (Riedl y colegas, 2011), las escenas son lugares y los jugadores son fichas. Una escena compartida empieza solo cuando han llegado suficientes jugadores. Piensa en una atracción que solo sale cuando todos los asientos están ocupados."
+  },
+  "muse": {
+   "term": "MUSE",
+   "short": "Un modelo de narración multijugador de Riedl, Li, Ai y Ram (2011) que trata a los jugadores como fichas en una red de Petri.",
+   "long": "MUSE describe escenas con un número mínimo de jugadores, precondiciones y efectos. Unos filtros para cada jugador deciden a qué escena va después. La guía lo usa como modelo clave para las formas de dos jugadores."
+  },
+  "interactive-fiction": {
+   "term": "Ficción interactiva (FI)",
+   "short": "Historias, sobre todo de texto, en las que el lector participa eligiendo o escribiendo lo que pasa después.",
+   "long": "La ficción interactiva abarca tanto los juegos con analizador de texto, en los que escribes órdenes, como los juegos basados en elecciones, en los que haces clic en opciones. El término lo usa una gran comunidad de escritores y jugadores con sus propios concursos y archivos. En la comunidad hispana, las obras con analizador se llaman tradicionalmente aventuras conversacionales."
+  },
+  "parser-if": {
+   "term": "Aventura conversacional (FI con analizador)",
+   "short": "Ficción interactiva en la que el jugador escribe órdenes como «abrir puerta» y un analizador las interpreta.",
+   "long": "Las aventuras conversacionales vienen de las primeras aventuras de texto. A menudo usan habitaciones, objetos y acertijos como compuertas. La conversación en estos juegos suele basarse en temas, como «preguntar al guardia por la llave»."
+  },
+  "choice-based-if": {
+   "term": "Ficción interactiva basada en elecciones",
+   "short": "Ficción interactiva en la que el jugador elige de una lista de opciones o hace clic en enlaces en lugar de escribir.",
+   "long": "La mayoría de las formas de esta guía se nombraron primero para obras basadas en elecciones. Herramientas como Twine, ink y ChoiceScript sirven para crear historias basadas en elecciones."
+  },
+  "visual-novel": {
+   "term": "Novela visual (VN)",
+   "short": "Una forma de juego, muy popular en Japón, que cuenta una historia sobre todo de texto con ilustraciones de personajes, fondos y música, y con elecciones entre rutas.",
+   "long": "Las novelas visuales suelen tener una ruta común seguida de rutas de personajes. Muchas esconden una ruta verdadera que se abre después de terminar las demás. Ren'Py es una herramienta habitual para crearlas."
+  },
+  "gamebook": {
+   "term": "Librojuego",
+   "short": "Un libro impreso con secciones numeradas en el que el lector elige a qué sección ir después.",
+   "long": "Los librojuegos a menudo añaden dados y atributos para los combates. Como las páginas son físicas, los lectores también pueden hojear y encontrar finales a los que no lleva ninguna elección."
+  },
+  "cyoa": {
+   "term": "Elige tu propia aventura (CYOA)",
+   "short": "Una serie de libros infantiles ramificados que dio nombre a las historias basadas en elecciones en general.",
+   "long": "Los libros de Elige tu propia aventura (Choose Your Own Adventure) están escritos en segunda persona («tú») y se ramifican al final de muchas páginas. Muchos finales son finales malos. La gente suele decir CYOA o «elige tu propia aventura» para cualquier historia ramificada."
+  },
+  "twine": {
+   "term": "Twine",
+   "short": "Una herramienta gratuita y de código abierto para escribir historias basadas en elecciones como pasajes enlazados, que se publican como páginas web.",
+   "long": "En Twine ves tu historia como un mapa de pasajes unidos por enlaces. Para empezar se necesita poca o ninguna programación, pero admite variables y condiciones. Muchos autores nuevos empiezan con Twine."
+  },
+  "ink": {
+   "term": "ink",
+   "short": "El lenguaje de guion de código abierto de inkle para historias ramificadas, que se usa a menudo dentro de motores de juego.",
+   "long": "ink se escribe como texto plano con marcas sencillas para elecciones, reuniones y saltos. Lleva la cuenta de lo que se ha leído, lo que ayuda con el estado. inkle lo usó en juegos como 80 Days y Heaven's Vault."
+  },
+  "choicescript": {
+   "term": "ChoiceScript",
+   "short": "El lenguaje de guion de Choice of Games para juegos de texto largos de opción múltiple que siguen muchos atributos.",
+   "long": "Los juegos de ChoiceScript suelen ser largos, están escritos en segunda persona y usan atributos para decidir sucesos posteriores. Los escritores de Choice of Games describieron la ramificación diferida y la estructura de viñetas."
+  },
+  "renpy": {
+   "term": "Ren'Py",
+   "short": "Un motor gratuito y de código abierto para novelas visuales, basado en el lenguaje de programación Python.",
+   "long": "Ren'Py se encarga del texto, las imágenes de los personajes, los menús y el guardado. Los escritores escriben el guion de las escenas y las elecciones, y pueden añadir código Python para un estado más complejo."
+  },
+  "yarn-spinner": {
+   "term": "Yarn Spinner",
+   "short": "Una herramienta para escribir diálogos ramificados para juegos, organizada en nodos de líneas y opciones.",
+   "long": "Yarn Spinner se usa a menudo con el motor de juego Unity. Su documentación describe los fragmentos narrativos (storylets) y la relevancia (saliency), así que las líneas pueden elegirse por encaje además de por enlaces."
+  },
+  "inform": {
+   "term": "Inform 7",
+   "short": "Un sistema de diseño para aventuras conversacionales que se escribe con frases que se leen como inglés.",
+   "long": "Inform 7 lo creó Graham Nelson. Las extensiones añaden funciones como la conversación por hilos, en la que unas réplicas abren otras."
+  },
+  "failbetter": {
+   "term": "Failbetter Games",
+   "short": "Un estudio británico que hace juegos narrativos basados en fragmentos narrativos y que nombró varios patrones de fragmentos.",
+   "long": "Los escritores de Failbetter publicaron artículos que nombran estructuras como la minimisión (questicle), la amenaza (menace), la rutina repetitiva (grind) y el carrusel (carousel). Sus juegos usan cualidades para abrir y cerrar fragmentos narrativos."
+  },
+  "fallen-london": {
+   "term": "Fallen London",
+   "short": "El juego narrativo de navegador de Failbetter Games, publicado desde hace muchos años y llamado primero Echo Bazaar, construido con fragmentos narrativos y cualidades.",
+   "long": "Fallen London es el ejemplo clásico de narrativa basada en cualidades. Muchos de los patrones con nombre de Failbetter vienen de su escritura."
+  },
+  "versu": {
+   "term": "Versu",
+   "short": "Un sistema narrativo de simulación social de Richard Evans y Emily Short, en el que cada personaje elige sus propias acciones.",
+   "long": "En Versu, las prácticas sociales, como una cena, sugieren acciones, y todos los personajes eligen entre ellas según sus objetivos y su estado de ánimo. El jugador controla a un personaje dentro de esta simulación."
+  },
+  "facade": {
+   "term": "Façade",
+   "short": "Un drama interactivo de 2005 de Michael Mateas y Andrew Stern, en el que un gestor dramático ordena los pulsos dramáticos.",
+   "long": "En Façade, el jugador visita a una pareja cuyo matrimonio tiene problemas. El jugador escribe frases, y un gestor dramático elige pulsos dramáticos para seguir un arco de tensión. Una visita dura unos quince minutos."
+  },
+  "roguelite": {
+   "term": "Roguelite",
+   "short": "Una forma de juego en la que cada partida suele terminar con la muerte y vuelve a empezar, mientras parte del progreso se conserva entre partidas.",
+   "long": "Los roguelites pueden contar una historia a lo largo de muchas partidas. Por ejemplo, Hades devuelve al jugador a un centro después de cada muerte, y la historia avanza mediante conversaciones allí."
+  },
+  "metroidvania": {
+   "term": "Metroidvania",
+   "short": "Una forma de juego con un gran mundo conectado en el que nuevas habilidades u objetos abren zonas a las que antes no podías llegar.",
+   "long": "El nombre une Metroid y Castlevania, dos series de juegos. El mundo es una red con compuertas, y esas compuertas se abren con el conjunto creciente de habilidades del jugador."
+  },
+  "metroidbrainia": {
+   "term": "Metroidbrainia",
+   "short": "Un juego parecido a un metroidvania en el que las zonas se abren porque el jugador ha aprendido algo, no porque haya encontrado un objeto.",
+   "long": "En un metroidbrainia, la llave es el conocimiento que está en la cabeza del jugador. Un jugador que ya conoce la respuesta podría, en principio, terminar muy rápido. Outer Wilds y Hadean Lands se citan a menudo como ejemplos."
+  },
+  "location-based": {
+   "term": "Historia basada en la ubicación",
+   "short": "Una historia que se lee en un teléfono mientras se camina, y cuyas unidades se abren en lugares reales.",
+   "long": "Algunos investigadores estudiaron historias que se desbloquean a medida que el lector camina por un pueblo o una isla. Sus nombres para las formas, como cañones, deltas y llanuras, vienen de ese trabajo."
+  }
+ },
+ "primer": {
+  "page": {
+   "intro": "Esta guía reúne 170 formas con nombre que los escritores usan para construir historias, juegos y conversaciones ramificadas. Es para personas nuevas en la ficción interactiva y para autores de cualquier tradición narrativa que quieran el vocabulario común sin la jerga. Cada forma se muestra con un pequeño dibujo, una frase sencilla y un ejemplo breve.",
+   "families": "Una familia es un grupo de formas que tienen su estructura en el mismo lugar. En los árboles, la estructura está en enlaces que se dividen una y otra vez. En los centros, está en un lugar central al que el jugador vuelve siempre. En los bucles, está en lo que se conserva en cada pasada. En las formas guiadas por el estado, está en un conjunto de unidades y en la regla que elige entre ellas. La guía tiene 13 familias, desde las columnas lineales y los árboles hasta el diálogo, el multijugador y las piezas básicas. Una familia es un lugar donde empezar a buscar, no una caja cerrada: muchas obras reales mezclan formas de varias familias.",
+   "axes": "Un eje es una pregunta que la guía hace sobre cada forma, con una lista corta de respuestas posibles. Por ejemplo, el eje «Amplitud de ramificación» pregunta con qué frecuencia se divide la historia, y las respuestas son ninguna, baja, media y alta. Otro eje, «Capa de persistencia», pregunta qué se conserva tras un reinicio o una partida nueva. Hay 17 ejes. Las familias agrupan las formas por su idea principal, mientras que los ejes permiten comparar dos formas cualesquiera, aunque sean de familias distintas. Si dos formas comparten la mayoría de los valores de los ejes, probablemente se sentirán parecidas al jugarlas y al escribirlas.",
+   "scale": "Las formas tienen distintos tamaños. Una forma macro describe el plan de una obra completa, como un centro con misiones o una historia que se divide y se vuelve a unir en sucesos compartidos. Una forma meso es una parte de tamaño medio hecha para producir un efecto, como una división breve que vuelve a unirse. Una forma micro es una pieza básica pequeña que los jugadores casi nunca notan, como un enlace que cambia de destino según lo que has leído. Las obras grandes suelen construirse colocando formas meso y micro dentro de una o dos formas macro. Esta manera de ordenar por tamaño viene del investigador David Millard.",
+   "evidence": "Cada ficha tiene un nivel de evidencia. «Con fuentes» significa que la guía encontró un artículo, libro, charla o página de documentación publicados que nombran la forma y la describen como la ficha. «Con fuentes parciales» significa que las fuentes respaldan parte de la ficha, pero el nombre o la estructura completa son un resumen propio de la guía. «Sin verificar» significa que la guía no encontró ninguna fuente publicada que nombre y defina la forma. No significa que la forma sea falsa o inútil. Las formas sin verificar suelen venir de nombres que los escritores usan en tutoriales, foros y conversaciones, como «reloj de arena», pero que nadie ha puesto por escrito como estructura. La guía las dibuja y señala las formas con fuentes más cercanas."
+  },
+  "part-units": {
+   "name": "Unidades",
+   "plain": "Una unidad es un trozo de historia que el jugador encuentra en un momento dado. Puede ser una página, un pasaje, una escena, una línea de diálogo o una carta. Todas las formas están hechas de unidades.",
+   "example": "Una página de un librojuego impreso es una unidad.",
+   "caption": "Cuatro unidades en fila. La historia pasa de cada una a la siguiente por sí sola."
+  },
+  "part-links": {
+   "name": "Enlaces",
+   "plain": "Un enlace une una unidad con otra e indica adónde puede ir la historia después. Cuando una unidad tiene más de un enlace de salida, el jugador elige. Los enlaces pueden dividir la historia y volver a unirla.",
+   "example": "«Si abres la puerta, ve a la página 12. Si te alejas, ve a la página 30».",
+   "caption": "El jugador elige uno de dos enlaces. Los dos caminos se encuentran otra vez en la misma escena."
+  },
+  "part-gates": {
+   "name": "Compuertas",
+   "plain": "Una compuerta mantiene cerrado un enlace o una unidad hasta que se cumple una condición. La condición puede ser una bandera, un número, un objeto o algo que el jugador ha aprendido. Las compuertas controlan el orden sin fijar de antemano cada enlace.",
+   "example": "La sala del tesoro solo se abre si llevas la llave de plata.",
+   "caption": "La compuerta lee un valor guardado. Solo cuando el valor es el correcto se abre el camino hacia el final."
+  },
+  "part-state": {
+   "name": "Estado",
+   "plain": "El estado es lo que el juego recuerda: las elecciones hechas, los lugares visitados, números como la confianza o el dinero. Las elecciones escriben en el estado y las unidades posteriores lo leen. El estado permite que una elección temprana cambie una escena tardía.",
+   "example": "En el capítulo 1 compartes tu pan con un desconocido. En el capítulo 5 el desconocido lo recuerda y te ayuda.",
+   "caption": "Una unidad temprana escribe en el estado. Una unidad posterior lo lee y cambia por ello."
+  },
+  "part-selector": {
+   "name": "Selector",
+   "plain": "El selector decide qué unidad viene después. A menudo decide el jugador al hacer clic en un enlace. En otras formas decide el juego: al azar, según lo que mejor encaje con el estado o según un plan.",
+   "example": "Una baraja de cartas de la que solo puedes robar las cartas cuyas condiciones se cumplen en este momento.",
+   "caption": "Un conjunto de unidades. El selector lee el estado y elige una unidad que encaja."
+  },
+  "read-0": {
+   "text": "Lee primero el nombre y la frase sencilla. Juntos te dicen qué es la forma con palabras de todos los días."
+  },
+  "read-1": {
+   "text": "Mira el diagrama. Busca el nodo de inicio y sigue las flechas. Señala una palabra o un símbolo marcado para ver qué significa."
+  },
+  "read-2": {
+   "text": "Fíjate en los tipos de flecha: el jugador elige las flechas de elección, las flechas de flujo avanzan solas y las flechas de retorno o de bucle vuelven atrás."
+  },
+  "read-3": {
+   "text": "Lee el costo. Te dice qué te pide la forma como autor y qué le pide al jugador."
+  },
+  "read-4": {
+   "text": "Lee la historia de ejemplo. Muestra la forma con personajes y sucesos reales, para que puedas imaginar tu propia versión."
+  },
+  "read-5": {
+   "text": "Revisa «También llamado». La misma forma suele tener otros nombres en otras comunidades; úsalos para buscar más."
+  },
+  "read-6": {
+   "text": "Mira la insignia de evidencia. «Con fuentes» significa que una fuente publicada nombra la forma; «con fuentes parciales» y «sin verificar» significan que la guía completó algunos huecos."
+  },
+  "read-7": {
+   "text": "Usa las etiquetas de familia, escala y eje para encontrar formas cercanas a esta, y sigue las formas relacionadas."
+  },
+  "first-linear-sequence": {
+   "why": "La forma más simple: una unidad tras otra. Enseña a leer un diagrama antes de que empiece cualquier ramificación."
+  },
+  "first-time-cave": {
+   "why": "El árbol ramificado puro. Muestra por qué cada elección que nunca vuelve a unirse hace crecer muy rápido la escritura."
+  },
+  "first-branch-and-bottleneck": {
+   "why": "La respuesta más común a ese crecimiento: los caminos se dividen y luego se encuentran otra vez en sucesos compartidos, mientras el estado recuerda las diferencias."
+  },
+  "first-delayed-consequence-callback": {
+   "why": "Una manera barata y eficaz de que las elecciones importen: recordar una elección ahora y mostrar su efecto mucho después."
+  },
+  "first-hub-and-spoke": {
+   "why": "Un lugar central con salidas de ida y vuelta. Es fácil de planificar, fácil de ampliar y se usa en muchos juegos."
+  },
+  "first-conversation-hub": {
+   "why": "La misma idea de centro dentro de una sola conversación. La mayor parte del diálogo de juego que escribas la usará."
+  },
+  "first-quality-based-narrative": {
+   "why": "Otra manera de pensar: no hay un mapa de enlaces, solo trozos de historia que se abren cuando los números son los adecuados."
+  },
+  "first-knowledge-gated-time-loop": {
+   "why": "Un bucle en el que solo se conserva lo que aprende el jugador. Muestra cómo el estado puede vivir en la cabeza del jugador."
+  }
+ },
+ "families": {
+  "linear-spines": {
+   "name": "Columnas lineales",
+   "description": "Una línea principal de sucesos que recorren todos los jugadores. Las elecciones recortan la línea, la adornan o se apartan de ella un momento, pero no dividen la historia durante mucho tiempo."
+  },
+  "trees": {
+   "name": "Árboles",
+   "description": "Formas que se dividen una y otra vez y casi nunca vuelven a unirse. Así, cada camino es una historia aparte con su propio final."
+  },
+  "reconverging": {
+   "name": "Ramas que vuelven a unirse",
+   "description": "Formas que se dividen y luego se juntan otra vez en sucesos compartidos. Incluyen las estructuras de rutas de las novelas visuales y las divisiones por actos."
+  },
+  "hubs": {
+   "name": "Centros",
+   "description": "Un lugar o menú central del que el jugador sale y al que vuelve. Los radios son misiones, habitaciones, viñetas o actos."
+  },
+  "loops-and-cycles": {
+   "name": "Bucles y ciclos",
+   "description": "Formas en las que el jugador vuelve a pasar por el mismo punto: ciclos de hipertexto, bucles temporales, partidas y reinicios de tipo roguelite, con algo que se conserva entre una pasada y otra."
+  },
+  "networks-and-open": {
+   "name": "Redes y espacios abiertos",
+   "description": "Grafos muy enlazados, laberintos, mapas abiertos y espacios de acceso libre donde el jugador elige el recorrido y el orden."
+  },
+  "state-driven": {
+   "name": "Selección guiada por el estado",
+   "description": "No hay conexiones fijas: un conjunto de unidades de contenido y una regla deciden qué viene después. La regla puede ser la elección del jugador, un reparto al azar, la relevancia, la búsqueda de caminos, un gestor dramático o una simulación."
+  },
+  "investigation": {
+   "name": "Investigación y base de datos",
+   "description": "La historia es un conjunto fijo de hechos o fragmentos. El jugador llega a ellos buscando, explorando o deduciendo, y la trama se arma en su cabeza."
+  },
+  "multi-protagonist": {
+   "name": "Varios protagonistas y perspectivas",
+   "description": "Varios personajes, voces o versiones avanzan en paralelo. El jugador los sigue, cambia de uno a otro o los compara."
+  },
+  "multiplayer": {
+   "name": "Dos jugadores y multijugador",
+   "description": "Formas para más de un jugador: carriles paralelos, puntos de sincronización, efectos cruzados, invitaciones e información asimétrica."
+  },
+  "dialogue": {
+   "name": "Diálogo y conversación",
+   "description": "Formas que se usan dentro de una sola conversación o de un sistema de conversación: centros, cascadas, ruedas, sistemas de temas, pruebas e interrogatorios."
+  },
+  "meta-and-frame": {
+   "name": "Meta, marco y presentación",
+   "description": "Formas que actúan sobre la propia partida: marcos, reinicios que recuerdan, rutas verdaderas bloqueadas, cadenas de rutas, persistencia en archivos y recursos de presentación del hipertexto."
+  },
+  "building-blocks": {
+   "name": "Piezas básicas (micro y meso)",
+   "description": "Estructuras pequeñas y reutilizables con las que se construyen las formas más grandes: cerraduras, fases, compuertas, microestructuras de fragmentos narrativos y los patrones con nombre de Failbetter."
+  }
+ },
+ "axes": {
+  "branching": {
+   "name": "Amplitud de ramificación"
+  },
+  "remerging": {
+   "name": "Reunión de ramas"
+  },
+  "state": {
+   "name": "Dependencia del estado"
+  },
+  "reversibility": {
+   "name": "Reversibilidad del movimiento"
+  },
+  "trunk": {
+   "name": "Tronco central"
+  },
+  "selector": {
+   "name": "Quién decide el siguiente nodo"
+  },
+  "gate": {
+   "name": "Tipo de compuerta"
+  },
+  "repeatability": {
+   "name": "Repetición de unidades"
+  },
+  "cycles": {
+   "name": "Ciclos"
+  },
+  "persistence": {
+   "name": "Capa de persistencia"
+  },
+  "perspective": {
+   "name": "Multiplicidad de perspectivas"
+  },
+  "players": {
+   "name": "Jugadores"
+  },
+  "information": {
+   "name": "Información entre jugadores"
+  },
+  "control": {
+   "name": "Control autoral frente a generativo"
+  },
+  "size": {
+   "name": "Tamaño mínimo para funcionar"
+  },
+  "interactivity": {
+   "name": "Tipo de interactividad según Ryan"
+  },
+  "plotType": {
+   "name": "Tipo de trama según Ryan"
+  }
+ },
+ "about": {
+  "why": {
+   "title": "Por qué existe esta guía",
+   "paragraphs": [
+    "Muchos escritores nuevos en la ficción interactiva, o que vienen de fuera de las tradiciones euroamericanas del videojuego y del hipertexto, no saben cuántas maneras hay de organizar una historia que se ramifica, se repite o responde al lector.",
+    "Los nombres de estas formas están dispersos en blogs, charlas de congresos, artículos académicos y wikis de aficionados. A menudo están en inglés y suponen muchos conocimientos previos. Esta guía los reúne en un solo lugar, explica cada uno con palabras sencillas y muestra cuánto cuesta escribirlo y cómo construirlo en herramientas gratuitas."
+   ]
+  },
+  "method": {
+   "title": "Cómo se hizo",
+   "paragraphs": [
+    "La primera versión se investigó en diciembre de 2026 a partir de ensayos, charlas, artículos académicos, textos de desarrolladores y documentación de juegos publicados, con la ayuda de un asistente de investigación de IA (Claude). Cada patrón indica las fuentes que lo nombran y tiene un nivel de evidencia para que veas qué tan seguros estamos.",
+    "Los diagramas son dibujos simplificados de cada forma, no mapas de las obras de ejemplo. Las historias de ejemplo son historias breves y nuevas, escritas para mostrar cada forma; no se tomaron de las obras citadas."
+   ]
+  },
+  "evidence": {
+   "title": "Niveles de evidencia",
+   "paragraphs": [
+    "Con fuentes: un escritor, diseñador o investigador citado nombra y describe la forma. Con fuentes parciales: se describe a partir de fuentes cercanas, de la documentación de un solo juego o de análisis de aficionados. Sin verificar: una forma reconocible a la que, hasta ahora, ninguna fuente publicada da nombre. La descripción es nuestra, y la conservamos porque es útil y porque aún puede aparecer una fuente."
+   ]
+  },
+  "traditions": {
+   "title": "Tradiciones y cuidado",
+   "paragraphs": [
+    "Algunas tradiciones de esta guía son prácticas vivas, sagradas o restringidas. Se describen como sistemas de conocimiento, con fuentes de sus propias comunidades cuando es posible, y no se presentan como mecánicas de juego. Los elementos marcados para revisión de la comunidad esperan que lectores de esas tradiciones los comprueben. Si puedes ayudar, usa la página de colaboración."
+   ]
+  },
+  "translations": {
+   "title": "Traducciones",
+   "paragraphs": [
+    "Las versiones en español, chino simplificado, hindi y bengalí son borradores hechos con ayuda de una máquina. Los términos técnicos, en especial, pueden estar mal. Las correcciones de hablantes nativos son muy bienvenidas."
+   ]
+  }
+ }
+}

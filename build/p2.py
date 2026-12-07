@@ -586,5 +586,5 @@ P("metroidbrainia", "Knowledge-gated progression (metroidbrainia)", "networks-an
   "sourced",
   D("s:15,60,s a1:50,60 a2:85,25 k1:125,25,k g1:85,95,g a3:125,95 k2:165,95,k g2:155,58,g e:185,25,e",
     "s-a1 a1-a2:c a2-a1:r a2-k1:w a1-g1:g k1-g1:R g1-a3 a3-k2:w a2-g2:g k2-g2:R g2-e",
-    "Gates (diamonds) open only when knowledge learned elsewhere (k nodes) is read; areas link both ways."),
+    "Gates (locked squares) open only when knowledge learned elsewhere (k nodes) is read; areas link both ways."),
   aliases="Knowledge-gated metroidvania")

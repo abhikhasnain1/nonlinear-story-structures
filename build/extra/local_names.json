@@ -1,0 +1,190 @@
+{
+  "sorting-hat": [
+    {
+      "term": "共通ルート",
+      "lang": "ja",
+      "language": "Japanese",
+      "note": "common route, the stretch shared before the split; visual-novel players"
+    },
+    {
+      "term": "個別ルート",
+      "lang": "ja",
+      "language": "Japanese",
+      "note": "individual route, the per-character route after the split; visual-novel players"
+    },
+    {
+      "term": "共通线",
+      "lang": "zh-Hans",
+      "language": "Chinese (Simplified)",
+      "note": "common route; galgame players (likely, not confirmed on a sourced page)"
+    },
+    {
+      "term": "个人线",
+      "lang": "zh-Hans",
+      "language": "Chinese (Simplified)",
+      "note": "individual route; galgame players (likely, not confirmed on a sourced page)"
+    },
+    {
+      "term": "공통 루트 / 개별 루트",
+      "lang": "ko",
+      "language": "Korean",
+      "note": "common route / individual route (not found on a sourced page)"
+    }
+  ],
+  "vn-late-branching": [
+    {
+      "term": "共通ルート",
+      "lang": "ja",
+      "language": "Japanese",
+      "note": "common route; VNDB has a 'Long Common Route' tag for works with a long shared opening"
+    },
+    {
+      "term": "好感度",
+      "lang": "zh-Hans",
+      "language": "Chinese (Simplified)",
+      "note": "affection level; Orange Light players raise it, and it shapes which character's story opens"
+    }
+  ],
+  "world-line-backtracking": [
+    {
+      "term": "世界线",
+      "lang": "zh-Hans",
+      "language": "Chinese (Simplified)",
+      "note": "world line; Chinese player guides use it for a route, as in 'beautiful world line' for The Invisible Guardian"
+    }
+  ],
+  "locked-true-route": [
+    {
+      "term": "真结局 / TE",
+      "lang": "zh-Hans",
+      "language": "Chinese (Simplified)",
+      "note": "true end; Moegirlpedia notes some galgames treat a route's True End as the standard way to finish it"
+    },
+    {
+      "term": "トゥルーエンド",
+      "lang": "ja",
+      "language": "Japanese",
+      "note": "true end (standard term, not confirmed on a sourced page)"
+    }
+  ],
+  "knowledge-gated-flowchart": [
+    {
+      "term": "フローチャート",
+      "lang": "ja",
+      "language": "Japanese",
+      "note": "flowchart (standard term, not confirmed on a sourced page)"
+    }
+  ],
+  "braided-plot": [
+    {
+      "term": "ザッピング",
+      "lang": "ja",
+      "language": "Japanese",
+      "note": "zapping, switching between characters' stories (standard term, not confirmed on a sourced page)"
+    }
+  ],
+  "cycle": [
+    {
+      "term": "चक्र (chakra)",
+      "lang": "hi",
+      "language": "Hindi",
+      "note": "literal translation: cycle or loop; no community usage found"
+    }
+  ],
+  "four-beat-turn": [
+    {
+      "term": "起承転結",
+      "lang": "ja",
+      "language": "Japanese",
+      "note": "kishōtenketsu; Japanese composition"
+    },
+    {
+      "term": "起承轉合",
+      "lang": "zh-Hant",
+      "language": "Chinese (Traditional)",
+      "note": "qǐ chéng zhuǎn hé; Chinese quatrain poetics"
+    },
+    {
+      "term": "기승전결",
+      "lang": "ko",
+      "language": "Korean",
+      "note": "gi-seung-jeon-gyeol (Korean form not confirmed on a sourced page)"
+    }
+  ],
+  "link-and-shift-chain": [
+    {
+      "term": "連句",
+      "lang": "ja",
+      "language": "Japanese",
+      "note": "renku, linked verse; renku poets"
+    },
+    {
+      "term": "連歌",
+      "lang": "ja",
+      "language": "Japanese",
+      "note": "renga, the older form of linked verse"
+    }
+  ],
+  "three-prompt-story": [
+    {
+      "term": "三題噺",
+      "lang": "ja",
+      "language": "Japanese",
+      "note": "sandaibanashi, three-theme story; rakugo performers"
+    }
+  ],
+  "canon-preserving-side-story": [
+    {
+      "term": "lakon carangan",
+      "lang": "jv",
+      "language": "Javanese",
+      "note": "branch story created by the dalang; wayang performers and scholars"
+    }
+  ],
+  "sponsor-chosen-episode": [
+    {
+      "term": "prasanga",
+      "lang": "kn",
+      "language": "Kannada",
+      "note": "the episode chosen by the sponsor for the night (Latin spelling; native script not checked)"
+    },
+    {
+      "term": "lakon",
+      "lang": "jv",
+      "language": "Javanese",
+      "note": "the story chosen for a wayang performance, often on request"
+    }
+  ],
+  "present-past-connection": [
+    {
+      "term": "paccuppannavatthu, atītavatthu, samodhāna",
+      "lang": "pi",
+      "language": "Pali",
+      "note": "story of the present, story of the past, connection; Jataka commentary"
+    }
+  ],
+  "responder-line": [
+    {
+      "term": "naamu",
+      "lang": "man",
+      "language": "Manding",
+      "note": "'yes, indeed', said by the naamu-sayer after nearly every sentence; needs checking by Mande speakers"
+    }
+  ],
+  "story-duel-countdown": [
+    {
+      "term": "peleja / desafio",
+      "lang": "pt-BR",
+      "language": "Portuguese (Brazil)",
+      "note": "a sung contest between two poets, printed as cordel"
+    }
+  ],
+  "locking-unlocking": [
+    {
+      "term": "フラグ",
+      "lang": "ja",
+      "language": "Japanese",
+      "note": "flag; visual-novel players use it for the values that decide which route opens"
+    }
+  ]
+}

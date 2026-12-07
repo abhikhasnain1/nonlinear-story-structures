@@ -1,0 +1,377 @@
+{
+  "intro": "This guide collects 170 named shapes that writers use to build branching stories, games and conversations. It is for people who are new to interactive fiction, and for authors from any storytelling tradition who want the shared vocabulary without the jargon. Each shape is shown as a small drawing, a plain sentence and a short example.",
+  "parts": [
+    {
+      "id": "units",
+      "name": "Units",
+      "plain": "A unit is one piece of story that the player meets at one time. It can be a page, a passage, a scene, a line of dialogue or a card. Every shape is made of units.",
+      "example": "One page of a printed choose-your-path book is one unit.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "a",
+            "x": 25,
+            "y": 60,
+            "kind": "start"
+          },
+          {
+            "id": "b",
+            "x": 75,
+            "y": 60,
+            "kind": "node"
+          },
+          {
+            "id": "c",
+            "x": 125,
+            "y": 60,
+            "kind": "node"
+          },
+          {
+            "id": "d",
+            "x": 175,
+            "y": 60,
+            "kind": "end"
+          }
+        ],
+        "edges": [
+          {
+            "from": "a",
+            "to": "b",
+            "kind": "flow"
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "kind": "flow"
+          },
+          {
+            "from": "c",
+            "to": "d",
+            "kind": "flow"
+          }
+        ],
+        "caption": "Four units in a row. The story moves from each one to the next by itself."
+      }
+    },
+    {
+      "id": "links",
+      "name": "Links",
+      "plain": "A link joins one unit to another and says where the story can go next. When a unit has more than one link out, the player chooses. Links can split the story and bring it back together.",
+      "example": "\"If you open the door, turn to page 12. If you walk away, turn to page 30.\"",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "a",
+            "x": 20,
+            "y": 60,
+            "kind": "start"
+          },
+          {
+            "id": "b",
+            "x": 85,
+            "y": 30,
+            "kind": "node"
+          },
+          {
+            "id": "c",
+            "x": 85,
+            "y": 90,
+            "kind": "node"
+          },
+          {
+            "id": "d",
+            "x": 150,
+            "y": 60,
+            "kind": "node"
+          },
+          {
+            "id": "e",
+            "x": 185,
+            "y": 60,
+            "kind": "end"
+          }
+        ],
+        "edges": [
+          {
+            "from": "a",
+            "to": "b",
+            "kind": "choice"
+          },
+          {
+            "from": "a",
+            "to": "c",
+            "kind": "choice"
+          },
+          {
+            "from": "b",
+            "to": "d",
+            "kind": "flow"
+          },
+          {
+            "from": "c",
+            "to": "d",
+            "kind": "flow"
+          },
+          {
+            "from": "d",
+            "to": "e",
+            "kind": "flow"
+          }
+        ],
+        "caption": "The player picks one of two links. Both paths meet again at the same scene."
+      }
+    },
+    {
+      "id": "gates",
+      "name": "Gates",
+      "plain": "A gate keeps a link or a unit closed until a condition is true. The condition can be a flag, a number, an item or something the player has learned. Gates control order without fixing every link in advance.",
+      "example": "The treasure room opens only if you carry the silver key.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "a",
+            "x": 20,
+            "y": 85,
+            "kind": "start"
+          },
+          {
+            "id": "b",
+            "x": 80,
+            "y": 85,
+            "kind": "gate"
+          },
+          {
+            "id": "c",
+            "x": 150,
+            "y": 85,
+            "kind": "end"
+          },
+          {
+            "id": "s",
+            "x": 80,
+            "y": 25,
+            "kind": "state"
+          },
+          {
+            "id": "d",
+            "x": 150,
+            "y": 35,
+            "kind": "bad-end"
+          }
+        ],
+        "edges": [
+          {
+            "from": "a",
+            "to": "b",
+            "kind": "flow"
+          },
+          {
+            "from": "s",
+            "to": "b",
+            "kind": "state-read"
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "kind": "gate"
+          },
+          {
+            "from": "a",
+            "to": "d",
+            "kind": "choice"
+          }
+        ],
+        "caption": "The gate reads a stored value. Only when the value is right does the way to the ending open."
+      }
+    },
+    {
+      "id": "state",
+      "name": "State",
+      "plain": "State is what the game remembers: choices made, places visited, numbers such as trust or money. Choices write to the state, and later units read it. State lets an early choice change a late scene.",
+      "example": "In chapter 1 you share your bread with a stranger. In chapter 5 the stranger remembers and helps you.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "a",
+            "x": 20,
+            "y": 90,
+            "kind": "start"
+          },
+          {
+            "id": "b",
+            "x": 70,
+            "y": 90,
+            "kind": "node"
+          },
+          {
+            "id": "c",
+            "x": 125,
+            "y": 90,
+            "kind": "node"
+          },
+          {
+            "id": "d",
+            "x": 180,
+            "y": 90,
+            "kind": "end"
+          },
+          {
+            "id": "s",
+            "x": 97,
+            "y": 25,
+            "kind": "state"
+          }
+        ],
+        "edges": [
+          {
+            "from": "a",
+            "to": "b",
+            "kind": "flow"
+          },
+          {
+            "from": "b",
+            "to": "c",
+            "kind": "flow"
+          },
+          {
+            "from": "c",
+            "to": "d",
+            "kind": "flow"
+          },
+          {
+            "from": "b",
+            "to": "s",
+            "kind": "state-write"
+          },
+          {
+            "from": "s",
+            "to": "c",
+            "kind": "state-read"
+          }
+        ],
+        "caption": "An early unit writes to the state. A later unit reads it and changes because of it."
+      }
+    },
+    {
+      "id": "selector",
+      "name": "Selector",
+      "plain": "The selector decides which unit comes next. Often the player decides by clicking a link. In other shapes the game decides: by chance, by best fit to the state, or by a plan.",
+      "example": "A deck of cards where you may only draw cards whose conditions are met right now.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "s",
+            "x": 30,
+            "y": 25,
+            "kind": "state"
+          },
+          {
+            "id": "p",
+            "x": 40,
+            "y": 75,
+            "kind": "pool"
+          },
+          {
+            "id": "a",
+            "x": 140,
+            "y": 25,
+            "kind": "node"
+          },
+          {
+            "id": "b",
+            "x": 140,
+            "y": 60,
+            "kind": "node"
+          },
+          {
+            "id": "c",
+            "x": 140,
+            "y": 95,
+            "kind": "node"
+          }
+        ],
+        "edges": [
+          {
+            "from": "s",
+            "to": "p",
+            "kind": "state-read"
+          },
+          {
+            "from": "p",
+            "to": "a",
+            "kind": "select"
+          },
+          {
+            "from": "p",
+            "to": "b",
+            "kind": "select"
+          },
+          {
+            "from": "p",
+            "to": "c",
+            "kind": "select"
+          }
+        ],
+        "caption": "A pool of units. The selector reads the state and picks one unit that fits."
+      }
+    }
+  ],
+  "howToRead": [
+    "Read the name and the plain sentence first. Together they tell you what the shape is in everyday words.",
+    "Look at the diagram. Find the start node and follow the arrows. Point at a marked word or symbol to see what it means.",
+    "Notice the kinds of arrow: choice arrows are picked by the player, flow arrows move on by themselves, and return or loop arrows go back.",
+    "Read the cost. It tells you what the shape asks of you as the author, and what it asks of the player.",
+    "Read the sample story. It shows the shape with real characters and events, so you can imagine your own version.",
+    "Check 'Also called'. The same shape often has other names in other communities; use them to search for more.",
+    "Look at the evidence badge. 'Sourced' means a published source names the shape; 'partly sourced' and 'unverified' mean the guide filled some gaps.",
+    "Use the family, the scale and the axis tags to find shapes that are close to this one, and follow the related shapes."
+  ],
+  "families": "A family is a group of shapes that keep their structure in the same place. In trees, the structure is in links that keep splitting. In hubs, it is in a central place the player keeps returning to. In loops, it is in what survives each pass, and in state-driven shapes, it is in a pool of units and the rule that picks from it. The guide has 13 families, from linear spines and trees to dialogue, multiplayer and small building blocks. A family is a place to start looking, not a strict box: many real works mix shapes from several families.",
+  "axes": "An axis is one question that the guide asks about every shape, with a short list of possible answers. For example, the axis 'Branching breadth' asks how often the story splits, and the answers are none, low, medium and high. Another axis, 'Persistence layer', asks what survives a reset or a new playthrough. There are 17 axes. Families group shapes by their main idea, while axes let you compare any two shapes, even from different families. If two shapes share most axis values, they will probably feel similar to play and to write.",
+  "scale": "Shapes come in different sizes. A macro shape describes the plan of a whole work, such as a hub with missions or a story that splits and rejoins at shared events. A meso shape is a middle-sized part built to make one effect, such as a short split that comes back together. A micro shape is a small building block that players rarely notice, such as one link that changes its target based on what you have read. Large works are usually built by placing meso and micro shapes inside one or two macro shapes. This way of sorting by size comes from the researcher David Millard.",
+  "evidence": "Every card has an evidence level. 'Sourced' means the guide found a published article, book, talk or documentation page that names the shape and describes it as the card does. 'Partly sourced' means sources support part of the card, but the name or the full structure is the guide's own summary. 'Unverified' means the guide found no published source that names and defines the shape. It does not mean the shape is false or useless. Unverified shapes usually come from names that writers use in tutorials, forums and conversation, such as 'hourglass', but that nobody has written down as a structure; the guide draws them and points to the nearest sourced shapes.",
+  "firstSteps": [
+    {
+      "pattern": "linear-sequence",
+      "why": "The simplest shape: one unit after another. It shows how to read a diagram before any branching starts."
+    },
+    {
+      "pattern": "time-cave",
+      "why": "The pure branching tree. It shows why every choice that never rejoins makes the writing grow very fast."
+    },
+    {
+      "pattern": "branch-and-bottleneck",
+      "why": "The most common answer to that growth: paths split, then meet again at shared events, while state remembers the differences."
+    },
+    {
+      "pattern": "delayed-consequence-callback",
+      "why": "A cheap and strong way to make choices matter: remember a choice now and show its effect much later."
+    },
+    {
+      "pattern": "hub-and-spoke",
+      "why": "A central place with trips out and back. It is easy to plan, easy to extend, and used in many games."
+    },
+    {
+      "pattern": "conversation-hub",
+      "why": "The same hub idea inside a single conversation. Most game dialogue you will write uses it."
+    },
+    {
+      "pattern": "quality-based-narrative",
+      "why": "A different way of thinking: no map of links, only story pieces that open when the numbers are right."
+    },
+    {
+      "pattern": "knowledge-gated-time-loop",
+      "why": "A loop where only what the player learns survives. It shows how state can live in the player's head."
+    }
+  ]
+}

@@ -1,0 +1,3311 @@
+{
+  "sources": [
+    {
+      "id": "wiki-1001nights",
+      "author": "Wikipedia",
+      "title": "One Thousand and One Nights",
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights"
+    },
+    {
+      "id": "wiki-panchatantra",
+      "author": "Wikipedia",
+      "title": "Panchatantra",
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Panchatantra"
+    },
+    {
+      "id": "britannica-sevenmasters",
+      "author": "Encyclopaedia Britannica",
+      "title": "Seven Wise Masters",
+      "year": null,
+      "url": "https://britannica.com/topic/Seven-Wise-Masters"
+    },
+    {
+      "id": "kunz-cordel",
+      "author": "Kunz (eScholarship, University of California)",
+      "title": "Study of literatura de cordel and cantoria (PDF)",
+      "year": null,
+      "url": "https://escholarship.org/content/qt0m48p68n/qt0m48p68n.pdf?t=r3wjdh"
+    },
+    {
+      "id": "abt-jataka",
+      "author": "Ancient Buddhist Texts",
+      "title": "Introduction to the Birth Stories (Jataka)",
+      "year": null,
+      "url": "https://ancient-buddhist-texts.net/English-Texts/Jataka/000-AJ.htm"
+    },
+    {
+      "id": "whr-renku",
+      "author": "World Haiku Review",
+      "title": "Anatomy of renku",
+      "year": null,
+      "url": "https://sites.google.com/site/worldhaikureview2/whr-archives/anatomy-of-renku"
+    },
+    {
+      "id": "bascom1975",
+      "author": "William Bascom",
+      "title": "African Dilemma Tales",
+      "year": 1975,
+      "url": "https://libcat.library.tamu.edu/Record/in00000606255/Description"
+    },
+    {
+      "id": "wiki-dilemma",
+      "author": "Wikipedia",
+      "title": "Dilemma story",
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Dilemma_story"
+    },
+    {
+      "id": "jansen-kela",
+      "author": "Jan Jansen (Leiden University)",
+      "title": "Ethnography of Kela (Leiden repository)",
+      "year": null,
+      "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A3146278/view"
+    },
+    {
+      "id": "leiden-wayang",
+      "author": "Leiden University repository",
+      "title": "Glossary entry on lakon carangan",
+      "year": null,
+      "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A2960582/view"
+    },
+    {
+      "id": "soas-wayang",
+      "author": "SOAS ePrints",
+      "title": "Study of wayang lakon (PDF)",
+      "year": null,
+      "url": "https://eprints.soas.ac.uk/29236/1/10731331.pdf"
+    },
+    {
+      "id": "sahapedia-yakshagana",
+      "author": "Sahapedia",
+      "title": "Yakshagana: the performance",
+      "year": null,
+      "url": "https://www.sahapedia.org/yakshagana-the-performance"
+    },
+    {
+      "id": "nugroho-harmonia",
+      "author": "Nugroho (Harmonia journal)",
+      "title": "Article on wayang lakon chosen on request (PDF)",
+      "year": null,
+      "url": "https://journal.unnes.ac.id/nju/harmonia/article/download/45759/15344"
+    },
+    {
+      "id": "tml-rakugo",
+      "author": "Tokyo Metropolitan Library",
+      "title": "Great-Edo Entertainment: rakugo",
+      "year": null,
+      "url": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/english/rakugo/page2-1.html"
+    },
+    {
+      "id": "wiki-khazars",
+      "author": "Wikipedia",
+      "title": "Dictionary of the Khazars",
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Dictionary_of_the_Khazars"
+    },
+    {
+      "id": "khazars-com",
+      "author": "khazars.com",
+      "title": "Difference between male and female version of Dictionary of the Khazars",
+      "year": null,
+      "url": "https://khazars.com/index.php/en/catalog/i-grupa/difference-between-male-and-female-version-of-dictionary-of-the-khazars.html"
+    },
+    {
+      "id": "wiki-hopscotch",
+      "author": "Wikipedia",
+      "title": "Hopscotch (Cortázar novel)",
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Hopscotch_(Cort%C3%A1zar_novel)"
+    },
+    {
+      "id": "larb-hopscotch",
+      "author": "Los Angeles Review of Books",
+      "title": "How to Win at Hopscotch: the 50th anniversary of Julio Cortázar's novel",
+      "year": null,
+      "url": "https://lareviewofbooks.org/article/how-to-win-at-hopscotch-the-50th-anniversary-of-julio-cortazars-novel/"
+    },
+    {
+      "id": "wiki-kishotenketsu",
+      "author": "Wikipedia",
+      "title": "Kishōtenketsu",
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Kish%C5%8Dtenketsu"
+    },
+    {
+      "id": "wiki-chainnovel",
+      "author": "Wikipedia",
+      "title": "Chain novel",
+      "year": null,
+      "url": "https://en.wikipedia.org/wiki/Chain_novel"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "nested-frame-tale",
+      "name": "Story inside a story (frame tale)",
+      "aliases": [
+        "Frame tale",
+        "Frame story",
+        "Embedded narrative",
+        "Emboxed stories"
+      ],
+      "family": "meta-and-frame",
+      "scale": "macro",
+      "summary": "An outer story pauses while a character tells an inner story, which may hold another; each inner story returns to the exact point it interrupted.",
+      "structure": "A stack of levels. The outer frame runs until a teller starts a tale; control passes down a level and must come back to the same line in the level above. Tales can be nested three or four levels deep, or stand alone at one level. The frame often has its own stakes (a life to save, a lesson to finish) and its own clock (one tale per night).",
+      "stateUse": "light: the frame keeps track of where each level paused; the outer stakes (days left, the listener's mood) may change between tales",
+      "experience": "Like opening a box and finding another box. The reader holds several stories at once and feels the return to each outer level.",
+      "strengths": [
+        "Lets very different stories live in one work",
+        "The outer frame gives every inner tale a purpose",
+        "An unfinished tale at a pause brings the reader back"
+      ],
+      "weaknesses": [
+        "Readers can lose track of which level they are on",
+        "Deep nesting delays the outer plot",
+        "Returns must be written so each level feels finished"
+      ],
+      "examples": [
+        {
+          "title": "One Thousand and One Nights",
+          "note": "Scheherazade tells one tale a night and stops at dawn; some tales hold tales several levels deep"
+        },
+        {
+          "title": "Panchatantra",
+          "note": "five books, each a frame with fables boxed inside, sometimes three or four levels deep"
+        },
+        {
+          "title": "Kathasaritsagara (Somadeva, Kashmir)",
+          "note": "about 350 tales around one central life, with several layers of frames"
+        },
+        {
+          "title": "Mahabharata",
+          "note": "frames are dialogues: a bard recites to sages, and inside that another reciter speaks to a king"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "wiki-1001nights",
+          "term": "frame story"
+        },
+        {
+          "source": "wiki-panchatantra",
+          "term": "frame story with emboxed stories"
+        }
+      ],
+      "relatedIds": [
+        "anthology-hub",
+        "fractal-nested",
+        "nested-hub",
+        "argument-by-story",
+        "genre-shifting-acts"
+      ],
+      "axes": {
+        "branching": "none",
+        "remerging": "constant",
+        "state": "light",
+        "reversibility": "one-way",
+        "trunk": "yes",
+        "selector": "player-link",
+        "gate": "none",
+        "cycles": "acyclic",
+        "persistence": "within-run",
+        "perspective": "montage",
+        "players": "one",
+        "control": "authored",
+        "size": "medium",
+        "interactivity": "external-exploratory",
+        "plotType": "mixed"
+      },
+      "confidence": "sourced",
+      "twoPlayerNotes": "One player can be the teller and the other the listener who holds the outer stakes, as in the Nights, where the listener decides whether the telling continues.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "fa",
+            "x": 15,
+            "y": 95,
+            "kind": "start",
+            "label": "Frame"
+          },
+          {
+            "id": "t1",
+            "x": 45,
+            "y": 60,
+            "kind": "node",
+            "label": "Tale"
+          },
+          {
+            "id": "t2",
+            "x": 80,
+            "y": 22,
+            "kind": "node",
+            "label": "Inner tale"
+          },
+          {
+            "id": "t1r",
+            "x": 115,
+            "y": 60,
+            "kind": "node",
+            "label": "Tale resumes"
+          },
+          {
+            "id": "fb",
+            "x": 130,
+            "y": 95,
+            "kind": "node",
+            "label": "Frame again"
+          },
+          {
+            "id": "t3",
+            "x": 160,
+            "y": 60,
+            "kind": "node",
+            "label": "Next tale"
+          },
+          {
+            "id": "fc",
+            "x": 185,
+            "y": 95,
+            "kind": "end",
+            "label": "Frame ends"
+          }
+        ],
+        "edges": [
+          {
+            "from": "fa",
+            "to": "t1",
+            "kind": "flow"
+          },
+          {
+            "from": "t1",
+            "to": "t2",
+            "kind": "flow"
+          },
+          {
+            "from": "t2",
+            "to": "t1r",
+            "kind": "return"
+          },
+          {
+            "from": "t1r",
+            "to": "fb",
+            "kind": "return"
+          },
+          {
+            "from": "fb",
+            "to": "t3",
+            "kind": "flow"
+          },
+          {
+            "from": "t3",
+            "to": "fc",
+            "kind": "return"
+          }
+        ],
+        "groups": [
+          {
+            "label": "Outer frame",
+            "x": 5,
+            "y": 82,
+            "w": 190,
+            "h": 26,
+            "kind": "act"
+          }
+        ],
+        "caption": "The frame pauses for a tale; the tale pauses for an inner tale. Each one returns to the point where it stopped."
+      },
+      "plain": "One story stops so that a character can tell another story, and that story can hold a third. Each one ends by going back to the story that held it.",
+      "alsoCalled": [
+        {
+          "name": "Frame story",
+          "by": "Readers of One Thousand and One Nights"
+        },
+        {
+          "name": "Emboxed stories",
+          "by": "Scholars of the Panchatantra"
+        }
+      ],
+      "tags": [
+        "frame",
+        "nesting",
+        "return"
+      ],
+      "cost": {
+        "level": "medium",
+        "growth": "linear",
+        "note": "Each inner tale is written once. The extra work is in the joins: every return must pick up the outer story at the right line."
+      },
+      "keepSmall": "Use two levels only: one frame and three or four short tales. Add a third level once, near the middle, as a surprise.",
+      "sample": {
+        "title": "The Night Bus",
+        "setting": "A night bus stopped by snow on the road from Almaty to Bishkek, today",
+        "nodes": {
+          "fa": "Snow blocks the road. The driver turns off the engine. To calm the passengers, she says: 'I will tell you how I got this job.'",
+          "t1": "Twenty years ago she was a nervous young driver. On her first night, an old man sat behind her and would not stop talking.",
+          "t2": "The old man told her about his own first night as a driver, when a fox ran onto an empty road and he stopped just in time.",
+          "t1r": "Back on that first night, she laughed at his story and stopped shaking. She drove the whole route without a mistake.",
+          "fb": "On the snowy road, a child asks: 'Did you ever see the old man again?' The passengers wait.",
+          "t3": "A student tells his own story: the night his train broke down and strangers shared bread with him.",
+          "fc": "The snowplough lights appear. The driver starts the engine. Nobody on the bus is afraid now."
+        },
+        "edges": {
+          "fa>t1": "She begins her story",
+          "t1>t2": "The old man begins his",
+          "t2>t1r": "His story ends; back to hers",
+          "t1r>fb": "Her story ends; back to the bus",
+          "fb>t3": "Someone else tells a story",
+          "t3>fc": "Back to the bus"
+        },
+        "path": [
+          "fa",
+          "t1",
+          "t2",
+          "t1r",
+          "fb",
+          "t3",
+          "fc"
+        ]
+      },
+      "origin": {
+        "tradition": "thousand-and-one-nights",
+        "region": "Arabic, Persian and South Asian literature"
+      }
+    },
+    {
+      "id": "argument-by-story",
+      "name": "Story told as an argument",
+      "aliases": [
+        "Argument by precedent",
+        "Cited tale",
+        "Embedded precedent"
+      ],
+      "family": "dialogue",
+      "scale": "meso",
+      "summary": "In a dispute, a character answers by telling a short story as a precedent; the player picks which story to tell, and the listener's response decides the outcome.",
+      "structure": "A dispute node offers several stories the speaker can tell. Each story is a short sub-sequence that returns to the dispute. The story changes the listener's state (trust, fear, agreement). After one or more stories, the listener decides, read from that state. The listener may also answer with a counter-story.",
+      "stateUse": "medium: each told story writes to the listener's opinion; the final decision reads it",
+      "experience": "Persuasion through stories, not through stat checks. The player learns which lessons work on which listener.",
+      "strengths": [
+        "Turns lore and side stories into tools the player uses",
+        "Short stories can be reused in many disputes",
+        "Gives conversations depth without long option lists"
+      ],
+      "weaknesses": [
+        "Each story needs a clear point, or the choice feels random",
+        "The listener's response must be readable",
+        "Can slow down urgent scenes"
+      ],
+      "examples": [
+        {
+          "title": "Panchatantra",
+          "note": "characters argue by telling animal fables, then the argument continues"
+        },
+        {
+          "title": "Hitopadesha",
+          "note": "the same frame and the same habit of stories within stories, used to teach princes"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "wiki-panchatantra",
+          "term": "fables emboxed within a frame story"
+        }
+      ],
+      "relatedIds": [
+        "nested-frame-tale",
+        "conversation-hub",
+        "persuasion-ladder",
+        "story-duel-countdown",
+        "present-past-connection"
+      ],
+      "axes": {
+        "branching": "low",
+        "remerging": "constant",
+        "state": "medium",
+        "reversibility": "one-way",
+        "trunk": "yes",
+        "selector": "player-link",
+        "gate": "quality",
+        "repeatability": "sometimes",
+        "cycles": "cycles",
+        "persistence": "within-run",
+        "perspective": "single",
+        "players": "one",
+        "control": "authored",
+        "size": "small",
+        "interactivity": "internal-ontological",
+        "plotType": "dramatic"
+      },
+      "confidence": "partly-sourced",
+      "twoPlayerNotes": "Each player can hold a different set of stories and try to persuade the same character, or each other.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "d",
+            "x": 15,
+            "y": 60,
+            "kind": "start",
+            "label": "Dispute"
+          },
+          {
+            "id": "s1",
+            "x": 60,
+            "y": 25,
+            "kind": "node",
+            "label": "Story 1"
+          },
+          {
+            "id": "s2",
+            "x": 60,
+            "y": 95,
+            "kind": "node",
+            "label": "Story 2"
+          },
+          {
+            "id": "h",
+            "x": 105,
+            "y": 60,
+            "kind": "hub",
+            "label": "Listener"
+          },
+          {
+            "id": "m",
+            "x": 140,
+            "y": 95,
+            "kind": "state",
+            "label": "Opinion"
+          },
+          {
+            "id": "e1",
+            "x": 180,
+            "y": 25,
+            "kind": "end",
+            "label": "Agrees"
+          },
+          {
+            "id": "e2",
+            "x": 180,
+            "y": 70,
+            "kind": "end",
+            "label": "Refuses"
+          }
+        ],
+        "edges": [
+          {
+            "from": "d",
+            "to": "s1",
+            "kind": "choice"
+          },
+          {
+            "from": "d",
+            "to": "s2",
+            "kind": "choice"
+          },
+          {
+            "from": "s1",
+            "to": "h",
+            "kind": "return"
+          },
+          {
+            "from": "s2",
+            "to": "h",
+            "kind": "return"
+          },
+          {
+            "from": "s1",
+            "to": "m",
+            "kind": "state-write"
+          },
+          {
+            "from": "s2",
+            "to": "m",
+            "kind": "state-write"
+          },
+          {
+            "from": "m",
+            "to": "h",
+            "kind": "state-read"
+          },
+          {
+            "from": "h",
+            "to": "d",
+            "kind": "loop"
+          },
+          {
+            "from": "h",
+            "to": "e1",
+            "kind": "gate"
+          },
+          {
+            "from": "h",
+            "to": "e2",
+            "kind": "flow"
+          }
+        ],
+        "groups": [],
+        "caption": "Pick a story to tell in the dispute. Each story moves the listener's opinion. Tell another, or let the listener decide."
+      },
+      "plain": "Two people disagree, and instead of giving reasons, you tell a short story that makes your point. Which story you choose decides whether they agree.",
+      "alsoCalled": [
+        {
+          "name": "Fable cited as an argument",
+          "by": "Readers of the Panchatantra and Hitopadesha"
+        }
+      ],
+      "tags": [
+        "persuasion",
+        "precedent",
+        "dialogue"
+      ],
+      "cost": {
+        "level": "medium",
+        "growth": "linear",
+        "note": "Each story is short and can be reused. You also need a reaction from each listener to each story."
+      },
+      "keepSmall": "Write one dispute, three short stories and two outcomes. Let each story move the listener's opinion by a different amount.",
+      "sample": {
+        "title": "The New Helper",
+        "setting": "A small tea shop in Lahore, Pakistan, today",
+        "nodes": {
+          "d": "The owner wants to send away Bilal, the new helper, who broke three cups this week. You are the old cook. You want Bilal to stay.",
+          "s1": "You tell the story of a boy who spilled tea every day for a month and later became the best tea maker in the market.",
+          "s2": "You tell the story of a shop that kept only perfect workers and closed when they all left for better pay.",
+          "h": "The owner listens and rubs his chin. He looks at Bilal, who is sweeping the floor very carefully.",
+          "m": "The owner's opinion of Bilal: worried, unsure or kind.",
+          "e1": "'One more month,' says the owner. 'And you, cook, will teach him.'",
+          "e2": "'A story is a story. Cups cost money,' says the owner. Bilal takes off his apron."
+        },
+        "edges": {
+          "d>s1": "Tell the story of the clumsy boy",
+          "d>s2": "Tell the story of the shop that closed",
+          "s1>h": "Finish the story",
+          "s2>h": "Finish the story",
+          "s1>m": "He remembers his own first job",
+          "s2>m": "He thinks about money",
+          "m>h": "His mood shapes his answer",
+          "h>d": "Tell another story",
+          "h>e1": "If his opinion is kind",
+          "h>e2": "Otherwise"
+        },
+        "path": [
+          "d",
+          "s1",
+          "h",
+          "e1"
+        ]
+      },
+      "origin": {
+        "tradition": "panchatantra",
+        "region": "India"
+      }
+    },
+    {
+      "id": "story-duel-countdown",
+      "name": "Story duel with a countdown",
+      "aliases": [
+        "Tale contest",
+        "Alternating accusation and defence",
+        "Verse duel"
+      ],
+      "family": "multiplayer",
+      "scale": "macro",
+      "summary": "Two sides take turns telling stories to sway a judge, round by round, until a fixed number of rounds runs out and a single moment decides the result.",
+      "structure": "Rounds on a counter. In each round side A tells a story, then side B answers with one. Each story writes to the judge's leaning. The counter goes down each round. When it reaches zero, a gate reads the leaning (or a hidden truth is revealed) and sends the story to one of two endings. Rounds can be a fixed number (seven days) or until one side gives up.",
+      "stateUse": "medium: a round counter and the judge's leaning",
+      "experience": "Tense and back-and-forth. Each story is an attack or a defence, and the clock adds pressure.",
+      "strengths": [
+        "A natural fit for two players",
+        "Clear goal and clear end",
+        "Stories can be short and modular"
+      ],
+      "weaknesses": [
+        "Needs many stories for both sides",
+        "The judge's reactions must be visible to feel fair",
+        "Can feel repetitive without changes between rounds"
+      ],
+      "examples": [
+        {
+          "title": "Book of Sindibad (Seven Sages)",
+          "note": "the stepmother tells tales urging the prince's death; each day a sage answers to delay it, over seven days"
+        },
+        {
+          "title": "Pelejas (Brazilian cordel)",
+          "note": "printed versions of sung contests between two poets who answer each other"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "britannica-sevenmasters",
+          "term": "Seven Wise Masters frame story"
+        },
+        {
+          "source": "kunz-cordel",
+          "term": "peleja (desafio)"
+        }
+      ],
+      "relatedIds": [
+        "two-player-interleave",
+        "counterpoint",
+        "coop-to-adversarial-fork",
+        "argument-by-story",
+        "branch-and-bottleneck"
+      ],
+      "axes": {
+        "branching": "low",
+        "remerging": "constant",
+        "state": "medium",
+        "reversibility": "one-way",
+        "trunk": "yes",
+        "selector": "player-link",
+        "gate": "quality",
+        "repeatability": "never",
+        "cycles": "cycles",
+        "persistence": "within-run",
+        "perspective": "counterpoint",
+        "players": "two",
+        "information": "shared",
+        "control": "authored",
+        "size": "medium",
+        "interactivity": "internal-ontological",
+        "plotType": "dramatic"
+      },
+      "confidence": "sourced",
+      "twoPlayerNotes": "Very well suited to two players: each player owns one side and its stack of stories. A computer or a third person can be the judge.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "s",
+            "x": 15,
+            "y": 60,
+            "kind": "start",
+            "label": "Charge"
+          },
+          {
+            "id": "a1",
+            "x": 50,
+            "y": 25,
+            "kind": "player-a",
+            "label": "Tale A1"
+          },
+          {
+            "id": "b1",
+            "x": 50,
+            "y": 95,
+            "kind": "player-b",
+            "label": "Tale B1"
+          },
+          {
+            "id": "a2",
+            "x": 95,
+            "y": 25,
+            "kind": "player-a",
+            "label": "Tale A2"
+          },
+          {
+            "id": "b2",
+            "x": 95,
+            "y": 95,
+            "kind": "player-b",
+            "label": "Tale B2"
+          },
+          {
+            "id": "c",
+            "x": 125,
+            "y": 60,
+            "kind": "state",
+            "label": "Rounds left"
+          },
+          {
+            "id": "v",
+            "x": 155,
+            "y": 60,
+            "kind": "gate",
+            "label": "Verdict"
+          },
+          {
+            "id": "e1",
+            "x": 185,
+            "y": 25,
+            "kind": "end",
+            "label": "Kept"
+          },
+          {
+            "id": "e2",
+            "x": 185,
+            "y": 95,
+            "kind": "bad-end",
+            "label": "Lost"
+          }
+        ],
+        "edges": [
+          {
+            "from": "s",
+            "to": "a1",
+            "kind": "flow"
+          },
+          {
+            "from": "a1",
+            "to": "b1",
+            "kind": "cross-player"
+          },
+          {
+            "from": "b1",
+            "to": "a2",
+            "kind": "cross-player"
+          },
+          {
+            "from": "a2",
+            "to": "b2",
+            "kind": "cross-player"
+          },
+          {
+            "from": "b1",
+            "to": "c",
+            "kind": "state-write"
+          },
+          {
+            "from": "b2",
+            "to": "v",
+            "kind": "flow"
+          },
+          {
+            "from": "c",
+            "to": "v",
+            "kind": "state-read"
+          },
+          {
+            "from": "v",
+            "to": "e1",
+            "kind": "choice"
+          },
+          {
+            "from": "v",
+            "to": "e2",
+            "kind": "choice"
+          }
+        ],
+        "groups": [
+          {
+            "label": "Side A",
+            "x": 35,
+            "y": 10,
+            "w": 75,
+            "h": 28,
+            "kind": "player-a"
+          },
+          {
+            "label": "Side B",
+            "x": 35,
+            "y": 82,
+            "w": 75,
+            "h": 28,
+            "kind": "player-b"
+          }
+        ],
+        "caption": "Side A and side B answer each other with stories. A counter runs down, and at zero the verdict reads who swayed the judge."
+      },
+      "plain": "Two people take turns telling stories to win over a judge. After a set number of turns, the judge decides.",
+      "alsoCalled": [
+        {
+          "name": "Seven Sages frame",
+          "by": "Book of Sindibad tradition (Persian, Arabic, European versions)"
+        },
+        {
+          "name": "Peleja / desafio",
+          "by": "Brazilian cordel poets"
+        }
+      ],
+      "tags": [
+        "two-player",
+        "contest",
+        "countdown"
+      ],
+      "cost": {
+        "level": "medium",
+        "growth": "linear",
+        "note": "Each round needs one story per side. The verdict needs only two or three endings."
+      },
+      "keepSmall": "Use three rounds and two endings. Give each side three stories to choose from, so the order of play matters.",
+      "sample": {
+        "title": "The Old Boat",
+        "setting": "A fishing village on Zanzibar, Tanzania, today",
+        "nodes": {
+          "s": "Grandmother must decide: sell the family's old boat, or keep it. Her two grandchildren disagree. Each evening, each may tell her one story.",
+          "a1": "Amina tells of a neighbour who sold his boat, bought a shop, and never worried about storms again.",
+          "b1": "Juma answers with the story of the day the old boat brought home their grandfather through a storm.",
+          "a2": "Amina tells how the old boat's leaks cost more each year than the fish it brings in.",
+          "b2": "Juma tells how his little cousin learned to swim beside that boat, and how the whole family once slept in it on a hot night.",
+          "c": "Evenings left before Grandmother decides.",
+          "v": "On the last evening, Grandmother is quiet for a long time.",
+          "e1": "'We keep it,' she says. 'But Amina will keep the accounts.'",
+          "e2": "'We sell it,' she says. Juma walks to the beach alone."
+        },
+        "edges": {
+          "s>a1": "Amina speaks first",
+          "a1>b1": "Juma answers",
+          "b1>a2": "Next evening, Amina speaks",
+          "a2>b2": "Juma answers",
+          "b1>c": "One evening passes",
+          "b2>v": "The last evening ends",
+          "c>v": "No evenings left",
+          "v>e1": "If Juma's stories moved her more",
+          "v>e2": "If Amina's stories moved her more"
+        },
+        "path": [
+          "s",
+          "a1",
+          "b1",
+          "a2",
+          "b2",
+          "v",
+          "e1"
+        ]
+      },
+      "origin": {
+        "tradition": "book-of-sindibad",
+        "region": "South Asia, Persia and the Arabic world; also Northeast Brazil (pelejas)"
+      }
+    },
+    {
+      "id": "present-past-connection",
+      "name": "Present, past and connection",
+      "aliases": [
+        "Present-past mapping",
+        "Who-was-who reveal",
+        "Three-part past-life frame"
+      ],
+      "family": "meta-and-frame",
+      "scale": "meso",
+      "summary": "A present-day event prompts a story from the past, and a closing step says which people in the past story are which people in the present.",
+      "structure": "Three parts in order. Present: a short scene raises a question. Past: a complete story in another time, often longer. Connection: a short closing node that maps each past character to a present one, so both stories are read again. The connection reads who is in the present scene; in a game it can also read choices made in the past story.",
+      "stateUse": "light to medium: the connection reads the present cast, and may read choices made in the past part",
+      "experience": "A click of recognition at the end. Both stories gain meaning when the reader learns who was who.",
+      "strengths": [
+        "A strong, short ending device",
+        "Gives flashbacks a clear purpose",
+        "Fits stories about family, memory or reincarnation"
+      ],
+      "weaknesses": [
+        "The reveal can be guessed early",
+        "The past part must stand on its own",
+        "Works best when the mapping is surprising but fair"
+      ],
+      "examples": [
+        {
+          "title": "Jataka tales (Pali)",
+          "note": "story of the present, story of the past, and a connection that says who was who; the linking is what makes the tale a Jataka"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "abt-jataka",
+          "term": "story of the present, story of the past, connection (paccuppannavatthu, atītavatthu, samodhāna)"
+        }
+      ],
+      "relatedIds": [
+        "nested-frame-tale",
+        "hidden-story",
+        "perspective-shift-ng-plus",
+        "argument-by-story"
+      ],
+      "axes": {
+        "branching": "none",
+        "remerging": "none",
+        "state": "light",
+        "reversibility": "one-way",
+        "trunk": "yes",
+        "selector": "player-link",
+        "gate": "none",
+        "cycles": "acyclic",
+        "persistence": "within-run",
+        "perspective": "mirror",
+        "players": "one",
+        "control": "authored",
+        "size": "small",
+        "interactivity": "external-exploratory",
+        "plotType": "epistemic"
+      },
+      "confidence": "sourced",
+      "twoPlayerNotes": "One player can play the present and the other the past. The connection at the end shows each player who they were in the other's story.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "p",
+            "x": 15,
+            "y": 60,
+            "kind": "start",
+            "label": "Present"
+          },
+          {
+            "id": "x1",
+            "x": 55,
+            "y": 25,
+            "kind": "node",
+            "label": "Past begins"
+          },
+          {
+            "id": "x2",
+            "x": 100,
+            "y": 25,
+            "kind": "node",
+            "label": "Past turn"
+          },
+          {
+            "id": "x3",
+            "x": 145,
+            "y": 25,
+            "kind": "node",
+            "label": "Past ends"
+          },
+          {
+            "id": "c",
+            "x": 120,
+            "y": 90,
+            "kind": "knowledge",
+            "label": "Who was who"
+          },
+          {
+            "id": "e",
+            "x": 180,
+            "y": 90,
+            "kind": "end",
+            "label": "Both re-read"
+          }
+        ],
+        "edges": [
+          {
+            "from": "p",
+            "to": "x1",
+            "kind": "flow"
+          },
+          {
+            "from": "x1",
+            "to": "x2",
+            "kind": "flow"
+          },
+          {
+            "from": "x2",
+            "to": "x3",
+            "kind": "flow"
+          },
+          {
+            "from": "x3",
+            "to": "c",
+            "kind": "flow"
+          },
+          {
+            "from": "p",
+            "to": "c",
+            "kind": "state-read"
+          },
+          {
+            "from": "c",
+            "to": "e",
+            "kind": "flow"
+          }
+        ],
+        "groups": [
+          {
+            "label": "Past",
+            "x": 40,
+            "y": 12,
+            "w": 120,
+            "h": 28,
+            "kind": "act"
+          }
+        ],
+        "caption": "A present event leads into a story from the past. The connection maps past people to present people, so both are read again."
+      },
+      "plain": "Something happens today, someone tells a story from long ago, and at the end they tell you who in the old story is who today.",
+      "alsoCalled": [
+        {
+          "name": "Paccuppannavatthu, atītavatthu, samodhāna (present, past, connection)",
+          "by": "Pali Jataka commentary"
+        }
+      ],
+      "tags": [
+        "flashback",
+        "reveal",
+        "frame"
+      ],
+      "cost": {
+        "level": "low",
+        "growth": "flat",
+        "note": "One present scene, one past story and one short reveal. The past story is the main writing work."
+      },
+      "keepSmall": "Keep the present scene to a few lines and the connection to two or three sentences. Put the effort into the past story.",
+      "sample": {
+        "title": "The Cracked Bowl",
+        "setting": "A family kitchen in Hanoi, Vietnam, today",
+        "nodes": {
+          "p": "Minh breaks his mother's blue bowl and hides the pieces. His grandmother finds them, sits down and says: 'Let me tell you about a girl I knew.'",
+          "x1": "Long ago, a girl at a village school knocked over her teacher's ink pot. Ink ran across the teacher's best book.",
+          "x2": "She blamed a quiet boy who sat next to her. The boy said nothing and was punished.",
+          "x3": "That night she could not sleep. In the morning she told the teacher the truth, and then said sorry to the boy.",
+          "c": "Grandmother smiles. 'The girl was me. The quiet boy was your grandfather. And the teacher was his uncle.'",
+          "e": "Minh looks at the broken bowl, then walks to his mother's room."
+        },
+        "edges": {
+          "p>x1": "Grandmother begins",
+          "x1>x2": "The girl is afraid",
+          "x2>x3": "The night passes",
+          "x3>c": "The story ends",
+          "p>c": "Who is in the kitchen today",
+          "c>e": "Minh decides"
+        },
+        "path": [
+          "p",
+          "x1",
+          "x2",
+          "x3",
+          "c",
+          "e"
+        ]
+      },
+      "origin": {
+        "tradition": "jataka",
+        "region": "South Asia"
+      }
+    },
+    {
+      "id": "link-and-shift-chain",
+      "name": "Link-and-shift chain",
+      "aliases": [
+        "Linked scenes",
+        "Leap-over rule",
+        "One-step memory chain"
+      ],
+      "family": "building-blocks",
+      "scale": "meso",
+      "summary": "Each scene must share something with the scene just before it and must move clearly away from the scene two steps back, so the sequence never settles into one plot.",
+      "structure": "A long chain. Each edge carries a link (a shared image, word, mood or object) to the previous unit. A constraint edge from unit n-2 to unit n forbids repeating what those two shared. Units are often offered by several writers or drawn from a pool, and a leader picks one that obeys both rules. Fixed positions in the chain can require a theme (for example a moon verse).",
+      "stateUse": "light: only the last two units matter, plus any fixed theme slots",
+      "experience": "A walk through scenes that each feel connected, while the whole keeps changing direction. Surprise without confusion.",
+      "strengths": [
+        "Prevents both random jumps and repetition",
+        "Works for procedural or community-made sequences",
+        "Easy rule to explain to co-writers"
+      ],
+      "weaknesses": [
+        "No overall plot or climax",
+        "Needs tagging of each unit's images or themes",
+        "Readers expecting a story arc may feel lost"
+      ],
+      "examples": [
+        {
+          "title": "Renku and renga (Japan)",
+          "note": "each verse links to the previous verse and must shift away from the verse before that"
+        },
+        {
+          "title": "The Haiku Foundation's Renku Sessions",
+          "note": "a weekly online session where a leader picks one verse from many offers"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "whr-renku",
+          "term": "linking and shifting"
+        }
+      ],
+      "relatedIds": [
+        "relay-story",
+        "counterpoint",
+        "random-selection-pool",
+        "salience-based",
+        "constructive-hypertext"
+      ],
+      "axes": {
+        "branching": "low",
+        "remerging": "none",
+        "state": "light",
+        "reversibility": "one-way",
+        "trunk": "no",
+        "selector": "player-pick-gated",
+        "gate": "query",
+        "repeatability": "never",
+        "cycles": "acyclic",
+        "persistence": "within-run",
+        "perspective": "montage",
+        "players": "many",
+        "control": "hybrid",
+        "size": "medium",
+        "interactivity": "external-ontological"
+      },
+      "confidence": "sourced",
+      "twoPlayerNotes": "Two players can take turns adding scenes under the link-and-shift rule; each must link to the partner's last scene and move away from their own.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "v1",
+            "x": 15,
+            "y": 80,
+            "kind": "start",
+            "label": "Scene 1"
+          },
+          {
+            "id": "v2",
+            "x": 45,
+            "y": 40,
+            "kind": "node",
+            "label": "Scene 2"
+          },
+          {
+            "id": "v3",
+            "x": 75,
+            "y": 80,
+            "kind": "node",
+            "label": "Scene 3"
+          },
+          {
+            "id": "v4",
+            "x": 105,
+            "y": 40,
+            "kind": "node",
+            "label": "Scene 4"
+          },
+          {
+            "id": "v5",
+            "x": 135,
+            "y": 80,
+            "kind": "node",
+            "label": "Scene 5"
+          },
+          {
+            "id": "v6",
+            "x": 165,
+            "y": 40,
+            "kind": "end",
+            "label": "Scene 6"
+          },
+          {
+            "id": "p",
+            "x": 120,
+            "y": 108,
+            "kind": "pool",
+            "label": "Offers"
+          }
+        ],
+        "edges": [
+          {
+            "from": "v1",
+            "to": "v2",
+            "kind": "flow"
+          },
+          {
+            "from": "v2",
+            "to": "v3",
+            "kind": "flow"
+          },
+          {
+            "from": "v3",
+            "to": "v4",
+            "kind": "flow"
+          },
+          {
+            "from": "v4",
+            "to": "v5",
+            "kind": "flow"
+          },
+          {
+            "from": "v5",
+            "to": "v6",
+            "kind": "flow"
+          },
+          {
+            "from": "v1",
+            "to": "v3",
+            "kind": "gate"
+          },
+          {
+            "from": "v2",
+            "to": "v4",
+            "kind": "gate"
+          },
+          {
+            "from": "v3",
+            "to": "v5",
+            "kind": "gate"
+          },
+          {
+            "from": "p",
+            "to": "v5",
+            "kind": "select"
+          }
+        ],
+        "groups": [],
+        "caption": "Flow lines: each scene links to the one before. Gate lines: each scene must move away from the one two steps back. The next scene is picked from offers."
+      },
+      "plain": "Each part of the story shares one thing with the part just before it, but nothing with the part before that. So the story keeps moving to new places.",
+      "alsoCalled": [
+        {
+          "name": "Tsukeku and uchikoshi (the linked verse and the leap-over verse)",
+          "by": "Japanese renku poets"
+        }
+      ],
+      "tags": [
+        "sequence",
+        "procedural",
+        "co-writing"
+      ],
+      "cost": {
+        "level": "low",
+        "growth": "pool",
+        "note": "Units are short and independent. The work is in tagging each unit with what it shares, so the rule can be checked."
+      },
+      "keepSmall": "Write ten short scenes, each tagged with two or three images. Play a chain of six by hand before you build any system.",
+      "sample": {
+        "title": "Station Chain",
+        "setting": "A morning on a Mumbai local train, India, today",
+        "nodes": {
+          "v1": "On the platform, a woman buys a string of jasmine flowers and pins it in her hair.",
+          "v2": "The jasmine smell reaches a schoolboy. He remembers his grandmother's garden in the village.",
+          "v3": "The boy's grandmother, far away, is listening to the morning news on an old radio.",
+          "v4": "The radio announces rain. In an office tower, a clerk sighs and looks for his umbrella.",
+          "v5": "The clerk's umbrella is bright yellow. A small girl on the street points and laughs.",
+          "v6": "The girl's laughter makes a tired vendor smile for the first time today.",
+          "p": "Offered next scenes from other writers: a taxi driver, a yellow kite, a stray dog."
+        },
+        "edges": {
+          "v1>v2": "Link: the smell of jasmine",
+          "v2>v3": "Link: the grandmother",
+          "v3>v4": "Link: the news of rain",
+          "v4>v5": "Link: the umbrella",
+          "v5>v6": "Link: the laughter",
+          "v1>v3": "Shift: no more flowers or the platform",
+          "v2>v4": "Shift: no more childhood memories",
+          "v3>v5": "Shift: no more radio or news",
+          "p>v5": "The leader picks the yellow umbrella scene"
+        },
+        "path": [
+          "v1",
+          "v2",
+          "v3",
+          "v4",
+          "v5",
+          "v6"
+        ]
+      },
+      "origin": {
+        "tradition": "renku",
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "open-question-ending",
+      "name": "Open-question ending",
+      "aliases": [
+        "Dilemma ending",
+        "Debate ending",
+        "Verdict left to the audience"
+      ],
+      "family": "linear-spines",
+      "scale": "macro",
+      "summary": "A fixed story ends with a question that has no correct answer, and the audience or players argue for their own verdicts.",
+      "structure": "A mostly linear spine leads to a question node. Several verdict edges leave the question, but none is marked as the true ending. In a game, the work can collect and show the verdicts of many players, or let two players debate before each records an answer. A debate loop may return to the question.",
+      "stateUse": "none to light: verdicts may be recorded and shown, but they do not change the story",
+      "experience": "Thoughtful and social. The story is the start of a conversation, and the ending happens among the people who heard it.",
+      "strengths": [
+        "Cheap: one story and one good question",
+        "Invites discussion in groups and classrooms",
+        "Respects players' own judgement"
+      ],
+      "weaknesses": [
+        "Players who want a resolved ending may feel cheated",
+        "The question must be truly balanced",
+        "Needs a social setting to work best"
+      ],
+      "examples": [
+        {
+          "title": "African dilemma tales (Bascom, 168 tales)",
+          "note": "tales end by asking who was most deserving, wisest or bravest; the audience debates, and there is no correct answer"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "bascom1975",
+          "term": "dilemma tale"
+        },
+        {
+          "source": "wiki-dilemma",
+          "term": "dilemma story"
+        }
+      ],
+      "relatedIds": [
+        "final-choice-fork",
+        "unverifiable-judgement",
+        "linear-sequence"
+      ],
+      "axes": {
+        "branching": "low",
+        "remerging": "none",
+        "state": "none",
+        "reversibility": "one-way",
+        "trunk": "yes",
+        "selector": "player-link",
+        "gate": "none",
+        "cycles": "acyclic",
+        "persistence": "within-run",
+        "perspective": "single",
+        "players": "many",
+        "information": "shared",
+        "control": "authored",
+        "size": "small",
+        "interactivity": "external-exploratory",
+        "plotType": "dramatic"
+      },
+      "confidence": "sourced",
+      "twoPlayerNotes": "Each player records a verdict in secret, then both are shown. Disagreement becomes the ending.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "s",
+            "x": 15,
+            "y": 60,
+            "kind": "start",
+            "label": "Story"
+          },
+          {
+            "id": "m1",
+            "x": 50,
+            "y": 60,
+            "kind": "node",
+            "label": "Trouble"
+          },
+          {
+            "id": "m2",
+            "x": 85,
+            "y": 60,
+            "kind": "node",
+            "label": "Three helps"
+          },
+          {
+            "id": "q",
+            "x": 120,
+            "y": 60,
+            "kind": "hub",
+            "label": "Question"
+          },
+          {
+            "id": "d",
+            "x": 120,
+            "y": 105,
+            "kind": "node",
+            "label": "Debate"
+          },
+          {
+            "id": "a",
+            "x": 175,
+            "y": 20,
+            "kind": "end",
+            "label": "Verdict 1"
+          },
+          {
+            "id": "b",
+            "x": 180,
+            "y": 60,
+            "kind": "end",
+            "label": "Verdict 2"
+          },
+          {
+            "id": "c",
+            "x": 175,
+            "y": 100,
+            "kind": "end",
+            "label": "Verdict 3"
+          }
+        ],
+        "edges": [
+          {
+            "from": "s",
+            "to": "m1",
+            "kind": "flow"
+          },
+          {
+            "from": "m1",
+            "to": "m2",
+            "kind": "flow"
+          },
+          {
+            "from": "m2",
+            "to": "q",
+            "kind": "flow"
+          },
+          {
+            "from": "q",
+            "to": "d",
+            "kind": "flow"
+          },
+          {
+            "from": "d",
+            "to": "q",
+            "kind": "loop"
+          },
+          {
+            "from": "q",
+            "to": "a",
+            "kind": "choice"
+          },
+          {
+            "from": "q",
+            "to": "b",
+            "kind": "choice"
+          },
+          {
+            "from": "q",
+            "to": "c",
+            "kind": "choice"
+          }
+        ],
+        "groups": [],
+        "caption": "A fixed story ends in a question. Players debate and choose a verdict. No verdict is marked as correct."
+      },
+      "plain": "The story ends with a question like 'Who was right?' There is no correct answer. The listeners argue and decide for themselves.",
+      "alsoCalled": [
+        {
+          "name": "Dilemma tale",
+          "by": "Many African storytelling peoples (as gathered by William Bascom)"
+        }
+      ],
+      "tags": [
+        "ending",
+        "discussion",
+        "classroom"
+      ],
+      "cost": {
+        "level": "low",
+        "growth": "flat",
+        "note": "One story and one question. Optional: a screen that shows how other players answered."
+      },
+      "keepSmall": "Write one short story with three characters who each help in a different way. End by asking who deserves the reward.",
+      "sample": {
+        "title": "Who Rides the Bicycle?",
+        "setting": "A family home in Kampala, Uganda, today",
+        "nodes": {
+          "s": "The family has one old bicycle. On exam day, the bus does not come.",
+          "m1": "The bicycle has a flat tyre and a broken chain. The exam starts in one hour.",
+          "m2": "Sarah finds a patch for the tyre. Daniel fixes the chain. Little Ruth runs to borrow a pump from a neighbour.",
+          "q": "The bicycle is ready, but only one can ride it to the exam. Who should it be?",
+          "d": "Talk it over. What did each child give? Who needs it most?",
+          "a": "Sarah, because without the patch nothing would work.",
+          "b": "Daniel, because the chain was the hardest job.",
+          "c": "Ruth, because she ran the farthest for the pump."
+        },
+        "edges": {
+          "s>m1": "They look at the bicycle",
+          "m1>m2": "Each child helps",
+          "m2>q": "The question",
+          "q>d": "Discuss",
+          "d>q": "Return to the question",
+          "q>a": "Choose Sarah",
+          "q>b": "Choose Daniel",
+          "q>c": "Choose Ruth"
+        },
+        "path": [
+          "s",
+          "m1",
+          "m2",
+          "q",
+          "d",
+          "q",
+          "c"
+        ]
+      },
+      "origin": {
+        "tradition": "dilemma-tales",
+        "region": "Many African peoples"
+      }
+    },
+    {
+      "id": "responder-line",
+      "name": "Responder line",
+      "aliases": [
+        "Call and response on every line",
+        "Answering voice",
+        "Confirmer track"
+      ],
+      "family": "multiplayer",
+      "scale": "micro",
+      "summary": "One voice tells the story line by line, and a second voice answers every line with a short response that keeps the rhythm but does not change the plot.",
+      "structure": "Two tracks. The teller's track is the story spine. After each teller node, a short responder node answers (a word of agreement, surprise or encouragement) and passes the turn back. The responder does not add plot, but can affect pace, mood or the teller's confidence. If the responder is silent, the telling can slow or stop.",
+      "stateUse": "light: optional pace or mood value written by the responder",
+      "experience": "A two-voice rhythm. The telling feels shared and alive, like a conversation in which one person tells and one listens actively.",
+      "strengths": [
+        "Gives a second player a constant role with very little writing",
+        "Makes long telling feel like a dialogue",
+        "Easy to add to any linear story"
+      ],
+      "weaknesses": [
+        "The responder has little power over the plot",
+        "Can feel repetitive if responses are not varied",
+        "Needs good timing to work"
+      ],
+      "examples": [
+        {
+          "title": "Jeli performance of the Sunjata epic (Mande)",
+          "note": "a naamu-sayer answers almost every sentence with 'naamu' (yes, indeed), keeping the rhythm"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "jansen-kela",
+          "term": "naamu-sayer"
+        }
+      ],
+      "relatedIds": [
+        "counterpoint",
+        "two-player-interleave",
+        "linear-sequence",
+        "always-available-companion"
+      ],
+      "axes": {
+        "branching": "none",
+        "remerging": "none",
+        "state": "light",
+        "reversibility": "one-way",
+        "trunk": "yes",
+        "selector": "player-link",
+        "gate": "none",
+        "cycles": "acyclic",
+        "persistence": "within-run",
+        "perspective": "counterpoint",
+        "players": "two",
+        "information": "shared",
+        "control": "authored",
+        "size": "small",
+        "interactivity": "internal-exploratory"
+      },
+      "confidence": "partly-sourced",
+      "twoPlayerNotes": "One player reads or tells, the other answers each line from a small set of responses. The responder's choices can set the mood of the next line.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "t1",
+            "x": 20,
+            "y": 30,
+            "kind": "player-a",
+            "label": "Line 1"
+          },
+          {
+            "id": "r1",
+            "x": 45,
+            "y": 90,
+            "kind": "player-b",
+            "label": "Yes!"
+          },
+          {
+            "id": "t2",
+            "x": 70,
+            "y": 30,
+            "kind": "player-a",
+            "label": "Line 2"
+          },
+          {
+            "id": "r2",
+            "x": 95,
+            "y": 90,
+            "kind": "player-b",
+            "label": "Really?"
+          },
+          {
+            "id": "t3",
+            "x": 120,
+            "y": 30,
+            "kind": "player-a",
+            "label": "Line 3"
+          },
+          {
+            "id": "r3",
+            "x": 145,
+            "y": 90,
+            "kind": "player-b",
+            "label": "Go on"
+          },
+          {
+            "id": "e",
+            "x": 180,
+            "y": 30,
+            "kind": "end",
+            "label": "Tale done"
+          }
+        ],
+        "edges": [
+          {
+            "from": "t1",
+            "to": "r1",
+            "kind": "cross-player"
+          },
+          {
+            "from": "r1",
+            "to": "t2",
+            "kind": "cross-player"
+          },
+          {
+            "from": "t2",
+            "to": "r2",
+            "kind": "cross-player"
+          },
+          {
+            "from": "r2",
+            "to": "t3",
+            "kind": "cross-player"
+          },
+          {
+            "from": "t3",
+            "to": "r3",
+            "kind": "cross-player"
+          },
+          {
+            "from": "r3",
+            "to": "e",
+            "kind": "flow"
+          }
+        ],
+        "groups": [
+          {
+            "label": "Teller",
+            "x": 10,
+            "y": 15,
+            "w": 125,
+            "h": 30,
+            "kind": "player-a"
+          },
+          {
+            "label": "Responder",
+            "x": 30,
+            "y": 75,
+            "w": 130,
+            "h": 30,
+            "kind": "player-b"
+          }
+        ],
+        "caption": "The teller says a line; the responder answers it; the teller goes on. The responder sets the rhythm, not the plot."
+      },
+      "plain": "One person tells the story, one line at a time. After every line, a second person answers with a short word like 'Yes!' or 'Really?', and the teller goes on.",
+      "alsoCalled": [
+        {
+          "name": "Naamu-sayer",
+          "by": "Mande jeli (jali) performers"
+        }
+      ],
+      "tags": [
+        "two-player",
+        "rhythm",
+        "call-and-response"
+      ],
+      "cost": {
+        "level": "low",
+        "growth": "flat",
+        "note": "The story is written once. The responses are a small shared set of short words."
+      },
+      "keepSmall": "Take a story of eight lines and give the responder four possible answers. Let one answer, such as 'Wait!', slow the next line.",
+      "sample": {
+        "title": "The Night Shift",
+        "setting": "A hospital break room in Accra, Ghana, late at night",
+        "nodes": {
+          "t1": "Akosua: 'So tonight, a man came in holding a goat.'",
+          "r1": "Kofi: 'Yes!'",
+          "t2": "Akosua: 'He said the goat had eaten his car keys.'",
+          "r2": "Kofi: 'Really?'",
+          "t3": "Akosua: 'We did not treat goats, so I called the vet across the road. She came in her slippers.'",
+          "r3": "Kofi: 'Go on, go on.'",
+          "e": "Akosua: 'The keys were in his other pocket the whole time.' They both laugh, and the night feels shorter."
+        },
+        "edges": {
+          "t1>r1": "Kofi answers",
+          "r1>t2": "Akosua goes on",
+          "t2>r2": "Kofi answers",
+          "r2>t3": "Akosua goes on",
+          "t3>r3": "Kofi answers",
+          "r3>e": "The end of the story"
+        },
+        "path": [
+          "t1",
+          "r1",
+          "t2",
+          "r2",
+          "t3",
+          "r3",
+          "e"
+        ]
+      },
+      "origin": {
+        "tradition": "sunjata-jeli",
+        "region": "Mande peoples, West Africa"
+      }
+    },
+    {
+      "id": "canon-preserving-side-story",
+      "name": "Canon-preserving side story",
+      "aliases": [
+        "Branch story that keeps the canon",
+        "Fixed-outcome side story",
+        "Gap story"
+      ],
+      "family": "reconverging",
+      "scale": "macro",
+      "summary": "A new side story leaves a known main story, invents its own events and choices, and must rejoin it with every known outcome still true.",
+      "structure": "A canonical spine whose events and endings are fixed and known. A side story leaves the spine at one point and may branch freely inside. All of its paths must end at a check that the canon still holds, then rejoin the spine at a later fixed event. The side story may add new characters and intrigue, but may not kill canon characters or change known outcomes.",
+      "stateUse": "light: the side story may set its own flags, but none may alter canon outcomes",
+      "experience": "Familiar and fresh at once. The audience knows how things end, so the interest is in how the new story gets there.",
+      "strengths": [
+        "Lets many authors add stories to one world safely",
+        "Good for expansions, fan works and episodes",
+        "The fixed ending removes the need for many endings"
+      ],
+      "weaknesses": [
+        "Stakes can feel low when the outcome is known",
+        "Needs a clear list of what is canon",
+        "Side stories can contradict each other"
+      ],
+      "examples": [
+        {
+          "title": "Wayang lakon carangan (Java and Bali)",
+          "note": "branch stories by the dalang that use the same characters and keep the same overall outcomes, but add new intrigues"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "leiden-wayang",
+          "term": "lakon carangan"
+        },
+        {
+          "source": "soas-wayang",
+          "term": "lakon carangan (branch stories)"
+        }
+      ],
+      "relatedIds": [
+        "string-of-pearls",
+        "invisible-bottleneck",
+        "branch-and-bottleneck",
+        "sponsor-chosen-episode",
+        "constructive-hypertext"
+      ],
+      "axes": {
+        "branching": "medium",
+        "remerging": "periodic",
+        "state": "light",
+        "reversibility": "one-way",
+        "trunk": "yes",
+        "selector": "player-link",
+        "gate": "flag",
+        "cycles": "acyclic",
+        "persistence": "within-run",
+        "perspective": "single",
+        "players": "one",
+        "control": "authored",
+        "size": "medium",
+        "interactivity": "internal-exploratory",
+        "plotType": "dramatic"
+      },
+      "confidence": "sourced",
+      "twoPlayerNotes": "Each player can write or play a different side story between the same two canon events, then meet again at the shared event.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "c1",
+            "x": 15,
+            "y": 25,
+            "kind": "start",
+            "label": "Canon A"
+          },
+          {
+            "id": "c2",
+            "x": 110,
+            "y": 25,
+            "kind": "node",
+            "label": "Canon B"
+          },
+          {
+            "id": "c3",
+            "x": 185,
+            "y": 25,
+            "kind": "end",
+            "label": "Canon end"
+          },
+          {
+            "id": "s1",
+            "x": 40,
+            "y": 75,
+            "kind": "node",
+            "label": "New intrigue"
+          },
+          {
+            "id": "sa",
+            "x": 80,
+            "y": 60,
+            "kind": "node",
+            "label": "Path 1"
+          },
+          {
+            "id": "sb",
+            "x": 80,
+            "y": 100,
+            "kind": "node",
+            "label": "Path 2"
+          },
+          {
+            "id": "j",
+            "x": 130,
+            "y": 85,
+            "kind": "gate",
+            "label": "Canon check"
+          }
+        ],
+        "edges": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "kind": "flow"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "kind": "flow"
+          },
+          {
+            "from": "c1",
+            "to": "s1",
+            "kind": "optional"
+          },
+          {
+            "from": "s1",
+            "to": "sa",
+            "kind": "choice"
+          },
+          {
+            "from": "s1",
+            "to": "sb",
+            "kind": "choice"
+          },
+          {
+            "from": "sa",
+            "to": "j",
+            "kind": "flow"
+          },
+          {
+            "from": "sb",
+            "to": "j",
+            "kind": "flow"
+          },
+          {
+            "from": "j",
+            "to": "c2",
+            "kind": "return"
+          }
+        ],
+        "groups": [],
+        "caption": "The side story leaves the known story, branches freely, and must pass a canon check before it rejoins at the next known event."
+      },
+      "plain": "Everyone already knows how the main story ends. You write a new adventure in the middle of it, with its own surprises, but it must end where the known story continues.",
+      "alsoCalled": [
+        {
+          "name": "Lakon carangan",
+          "by": "Javanese and Balinese wayang dalang"
+        }
+      ],
+      "tags": [
+        "expansion",
+        "fan work",
+        "fixed outcome"
+      ],
+      "cost": {
+        "level": "medium",
+        "growth": "branching",
+        "note": "Inside the side story, branches cost the usual amount. Endings are cheap because all paths return to the canon."
+      },
+      "keepSmall": "Write one side story with one choice and two paths, both ending at the same known event.",
+      "sample": {
+        "title": "The Night Before the Wedding",
+        "setting": "A neighbourhood in Cairo, Egypt, today",
+        "nodes": {
+          "c1": "Everyone on the street knows: Nour and Karim will marry on Saturday. It is Friday evening.",
+          "c2": "Saturday: Nour and Karim marry, and the whole street dances.",
+          "c3": "The newly married couple leave for Alexandria, as everyone expected.",
+          "s1": "On Friday night, the wedding cake disappears from the baker's shop. You are the baker's son.",
+          "sa": "You follow flour footprints to the roof and find the neighbour's children having a secret party.",
+          "sb": "You bake a new cake all night with help from Nour's grandmother, who tells you family secrets.",
+          "j": "Whatever happened, a cake must be ready by morning, and the wedding must go on."
+        },
+        "edges": {
+          "c1>c2": "The night passes",
+          "c2>c3": "After the wedding",
+          "c1>s1": "Follow the baker's son that night",
+          "s1>sa": "Look for the cake",
+          "s1>sb": "Bake a new cake",
+          "sa>j": "Morning comes",
+          "sb>j": "Morning comes",
+          "j>c2": "The wedding begins"
+        },
+        "path": [
+          "c1",
+          "s1",
+          "sb",
+          "j",
+          "c2",
+          "c3"
+        ]
+      },
+      "origin": {
+        "tradition": "wayang-kulit",
+        "region": "Java and Bali, Indonesia"
+      }
+    },
+    {
+      "id": "sponsor-chosen-episode",
+      "name": "Episode chosen before play",
+      "aliases": [
+        "Host-chosen episode",
+        "Commission-time choice",
+        "Tonight's episode"
+      ],
+      "family": "hubs",
+      "scale": "macro",
+      "summary": "Before a session starts, a host or player picks one episode from a known repertoire; the session then plays that episode, often with improvisation inside it.",
+      "structure": "A repertoire pool of self-contained episodes from one larger story world. A selection step before play picks one episode for this session. The episode runs from start to end, with room for improvisation or local choices inside it. After the session, the process repeats with a new pick. There is no return to a hub during a session.",
+      "stateUse": "light: which episodes have been played may be remembered across sessions",
+      "experience": "Like choosing tonight's film or tonight's chapter. The big choice comes first, and then the player settles into one story.",
+      "strengths": [
+        "Simple to build: each episode stands alone",
+        "Good for sessions of fixed length",
+        "The repertoire can grow over time"
+      ],
+      "weaknesses": [
+        "Little sense of a larger arc unless sessions are linked",
+        "Episodes must make sense without the others",
+        "The choice is made with little information"
+      ],
+      "examples": [
+        {
+          "title": "Yakshagana (Karnataka)",
+          "note": "the sponsor selects the episode (prasanga) for the night; the Ramayana is played as separate episodes"
+        },
+        {
+          "title": "Wayang kulit (Java)",
+          "note": "the lakon is often chosen on request by the hiring party shortly before the performance"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "sahapedia-yakshagana",
+          "term": "prasanga selected by the sponsor"
+        },
+        {
+          "source": "nugroho-harmonia",
+          "term": "lakon chosen on request"
+        }
+      ],
+      "relatedIds": [
+        "hub-and-spoke",
+        "anthology-hub",
+        "vignette-structure",
+        "canon-preserving-side-story",
+        "three-prompt-story"
+      ],
+      "axes": {
+        "branching": "medium",
+        "remerging": "constant",
+        "state": "light",
+        "reversibility": "one-way",
+        "trunk": "no",
+        "selector": "player-link",
+        "gate": "none",
+        "repeatability": "usually",
+        "cycles": "cycles",
+        "persistence": "save-flags",
+        "perspective": "single",
+        "players": "one",
+        "control": "authored",
+        "size": "medium",
+        "interactivity": "external-exploratory"
+      },
+      "confidence": "sourced",
+      "twoPlayerNotes": "One player can choose tonight's episode for the other, as a host does. Choosing can be a gift or a challenge.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "h",
+            "x": 15,
+            "y": 60,
+            "kind": "start",
+            "label": "Host picks"
+          },
+          {
+            "id": "p",
+            "x": 55,
+            "y": 60,
+            "kind": "pool",
+            "label": "Repertoire"
+          },
+          {
+            "id": "e1",
+            "x": 105,
+            "y": 20,
+            "kind": "node",
+            "label": "Episode 1"
+          },
+          {
+            "id": "e2",
+            "x": 105,
+            "y": 60,
+            "kind": "node",
+            "label": "Episode 2"
+          },
+          {
+            "id": "e3",
+            "x": 105,
+            "y": 100,
+            "kind": "node",
+            "label": "Episode 3"
+          },
+          {
+            "id": "n",
+            "x": 160,
+            "y": 60,
+            "kind": "end",
+            "label": "Night ends"
+          }
+        ],
+        "edges": [
+          {
+            "from": "h",
+            "to": "p",
+            "kind": "select"
+          },
+          {
+            "from": "p",
+            "to": "e1",
+            "kind": "select"
+          },
+          {
+            "from": "p",
+            "to": "e2",
+            "kind": "select"
+          },
+          {
+            "from": "p",
+            "to": "e3",
+            "kind": "select"
+          },
+          {
+            "from": "e1",
+            "to": "n",
+            "kind": "flow"
+          },
+          {
+            "from": "e2",
+            "to": "n",
+            "kind": "flow"
+          },
+          {
+            "from": "e3",
+            "to": "n",
+            "kind": "flow"
+          },
+          {
+            "from": "n",
+            "to": "h",
+            "kind": "loop"
+          }
+        ],
+        "groups": [
+          {
+            "label": "Repertoire",
+            "x": 85,
+            "y": 8,
+            "w": 45,
+            "h": 106,
+            "kind": "pool"
+          }
+        ],
+        "caption": "Before play, the host picks one episode from the repertoire. It plays to its end. Next session, a new pick."
+      },
+      "plain": "Before the story begins, someone chooses which episode will be played tonight from a list of known ones. Then that one episode is played from start to end.",
+      "alsoCalled": [
+        {
+          "name": "Prasanga chosen by the sponsor",
+          "by": "Yakshagana performers (Karnataka)"
+        },
+        {
+          "name": "Lakon on request",
+          "by": "Javanese wayang dalang"
+        }
+      ],
+      "tags": [
+        "episodes",
+        "sessions",
+        "selection"
+      ],
+      "cost": {
+        "level": "low",
+        "growth": "linear",
+        "note": "Each episode is a separate short story. Adding an episode adds only its own text."
+      },
+      "keepSmall": "Write three short episodes about the same characters, each one complete. Let the player choose one at the start.",
+      "sample": {
+        "title": "Tonight at the Café",
+        "setting": "A small café in Istanbul, Türkiye, today",
+        "nodes": {
+          "h": "Every Thursday, the café owner reads one chapter of the adventures of Captain Leyla, a ferry captain. Tonight the regulars vote.",
+          "p": "The known chapters: The Fog, The Lost Passenger, The Dolphin.",
+          "e1": "The Fog: Leyla steers the ferry across the Bosphorus with no lights but the sound of a lighthouse.",
+          "e2": "The Lost Passenger: a boy without a ticket says he is looking for his father. Leyla helps him.",
+          "e3": "The Dolphin: a dolphin follows the ferry all the way to Kadıköy, and the passengers forget their worries.",
+          "n": "The owner closes the book. The regulars talk about which chapter to choose next week."
+        },
+        "edges": {
+          "h>p": "The regulars vote",
+          "p>e1": "Choose The Fog",
+          "p>e2": "Choose The Lost Passenger",
+          "p>e3": "Choose The Dolphin",
+          "e1>n": "The chapter ends",
+          "e2>n": "The chapter ends",
+          "e3>n": "The chapter ends",
+          "n>h": "Next Thursday"
+        },
+        "path": [
+          "h",
+          "p",
+          "e2",
+          "n"
+        ]
+      },
+      "origin": {
+        "tradition": "yakshagana",
+        "region": "Karnataka, India; also Java (wayang)"
+      }
+    },
+    {
+      "id": "three-prompt-story",
+      "name": "Three-prompt story",
+      "aliases": [
+        "Three-word improvisation",
+        "Audience prompts",
+        "Token constraint scene"
+      ],
+      "family": "building-blocks",
+      "scale": "micro",
+      "summary": "The audience or player gives three prompts, and one story must use all three before it can reach its punchline or ending.",
+      "structure": "Three tokens are set at the start, by players or by a random draw. The story is built or chosen so that each token appears. A gate before the ending checks that all three have been used. In a game, scene templates can have slots for the tokens, or the writer improvises live.",
+      "stateUse": "medium: three token values, each read by a part of the story, and a check that all are used",
+      "experience": "Playful and surprising. The audience enjoys seeing their odd prompts fit together into one story.",
+      "strengths": [
+        "Strong replay value with little writing",
+        "Makes players feel they shaped the story",
+        "Good for improvisation, parties and live shows"
+      ],
+      "weaknesses": [
+        "Hard to write without a human improviser",
+        "Prompts can clash and make weak stories",
+        "Needs flexible templates if automated"
+      ],
+      "examples": [
+        {
+          "title": "Sandaibanashi (Japanese rakugo)",
+          "note": "the audience proposes three themes, and the performer tells one improvised story using them, ending with a punchline"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "tml-rakugo",
+          "term": "sandaibanashi (three-theme story)"
+        }
+      ],
+      "relatedIds": [
+        "parametrized-storylets",
+        "combinatorial-matrix",
+        "any-order-collection-gate",
+        "sponsor-chosen-episode"
+      ],
+      "axes": {
+        "branching": "medium",
+        "remerging": "constant",
+        "state": "medium",
+        "reversibility": "one-way",
+        "trunk": "partial",
+        "selector": "query",
+        "gate": "query",
+        "repeatability": "usually",
+        "cycles": "acyclic",
+        "persistence": "within-run",
+        "perspective": "single",
+        "players": "many",
+        "control": "hybrid",
+        "size": "small",
+        "interactivity": "external-ontological"
+      },
+      "confidence": "sourced",
+      "twoPlayerNotes": "Each player secretly gives prompts to the other; then each must tell or build a story using the prompts received.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "a",
+            "x": 15,
+            "y": 60,
+            "kind": "start",
+            "label": "Audience"
+          },
+          {
+            "id": "k1",
+            "x": 55,
+            "y": 20,
+            "kind": "knowledge",
+            "label": "Prompt 1"
+          },
+          {
+            "id": "k2",
+            "x": 55,
+            "y": 60,
+            "kind": "knowledge",
+            "label": "Prompt 2"
+          },
+          {
+            "id": "k3",
+            "x": 55,
+            "y": 100,
+            "kind": "knowledge",
+            "label": "Prompt 3"
+          },
+          {
+            "id": "o",
+            "x": 100,
+            "y": 40,
+            "kind": "node",
+            "label": "Opening"
+          },
+          {
+            "id": "m",
+            "x": 135,
+            "y": 40,
+            "kind": "node",
+            "label": "Middle"
+          },
+          {
+            "id": "g",
+            "x": 140,
+            "y": 90,
+            "kind": "gate",
+            "label": "All used?"
+          },
+          {
+            "id": "e",
+            "x": 185,
+            "y": 70,
+            "kind": "end",
+            "label": "Punchline"
+          }
+        ],
+        "edges": [
+          {
+            "from": "a",
+            "to": "k1",
+            "kind": "state-write"
+          },
+          {
+            "from": "a",
+            "to": "k2",
+            "kind": "state-write"
+          },
+          {
+            "from": "a",
+            "to": "k3",
+            "kind": "state-write"
+          },
+          {
+            "from": "k1",
+            "to": "o",
+            "kind": "state-read"
+          },
+          {
+            "from": "k2",
+            "to": "m",
+            "kind": "state-read"
+          },
+          {
+            "from": "k3",
+            "to": "g",
+            "kind": "state-read"
+          },
+          {
+            "from": "o",
+            "to": "m",
+            "kind": "flow"
+          },
+          {
+            "from": "m",
+            "to": "g",
+            "kind": "flow"
+          },
+          {
+            "from": "g",
+            "to": "e",
+            "kind": "gate"
+          }
+        ],
+        "groups": [],
+        "caption": "The audience sets three prompts. Each part of the story uses one. The ending opens only when all three are used."
+      },
+      "plain": "The audience calls out three random things, and the storyteller must make one story that uses all three before the ending.",
+      "alsoCalled": [
+        {
+          "name": "Sandaibanashi (三題噺)",
+          "by": "Japanese rakugo performers"
+        }
+      ],
+      "tags": [
+        "improvisation",
+        "prompts",
+        "replay"
+      ],
+      "cost": {
+        "level": "medium",
+        "growth": "pool",
+        "note": "Live, it costs nothing to write. In a game, you need flexible scene templates for many possible prompts."
+      },
+      "keepSmall": "Offer a small list of twelve prompts and three scene templates, each with one slot. Test all combinations by hand.",
+      "sample": {
+        "title": "Three Words at the Jeepney Stop",
+        "setting": "A jeepney stop in Manila, the Philippines, on a rainy afternoon",
+        "nodes": {
+          "a": "Your friends shout three words: 'umbrella', 'mango', 'wrong number'.",
+          "k1": "Prompt: umbrella",
+          "k2": "Prompt: mango",
+          "k3": "Prompt: wrong number",
+          "o": "Lito waits for a jeepney in the rain. His umbrella is broken, so he holds a newspaper over his head.",
+          "m": "A woman shares her umbrella and offers him a slice of mango. They talk until her jeepney comes.",
+          "g": "Lito realises he never asked her name. Then his phone rings: a wrong number.",
+          "e": "The caller says: 'Sorry, I wanted the man with the broken umbrella.' It is her."
+        },
+        "edges": {
+          "a>k1": "First word",
+          "a>k2": "Second word",
+          "a>k3": "Third word",
+          "k1>o": "Use 'umbrella'",
+          "k2>m": "Use 'mango'",
+          "k3>g": "Use 'wrong number'",
+          "o>m": "The story goes on",
+          "m>g": "Near the end",
+          "g>e": "All three used: the punchline"
+        },
+        "path": [
+          "a",
+          "k1",
+          "o",
+          "m",
+          "g",
+          "e"
+        ]
+      },
+      "origin": {
+        "tradition": "rakugo-sandaibanashi",
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "paired-editions",
+      "name": "Paired editions that differ in one passage",
+      "aliases": [
+        "Twin editions",
+        "One-passage difference",
+        "Male and female editions"
+      ],
+      "family": "multiplayer",
+      "scale": "macro",
+      "summary": "The same work exists in two versions that are almost identical but differ in one key passage; readers must compare versions to find the difference.",
+      "structure": "Two copies of one text or game, A and B. Almost every node is shared. One node (or a very small set) has a different version in each copy. Each reader holds only one copy. Understanding the whole needs the two readers to compare, or one reader to obtain both.",
+      "stateUse": "none inside each copy; the difference lives in which copy you hold",
+      "experience": "Curiosity and conversation. Readers wonder what the other version says and must talk to find out.",
+      "strengths": [
+        "Almost no extra writing",
+        "Creates a reason for two players to talk",
+        "The hidden passage feels precious"
+      ],
+      "weaknesses": [
+        "Readers may never discover the difference",
+        "Hard to keep secret once shared online",
+        "The different passage must really matter"
+      ],
+      "examples": [
+        {
+          "title": "Dictionary of the Khazars (Milorad Pavić, 1984)",
+          "note": "male and female editions differ in one passage of the Hebrew book; sources say seventeen lines or one paragraph"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "wiki-khazars",
+          "term": "male and female editions"
+        },
+        {
+          "source": "khazars-com",
+          "term": "difference between male and female version"
+        }
+      ],
+      "relatedIds": [
+        "asymmetric-information",
+        "parallel-split-cross-effects",
+        "rashomon",
+        "mirrorworld"
+      ],
+      "axes": {
+        "branching": "none",
+        "remerging": "constant",
+        "state": "none",
+        "reversibility": "free",
+        "trunk": "yes",
+        "selector": "player-link",
+        "gate": "none",
+        "cycles": "acyclic",
+        "persistence": "within-run",
+        "perspective": "mirror",
+        "players": "two",
+        "information": "asymmetric",
+        "control": "authored",
+        "size": "small",
+        "interactivity": "external-exploratory",
+        "plotType": "epistemic"
+      },
+      "confidence": "sourced",
+      "twoPlayerNotes": "Very relevant to two-player stories: give each player nearly the same story, different in one scene. The game's last step can ask them to find and discuss the difference.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "s",
+            "x": 15,
+            "y": 60,
+            "kind": "start",
+            "label": "Shared text"
+          },
+          {
+            "id": "a1",
+            "x": 60,
+            "y": 25,
+            "kind": "player-a",
+            "label": "Copy A"
+          },
+          {
+            "id": "b1",
+            "x": 60,
+            "y": 95,
+            "kind": "player-b",
+            "label": "Copy B"
+          },
+          {
+            "id": "da",
+            "x": 110,
+            "y": 25,
+            "kind": "player-a",
+            "label": "Passage A"
+          },
+          {
+            "id": "db",
+            "x": 110,
+            "y": 95,
+            "kind": "player-b",
+            "label": "Passage B"
+          },
+          {
+            "id": "c",
+            "x": 150,
+            "y": 60,
+            "kind": "knowledge",
+            "label": "Compare"
+          },
+          {
+            "id": "e",
+            "x": 185,
+            "y": 60,
+            "kind": "end",
+            "label": "Full picture"
+          }
+        ],
+        "edges": [
+          {
+            "from": "s",
+            "to": "a1",
+            "kind": "flow"
+          },
+          {
+            "from": "s",
+            "to": "b1",
+            "kind": "flow"
+          },
+          {
+            "from": "a1",
+            "to": "da",
+            "kind": "flow"
+          },
+          {
+            "from": "b1",
+            "to": "db",
+            "kind": "flow"
+          },
+          {
+            "from": "da",
+            "to": "c",
+            "kind": "cross-player"
+          },
+          {
+            "from": "db",
+            "to": "c",
+            "kind": "cross-player"
+          },
+          {
+            "from": "c",
+            "to": "e",
+            "kind": "flow"
+          }
+        ],
+        "groups": [
+          {
+            "label": "Player A",
+            "x": 45,
+            "y": 10,
+            "w": 80,
+            "h": 28,
+            "kind": "player-a"
+          },
+          {
+            "label": "Player B",
+            "x": 45,
+            "y": 82,
+            "w": 80,
+            "h": 28,
+            "kind": "player-b"
+          }
+        ],
+        "caption": "Both copies share almost all text. One passage differs. Only by comparing do the readers see the whole."
+      },
+      "plain": "Two people read what looks like the same story, but one paragraph is different in each copy. They only find out by comparing.",
+      "alsoCalled": [
+        {
+          "name": "Male and female editions",
+          "by": "Milorad Pavić, Dictionary of the Khazars"
+        }
+      ],
+      "tags": [
+        "two-player",
+        "secret",
+        "comparison"
+      ],
+      "cost": {
+        "level": "low",
+        "growth": "flat",
+        "note": "You write one story and one extra version of a single scene."
+      },
+      "keepSmall": "Make one short story and write its most important scene twice, with one fact changed.",
+      "sample": {
+        "title": "Two Letters from Grandfather",
+        "setting": "An old flat in Tbilisi, Georgia, today",
+        "nodes": {
+          "s": "Grandfather has died. He left the same letter to each of his two grandchildren, Nino and Levan.",
+          "a1": "Nino reads her copy: memories of summers, the vineyard, his advice to be kind.",
+          "b1": "Levan reads his copy: the same memories, the same vineyard, the same advice.",
+          "da": "In Nino's letter, one paragraph says: 'The key is under the blue tile.'",
+          "db": "In Levan's letter, the same paragraph says: 'The box is behind the old clock.'",
+          "c": "At dinner, they read their letters aloud and notice the one difference.",
+          "e": "Together they find the box and open it with the key. Inside are photos of the two of them as children."
+        },
+        "edges": {
+          "s>a1": "Nino opens her letter",
+          "s>b1": "Levan opens his letter",
+          "a1>da": "She reads on",
+          "b1>db": "He reads on",
+          "da>c": "Nino reads aloud",
+          "db>c": "Levan reads aloud",
+          "c>e": "They search together"
+        },
+        "path": [
+          "s",
+          "a1",
+          "da",
+          "c",
+          "e"
+        ]
+      },
+      "origin": {
+        "tradition": "dictionary-of-the-khazars",
+        "region": "Serbia"
+      }
+    },
+    {
+      "id": "two-reading-orders",
+      "name": "Two reading orders",
+      "aliases": [
+        "Author's two paths",
+        "Short order and long order",
+        "Hopscotch order"
+      ],
+      "family": "networks-and-open",
+      "scale": "macro",
+      "summary": "The author offers two complete orders through the same set of chapters: a short straight one, and a long one that adds extra chapters, jumps around, and may end in a loop.",
+      "structure": "One set of numbered chapters. Order A is a straight line through a subset and ends. Order B starts elsewhere, uses most chapters including extra ones, jumps between them in a fixed sequence, and may skip some chapters of order A. Order B can end in a loop between two chapters. Both orders are written out by the author, so the reader chooses an order, not each step.",
+      "stateUse": "none: the reader follows a printed list",
+      "experience": "Two different books in one. The second reading re-arranges what the reader knows and adds new sides to it.",
+      "strengths": [
+        "Only one real choice, but a big one",
+        "Rewards a second reading",
+        "Works in print as well as on screen"
+      ],
+      "weaknesses": [
+        "Readers may follow only the short order",
+        "The jumps need careful writing to make sense",
+        "A loop ending can frustrate some readers"
+      ],
+      "examples": [
+        {
+          "title": "Rayuela (Hopscotch), Julio Cortázar, Argentina, 1963",
+          "note": "read chapters 1 to 56, or follow the hopscotch order from chapter 73, which skips chapter 55 and ends looping between 58 and 131"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "wiki-hopscotch",
+          "term": "Table of Instructions (two readings)"
+        },
+        {
+          "source": "larb-hopscotch",
+          "term": "hopscotch reading"
+        }
+      ],
+      "relatedIds": [
+        "trail",
+        "overview-and-tour",
+        "douglas-cycle",
+        "combinatorial-shuffle"
+      ],
+      "axes": {
+        "branching": "low",
+        "remerging": "periodic",
+        "state": "none",
+        "reversibility": "one-way",
+        "trunk": "partial",
+        "selector": "player-link",
+        "gate": "none",
+        "repeatability": "sometimes",
+        "cycles": "closure-cycle",
+        "persistence": "player-knowledge",
+        "perspective": "single",
+        "players": "one",
+        "control": "authored",
+        "size": "large",
+        "interactivity": "external-exploratory"
+      },
+      "confidence": "sourced",
+      "twoPlayerNotes": "Two players can read the same chapters in different orders, then compare what each believed at the end.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "c1",
+            "x": 20,
+            "y": 25,
+            "kind": "start",
+            "label": "Ch 1"
+          },
+          {
+            "id": "c2",
+            "x": 65,
+            "y": 25,
+            "kind": "node",
+            "label": "Ch 2"
+          },
+          {
+            "id": "c3",
+            "x": 110,
+            "y": 25,
+            "kind": "node",
+            "label": "Ch 3"
+          },
+          {
+            "id": "ea",
+            "x": 165,
+            "y": 25,
+            "kind": "end",
+            "label": "End A"
+          },
+          {
+            "id": "x1",
+            "x": 20,
+            "y": 95,
+            "kind": "start",
+            "label": "Extra 1"
+          },
+          {
+            "id": "x2",
+            "x": 65,
+            "y": 95,
+            "kind": "node",
+            "label": "Extra 2"
+          },
+          {
+            "id": "x3",
+            "x": 110,
+            "y": 95,
+            "kind": "node",
+            "label": "Extra 3"
+          },
+          {
+            "id": "x4",
+            "x": 165,
+            "y": 95,
+            "kind": "node",
+            "label": "Extra 4"
+          }
+        ],
+        "edges": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "kind": "flow"
+          },
+          {
+            "from": "c2",
+            "to": "c3",
+            "kind": "flow"
+          },
+          {
+            "from": "c3",
+            "to": "ea",
+            "kind": "flow"
+          },
+          {
+            "from": "x1",
+            "to": "c1",
+            "kind": "optional"
+          },
+          {
+            "from": "c1",
+            "to": "x2",
+            "kind": "optional"
+          },
+          {
+            "from": "x2",
+            "to": "c2",
+            "kind": "optional"
+          },
+          {
+            "from": "c2",
+            "to": "x3",
+            "kind": "optional"
+          },
+          {
+            "from": "x3",
+            "to": "c3",
+            "kind": "optional"
+          },
+          {
+            "from": "c3",
+            "to": "x4",
+            "kind": "optional"
+          },
+          {
+            "from": "x4",
+            "to": "c3",
+            "kind": "loop"
+          }
+        ],
+        "groups": [],
+        "caption": "Order A runs straight along the top and ends. Order B starts with an extra chapter, weaves between both rows, and ends in a loop."
+      },
+      "plain": "The author gives you two ways to read the same chapters: a short way, straight through, and a long way, with extra chapters and jumps, written out as a list of numbers.",
+      "alsoCalled": [
+        {
+          "name": "Table of Instructions and the hopscotch order",
+          "by": "Julio Cortázar, Rayuela"
+        }
+      ],
+      "tags": [
+        "reading order",
+        "replay",
+        "print"
+      ],
+      "cost": {
+        "level": "medium",
+        "growth": "linear",
+        "note": "The extra chapters add text, and each jump must make sense in both orders."
+      },
+      "keepSmall": "Write six main chapters and three extra ones. Make the long order insert one extra chapter between each pair.",
+      "sample": {
+        "title": "The Two Ways Through",
+        "setting": "A cook's notebook, from Oaxaca to Mexico City, Mexico, today",
+        "nodes": {
+          "c1": "Rosa leaves Oaxaca with one bag and her mother's recipe book.",
+          "c2": "In Mexico City she washes dishes in a busy restaurant and sleeps very little.",
+          "c3": "The chef tastes her mole and gives her a place at the stove.",
+          "ea": "Rosa writes to her mother: 'I am cooking now.' (End of the short order.)",
+          "x1": "Extra: Rosa's mother, years ago, teaching her to toast chillies without burning them.",
+          "x2": "Extra: a letter from Rosa's brother, asking for money she does not have.",
+          "x3": "Extra: the chef's own story. He also came from a village, long ago.",
+          "x4": "Extra: Rosa, older, teaching a new girl to toast chillies. The girl asks how she began, and Rosa starts to tell her."
+        },
+        "edges": {
+          "c1>c2": "Short order: next",
+          "c2>c3": "Short order: next",
+          "c3>ea": "Short order: end",
+          "x1>c1": "Long order: go to chapter 1",
+          "c1>x2": "Long order: jump to an extra",
+          "x2>c2": "Long order: back to chapter 2",
+          "c2>x3": "Long order: jump to an extra",
+          "x3>c3": "Long order: back to chapter 3",
+          "c3>x4": "Long order: jump to the last extra",
+          "x4>c3": "Long order: Rosa tells her story again"
+        },
+        "path": [
+          "x1",
+          "c1",
+          "x2",
+          "c2",
+          "x3",
+          "c3",
+          "x4",
+          "c3"
+        ]
+      },
+      "origin": {
+        "tradition": "rayuela",
+        "region": "Argentina"
+      }
+    },
+    {
+      "id": "four-beat-turn",
+      "name": "Four-beat scene with a turn",
+      "aliases": [
+        "Four-part unit",
+        "Introduction, development, turn, conclusion",
+        "Sideways-turn template"
+      ],
+      "family": "building-blocks",
+      "scale": "micro",
+      "summary": "A short unit in four beats: introduce, develop, turn sideways to something new, then conclude by seeing the first part in a new light.",
+      "structure": "A template for one scene or storylet: beat 1 sets a situation, beat 2 develops it, beat 3 brings in a juxtaposition or shift (not necessarily a conflict or a climax), beat 4 resolves by connecting beat 3 to beats 1 and 2. On its own it is linear. In an interactive work, the player can choose which turn appears in beat 3, and many four-beat units can be shuffled in a pool because each is complete.",
+      "stateUse": "none inside the unit; light if the chosen turn is remembered",
+      "experience": "Quiet surprise. The ending changes how the reader sees the beginning, without needing a fight.",
+      "strengths": [
+        "Each unit is complete, so units can be reordered",
+        "Gives storylets a clear inner shape",
+        "Short and easy to teach"
+      ],
+      "weaknesses": [
+        "Not a branching shape by itself",
+        "A weak turn makes the unit flat",
+        "Online claims that it is 'conflict-free' are disputed; stories in this form often contain conflict"
+      ],
+      "examples": [
+        {
+          "title": "Chinese four-line poems (qijue)",
+          "note": "the third line usually brings a turn of thought or direction"
+        },
+        {
+          "title": "Japanese composition (kishōtenketsu)",
+          "note": "the same four parts used for writing and storytelling"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "wiki-kishotenketsu",
+          "term": "kishōtenketsu / qǐ chéng zhuǎn hé"
+        }
+      ],
+      "relatedIds": [
+        "square-set-piece",
+        "quality-based-narrative",
+        "split-join",
+        "linear-sequence"
+      ],
+      "axes": {
+        "branching": "low",
+        "remerging": "constant",
+        "state": "none",
+        "reversibility": "one-way",
+        "trunk": "yes",
+        "selector": "player-link",
+        "gate": "none",
+        "repeatability": "author-chosen",
+        "cycles": "acyclic",
+        "persistence": "within-run",
+        "perspective": "single",
+        "players": "one",
+        "control": "authored",
+        "size": "small",
+        "interactivity": "external-exploratory"
+      },
+      "confidence": "partly-sourced",
+      "twoPlayerNotes": "Each player can write or pick one turn for the other's scene, so the third beat is a surprise from the partner.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "p",
+            "x": 15,
+            "y": 60,
+            "kind": "pool",
+            "label": "Pool"
+          },
+          {
+            "id": "ki",
+            "x": 50,
+            "y": 25,
+            "kind": "node",
+            "label": "Introduce"
+          },
+          {
+            "id": "sho",
+            "x": 95,
+            "y": 25,
+            "kind": "node",
+            "label": "Develop"
+          },
+          {
+            "id": "t1",
+            "x": 135,
+            "y": 25,
+            "kind": "node",
+            "label": "Turn A"
+          },
+          {
+            "id": "t2",
+            "x": 135,
+            "y": 75,
+            "kind": "node",
+            "label": "Turn B"
+          },
+          {
+            "id": "ke",
+            "x": 180,
+            "y": 50,
+            "kind": "node",
+            "label": "Conclude"
+          }
+        ],
+        "edges": [
+          {
+            "from": "p",
+            "to": "ki",
+            "kind": "select"
+          },
+          {
+            "from": "ki",
+            "to": "sho",
+            "kind": "flow"
+          },
+          {
+            "from": "sho",
+            "to": "t1",
+            "kind": "choice"
+          },
+          {
+            "from": "sho",
+            "to": "t2",
+            "kind": "choice"
+          },
+          {
+            "from": "t1",
+            "to": "ke",
+            "kind": "flow"
+          },
+          {
+            "from": "t2",
+            "to": "ke",
+            "kind": "flow"
+          },
+          {
+            "from": "ke",
+            "to": "p",
+            "kind": "return"
+          }
+        ],
+        "groups": [
+          {
+            "label": "One unit",
+            "x": 35,
+            "y": 10,
+            "w": 160,
+            "h": 80,
+            "kind": "act"
+          }
+        ],
+        "caption": "One four-beat unit drawn from a pool. The third beat turns sideways; here the player picks which turn. The unit then returns to the pool."
+      },
+      "plain": "A short scene in four steps: show a situation, add detail, then show something that seems unrelated, and finally connect them so the first part looks different.",
+      "alsoCalled": [
+        {
+          "name": "Kishōtenketsu (起承転結)",
+          "by": "Japanese composition teaching"
+        },
+        {
+          "name": "Qǐ chéng zhuǎn hé (起承轉合)",
+          "by": "Chinese poetics"
+        }
+      ],
+      "tags": [
+        "template",
+        "storylet",
+        "short form"
+      ],
+      "cost": {
+        "level": "low",
+        "growth": "pool",
+        "note": "Each unit is four short beats. Extra turns for beat 3 add one beat each."
+      },
+      "keepSmall": "Write one unit with two possible turns. Then write three more units and play them in any order.",
+      "sample": {
+        "title": "Morning Rolls",
+        "setting": "A bakery street in Busan, South Korea, early morning",
+        "nodes": {
+          "p": "A pool of short morning scenes in one neighbourhood.",
+          "ki": "Every morning, Mr. Park sweeps the pavement outside his bakery.",
+          "sho": "He keeps the burnt rolls in a paper bag and feeds them to the pigeons.",
+          "t1": "Across town, a girl practises the violin by an open window at the same time each morning.",
+          "t2": "At the fish market, an old woman counts the pigeons on the roof every day, and today some are missing.",
+          "ke": "The pigeons were never his alone. They fly from the bakery to the violin, from the violin to the market, sharing one morning."
+        },
+        "edges": {
+          "p>ki": "Draw this scene",
+          "ki>sho": "Develop",
+          "sho>t1": "Turn to the violin",
+          "sho>t2": "Turn to the fish market",
+          "t1>ke": "Conclude",
+          "t2>ke": "Conclude",
+          "ke>p": "Draw the next scene"
+        },
+        "path": [
+          "p",
+          "ki",
+          "sho",
+          "t1",
+          "ke"
+        ]
+      },
+      "origin": {
+        "tradition": "kishotenketsu",
+        "region": "China and Japan"
+      }
+    },
+    {
+      "id": "relay-story",
+      "name": "Relay story",
+      "aliases": [
+        "Chain novel",
+        "Round-robin story",
+        "Pass-it-on story"
+      ],
+      "family": "multiplayer",
+      "scale": "macro",
+      "summary": "Several writers or players add to one story in turn, each seeing only what has been written so far and none knowing the plan.",
+      "structure": "A chain of contributions. Each contributor reads the text so far, adds one part, and passes it on. There is no shared outline; the next contributor must work with what they inherit. The last contributor, or a final round, must bring the story to an end. A variant passes the role of teller around a circle at the end of each tale.",
+      "stateUse": "medium: the text so far is the only state, and it grows with each turn",
+      "experience": "Surprise for everyone, including the writers. Each turn is a puzzle: what can I do with what I was given?",
+      "strengths": [
+        "Needs no plan and no single author",
+        "Every player is a writer",
+        "Great for groups, classrooms and online communities"
+      ],
+      "weaknesses": [
+        "Plots can wander or contradict themselves",
+        "Hard to reach a satisfying ending",
+        "Quality depends on every contributor"
+      ],
+      "examples": [
+        {
+          "title": "The Floating Admiral (1931)",
+          "note": "a detective novel written in turn by 13 authors; each saw only what was written so far"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "wiki-chainnovel",
+          "term": "chain novel"
+        }
+      ],
+      "relatedIds": [
+        "constructive-hypertext",
+        "link-and-shift-chain",
+        "two-player-interleave",
+        "pass-the-pad"
+      ],
+      "axes": {
+        "branching": "none",
+        "remerging": "none",
+        "state": "medium",
+        "reversibility": "one-way",
+        "trunk": "yes",
+        "selector": "player-link",
+        "gate": "none",
+        "cycles": "acyclic",
+        "persistence": "within-run",
+        "perspective": "montage",
+        "players": "many",
+        "information": "hidden-choice",
+        "control": "generative",
+        "size": "small",
+        "interactivity": "external-ontological"
+      },
+      "confidence": "sourced",
+      "twoPlayerNotes": "With two players, turns alternate. Hiding the partner's plan (but not their text) keeps the surprise.",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "w1",
+            "x": 20,
+            "y": 55,
+            "kind": "start",
+            "label": "Writer 1"
+          },
+          {
+            "id": "w2",
+            "x": 60,
+            "y": 55,
+            "kind": "node",
+            "label": "Writer 2"
+          },
+          {
+            "id": "w3",
+            "x": 100,
+            "y": 55,
+            "kind": "node",
+            "label": "Writer 3"
+          },
+          {
+            "id": "w4",
+            "x": 140,
+            "y": 55,
+            "kind": "node",
+            "label": "Writer 4"
+          },
+          {
+            "id": "e",
+            "x": 180,
+            "y": 55,
+            "kind": "end",
+            "label": "Ending"
+          },
+          {
+            "id": "t",
+            "x": 80,
+            "y": 100,
+            "kind": "state",
+            "label": "Text so far"
+          }
+        ],
+        "edges": [
+          {
+            "from": "w1",
+            "to": "w2",
+            "kind": "flow"
+          },
+          {
+            "from": "w2",
+            "to": "w3",
+            "kind": "flow"
+          },
+          {
+            "from": "w3",
+            "to": "w4",
+            "kind": "flow"
+          },
+          {
+            "from": "w4",
+            "to": "e",
+            "kind": "flow"
+          },
+          {
+            "from": "w1",
+            "to": "t",
+            "kind": "state-write"
+          },
+          {
+            "from": "w2",
+            "to": "t",
+            "kind": "state-write"
+          },
+          {
+            "from": "t",
+            "to": "w3",
+            "kind": "state-read"
+          }
+        ],
+        "groups": [],
+        "caption": "Each writer adds a part and passes on the text so far. Nobody shares a plan."
+      },
+      "plain": "A group writes one story together, one part each. You only see what the others have written so far, and you never know where they will take it next.",
+      "alsoCalled": [
+        {
+          "name": "Chain novel",
+          "by": "Writers and publishers of collective novels"
+        }
+      ],
+      "tags": [
+        "co-writing",
+        "multiplayer",
+        "no plan"
+      ],
+      "cost": {
+        "level": "low",
+        "growth": "linear",
+        "note": "Each contributor writes one part. The organiser only sets the length and the rules."
+      },
+      "keepSmall": "Four players, one paragraph each, and a rule that the fourth paragraph must end the story.",
+      "sample": {
+        "title": "The Office Notebook",
+        "setting": "A call centre in Nairobi, Kenya, during the night shift",
+        "nodes": {
+          "w1": "Wanjiru writes: 'At 2 a.m., the phone on the empty desk started to ring.'",
+          "w2": "Otieno writes: 'Nobody had sat at that desk for a year. The caller asked for Mr. Kamau.'",
+          "w3": "Achieng writes: 'Mr. Kamau was the old cleaner. He had retired, but he still knew everyone's secrets.'",
+          "w4": "Musa writes: 'The caller was his granddaughter. She wanted to thank the office for his farewell party.'",
+          "e": "The notebook goes on the shelf. Next week, a new shift starts a new story.",
+          "t": "The notebook, with every paragraph written so far."
+        },
+        "edges": {
+          "w1>w2": "Pass the notebook",
+          "w2>w3": "Pass the notebook",
+          "w3>w4": "Pass the notebook",
+          "w4>e": "The last paragraph",
+          "w1>t": "Write a paragraph",
+          "w2>t": "Write a paragraph",
+          "t>w3": "Read everything so far"
+        },
+        "path": [
+          "w1",
+          "w2",
+          "w3",
+          "w4",
+          "e"
+        ]
+      },
+      "origin": {
+        "tradition": "chain-novel",
+        "region": "Many countries"
+      }
+    }
+  ]
+}

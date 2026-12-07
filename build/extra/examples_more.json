@@ -1,0 +1,115 @@
+{
+  "fractal-nested": [
+    {
+      "title": "One Thousand and One Nights",
+      "origin": "Arabic, with Persian and Indian roots",
+      "note": "Tales hold tales several levels deep, and the Sindbad cycle repeats the frame inside the frame: one voyage told per day, as Scheherazade tells one tale per night. Todorov called the embedding 'self-reproducing'."
+    }
+  ],
+  "anthology-hub": [
+    {
+      "title": "Panchatantra",
+      "origin": "India",
+      "note": "A teaching frame (a teacher and a king's sons) holds five books, each with its own frame and boxed fables that return to it."
+    },
+    {
+      "title": "One Thousand and One Nights",
+      "origin": "Arabic, with Persian and Indian roots",
+      "note": "A frame of nights in which each tale returns to the king and Scheherazade."
+    }
+  ],
+  "douglas-cycle": [
+    {
+      "title": "Rayuela (Hopscotch), Julio Cortázar",
+      "origin": "Argentina",
+      "note": "The hopscotch reading order ends in an endless loop between chapters 58 and 131."
+    }
+  ],
+  "trail": [
+    {
+      "title": "Rayuela (Hopscotch), Julio Cortázar",
+      "origin": "Argentina",
+      "note": "A printed 'Table of Instructions' lays a second path through the book's chapters, starting at chapter 73."
+    }
+  ],
+  "rashomon": [
+    {
+      "title": "Dictionary of the Khazars, Milorad Pavić",
+      "origin": "Serbia",
+      "note": "Three books, Christian, Islamic and Hebrew, tell of the same debate over the Khazars' conversion."
+    }
+  ],
+  "network": [
+    {
+      "title": "Dictionary of the Khazars, Milorad Pavić",
+      "origin": "Serbia",
+      "note": "A 'lexicon novel' whose entries cross-reference each other across three books."
+    }
+  ],
+  "time-cave": [
+    {
+      "title": "The Garden of Forking Paths, Jorge Luis Borges",
+      "origin": "Argentina",
+      "note": "A story about an imagined novel where every fork is taken at once; widely cited as an inspiration for hypertext fiction."
+    },
+    {
+      "title": "Paragrafówki (Polish gamebooks)",
+      "origin": "Poland",
+      "note": "Readers move by choice between numbered sections called 'paragrafy'; Kosmolot Podróżnik (Starship Traveller, 1985) was the breakthrough title."
+    }
+  ],
+  "braided-plot": [
+    {
+      "title": "428 〜封鎖された渋谷で〜 (428: Shibuya Scramble, 2008)",
+      "origin": "Japan",
+      "note": "Five stories run side by side, and a 'JUMP' system moves the player between characters' timelines."
+    }
+  ],
+  "branch-and-bottleneck": [
+    {
+      "title": "隐形守护者 The Invisible Guardian",
+      "origin": "China",
+      "note": "Each chapter has its own branch endings (14 in chapter 10), and the game ends in three main endings; player guides speak of over a hundred branching storylines."
+    }
+  ],
+  "sorting-hat": [
+    {
+      "title": "《完蛋！我被美女包围了！》 (2023)",
+      "origin": "China",
+      "note": "A live-action game: the player meets six women, and dialogue choices open different branches and multiple endings."
+    },
+    {
+      "title": "수상한 메신저 Mystic Messenger (Cheritz, 2016)",
+      "origin": "South Korea",
+      "note": "Character routes (sources say 6 or 7) are told through chatrooms that open at real-world times."
+    }
+  ],
+  "cost-element": [
+    {
+      "title": "Orange Light (橙光) games",
+      "origin": "China",
+      "note": "The in-game currency, 'flowers', unlocks story content, buys save slots and raises characters' affection."
+    }
+  ],
+  "cut-scene-alternation": [
+    {
+      "title": "Coffee Talk (Toge Productions)",
+      "origin": "Indonesia",
+      "note": "Play is mostly reading dialogue, broken up by a drink-making minigame."
+    }
+  ],
+  "delayed-branching": [
+    {
+      "title": "The Dragon and the Djinn (Athar Fikry, 2022)",
+      "origin": "Egypt",
+      "note": "A 710,000-word Choice of Games story: chapter 2 opens in one of four places, and a central choice has three ways (slay the dragon, overthrow the emir or free the djinn)."
+    }
+  ],
+  "locking-unlocking": [
+    {
+      "title": "弟切草 Otogirisō (Chunsoft, 1992)",
+      "origin": "Japan",
+      "note": "Each replay shows new choices that were not offered before; after all 10 endings, the bookmark turns pink."
+    }
+  ]
+}

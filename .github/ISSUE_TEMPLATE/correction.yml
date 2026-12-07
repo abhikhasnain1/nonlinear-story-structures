@@ -1,0 +1,26 @@
+name: Report a mistake
+description: Something in the guide is wrong, unclear or out of date.
+title: "[Fix] "
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: Paste the page link, for example https://abhikhasnain1.github.io/nonlinear-story-structures/#/pattern/hub-and-spoke
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Source, if you have one
+  - type: input
+    id: credit
+    attributes:
+      label: How should we credit you?

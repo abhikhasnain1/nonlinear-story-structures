@@ -1,0 +1,2690 @@
+[
+  {
+    "id": "hades",
+    "title": "Hades",
+    "creator": "Supergiant Games",
+    "year": 2020,
+    "origin": "United States",
+    "medium": "video game",
+    "plain": "Hades is an action game in which the hero tries again and again to escape the underworld. Each attempt is a run through random rooms. When the hero dies, he returns to his home, and the story moves forward there through new conversations.",
+    "shapes": [
+      {
+        "pattern": "roguelite-narrative-loop",
+        "role": "Death sends the hero back to the House of Hades, and every return brings new talk, so failing a run still moves the story."
+      },
+      {
+        "pattern": "prioritised-event-pool",
+        "role": "Each character has a pool of possible conversations; the game picks one whose conditions are met, so players meet scenes in different orders."
+      },
+      {
+        "pattern": "loop-and-grow",
+        "role": "The same loop repeats, but growing bonds with characters open new scenes and quests on later passes."
+      }
+    ],
+    "lesson": "If the player must repeat the same journey, put new story at the point of return so that failure feels like progress.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "house",
+          "x": 30,
+          "y": 60,
+          "kind": "hub",
+          "label": "House"
+        },
+        {
+          "id": "r1",
+          "x": 70,
+          "y": 25,
+          "kind": "node",
+          "label": "Room"
+        },
+        {
+          "id": "r2",
+          "x": 110,
+          "y": 25,
+          "kind": "node",
+          "label": "Room"
+        },
+        {
+          "id": "boss",
+          "x": 150,
+          "y": 25,
+          "kind": "node",
+          "label": "Boss"
+        },
+        {
+          "id": "surf",
+          "x": 180,
+          "y": 60,
+          "kind": "end",
+          "label": "Surface"
+        },
+        {
+          "id": "pool",
+          "x": 75,
+          "y": 95,
+          "kind": "pool",
+          "label": "Talk pool"
+        },
+        {
+          "id": "bond",
+          "x": 135,
+          "y": 95,
+          "kind": "state",
+          "label": "Bonds"
+        }
+      ],
+      "edges": [
+        {
+          "from": "house",
+          "to": "r1",
+          "kind": "flow"
+        },
+        {
+          "from": "r1",
+          "to": "r2",
+          "kind": "flow"
+        },
+        {
+          "from": "r2",
+          "to": "boss",
+          "kind": "flow"
+        },
+        {
+          "from": "boss",
+          "to": "surf",
+          "kind": "gate"
+        },
+        {
+          "from": "r2",
+          "to": "house",
+          "kind": "return"
+        },
+        {
+          "from": "boss",
+          "to": "house",
+          "kind": "return"
+        },
+        {
+          "from": "pool",
+          "to": "house",
+          "kind": "select"
+        },
+        {
+          "from": "house",
+          "to": "bond",
+          "kind": "state-write"
+        },
+        {
+          "from": "bond",
+          "to": "pool",
+          "kind": "state-read"
+        }
+      ],
+      "groups": [
+        {
+          "label": "One run",
+          "x": 55,
+          "y": 10,
+          "w": 110,
+          "h": 30,
+          "kind": "loop"
+        }
+      ],
+      "caption": "Each run leaves the House. Death sends the hero back, where a conversation is picked from a pool that reads your bonds."
+    },
+    "sources": [
+      {
+        "title": "Inlander: Hades writer Greg Kasavin on how he made video game deaths drive a story",
+        "url": "https://inlander.com/culture/hades-writer-greg-kasavin-on-how-he-made-video-game-deaths-drive-a-feel-good-story-22725237"
+      },
+      {
+        "title": "Game Developer: How Supergiant weaves narrative rewards into Hades' cycle of perpetual death",
+        "url": "https://gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death"
+      },
+      {
+        "title": "Wikipedia: Hades (video game)",
+        "url": "https://en.wikipedia.org/wiki/Hades_(video_game)"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "fallen-london",
+    "title": "Fallen London",
+    "creator": "Failbetter Games",
+    "year": 2009,
+    "origin": "United Kingdom",
+    "medium": "browser game / interactive fiction",
+    "plain": "Fallen London is a text game set in a strange Victorian London under the earth. The story is cut into many short pieces called storylets. Numbers called qualities track what the player has done, and those numbers decide which storylets can appear.",
+    "shapes": [
+      {
+        "pattern": "quality-based-narrative",
+        "role": "Storylets unlock when the player's qualities reach certain values, so players build their own chain of events."
+      },
+      {
+        "pattern": "questicle",
+        "role": "Longer stories are runs of storylets controlled by one progress quality that moves from beginning to end."
+      },
+      {
+        "pattern": "menace",
+        "role": "Failure raises menace qualities such as Wounds or Scandal; if one gets too high, the player is sent to a side area until it falls again."
+      },
+      {
+        "pattern": "grind",
+        "role": "Some goals need the player to repeat preparing storylets to build up a quality before the big moment opens."
+      }
+    ],
+    "lesson": "Short pieces joined by numbers, not by fixed links, let a story keep growing for years without the branches getting out of control.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "lon",
+          "x": 25,
+          "y": 55,
+          "kind": "hub",
+          "label": "London"
+        },
+        {
+          "id": "s1",
+          "x": 75,
+          "y": 20,
+          "kind": "node",
+          "label": "Storylet"
+        },
+        {
+          "id": "s2",
+          "x": 130,
+          "y": 20,
+          "kind": "node",
+          "label": "Storylet"
+        },
+        {
+          "id": "q",
+          "x": 75,
+          "y": 55,
+          "kind": "state",
+          "label": "Qualities"
+        },
+        {
+          "id": "men",
+          "x": 130,
+          "y": 55,
+          "kind": "state",
+          "label": "Menace"
+        },
+        {
+          "id": "exile",
+          "x": 178,
+          "y": 55,
+          "kind": "node",
+          "label": "Side area"
+        },
+        {
+          "id": "q1",
+          "x": 75,
+          "y": 98,
+          "kind": "node",
+          "label": "Quest 1"
+        },
+        {
+          "id": "q2",
+          "x": 125,
+          "y": 98,
+          "kind": "node",
+          "label": "Quest 2"
+        },
+        {
+          "id": "q3",
+          "x": 175,
+          "y": 98,
+          "kind": "end",
+          "label": "Quest end"
+        }
+      ],
+      "edges": [
+        {
+          "from": "lon",
+          "to": "s1",
+          "kind": "select"
+        },
+        {
+          "from": "lon",
+          "to": "s2",
+          "kind": "select"
+        },
+        {
+          "from": "s1",
+          "to": "q",
+          "kind": "state-write"
+        },
+        {
+          "from": "q",
+          "to": "s2",
+          "kind": "state-read"
+        },
+        {
+          "from": "s2",
+          "to": "men",
+          "kind": "state-write"
+        },
+        {
+          "from": "men",
+          "to": "exile",
+          "kind": "gate"
+        },
+        {
+          "from": "exile",
+          "to": "lon",
+          "kind": "return"
+        },
+        {
+          "from": "lon",
+          "to": "q1",
+          "kind": "optional"
+        },
+        {
+          "from": "q1",
+          "to": "q2",
+          "kind": "gate"
+        },
+        {
+          "from": "q2",
+          "to": "q3",
+          "kind": "gate"
+        }
+      ],
+      "groups": [
+        {
+          "label": "Questicle",
+          "x": 60,
+          "y": 85,
+          "w": 135,
+          "h": 25,
+          "kind": "act"
+        }
+      ],
+      "caption": "Storylets write and read qualities. A high menace sends you to a side area. A questicle is a chain gated by one progress quality."
+    },
+    "sources": [
+      {
+        "title": "Emily Short: Beyond Branching: Quality-Based, Salience-Based, and Waypoint Narrative Structures",
+        "url": "https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/"
+      },
+      {
+        "title": "Failbetter Games: Echo Bazaar narrative structures, part two",
+        "url": "https://www.failbettergames.com/news/echo-bazaar-narrative-structures-part-two"
+      },
+      {
+        "title": "Failbetter Games: Echo Bazaar narrative structures, part three",
+        "url": "https://www.failbettergames.com/news/echo-bazaar-narrative-structures-part-three"
+      },
+      {
+        "title": "Wikipedia: Fallen London",
+        "url": "https://en.wikipedia.org/wiki/Fallen_London"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "80-days",
+    "title": "80 Days",
+    "creator": "inkle (writer Meg Jayanth)",
+    "year": 2014,
+    "origin": "United Kingdom",
+    "medium": "video game / interactive fiction",
+    "plain": "80 Days is a race around the world in 80 days. The player picks a route from city to city on a world map. Each city and each journey has its own branching text, and money, health and time all run down along the way.",
+    "shapes": [
+      {
+        "pattern": "travel-graph-resource-clock",
+        "role": "Cities are points on a map and routes cost days and money, so the clock decides which paths are possible."
+      },
+      {
+        "pattern": "quest",
+        "role": "Many routes split and rejoin across the world but all aim at the same goal: getting back to London."
+      },
+      {
+        "pattern": "weave",
+        "role": "Inside each city, the scenes are written in ink, where options split the text and gathers bring it back together."
+      }
+    ],
+    "lesson": "A map with costs gives the player big choices, while small branching scenes inside each place give texture, and one run sees only a small part of the text.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "start",
+          "x": 20,
+          "y": 60,
+          "kind": "start",
+          "label": "London"
+        },
+        {
+          "id": "a",
+          "x": 60,
+          "y": 30,
+          "kind": "node",
+          "label": "City"
+        },
+        {
+          "id": "b",
+          "x": 60,
+          "y": 90,
+          "kind": "node",
+          "label": "City"
+        },
+        {
+          "id": "c",
+          "x": 105,
+          "y": 60,
+          "kind": "node",
+          "label": "City"
+        },
+        {
+          "id": "d",
+          "x": 145,
+          "y": 30,
+          "kind": "node",
+          "label": "City"
+        },
+        {
+          "id": "e",
+          "x": 145,
+          "y": 90,
+          "kind": "node",
+          "label": "City"
+        },
+        {
+          "id": "end",
+          "x": 182,
+          "y": 60,
+          "kind": "end",
+          "label": "London"
+        },
+        {
+          "id": "clock",
+          "x": 105,
+          "y": 15,
+          "kind": "state",
+          "label": "Days, money"
+        }
+      ],
+      "edges": [
+        {
+          "from": "start",
+          "to": "a",
+          "kind": "choice"
+        },
+        {
+          "from": "start",
+          "to": "b",
+          "kind": "choice"
+        },
+        {
+          "from": "a",
+          "to": "c",
+          "kind": "choice"
+        },
+        {
+          "from": "b",
+          "to": "c",
+          "kind": "choice"
+        },
+        {
+          "from": "a",
+          "to": "d",
+          "kind": "choice"
+        },
+        {
+          "from": "c",
+          "to": "d",
+          "kind": "choice"
+        },
+        {
+          "from": "c",
+          "to": "e",
+          "kind": "choice"
+        },
+        {
+          "from": "b",
+          "to": "e",
+          "kind": "choice"
+        },
+        {
+          "from": "d",
+          "to": "end",
+          "kind": "flow"
+        },
+        {
+          "from": "e",
+          "to": "end",
+          "kind": "flow"
+        },
+        {
+          "from": "c",
+          "to": "clock",
+          "kind": "state-write"
+        },
+        {
+          "from": "clock",
+          "to": "end",
+          "kind": "state-read"
+        }
+      ],
+      "groups": [
+        {
+          "label": "Weave inside",
+          "x": 88,
+          "y": 45,
+          "w": 34,
+          "h": 30,
+          "kind": "act"
+        }
+      ],
+      "caption": "Routes are choices between cities. Every leg spends days and money. Inside each city the text is a small weave."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: 80 Days (2014 video game)",
+        "url": "https://en.wikipedia.org/wiki/80_Days_(2014_video_game)"
+      },
+      {
+        "title": "Sam Kabo Ashwell: Standard Patterns in Choice-Based Games",
+        "url": "https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/"
+      },
+      {
+        "title": "Emily Short: Beyond Branching",
+        "url": "https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "her-story",
+    "title": "Her Story",
+    "creator": "Sam Barlow",
+    "year": 2015,
+    "origin": "United Kingdom",
+    "medium": "video game (full-motion video)",
+    "plain": "Her Story is a mystery played on an old police computer. The player types words into a search box to find short video clips from interviews recorded in 1994. Each search shows only a few clips, and the player puts the story together in their own head.",
+    "shapes": [
+      {
+        "pattern": "database-narrative",
+        "role": "There are no links between clips; the player reaches them only by searching words in their transcripts."
+      },
+      {
+        "pattern": "jigsaw-reconstruction",
+        "role": "Clips appear out of order, and the player must sort them into a timeline to understand what happened."
+      },
+      {
+        "pattern": "hidden-story",
+        "role": "The past events are fixed; the player cannot change them, only uncover them."
+      }
+    ],
+    "lesson": "A search box can replace choices: what the player asks becomes the path, and understanding becomes the ending.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "box",
+          "x": 35,
+          "y": 60,
+          "kind": "hub",
+          "label": "Search box"
+        },
+        {
+          "id": "c1",
+          "x": 105,
+          "y": 20,
+          "kind": "node",
+          "label": "Clip"
+        },
+        {
+          "id": "c2",
+          "x": 105,
+          "y": 40,
+          "kind": "node",
+          "label": "Clip"
+        },
+        {
+          "id": "c3",
+          "x": 105,
+          "y": 60,
+          "kind": "node",
+          "label": "Clip"
+        },
+        {
+          "id": "c4",
+          "x": 105,
+          "y": 80,
+          "kind": "node",
+          "label": "Clip"
+        },
+        {
+          "id": "c5",
+          "x": 105,
+          "y": 100,
+          "kind": "node",
+          "label": "Clip"
+        },
+        {
+          "id": "know",
+          "x": 160,
+          "y": 50,
+          "kind": "knowledge",
+          "label": "Your theory"
+        },
+        {
+          "id": "end",
+          "x": 170,
+          "y": 95,
+          "kind": "end",
+          "label": "Done?"
+        }
+      ],
+      "edges": [
+        {
+          "from": "box",
+          "to": "c1",
+          "kind": "search"
+        },
+        {
+          "from": "box",
+          "to": "c2",
+          "kind": "search"
+        },
+        {
+          "from": "box",
+          "to": "c3",
+          "kind": "search"
+        },
+        {
+          "from": "box",
+          "to": "c4",
+          "kind": "search"
+        },
+        {
+          "from": "box",
+          "to": "c5",
+          "kind": "search"
+        },
+        {
+          "from": "c2",
+          "to": "know",
+          "kind": "flow"
+        },
+        {
+          "from": "c4",
+          "to": "know",
+          "kind": "flow"
+        },
+        {
+          "from": "know",
+          "to": "box",
+          "kind": "loop"
+        },
+        {
+          "from": "know",
+          "to": "end",
+          "kind": "flow"
+        }
+      ],
+      "groups": [
+        {
+          "label": "Interview clips",
+          "x": 90,
+          "y": 8,
+          "w": 30,
+          "h": 104,
+          "kind": "pool"
+        }
+      ],
+      "caption": "Searches pull clips from a pool. What you learn gives you new words to search, until you decide you know enough."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: Her Story (video game)",
+        "url": "https://en.wikipedia.org/wiki/Her_Story_(video_game)"
+      },
+      {
+        "title": "Giant Bomb: Her Story review",
+        "url": "https://giantbomb.com/reviews/her-story-review/1900-705/"
+      },
+      {
+        "title": "Emily Short: Beyond Branching",
+        "url": "https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "outer-wilds",
+    "title": "Outer Wilds",
+    "creator": "Mobius Digital",
+    "year": 2019,
+    "origin": "United States",
+    "medium": "video game",
+    "plain": "Outer Wilds is a space exploration game set in a small solar system. Every 22 minutes the sun explodes and time starts again. The only thing that carries over is what the player has learned, which is kept in the ship's log.",
+    "shapes": [
+      {
+        "pattern": "knowledge-gated-time-loop",
+        "role": "Each loop resets the world, and the way to the ending opens only when the player knows enough to act in a single loop."
+      },
+      {
+        "pattern": "metroidbrainia",
+        "role": "Instead of new tools or powers, knowledge is the key that opens new places."
+      },
+      {
+        "pattern": "hidden-story",
+        "role": "An old people's story lies in ruins across the planets, and the player reads it in any order."
+      }
+    ],
+    "lesson": "When the world resets, make knowledge the thing that lasts, and let the player explore in any order.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "wake",
+          "x": 20,
+          "y": 60,
+          "kind": "start",
+          "label": "Wake up"
+        },
+        {
+          "id": "p1",
+          "x": 65,
+          "y": 25,
+          "kind": "node",
+          "label": "Planet"
+        },
+        {
+          "id": "p2",
+          "x": 65,
+          "y": 60,
+          "kind": "node",
+          "label": "Planet"
+        },
+        {
+          "id": "p3",
+          "x": 65,
+          "y": 95,
+          "kind": "node",
+          "label": "Planet"
+        },
+        {
+          "id": "nova",
+          "x": 115,
+          "y": 20,
+          "kind": "node",
+          "label": "Supernova"
+        },
+        {
+          "id": "log",
+          "x": 155,
+          "y": 100,
+          "kind": "knowledge",
+          "label": "Ship log"
+        },
+        {
+          "id": "eye",
+          "x": 155,
+          "y": 60,
+          "kind": "gate",
+          "label": "The Eye"
+        },
+        {
+          "id": "end",
+          "x": 185,
+          "y": 60,
+          "kind": "end",
+          "label": "Ending"
+        }
+      ],
+      "edges": [
+        {
+          "from": "wake",
+          "to": "p1",
+          "kind": "choice"
+        },
+        {
+          "from": "wake",
+          "to": "p2",
+          "kind": "choice"
+        },
+        {
+          "from": "wake",
+          "to": "p3",
+          "kind": "choice"
+        },
+        {
+          "from": "p1",
+          "to": "nova",
+          "kind": "flow"
+        },
+        {
+          "from": "p2",
+          "to": "nova",
+          "kind": "flow"
+        },
+        {
+          "from": "nova",
+          "to": "wake",
+          "kind": "loop"
+        },
+        {
+          "from": "p2",
+          "to": "log",
+          "kind": "state-write"
+        },
+        {
+          "from": "p3",
+          "to": "log",
+          "kind": "state-write"
+        },
+        {
+          "from": "log",
+          "to": "eye",
+          "kind": "state-read"
+        },
+        {
+          "from": "eye",
+          "to": "end",
+          "kind": "flow"
+        }
+      ],
+      "groups": [
+        {
+          "label": "22 minutes",
+          "x": 5,
+          "y": 5,
+          "w": 130,
+          "h": 108,
+          "kind": "loop"
+        }
+      ],
+      "caption": "Every visit ends in the supernova and the loop starts again. Only the ship log keeps what you learned, and it opens the final path."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: Outer Wilds",
+        "url": "https://en.wikipedia.org/wiki/Outer_Wilds"
+      },
+      {
+        "title": "Game Developer: Outer Wilds critical analysis",
+        "url": "https://gamedeveloper.com/design/outer-wilds-critical-analysis"
+      },
+      {
+        "title": "Andrew Plotkin: Whence metroidvania",
+        "url": "https://www.blog.zarfhome.com/2025/04/whence-metroidvania"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "disco-elysium",
+    "title": "Disco Elysium",
+    "creator": "ZA/UM",
+    "year": 2019,
+    "origin": "Estonia / United Kingdom",
+    "medium": "video game (role-playing)",
+    "plain": "Disco Elysium is a detective role-playing game set in a poor city district. Most of the game is conversation. The detective's 24 skills speak to him as inner voices, and dice rolls against those skills decide many dialogue outcomes.",
+    "shapes": [
+      {
+        "pattern": "passive-skill-voices",
+        "role": "If a skill is high enough, its voice joins the conversation with no action from the player and can add new replies."
+      },
+      {
+        "pattern": "retryable-and-one-shot-checks",
+        "role": "White checks can be tried again after the skill improves; red checks give one roll only."
+      },
+      {
+        "pattern": "open-map",
+        "role": "The player walks freely around the district and chooses which leads and people to follow."
+      }
+    ],
+    "lesson": "Let the character's own abilities speak inside the dialogue, and make it clear which failures can be fixed later and which are final.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "npc",
+          "x": 22,
+          "y": 60,
+          "kind": "start",
+          "label": "NPC line"
+        },
+        {
+          "id": "voice",
+          "x": 65,
+          "y": 25,
+          "kind": "node",
+          "label": "Skill voice"
+        },
+        {
+          "id": "skill",
+          "x": 65,
+          "y": 100,
+          "kind": "state",
+          "label": "Skill levels"
+        },
+        {
+          "id": "reply",
+          "x": 105,
+          "y": 60,
+          "kind": "hub",
+          "label": "Your reply"
+        },
+        {
+          "id": "white",
+          "x": 145,
+          "y": 30,
+          "kind": "gate",
+          "label": "White check"
+        },
+        {
+          "id": "red",
+          "x": 145,
+          "y": 90,
+          "kind": "gate",
+          "label": "Red check"
+        },
+        {
+          "id": "retry",
+          "x": 180,
+          "y": 30,
+          "kind": "node",
+          "label": "Retry later"
+        },
+        {
+          "id": "once",
+          "x": 180,
+          "y": 90,
+          "kind": "end",
+          "label": "One outcome"
+        }
+      ],
+      "edges": [
+        {
+          "from": "npc",
+          "to": "voice",
+          "kind": "flow"
+        },
+        {
+          "from": "skill",
+          "to": "voice",
+          "kind": "state-read"
+        },
+        {
+          "from": "voice",
+          "to": "reply",
+          "kind": "optional"
+        },
+        {
+          "from": "npc",
+          "to": "reply",
+          "kind": "flow"
+        },
+        {
+          "from": "reply",
+          "to": "white",
+          "kind": "choice"
+        },
+        {
+          "from": "reply",
+          "to": "red",
+          "kind": "choice"
+        },
+        {
+          "from": "white",
+          "to": "retry",
+          "kind": "flow"
+        },
+        {
+          "from": "retry",
+          "to": "white",
+          "kind": "return"
+        },
+        {
+          "from": "skill",
+          "to": "red",
+          "kind": "state-read"
+        },
+        {
+          "from": "red",
+          "to": "once",
+          "kind": "flow"
+        }
+      ],
+      "groups": [],
+      "caption": "A skill voice joins only if your skill is high enough. White checks can be tried again later; red checks happen once."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: Disco Elysium",
+        "url": "https://en.wikipedia.org/wiki/Disco_Elysium"
+      },
+      {
+        "title": "Disco Elysium devblog: On skill checks",
+        "url": "https://discoelysium.com/devblog/2016/09/19/on-skill-checks"
+      },
+      {
+        "title": "Disco Elysium devblog: Active skill checks",
+        "url": "https://discoelysium.com/devblog/2016/10/06/active-skill-checks"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "428-shibuya-scramble",
+    "title": "428: Shibuya Scramble",
+    "creator": "Chunsoft",
+    "year": 2008,
+    "origin": "Japan",
+    "medium": "visual novel (photographed scenes)",
+    "plain": "428 follows five people in the same part of Tokyo over ten hours of one day. Time is cut into one-hour blocks. The player switches between the five stories, and a choice in one story can block or rescue another.",
+    "shapes": [
+      {
+        "pattern": "time-block-braid",
+        "role": "The next hour opens only when all five people reach the end of the current hour."
+      },
+      {
+        "pattern": "deadly-gauntlet",
+        "role": "Many choices lead to bad endings that stop a story until the player goes back and chooses differently."
+      },
+      {
+        "pattern": "parallel-threads",
+        "role": "Five separate stories run side by side, and the player jumps between them through marked names in the text."
+      }
+    ],
+    "lesson": "Several characters can share one timeline if you add checkpoints that every story must reach, and let choices in one story affect the others.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "a1",
+          "x": 30,
+          "y": 25,
+          "kind": "start",
+          "label": "A 10:00"
+        },
+        {
+          "id": "b1",
+          "x": 30,
+          "y": 60,
+          "kind": "node",
+          "label": "B 10:00"
+        },
+        {
+          "id": "c1",
+          "x": 30,
+          "y": 95,
+          "kind": "node",
+          "label": "C 10:00"
+        },
+        {
+          "id": "bad",
+          "x": 70,
+          "y": 100,
+          "kind": "bad-end",
+          "label": "Bad end"
+        },
+        {
+          "id": "gate",
+          "x": 100,
+          "y": 60,
+          "kind": "gate",
+          "label": "All safe"
+        },
+        {
+          "id": "a2",
+          "x": 150,
+          "y": 25,
+          "kind": "node",
+          "label": "A 11:00"
+        },
+        {
+          "id": "b2",
+          "x": 150,
+          "y": 60,
+          "kind": "node",
+          "label": "B 11:00"
+        },
+        {
+          "id": "c2",
+          "x": 150,
+          "y": 95,
+          "kind": "node",
+          "label": "C 11:00"
+        },
+        {
+          "id": "next",
+          "x": 185,
+          "y": 60,
+          "kind": "end",
+          "label": "Next hour"
+        }
+      ],
+      "edges": [
+        {
+          "from": "a1",
+          "to": "gate",
+          "kind": "flow"
+        },
+        {
+          "from": "b1",
+          "to": "gate",
+          "kind": "flow"
+        },
+        {
+          "from": "c1",
+          "to": "gate",
+          "kind": "flow"
+        },
+        {
+          "from": "c1",
+          "to": "bad",
+          "kind": "choice"
+        },
+        {
+          "from": "a1",
+          "to": "b1",
+          "kind": "gate"
+        },
+        {
+          "from": "gate",
+          "to": "a2",
+          "kind": "flow"
+        },
+        {
+          "from": "gate",
+          "to": "b2",
+          "kind": "flow"
+        },
+        {
+          "from": "gate",
+          "to": "c2",
+          "kind": "flow"
+        },
+        {
+          "from": "a2",
+          "to": "next",
+          "kind": "flow"
+        },
+        {
+          "from": "b2",
+          "to": "next",
+          "kind": "flow"
+        },
+        {
+          "from": "c2",
+          "to": "next",
+          "kind": "flow"
+        }
+      ],
+      "groups": [
+        {
+          "label": "10:00 block",
+          "x": 12,
+          "y": 8,
+          "w": 70,
+          "h": 104,
+          "kind": "act"
+        },
+        {
+          "label": "11:00 block",
+          "x": 135,
+          "y": 8,
+          "w": 30,
+          "h": 104,
+          "kind": "act"
+        }
+      ],
+      "caption": "Three of the five stories shown. A jump from A unblocks B. A wrong choice gives a bad end. The next hour opens only when all are safe."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: 428: Shibuya Scramble",
+        "url": "https://en.wikipedia.org/wiki/428:_Shibuya_Scramble"
+      },
+      {
+        "title": "Hardcore Gaming 101: 428: Shibuya Scramble",
+        "url": "https://www.hardcoregaming101.net/428-shibuya-scramble/"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "mass-effect-2",
+    "title": "Mass Effect 2",
+    "creator": "BioWare",
+    "year": 2010,
+    "origin": "Canada",
+    "medium": "video game (role-playing)",
+    "plain": "Mass Effect 2 is a science-fiction role-playing game about building a team for a nearly hopeless mission. Between missions the player returns to a ship that works as a home base. In the final mission, each team member lives or dies based on what the player prepared earlier.",
+    "shapes": [
+      {
+        "pattern": "hub-and-spoke",
+        "role": "The ship is the hub, and recruitment and loyalty missions are spokes the player can take in many orders."
+      },
+      {
+        "pattern": "hub-final-exam",
+        "role": "The final mission checks ship upgrades, loyalty and the jobs given to each team member, one person at a time."
+      },
+      {
+        "pattern": "mass-effect-wheel",
+        "role": "Conversations use a wheel where the position of each reply shows its tone."
+      }
+    ],
+    "lesson": "Optional side stories feel important when a final test counts every one of them.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "ship",
+          "x": 40,
+          "y": 55,
+          "kind": "hub",
+          "label": "Ship"
+        },
+        {
+          "id": "rec",
+          "x": 95,
+          "y": 20,
+          "kind": "node",
+          "label": "Recruit"
+        },
+        {
+          "id": "loy",
+          "x": 95,
+          "y": 55,
+          "kind": "node",
+          "label": "Loyalty"
+        },
+        {
+          "id": "up",
+          "x": 95,
+          "y": 90,
+          "kind": "node",
+          "label": "Upgrades"
+        },
+        {
+          "id": "flags",
+          "x": 135,
+          "y": 55,
+          "kind": "state",
+          "label": "Prepared?"
+        },
+        {
+          "id": "final",
+          "x": 165,
+          "y": 55,
+          "kind": "gate",
+          "label": "Final run"
+        },
+        {
+          "id": "end",
+          "x": 185,
+          "y": 95,
+          "kind": "end",
+          "label": "Who lives"
+        },
+        {
+          "id": "wheel",
+          "x": 40,
+          "y": 100,
+          "kind": "node",
+          "label": "Talk wheel"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ship",
+          "to": "rec",
+          "kind": "optional"
+        },
+        {
+          "from": "rec",
+          "to": "ship",
+          "kind": "return"
+        },
+        {
+          "from": "ship",
+          "to": "loy",
+          "kind": "optional"
+        },
+        {
+          "from": "loy",
+          "to": "ship",
+          "kind": "return"
+        },
+        {
+          "from": "ship",
+          "to": "up",
+          "kind": "optional"
+        },
+        {
+          "from": "up",
+          "to": "ship",
+          "kind": "return"
+        },
+        {
+          "from": "rec",
+          "to": "flags",
+          "kind": "state-write"
+        },
+        {
+          "from": "loy",
+          "to": "flags",
+          "kind": "state-write"
+        },
+        {
+          "from": "up",
+          "to": "flags",
+          "kind": "state-write"
+        },
+        {
+          "from": "flags",
+          "to": "final",
+          "kind": "state-read"
+        },
+        {
+          "from": "ship",
+          "to": "final",
+          "kind": "flow"
+        },
+        {
+          "from": "final",
+          "to": "end",
+          "kind": "flow"
+        },
+        {
+          "from": "ship",
+          "to": "wheel",
+          "kind": "choice"
+        },
+        {
+          "from": "wheel",
+          "to": "ship",
+          "kind": "return"
+        }
+      ],
+      "groups": [],
+      "caption": "Spokes from the ship can be done in any order. Each writes a flag, and the final mission reads them to decide who lives."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: Mass Effect 2",
+        "url": "https://en.wikipedia.org/wiki/Mass_Effect_2"
+      },
+      {
+        "title": "Sam Kabo Ashwell: Standard Patterns in Choice-Based Games",
+        "url": "https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/"
+      },
+      {
+        "title": "TechRadar: Mass Effect's dialogue system started with real promise",
+        "url": "https://www.techradar.com/news/mass-effects-dialogue-system-started-with-real-promise-and-went-downhill-from-there"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "detroit-become-human",
+    "title": "Detroit: Become Human",
+    "creator": "Quantic Dream",
+    "year": 2018,
+    "origin": "France",
+    "medium": "video game (interactive drama)",
+    "plain": "Detroit: Become Human follows three android characters in a near-future city. Chapters rotate between them, and any of the three can die while the story goes on without them. After each chapter the game shows a flowchart of the paths taken and missed.",
+    "shapes": [
+      {
+        "pattern": "survivor-vector-braid",
+        "role": "Chapters rotate among three heroes, and the ending depends on who is still alive and what each has done."
+      },
+      {
+        "pattern": "branch-and-bottleneck",
+        "role": "Each chapter branches inside, then the story meets again at the next fixed chapter."
+      },
+      {
+        "pattern": "reset-to-earlier",
+        "role": "The player can rewind to certain points in a chapter and try another path."
+      }
+    ],
+    "lesson": "If you let main characters die and keep going, the ending becomes a sum of who survived, and showing the flowchart invites replay.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "k1",
+          "x": 25,
+          "y": 20,
+          "kind": "start",
+          "label": "Kara ch."
+        },
+        {
+          "id": "c1",
+          "x": 60,
+          "y": 60,
+          "kind": "node",
+          "label": "Connor ch."
+        },
+        {
+          "id": "m1",
+          "x": 95,
+          "y": 100,
+          "kind": "node",
+          "label": "Markus ch."
+        },
+        {
+          "id": "st",
+          "x": 125,
+          "y": 65,
+          "kind": "state",
+          "label": "Who lives"
+        },
+        {
+          "id": "k2",
+          "x": 135,
+          "y": 20,
+          "kind": "node",
+          "label": "Kara ch."
+        },
+        {
+          "id": "peace",
+          "x": 178,
+          "y": 40,
+          "kind": "end",
+          "label": "Peace"
+        },
+        {
+          "id": "war",
+          "x": 178,
+          "y": 95,
+          "kind": "end",
+          "label": "War"
+        }
+      ],
+      "edges": [
+        {
+          "from": "k1",
+          "to": "c1",
+          "kind": "flow"
+        },
+        {
+          "from": "c1",
+          "to": "m1",
+          "kind": "flow"
+        },
+        {
+          "from": "m1",
+          "to": "k2",
+          "kind": "flow"
+        },
+        {
+          "from": "k1",
+          "to": "st",
+          "kind": "state-write"
+        },
+        {
+          "from": "c1",
+          "to": "st",
+          "kind": "state-write"
+        },
+        {
+          "from": "m1",
+          "to": "st",
+          "kind": "state-write"
+        },
+        {
+          "from": "st",
+          "to": "k2",
+          "kind": "state-read"
+        },
+        {
+          "from": "k2",
+          "to": "peace",
+          "kind": "choice"
+        },
+        {
+          "from": "k2",
+          "to": "war",
+          "kind": "choice"
+        }
+      ],
+      "groups": [
+        {
+          "label": "Kara",
+          "x": 8,
+          "y": 8,
+          "w": 150,
+          "h": 24,
+          "kind": "act"
+        },
+        {
+          "label": "Connor",
+          "x": 8,
+          "y": 48,
+          "w": 80,
+          "h": 24,
+          "kind": "act"
+        },
+        {
+          "label": "Markus",
+          "x": 8,
+          "y": 88,
+          "w": 110,
+          "h": 24,
+          "kind": "act"
+        }
+      ],
+      "caption": "Chapters move between three lanes. Each writes who is alive, and later chapters and endings read it."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: Detroit: Become Human",
+        "url": "https://en.wikipedia.org/wiki/Detroit:_Become_Human"
+      },
+      {
+        "title": "Push Square: David Cage offers behind-the-scenes look at Detroit's branching narrative",
+        "url": "https://www.pushsquare.com/news/2018/08/david_cage_offers_behind_the_scenes_look_at_detroit_become_humans_complex_branching_narrative"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "depression-quest",
+    "title": "Depression Quest",
+    "creator": "Zoe Quinn, Patrick Lindsey, Isaac Schankler",
+    "year": 2013,
+    "origin": "United States",
+    "medium": "interactive fiction (Twine)",
+    "plain": "Depression Quest is a free Twine game about daily life with depression. The player reads short scenes about work, family and a partner, and picks how to respond. Some sensible choices are shown crossed out and cannot be picked, because the character's depression makes them feel impossible.",
+    "shapes": [
+      {
+        "pattern": "gating",
+        "role": "A depression level shown under each scene decides which choices are open and which are crossed out."
+      },
+      {
+        "pattern": "branch-and-bottleneck",
+        "role": "Daily scenes branch, then move on to the next shared stage of the character's life, with state carrying the effects toward one of several endings."
+      }
+    ],
+    "lesson": "Showing a choice the player cannot take can say more about a character than hiding it.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "s",
+          "x": 20,
+          "y": 60,
+          "kind": "start",
+          "label": "Scene"
+        },
+        {
+          "id": "o1",
+          "x": 60,
+          "y": 25,
+          "kind": "node",
+          "label": "Option"
+        },
+        {
+          "id": "o2",
+          "x": 60,
+          "y": 60,
+          "kind": "gate",
+          "label": "Crossed out"
+        },
+        {
+          "id": "o3",
+          "x": 60,
+          "y": 95,
+          "kind": "node",
+          "label": "Option"
+        },
+        {
+          "id": "mood",
+          "x": 105,
+          "y": 100,
+          "kind": "state",
+          "label": "Depression"
+        },
+        {
+          "id": "next",
+          "x": 105,
+          "y": 60,
+          "kind": "node",
+          "label": "Next day"
+        },
+        {
+          "id": "help",
+          "x": 140,
+          "y": 60,
+          "kind": "hub",
+          "label": "Therapy?"
+        },
+        {
+          "id": "e1",
+          "x": 180,
+          "y": 25,
+          "kind": "end",
+          "label": "Ending"
+        },
+        {
+          "id": "e2",
+          "x": 180,
+          "y": 60,
+          "kind": "end",
+          "label": "Ending"
+        },
+        {
+          "id": "e3",
+          "x": 180,
+          "y": 95,
+          "kind": "end",
+          "label": "Ending"
+        }
+      ],
+      "edges": [
+        {
+          "from": "s",
+          "to": "o1",
+          "kind": "choice"
+        },
+        {
+          "from": "s",
+          "to": "o2",
+          "kind": "choice"
+        },
+        {
+          "from": "s",
+          "to": "o3",
+          "kind": "choice"
+        },
+        {
+          "from": "o1",
+          "to": "next",
+          "kind": "flow"
+        },
+        {
+          "from": "o3",
+          "to": "next",
+          "kind": "flow"
+        },
+        {
+          "from": "o3",
+          "to": "mood",
+          "kind": "state-write"
+        },
+        {
+          "from": "mood",
+          "to": "o2",
+          "kind": "state-read"
+        },
+        {
+          "from": "next",
+          "to": "help",
+          "kind": "flow"
+        },
+        {
+          "from": "mood",
+          "to": "help",
+          "kind": "state-read"
+        },
+        {
+          "from": "help",
+          "to": "e1",
+          "kind": "choice"
+        },
+        {
+          "from": "help",
+          "to": "e2",
+          "kind": "choice"
+        },
+        {
+          "from": "help",
+          "to": "e3",
+          "kind": "choice"
+        }
+      ],
+      "groups": [],
+      "caption": "The depression level locks some options, which stay visible but crossed out. Scenes gather into the next day, and later choices lead to several endings."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: Depression Quest",
+        "url": "https://en.wikipedia.org/wiki/Depression_Quest"
+      }
+    ],
+    "confidence": "partly-sourced"
+  },
+  {
+    "id": "a-way-out",
+    "title": "A Way Out",
+    "creator": "Hazelight Studios (director Josef Fares)",
+    "year": 2018,
+    "origin": "Sweden",
+    "medium": "video game (two-player co-op)",
+    "plain": "A Way Out is a prison-escape story that must be played by two people, each controlling one of the two escaped men on a split screen. At many story points both players vote to follow one man's plan or the other's. At the end the two men fight, and only one survives.",
+    "shapes": [
+      {
+        "pattern": "coop-to-adversarial-fork",
+        "role": "The whole game is co-operative, but the final scene sets the two players against each other, and the winner decides the epilogue."
+      },
+      {
+        "pattern": "split-join",
+        "role": "At a vote the story splits into Leo's way or Vincent's way, and both ways lead back to the same place."
+      }
+    ],
+    "lesson": "In a two-player story, shared decisions build trust that a final conflict can then test.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "leo",
+          "x": 22,
+          "y": 30,
+          "kind": "player-a",
+          "label": "Leo"
+        },
+        {
+          "id": "vin",
+          "x": 22,
+          "y": 90,
+          "kind": "player-b",
+          "label": "Vincent"
+        },
+        {
+          "id": "vote",
+          "x": 60,
+          "y": 60,
+          "kind": "gate",
+          "label": "Both agree"
+        },
+        {
+          "id": "lw",
+          "x": 100,
+          "y": 30,
+          "kind": "node",
+          "label": "Leo's way"
+        },
+        {
+          "id": "vw",
+          "x": 100,
+          "y": 90,
+          "kind": "node",
+          "label": "Vince's way"
+        },
+        {
+          "id": "join",
+          "x": 135,
+          "y": 60,
+          "kind": "node",
+          "label": "Same place"
+        },
+        {
+          "id": "roof",
+          "x": 160,
+          "y": 60,
+          "kind": "hub",
+          "label": "Final fight"
+        },
+        {
+          "id": "ea",
+          "x": 185,
+          "y": 30,
+          "kind": "end",
+          "label": "Leo lives"
+        },
+        {
+          "id": "eb",
+          "x": 185,
+          "y": 90,
+          "kind": "end",
+          "label": "Vince lives"
+        }
+      ],
+      "edges": [
+        {
+          "from": "leo",
+          "to": "vote",
+          "kind": "cross-player"
+        },
+        {
+          "from": "vin",
+          "to": "vote",
+          "kind": "cross-player"
+        },
+        {
+          "from": "vote",
+          "to": "lw",
+          "kind": "choice"
+        },
+        {
+          "from": "vote",
+          "to": "vw",
+          "kind": "choice"
+        },
+        {
+          "from": "lw",
+          "to": "join",
+          "kind": "flow"
+        },
+        {
+          "from": "vw",
+          "to": "join",
+          "kind": "flow"
+        },
+        {
+          "from": "join",
+          "to": "roof",
+          "kind": "flow"
+        },
+        {
+          "from": "roof",
+          "to": "ea",
+          "kind": "choice"
+        },
+        {
+          "from": "roof",
+          "to": "eb",
+          "kind": "choice"
+        }
+      ],
+      "groups": [
+        {
+          "label": "Player 1",
+          "x": 5,
+          "y": 15,
+          "w": 35,
+          "h": 30,
+          "kind": "player-a"
+        },
+        {
+          "label": "Player 2",
+          "x": 5,
+          "y": 75,
+          "w": 35,
+          "h": 30,
+          "kind": "player-b"
+        }
+      ],
+      "caption": "Both players must agree on Leo's way or Vincent's way, and the paths rejoin. The last fight splits the ending by which man survives."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: A Way Out (video game)",
+        "url": "https://en.wikipedia.org/wiki/A_Way_Out_(video_game)"
+      },
+      {
+        "title": "Digital Trends: A Way Out review",
+        "url": "https://digitaltrends.com/gaming/a-way-out-review"
+      },
+      {
+        "title": "Shacknews: A Way Out review",
+        "url": "https://www.shacknews.com/article/103892/a-way-out-review-bring-a-friend"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "rayuela-hopscotch",
+    "title": "Rayuela (Hopscotch)",
+    "creator": "Julio Cortazar",
+    "year": 1963,
+    "origin": "Argentina",
+    "medium": "print novel",
+    "plain": "Rayuela is a Spanish-language novel with 155 chapters. A note at the start offers two ways to read it: straight from chapter 1 to 56 and then stop, or jump through the book following a 'Table of Instructions' that mixes in the later 'expendable' chapters. The jumping path ends by sending the reader back and forth between two chapters.",
+    "shapes": [
+      {
+        "pattern": "linear-sequence",
+        "role": "The first way to read is a plain chain from chapter 1 to chapter 56."
+      },
+      {
+        "pattern": "string-of-pearls",
+        "role": "The second way inserts expendable chapters between the main ones as side visits that add depth but leave the plot the same."
+      },
+      {
+        "pattern": "douglas-cycle",
+        "role": "The jumping path ends in a loop between chapters 58 and 131 that never resolves, which works as the book's ending."
+      }
+    ],
+    "lesson": "Even a printed book can offer more than one reading order, and an extra layer of optional chapters can change the meaning without changing the plot.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "c1",
+          "x": 25,
+          "y": 25,
+          "kind": "start",
+          "label": "Ch. 1"
+        },
+        {
+          "id": "mid",
+          "x": 75,
+          "y": 25,
+          "kind": "node",
+          "label": "Ch. 2-55"
+        },
+        {
+          "id": "c56",
+          "x": 130,
+          "y": 25,
+          "kind": "end",
+          "label": "Ch. 56"
+        },
+        {
+          "id": "c73",
+          "x": 25,
+          "y": 90,
+          "kind": "start",
+          "label": "Ch. 73"
+        },
+        {
+          "id": "pool",
+          "x": 75,
+          "y": 95,
+          "kind": "pool",
+          "label": "Ch. 57-155"
+        },
+        {
+          "id": "c58",
+          "x": 130,
+          "y": 82,
+          "kind": "node",
+          "label": "Ch. 58"
+        },
+        {
+          "id": "c131",
+          "x": 172,
+          "y": 104,
+          "kind": "node",
+          "label": "Ch. 131"
+        }
+      ],
+      "edges": [
+        {
+          "from": "c1",
+          "to": "mid",
+          "kind": "flow"
+        },
+        {
+          "from": "mid",
+          "to": "c56",
+          "kind": "flow"
+        },
+        {
+          "from": "c73",
+          "to": "c1",
+          "kind": "select"
+        },
+        {
+          "from": "mid",
+          "to": "pool",
+          "kind": "optional"
+        },
+        {
+          "from": "pool",
+          "to": "mid",
+          "kind": "return"
+        },
+        {
+          "from": "pool",
+          "to": "c58",
+          "kind": "flow"
+        },
+        {
+          "from": "c58",
+          "to": "c131",
+          "kind": "loop"
+        },
+        {
+          "from": "c131",
+          "to": "c58",
+          "kind": "loop"
+        }
+      ],
+      "groups": [
+        {
+          "label": "First reading",
+          "x": 12,
+          "y": 12,
+          "w": 130,
+          "h": 26,
+          "kind": "act"
+        },
+        {
+          "label": "Expendable",
+          "x": 55,
+          "y": 68,
+          "w": 140,
+          "h": 48,
+          "kind": "pool"
+        }
+      ],
+      "caption": "Top: read chapters 1 to 56 and stop. Second reading: start at 73 and hop in and out of the expendable chapters until 58 and 131 point at each other."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: Hopscotch (Cortazar novel)",
+        "url": "https://en.wikipedia.org/wiki/Hopscotch_(Cort%C3%A1zar_novel)"
+      },
+      {
+        "title": "Los Angeles Review of Books: How to Win at Hopscotch",
+        "url": "https://lareviewofbooks.org/article/how-to-win-at-hopscotch-the-50th-anniversary-of-julio-cortazars-novel/"
+      },
+      {
+        "title": "History of Information: Rayuela, the first 'hypertext' novel, before hypertext",
+        "url": "https://www.historyofinformation.com/detail.php?id=3914"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "garden-of-forking-paths",
+    "title": "The Garden of Forking Paths",
+    "creator": "Jorge Luis Borges",
+    "year": 1941,
+    "origin": "Argentina",
+    "medium": "short story (print)",
+    "plain": "This short story is told as the written confession of a spy in the First World War. Inside it, a scholar explains an imaginary novel by the spy's ancestor, in which every choice leads to all its possible futures at once. The outer story is a single line; the novel it describes is a tree that never closes.",
+    "shapes": [
+      {
+        "pattern": "linear-sequence",
+        "role": "The spy's confession moves in one fixed line from his escape to the murder and his arrest."
+      },
+      {
+        "pattern": "time-cave",
+        "role": "The imagined novel inside the story does not choose one outcome; each event splits into several futures that never rejoin."
+      }
+    ],
+    "lesson": "A linear story can hold the idea of a branching one, and this story later inspired writers of hypertext fiction.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "f1",
+          "x": 20,
+          "y": 18,
+          "kind": "start",
+          "label": "Confession"
+        },
+        {
+          "id": "f2",
+          "x": 70,
+          "y": 18,
+          "kind": "node",
+          "label": "Visit"
+        },
+        {
+          "id": "f3",
+          "x": 120,
+          "y": 18,
+          "kind": "node",
+          "label": "Murder"
+        },
+        {
+          "id": "f4",
+          "x": 175,
+          "y": 18,
+          "kind": "end",
+          "label": "Arrest"
+        },
+        {
+          "id": "ev",
+          "x": 40,
+          "y": 72,
+          "kind": "node",
+          "label": "Event"
+        },
+        {
+          "id": "a",
+          "x": 85,
+          "y": 52,
+          "kind": "node",
+          "label": "Future"
+        },
+        {
+          "id": "b",
+          "x": 85,
+          "y": 95,
+          "kind": "node",
+          "label": "Future"
+        },
+        {
+          "id": "a1",
+          "x": 135,
+          "y": 42,
+          "kind": "end",
+          "label": "Future"
+        },
+        {
+          "id": "a2",
+          "x": 135,
+          "y": 64,
+          "kind": "end",
+          "label": "Future"
+        },
+        {
+          "id": "b1",
+          "x": 135,
+          "y": 86,
+          "kind": "end",
+          "label": "Future"
+        },
+        {
+          "id": "b2",
+          "x": 135,
+          "y": 108,
+          "kind": "end",
+          "label": "Future"
+        }
+      ],
+      "edges": [
+        {
+          "from": "f1",
+          "to": "f2",
+          "kind": "flow"
+        },
+        {
+          "from": "f2",
+          "to": "f3",
+          "kind": "flow"
+        },
+        {
+          "from": "f3",
+          "to": "f4",
+          "kind": "flow"
+        },
+        {
+          "from": "f2",
+          "to": "ev",
+          "kind": "optional"
+        },
+        {
+          "from": "ev",
+          "to": "a",
+          "kind": "flow"
+        },
+        {
+          "from": "ev",
+          "to": "b",
+          "kind": "flow"
+        },
+        {
+          "from": "a",
+          "to": "a1",
+          "kind": "flow"
+        },
+        {
+          "from": "a",
+          "to": "a2",
+          "kind": "flow"
+        },
+        {
+          "from": "b",
+          "to": "b1",
+          "kind": "flow"
+        },
+        {
+          "from": "b",
+          "to": "b2",
+          "kind": "flow"
+        }
+      ],
+      "groups": [
+        {
+          "label": "The confession",
+          "x": 5,
+          "y": 6,
+          "w": 190,
+          "h": 24,
+          "kind": "act"
+        },
+        {
+          "label": "The imagined novel",
+          "x": 25,
+          "y": 34,
+          "w": 130,
+          "h": 84,
+          "kind": "act"
+        }
+      ],
+      "caption": "Top: the story itself, a single line. Below: the novel it describes, where every event splits into all its futures."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: The Garden of Forking Paths",
+        "url": "https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "one-thousand-and-one-nights",
+    "title": "One Thousand and One Nights",
+    "creator": "Anonymous; many storytellers and compilers",
+    "year": 850,
+    "origin": "Middle East and South Asia (Persian, Arabic and Indian sources)",
+    "medium": "oral/print tradition",
+    "plain": "This is a large collection of tales held together by one frame story. A king has decided to kill each new wife, so Scheherazade tells him a story every night and stops at dawn before the end, and he lets her live to hear more. Many of her tales contain other tales, told by people inside them. The oldest surviving fragment is from the 9th century, and tales were added for centuries after.",
+    "shapes": [
+      {
+        "pattern": "anthology-hub",
+        "role": "Each night returns to the same frame, and from there a new self-contained tale begins and ends."
+      },
+      {
+        "pattern": "fractal-nested",
+        "role": "Tales sit inside tales, sometimes several levels deep, each with its own teller."
+      }
+    ],
+    "lesson": "A simple frame with clear stakes can hold any number of different stories, and stories can be nested inside each other.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "vow",
+          "x": 20,
+          "y": 60,
+          "kind": "start",
+          "label": "King's vow"
+        },
+        {
+          "id": "night",
+          "x": 60,
+          "y": 60,
+          "kind": "hub",
+          "label": "Night"
+        },
+        {
+          "id": "t1",
+          "x": 105,
+          "y": 20,
+          "kind": "node",
+          "label": "Sinbad"
+        },
+        {
+          "id": "t2",
+          "x": 105,
+          "y": 60,
+          "kind": "node",
+          "label": "Fisherman"
+        },
+        {
+          "id": "t3",
+          "x": 145,
+          "y": 60,
+          "kind": "node",
+          "label": "Wazir tale"
+        },
+        {
+          "id": "t4",
+          "x": 182,
+          "y": 60,
+          "kind": "node",
+          "label": "Three tales"
+        },
+        {
+          "id": "dawn",
+          "x": 60,
+          "y": 100,
+          "kind": "gate",
+          "label": "Dawn pause"
+        },
+        {
+          "id": "end",
+          "x": 110,
+          "y": 100,
+          "kind": "end",
+          "label": "Spared"
+        }
+      ],
+      "edges": [
+        {
+          "from": "vow",
+          "to": "night",
+          "kind": "flow"
+        },
+        {
+          "from": "night",
+          "to": "t1",
+          "kind": "optional"
+        },
+        {
+          "from": "t1",
+          "to": "night",
+          "kind": "return"
+        },
+        {
+          "from": "night",
+          "to": "t2",
+          "kind": "optional"
+        },
+        {
+          "from": "t2",
+          "to": "t3",
+          "kind": "optional"
+        },
+        {
+          "from": "t3",
+          "to": "t4",
+          "kind": "optional"
+        },
+        {
+          "from": "t2",
+          "to": "night",
+          "kind": "return"
+        },
+        {
+          "from": "night",
+          "to": "dawn",
+          "kind": "flow"
+        },
+        {
+          "from": "dawn",
+          "to": "night",
+          "kind": "loop"
+        },
+        {
+          "from": "dawn",
+          "to": "end",
+          "kind": "gate"
+        }
+      ],
+      "groups": [
+        {
+          "label": "Frame",
+          "x": 8,
+          "y": 45,
+          "w": 70,
+          "h": 68,
+          "kind": "act"
+        },
+        {
+          "label": "Tales inside tales",
+          "x": 90,
+          "y": 45,
+          "w": 105,
+          "h": 30,
+          "kind": "act"
+        }
+      ],
+      "caption": "The frame loops night after night. From each night a tale opens, and some tales open further tales inside them."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: One Thousand and One Nights",
+        "url": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights"
+      }
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "id": "the-invisible-guardian",
+    "title": "The Invisible Guardian",
+    "creator": "New One Studio",
+    "year": 2019,
+    "origin": "China",
+    "medium": "interactive drama (filmed scenes, visual novel)",
+    "plain": "The Invisible Guardian is a Chinese spy drama set during the war with Japan in the 1930s. The story is shown through filmed stills and short clips with voices, and at key moments the player has about ten seconds to choose what the hero does. Wrong choices can end the story early, and the player can go back to an earlier chapter to try again.",
+    "shapes": [
+      {
+        "pattern": "timed-choice",
+        "role": "Key decisions freeze the scene and give the player about ten seconds to choose."
+      },
+      {
+        "pattern": "deadly-gauntlet",
+        "role": "Some choices end the story at once with a game over, which prunes the main line."
+      },
+      {
+        "pattern": "reset-to-earlier",
+        "role": "After an early ending, the player returns to an earlier chapter and makes different choices."
+      },
+      {
+        "pattern": "final-choice-fork",
+        "role": "The second half, released later, leads to four possible endings."
+      }
+    ],
+    "lesson": "Time pressure and harsh early endings make choices feel dangerous, and a chapter rewind keeps that danger from becoming frustrating.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "c1",
+          "x": 20,
+          "y": 60,
+          "kind": "start",
+          "label": "Chapter"
+        },
+        {
+          "id": "t",
+          "x": 55,
+          "y": 60,
+          "kind": "gate",
+          "label": "10 seconds"
+        },
+        {
+          "id": "over",
+          "x": 55,
+          "y": 100,
+          "kind": "bad-end",
+          "label": "Game over"
+        },
+        {
+          "id": "c2",
+          "x": 95,
+          "y": 60,
+          "kind": "node",
+          "label": "Chapter"
+        },
+        {
+          "id": "trust",
+          "x": 95,
+          "y": 20,
+          "kind": "state",
+          "label": "Standing"
+        },
+        {
+          "id": "fin",
+          "x": 135,
+          "y": 60,
+          "kind": "hub",
+          "label": "Second half"
+        },
+        {
+          "id": "e1",
+          "x": 180,
+          "y": 20,
+          "kind": "end",
+          "label": "Ending"
+        },
+        {
+          "id": "e2",
+          "x": 180,
+          "y": 45,
+          "kind": "end",
+          "label": "Ending"
+        },
+        {
+          "id": "e3",
+          "x": 180,
+          "y": 70,
+          "kind": "end",
+          "label": "Ending"
+        },
+        {
+          "id": "e4",
+          "x": 180,
+          "y": 95,
+          "kind": "end",
+          "label": "Ending"
+        }
+      ],
+      "edges": [
+        {
+          "from": "c1",
+          "to": "t",
+          "kind": "flow"
+        },
+        {
+          "from": "t",
+          "to": "over",
+          "kind": "choice"
+        },
+        {
+          "from": "t",
+          "to": "c2",
+          "kind": "choice"
+        },
+        {
+          "from": "over",
+          "to": "c1",
+          "kind": "return"
+        },
+        {
+          "from": "t",
+          "to": "trust",
+          "kind": "state-write"
+        },
+        {
+          "from": "trust",
+          "to": "fin",
+          "kind": "state-read"
+        },
+        {
+          "from": "c2",
+          "to": "fin",
+          "kind": "flow"
+        },
+        {
+          "from": "fin",
+          "to": "e1",
+          "kind": "choice"
+        },
+        {
+          "from": "fin",
+          "to": "e2",
+          "kind": "choice"
+        },
+        {
+          "from": "fin",
+          "to": "e3",
+          "kind": "choice"
+        },
+        {
+          "from": "fin",
+          "to": "e4",
+          "kind": "choice"
+        }
+      ],
+      "groups": [],
+      "caption": "A timed choice can end the story; the player then rewinds to an earlier chapter. Choices change the hero's standing, and the second half ends in four ways."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: The Invisible Guardian (video game)",
+        "url": "https://en.wikipedia.org/wiki/The_Invisible_Guardian_(video_game)"
+      },
+      {
+        "title": "Sixth Tone: Chinese video game highlights complex reality of war with Japan",
+        "url": "https://www.sixthtone.com/news/1003680"
+      },
+      {
+        "title": "China Film Insider: Chinese video game highlights complex reality of war with Japan",
+        "url": "https://chinafilminsider.com/chinese-video-game-highlights-complex-reality-of-war-with-japan/"
+      }
+    ],
+    "confidence": "partly-sourced"
+  },
+  {
+    "id": "coffee-talk",
+    "title": "Coffee Talk",
+    "creator": "Toge Productions",
+    "year": 2020,
+    "origin": "Indonesia",
+    "medium": "visual novel",
+    "plain": "Coffee Talk is a quiet visual novel in which the player runs a late-night coffee shop for 14 days. Customers come in, order drinks and talk about their lives. Making the right drink helps a customer open up, and wrong drinks at key moments can lead a customer's story to a sadder outcome.",
+    "shapes": [
+      {
+        "pattern": "vignette-structure",
+        "role": "The game is split into 14 nights, each a short scene, and the order of nights is fixed."
+      },
+      {
+        "pattern": "parallel-threads",
+        "role": "Several customers each have their own story, and their visits are mixed together across the nights."
+      },
+      {
+        "pattern": "gating",
+        "role": "Serving the drink a customer needs opens more of their story; getting it wrong at key nights closes off their best ending."
+      }
+    ],
+    "lesson": "A small, repeated task like making a drink can be the choice that shapes a story, without any menu of dialogue options.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "d1",
+          "x": 20,
+          "y": 60,
+          "kind": "start",
+          "label": "Night 1"
+        },
+        {
+          "id": "dm",
+          "x": 70,
+          "y": 60,
+          "kind": "node",
+          "label": "Nights 2-13"
+        },
+        {
+          "id": "d14",
+          "x": 120,
+          "y": 60,
+          "kind": "node",
+          "label": "Night 14"
+        },
+        {
+          "id": "drink",
+          "x": 70,
+          "y": 20,
+          "kind": "gate",
+          "label": "Right drink?"
+        },
+        {
+          "id": "trust",
+          "x": 120,
+          "y": 20,
+          "kind": "state",
+          "label": "Opened up"
+        },
+        {
+          "id": "ta",
+          "x": 45,
+          "y": 100,
+          "kind": "node",
+          "label": "Thread A"
+        },
+        {
+          "id": "tb",
+          "x": 95,
+          "y": 100,
+          "kind": "node",
+          "label": "Thread B"
+        },
+        {
+          "id": "good",
+          "x": 175,
+          "y": 35,
+          "kind": "end",
+          "label": "Best end"
+        },
+        {
+          "id": "std",
+          "x": 175,
+          "y": 90,
+          "kind": "end",
+          "label": "Other end"
+        }
+      ],
+      "edges": [
+        {
+          "from": "d1",
+          "to": "dm",
+          "kind": "flow"
+        },
+        {
+          "from": "dm",
+          "to": "d14",
+          "kind": "flow"
+        },
+        {
+          "from": "dm",
+          "to": "drink",
+          "kind": "choice"
+        },
+        {
+          "from": "drink",
+          "to": "trust",
+          "kind": "state-write"
+        },
+        {
+          "from": "trust",
+          "to": "d14",
+          "kind": "state-read"
+        },
+        {
+          "from": "d1",
+          "to": "ta",
+          "kind": "optional"
+        },
+        {
+          "from": "dm",
+          "to": "tb",
+          "kind": "optional"
+        },
+        {
+          "from": "ta",
+          "to": "dm",
+          "kind": "return"
+        },
+        {
+          "from": "d14",
+          "to": "good",
+          "kind": "gate"
+        },
+        {
+          "from": "d14",
+          "to": "std",
+          "kind": "flow"
+        }
+      ],
+      "groups": [
+        {
+          "label": "Customer threads",
+          "x": 30,
+          "y": 88,
+          "w": 80,
+          "h": 24,
+          "kind": "pool"
+        }
+      ],
+      "caption": "Nights run in a fixed order. Each right drink lets a customer open up, and those threads decide which ending you reach."
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: Coffee Talk (video game)",
+        "url": "https://en.wikipedia.org/wiki/Coffee_Talk_(video_game)"
+      },
+      {
+        "title": "Game Developer: Deep dive, making a cozy therapeutic experience in Coffee Talk",
+        "url": "https://gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-"
+      },
+      {
+        "title": "Switchblade Gaming: Coffee Talk guide, how to get every ending",
+        "url": "https://www.switchbladegaming.com/cozy-games/coffee-talk-guide/"
+      },
+      {
+        "title": "MobyGames: Coffee Talk",
+        "url": "https://www.mobygames.com/game/138352"
+      }
+    ],
+    "confidence": "partly-sourced"
+  }
+]
