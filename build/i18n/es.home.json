@@ -1,0 +1,108 @@
+{
+ "ui": {
+  "Light": "Claro",
+  "Dark": "Oscuro",
+  "Match device": "Igual que el dispositivo",
+  "Colour theme": "Tema de color",
+  "traditions": "tradiciones",
+  "languages": "idiomas"
+ },
+ "home": {
+  "hero": {
+   "kicker": "Una guía de campo para quienes cuentan historias interactivas",
+   "lead": "Las historias que se ramifican, se repiten, esperan al lector o le responden son antiguas. La gente las cuenta desde hace siglos en relatos marco, versos encadenados y actuaciones en las que el público elige. Hoy las cuenta en juegos, hipertexto y ficción interactiva. Esta guía reúne las formas que toman esas historias, explica cada una con palabras sencillas y muestra cuánto cuesta escribir cada una.",
+   "cta": "Empieza aquí",
+   "secondary": "Ver los patrones"
+  },
+  "origin": {
+   "title": "Empezó con tres formas",
+   "text": "Un centro del que sales y al que vuelves. Un círculo en el que el último momento lleva de nuevo al primero. Un mundo en el que cada lugar se conecta con todos los demás. Los escritores dibujan estas formas en papel todo el tiempo, pero pocas veces conocen sus nombres, su historia o las decenas de formas que hay a su lado."
+  },
+  "why": {
+   "title": "Por qué hace falta esta guía"
+  },
+  "path": {
+   "title": "Por dónde empezar"
+  },
+  "what": {
+   "title": "Qué encontrarás aquí"
+  },
+  "why-scattered": {
+   "title": "El conocimiento está disperso",
+   "text": "Los nombres de estas formas están en blogs, charlas de congresos, artículos académicos, notas de desarrolladores y wikis de aficionados. Se escribieron con años de diferencia y pocas veces enlazan entre sí. A menudo dos personas usan nombres distintos para la misma forma, o el mismo nombre para formas distintas."
+  },
+  "why-jargon": {
+   "title": "Supone que ya conoces las palabras",
+   "text": "Casi todo lo que se escribe sobre estructura es para diseñadores que ya hablan la jerga: fragmentos narrativos (storylets), compuertas, cuellos de botella, relevancia. Un escritor nuevo no puede saber qué ideas importan ni cómo encajan entre sí si nadie se las explica."
+  },
+  "why-narrow": {
+   "title": "Viene sobre todo de una parte del mundo",
+   "text": "Casi todas las listas de patrones publicadas se basan en juegos e hipertexto de Norteamérica, Europa y Japón. Las tradiciones con las que crecieron muchos escritores, como los relatos marco, los cuentos de dilema, los versos encadenados y las actuaciones que el público ayuda a dar forma, pocas veces se tratan como parte del mismo oficio, aunque resolvieron los mismos problemas hace mucho tiempo."
+  },
+  "why-cost": {
+   "title": "El costo de una forma queda oculto hasta que es demasiado tarde",
+   "text": "Algunas formas duplican su tamaño con cada elección. Muchos primeros proyectos se abandonan porque el escritor eligió una forma que nunca podría terminar. Conocer el costo antes de empezar suele ser la diferencia entre terminar una historia y rendirse."
+  },
+  "what-patterns": {
+   "title": "Patrones",
+   "text": "Cada forma dibujada como un diagrama y explicada en una frase sencilla, con su costo de escritura, un consejo para mantenerla pequeña, una historia breve que puedes jugar, sus otros nombres y sus fuentes."
+  },
+  "what-start": {
+   "title": "Empieza aquí",
+   "text": "Las cinco partes con las que se construye cada forma, y cómo leer una ficha."
+  },
+  "what-choose": {
+   "title": "¿Qué formas sirven para mi historia?",
+   "text": "Responde unas pocas preguntas y recibe sugerencias, con los motivos de cada una."
+  },
+  "what-works": {
+   "title": "Obras reales",
+   "text": "Cómo los juegos, libros y tradiciones reales combinan varias formas a la vez."
+  },
+  "what-build": {
+   "title": "Constrúyelo",
+   "text": "Recetas breves para herramientas gratuitas: Twine (en dos formatos de historia), ink, ChoiceScript, Ren'Py y Yarn Spinner."
+  },
+  "what-traditions": {
+   "title": "Tradiciones",
+   "text": "Tradiciones narrativas y comunidades de ficción interactiva de todo el mundo."
+  },
+  "what-glossary": {
+   "title": "Glosario",
+   "text": "Cada término, con palabras sencillas."
+  },
+  "what-reading": {
+   "title": "Lecturas",
+   "text": "Cada fuente, marcada según si puedes leerla gratis."
+  },
+  "step-s1": {
+   "title": "Aprende las cinco partes",
+   "text": "Unidades, enlaces, compuertas, estado y la regla que elige lo que viene después."
+  },
+  "step-s2": {
+   "title": "Encuentra formas que encajen",
+   "text": "Cuéntale a la guía cómo es tu historia y mira qué formas le sirven."
+  },
+  "step-s3": {
+   "title": "Lee las fichas",
+   "text": "Juega cada historia de ejemplo y comprueba cuánto cuesta escribir la forma."
+  },
+  "step-s4": {
+   "title": "Construye una pequeña",
+   "text": "Copia una receta en una herramienta gratuita y haz un primer borrador en una tarde."
+  },
+  "who": {
+   "title": "Para quién es",
+   "text": "Para escritores nuevos en la ficción interactiva. Para escritores de cualquier tradición narrativa que quieran el vocabulario común sin la jerga. Para docentes y estudiantes. Para diseñadores de juegos y de herramientas de escritura que necesitan un lenguaje común para hablar de estructura. La guía es gratuita para usar y compartir, y está disponible en inglés, español, chino simplificado, hindi y bengalí."
+  },
+  "honesty": {
+   "title": "Qué tan seguros estamos",
+   "text": "Cada patrón indica de dónde viene su nombre y qué tan bien está respaldado: con fuentes, con fuentes parciales o sin verificar. Algunas tradiciones de la guía son prácticas vivas o sagradas; se describen con cuidado y están marcadas para que las revisen personas de esas comunidades. Las traducciones son borradores hasta que las revisen hablantes nativos."
+  },
+  "help": {
+   "title": "Ayuda a construirla",
+   "text": "La guía crece cuando los escritores comparten lo que saben: una forma que falta, una fuente, una tradición, una corrección o una traducción mejor.",
+   "cta": "Colaborar"
+  }
+ }
+}

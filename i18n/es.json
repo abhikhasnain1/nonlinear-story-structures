@@ -769,5 +769,11 @@
  "Way 2": "Vía 2",
  "Result": "Resultado",
  "Narrator": "Narrador",
- "Same rogue": "Mismo pícaro"
+ "Same rogue": "Mismo pícaro",
+ "Light": "Claro",
+ "Dark": "Oscuro",
+ "Match device": "Igual que el dispositivo",
+ "Colour theme": "Tema de color",
+ "traditions": "tradiciones",
+ "languages": "idiomas"
 }

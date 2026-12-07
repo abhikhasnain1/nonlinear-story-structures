@@ -31,6 +31,26 @@ def write(path, obj):
         f.write("\n")
 
 
+# Interface strings added with the home page; translated in the "home" part, not "core".
+HOME_UI = ["Light", "Dark", "Match device", "Colour theme", "traditions", "languages"]
+
+
+def home_part():
+    H = read(os.path.join(ROOT, "data", "home.json"), {})
+    out = {"hero": dict(H["hero"]), "origin": {"title": H["origin"]["title"], "text": H["origin"]["text"]}}
+    for sec in ("why", "path", "what"):
+        out[sec] = {"title": H[sec]["title"]}
+    for it in H["why"]["items"]:
+        out["why-" + it["id"]] = {"title": it["title"], "text": it["text"]}
+    for it in H["what"]["items"]:
+        out["what-" + it["id"]] = {"title": it["title"], "text": it["text"]}
+    for st in H["path"]["steps"]:
+        out["step-" + st["id"]] = {"title": st["title"], "text": st["text"]}
+    for sec in ("who", "honesty", "help"):
+        out[sec] = dict(H[sec])
+    return {"ui": {k: k for k in HOME_UI}, "home": out}
+
+
 def ui_strings():
     src = open(os.path.join(ROOT, "assets", "app.js"), encoding="utf-8").read()
     found = re.findall(r'\bt\("((?:[^"\\]|\\.)*)"', src)
@@ -40,6 +60,7 @@ def ui_strings():
     found += re.findall(r'\["[a-z-]+", "([^"#][^"]*)"\]', src)
     found += ["macro", "meso", "micro", "flat", "linear", "branching", "exponential", "pool",
               "beginner", "intermediate", "academic", "essay", "talk", "paper", "book", "docs", "wiki", "article", "forum"]
+    found = [s for s in found if s not in HOME_UI]
     out = {}
     for s in found:
         s = s.encode().decode("unicode_escape") if "\\" in s else s
@@ -100,6 +121,7 @@ def extract():
         for sc in trad.get("scenes", []):
             stories["scenes"][sc["id"]] = {"plain": sc["plain"]}
     write(os.path.join(I18N, "source.core.json"), core)
+    write(os.path.join(I18N, "source.home.json"), home_part())
     write(os.path.join(I18N, "source.extra.json"), extra_part(db, works, trad, pr, set(core["ui"])))
     ids = list(stories["samples"])
     half = len(ids) // 2
@@ -189,7 +211,7 @@ def keys(o, prefix=""):
     return out
 
 
-PARTS = ("core", "stories-1", "stories-2", "extra")
+PARTS = ("core", "stories-1", "stories-2", "extra", "home")
 
 
 def deep_merge(a, b):

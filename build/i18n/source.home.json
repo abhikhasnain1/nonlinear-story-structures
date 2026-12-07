@@ -1,0 +1,108 @@
+{
+ "ui": {
+  "Light": "Light",
+  "Dark": "Dark",
+  "Match device": "Match device",
+  "Colour theme": "Colour theme",
+  "traditions": "traditions",
+  "languages": "languages"
+ },
+ "home": {
+  "hero": {
+   "kicker": "A field guide for interactive storytellers",
+   "lead": "Stories that branch, loop, wait for the reader or answer back are old. People have told them for centuries in frame tales, linked verse and performances where the audience chooses, and they tell them today in games, hypertext and interactive fiction. This guide gathers the shapes those stories take, explains each one in plain words, and shows what each one costs to write.",
+   "cta": "Start here",
+   "secondary": "Browse the patterns"
+  },
+  "origin": {
+   "title": "It began with three shapes",
+   "text": "A hub you leave and return to. A circle where the last moment leads back to the first. A world where every place connects to every other. Writers draw these on paper all the time, but they rarely know the names, the history, or the dozens of other shapes beside them."
+  },
+  "why": {
+   "title": "Why this guide is needed"
+  },
+  "path": {
+   "title": "Where to begin"
+  },
+  "what": {
+   "title": "What you will find here"
+  },
+  "why-scattered": {
+   "title": "The knowledge is scattered",
+   "text": "The names for these shapes live in blog posts, conference talks, academic papers, developer notes and fan wikis, written years apart and rarely linked to each other. Two people often use different names for the same shape, or the same name for different shapes."
+  },
+  "why-jargon": {
+   "title": "It assumes you already know the words",
+   "text": "Most writing about structure is for designers who already speak the jargon: storylets, gates, bottlenecks, salience. A new writer cannot tell which ideas matter, or how they fit together, without someone to explain them."
+  },
+  "why-narrow": {
+   "title": "It mostly comes from one part of the world",
+   "text": "Almost every published list of patterns is built from North American, European and Japanese games and hypertext. The traditions many writers grew up with, such as frame tales, dilemma tales, linked verse and performances shaped by the audience, are rarely treated as part of the same craft, though they solved the same problems long ago."
+  },
+  "why-cost": {
+   "title": "The cost of a shape is hidden until it is too late",
+   "text": "Some shapes double in size with every choice. Many first projects are abandoned because the writer picked a shape they could never finish. Knowing the cost before you start is often the difference between finishing a story and giving up."
+  },
+  "what-patterns": {
+   "title": "Patterns",
+   "text": "Every shape drawn as a diagram, explained in one plain sentence, with its writing cost, a tip for keeping it small, a tiny story you can play, its other names and its sources."
+  },
+  "what-start": {
+   "title": "Start here",
+   "text": "The five parts every shape is built from, and how to read a card."
+  },
+  "what-choose": {
+   "title": "Which shapes fit my story?",
+   "text": "Answer a few questions and get suggestions, with the reasons for each."
+  },
+  "what-works": {
+   "title": "Real works",
+   "text": "How real games, books and traditions combine several shapes at once."
+  },
+  "what-build": {
+   "title": "Build it",
+   "text": "Short recipes for free tools: Twine (in two story formats), ink, ChoiceScript, Ren'Py and Yarn Spinner."
+  },
+  "what-traditions": {
+   "title": "Traditions",
+   "text": "Storytelling traditions and interactive-fiction communities from around the world."
+  },
+  "what-glossary": {
+   "title": "Glossary",
+   "text": "Every term in plain words."
+  },
+  "what-reading": {
+   "title": "Reading list",
+   "text": "Every source, marked by whether you can read it for free."
+  },
+  "step-s1": {
+   "title": "Learn the five parts",
+   "text": "Units, links, gates, state and the rule that picks what comes next."
+  },
+  "step-s2": {
+   "title": "Find shapes that fit",
+   "text": "Tell the guide about your story and see which shapes suit it."
+  },
+  "step-s3": {
+   "title": "Read the cards",
+   "text": "Play each sample story and check what the shape costs to write."
+  },
+  "step-s4": {
+   "title": "Build a small one",
+   "text": "Copy a recipe into a free tool and make a first draft in an afternoon."
+  },
+  "who": {
+   "title": "Who it is for",
+   "text": "Writers who are new to interactive fiction. Writers from any storytelling tradition who want the shared vocabulary without the jargon. Teachers and students. Designers of games and writing tools who need a common language for structure. The guide is free to use and share, and it is available in English, Spanish, Simplified Chinese, Hindi and Bengali."
+  },
+  "honesty": {
+   "title": "How sure we are",
+   "text": "Every pattern says where its name comes from and how well that is supported: sourced, partly sourced, or unverified. Some traditions in the guide are living or sacred practices; they are described with care and marked for review by people from those communities. Translations are drafts until native speakers review them."
+  },
+  "help": {
+   "title": "Help build it",
+   "text": "The guide grows when writers share what they know: a missing shape, a source, a tradition, a correction or a better translation.",
+   "cta": "Contribute"
+  }
+ }
+}

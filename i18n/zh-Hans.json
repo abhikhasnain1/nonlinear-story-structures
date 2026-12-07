@@ -769,5 +769,11 @@
  "Way 2": "路 2",
  "Result": "结果",
  "Narrator": "叙述者",
- "Same rogue": "同一个无赖"
+ "Same rogue": "同一个无赖",
+ "Light": "浅色",
+ "Dark": "深色",
+ "Match device": "跟随设备",
+ "Colour theme": "颜色主题",
+ "traditions": "种传统",
+ "languages": "种语言"
 }

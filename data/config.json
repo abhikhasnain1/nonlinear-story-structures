@@ -2,11 +2,34 @@
   "repo": "abhikhasnain1/nonlinear-story-structures",
   "googleFormUrl": "",
   "languages": [
-    { "code": "en", "name": "English" },
-    { "code": "es", "name": "Español", "draft": true, "hint": "Esta guía también está disponible en español (borrador)." },
-    { "code": "zh-Hans", "name": "简体中文", "draft": true, "hint": "本指南也有简体中文版（草稿）。" },
-    { "code": "hi", "name": "हिन्दी", "draft": true, "hint": "यह गाइड हिन्दी में भी उपलब्ध है (मसौदा)।" },
-    { "code": "bn", "name": "বাংলা", "draft": true, "hint": "এই গাইডটি বাংলাতেও পাওয়া যায় (খসড়া)।" }
+    {
+      "code": "en",
+      "name": "English"
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "draft": true,
+      "hint": "Esta guía también está disponible en español (borrador)."
+    },
+    {
+      "code": "zh-Hans",
+      "name": "简体中文",
+      "draft": true,
+      "hint": "本指南也有简体中文版（草稿）。"
+    },
+    {
+      "code": "hi",
+      "name": "हिन्दी",
+      "draft": true,
+      "hint": "यह गाइड हिन्दी में भी उपलब्ध है (मसौदा)।"
+    },
+    {
+      "code": "bn",
+      "name": "বাংলা",
+      "draft": true,
+      "hint": "এই গাইডটি বাংলাতেও পাওয়া যায় (খসড়া)।"
+    }
   ],
   "citation": "abhikhasnain1 and contributors (2026). Field Guide to Nonlinear Story Structures. https://abhikhasnain1.github.io/nonlinear-story-structures/. Licensed CC BY 4.0.",
   "about": {
@@ -51,7 +74,17 @@
     ]
   },
   "changelog": [
-    { "date": "2026-12-07", "text": "First public version: 156 patterns with diagrams, sources and evidence levels." },
-    { "date": "2026-12-07", "text": "Added the Start here page, glossary, plain-language summaries, writing costs, sample stories, the shape chooser, real-work breakdowns, code recipes in six free tools, world storytelling traditions and interactive fiction scenes, 14 shapes drawn from those traditions (170 in all), a reading list, draft translations, and accessible diagrams. Corrected the definitions of gating and alternative nodes from the original paper, and removed a wrong credit for the name 'funnel'." }
+    {
+      "date": "2026-12-07",
+      "text": "First public version: 156 patterns with diagrams, sources and evidence levels."
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Added the Start here page, glossary, plain-language summaries, writing costs, sample stories, the shape chooser, real-work breakdowns, code recipes in six free tools, world storytelling traditions and interactive fiction scenes, 14 shapes drawn from those traditions (170 in all), a reading list, draft translations, and accessible diagrams. Corrected the definitions of gating and alternative nodes from the original paper, and removed a wrong credit for the name 'funnel'."
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Added a home page that explains the project and why it is needed; the catalogue moved to its own Patterns page. Light mode is now the default, with a switch for light, dark or matching your device. Diagram captions, tags, labels and axis values are now translated."
+    }
   ]
 }
