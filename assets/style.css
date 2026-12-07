@@ -33,8 +33,9 @@
 img { max-width: 100%; }
 body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 18px; line-height: 1.55; -webkit-text-size-adjust: 100%; }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bg); }
-a { color: var(--aurora); }
-a:hover { text-decoration-thickness: 2px; }
+/* Links read as dark text; an underline appears only on hover or keyboard focus. */
+a { color: var(--ink); text-decoration: none; font-weight: 500; }
+a:hover, a:focus-visible { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 :focus-visible { outline: 2px solid var(--hi); outline-offset: 2px; }
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 16px; top: 16px; z-index: 50; background: var(--card); padding: 8px 12px; border: 1px solid var(--ink); }
@@ -53,21 +54,26 @@ p { margin: 0; }
 
 /* Top bar */
 .topbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
-.topbar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding-block: 10px; }
-.brand { font-family: var(--display); font-weight: 600; font-size: 21px; color: var(--ink); text-decoration: none; margin-right: auto; line-height: 1.2; }
-nav.sections { display: flex; flex-wrap: wrap; gap: 2px 4px; }
-nav.sections a { font-size: 16px; color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: var(--r); }
+/* The top bar is always one line. When the links do not fit (long language, narrow window), app.js adds
+   .compact and they fold into a Menu panel that drops below the bar. */
+.topbar .bar { display: flex; flex-wrap: nowrap; align-items: center; gap: 16px; padding-block: 10px; position: relative; }
+.brand { font-family: var(--display); font-weight: 600; font-size: 21px; color: var(--ink); text-decoration: none; margin-right: auto; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.brand:hover { text-decoration: none; }
+.topbar:not(.compact) .brand { flex-shrink: 0; }
+.navwrap { display: flex; flex-wrap: nowrap; align-items: center; gap: 12px; flex: none; }
+.tools { display: flex; flex-wrap: nowrap; gap: 8px; flex: none; }
+nav.sections { display: flex; flex-wrap: nowrap; gap: 2px; }
+nav.sections a { font-size: 16px; color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: var(--r); white-space: nowrap; font-weight: 400; }
 nav.sections a:hover { color: var(--ink); background: var(--paper); }
 nav.sections a[aria-current="page"] { color: var(--ink); background: var(--paper); box-shadow: inset 0 -2px 0 var(--ink); }
 .lang select { font-size: 15px; padding: 5px 8px; }
-.btn.menu-toggle { display: none; }
-@media (max-width: 900px) {
-  .btn.menu-toggle { display: inline-flex; }
-  nav.sections { width: 100%; display: none; }
-  nav.sections.open { display: flex; }
-  nav.sections a { padding: 8px 10px; }
-}
-
+.btn.menu-toggle { display: none; flex: none; }
+.topbar.compact .btn.menu-toggle { display: inline-flex; }
+.topbar.compact .navwrap { display: none; }
+.topbar.compact.open .navwrap { display: grid; gap: 14px; position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: 12px max(16px, env(safe-area-inset-right, 0px)) 18px max(16px, env(safe-area-inset-left, 0px)); box-shadow: 0 12px 24px rgba(0,0,0,.08); }
+.topbar.compact.open nav.sections { flex-wrap: wrap; }
+.topbar.compact.open nav.sections a { padding: 8px 12px; }
+.topbar.compact .tools { flex-wrap: wrap; }
 .draft { background: var(--sunlit-soft); border-bottom: 1px solid var(--line); font-size: 16px; }
 .draft .wrap { padding-block: 8px; }
 
@@ -91,7 +97,6 @@ main { padding-block: 40px 80px; display: block; min-height: 60vh; }
   #families .chip { flex: none; }
   .controls select { flex: 1 1 140px; font-size: 16px; }
   .brand { font-size: 18px; }
-  .topbar { position: static; }
   aside.sheet { scroll-margin-top: 12px; }
 }
 input[type=search], input[type=text] { font: inherit; font-size: 18px; padding: 10px 14px; border: 1px solid var(--line-strong); border-radius: var(--r); background: var(--card); color: var(--fg); width: min(460px, 100%); }
@@ -167,7 +172,8 @@ svg .dim { opacity: .35; }
 @media (prefers-reduced-motion: no-preference) { svg circle, svg rect, svg path { transition: opacity .2s, stroke-width .2s; } }
 
 /* Term tooltips */
-button.term { font: inherit; color: inherit; background: none; border: 0; padding: 0; border-bottom: 1px dotted var(--muted); cursor: help; text-align: inherit; }
+button.term { font: inherit; color: inherit; background: var(--paper); border: 0; padding: 0 3px; border-radius: 3px; cursor: help; text-align: inherit; }
+button.term:hover { background: var(--line); }
 .tip { position: absolute; z-index: 40; max-width: min(360px, calc(100vw - 32px)); background: var(--card); color: var(--fg); border: 1px solid var(--line-strong); border-radius: var(--r); padding: 12px 14px; box-shadow: 0 6px 24px rgba(0,0,0,.12); font-size: 16px; display: grid; gap: 6px; }
 .tip b { color: var(--ink); }
 

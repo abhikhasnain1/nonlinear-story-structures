@@ -32,7 +32,7 @@ def write(path, obj):
 
 
 # Interface strings added with the home page; translated in the "home" part, not "core".
-HOME_UI = ["Light", "Dark", "Match device", "Colour theme", "traditions", "languages"]
+HOME_UI = ["Light", "Dark", "Match device", "Colour theme", "traditions", "languages", "Home"]
 
 
 def home_part():

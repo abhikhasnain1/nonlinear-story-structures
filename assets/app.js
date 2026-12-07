@@ -555,7 +555,7 @@
   }
   function setNav(section) {
     $$("nav.sections a").forEach(a => a.setAttribute("aria-current", a.dataset.s === section ? "page" : "false"));
-    $("nav.sections").classList.remove("open");
+    closeMenu();
   }
 
   /* ---------- router ---------- */
@@ -598,26 +598,44 @@
   }
 
   /* ---------- shell ---------- */
-  const NAV = [["start", "#/start", "Start here"], ["patterns", "#/patterns", "Patterns"], ["choose", "#/choose", "Choose"], ["works", "#/works", "Real works"], ["build", "#/build", "Build it"], ["traditions", "#/traditions", "Traditions"], ["glossary", "#/glossary", "Glossary"], ["reading", "#/reading", "Reading"], ["contribute", "#/contribute", "Contribute"], ["about", "#/about", "About"]];
+  const NAV = [["home", "#/", "Home"], ["start", "#/start", "Start here"], ["patterns", "#/patterns", "Patterns"], ["choose", "#/choose", "Choose"], ["works", "#/works", "Real works"], ["build", "#/build", "Build it"], ["traditions", "#/traditions", "Traditions"], ["glossary", "#/glossary", "Glossary"], ["reading", "#/reading", "Reading"], ["contribute", "#/contribute", "Contribute"], ["about", "#/about", "About"]];
   function shell() {
     const langs = S.config.languages || [{ code: "en", name: "English" }];
     const L = langs.find(l => l.code === S.lang) || langs[0];
     $("#shell-top").innerHTML = `
-      <div class="wrap">
+      <div class="wrap bar">
         <a class="brand" href="#/">${t("Field Guide to Nonlinear Story Structures")}</a>
-        <button class="btn small ghost menu-toggle" id="menu" aria-expanded="false" aria-controls="sections">${t("Menu")}</button>
-        <nav class="sections" id="sections" aria-label="${esc(t("Sections"))}">${NAV.map(([s, href, label]) => `<a data-s="${s}" href="${href}">${t(label)}</a>`).join("")}</nav>
-        <label class="lang"><span class="skip">${t("Colour theme")}</span><select id="theme" aria-label="${esc(t("Colour theme"))}">${[["light", "Light"], ["dark", "Dark"], ["system", "Match device"]].map(([v, l]) => `<option value="${v}" ${(store.get("theme") || "light") === v ? "selected" : ""}>${t(l)}</option>`).join("")}</select></label>
-        <label class="lang"><span class="skip">${t("Language")}</span><select id="lang" aria-label="${esc(t("Language"))}">${langs.map(l => `<option value="${esc(l.code)}" ${l.code === S.lang ? "selected" : ""}>${esc(l.name)}</option>`).join("")}</select></label>
+        <div class="navwrap" id="navwrap">
+          <nav class="sections" id="sections" aria-label="${esc(t("Sections"))}">${NAV.map(([s, href, label]) => `<a data-s="${s}" href="${href}">${t(label)}</a>`).join("")}</nav>
+          <div class="tools">
+            <label class="lang"><span class="skip">${t("Colour theme")}</span><select id="theme" aria-label="${esc(t("Colour theme"))}">${[["light", "Light"], ["dark", "Dark"], ["system", "Match device"]].map(([v, l]) => `<option value="${v}" ${(store.get("theme") || "light") === v ? "selected" : ""}>${t(l)}</option>`).join("")}</select></label>
+            <label class="lang"><span class="skip">${t("Language")}</span><select id="lang" aria-label="${esc(t("Language"))}">${langs.map(l => `<option value="${esc(l.code)}" ${l.code === S.lang ? "selected" : ""}>${esc(l.name)}</option>`).join("")}</select></label>
+          </div>
+        </div>
+        <button class="btn small ghost menu-toggle" id="menu" aria-expanded="false" aria-controls="navwrap">${t("Menu")}</button>
       </div>`;
     $("#draft").hidden = !L.draft;
     if (L.draft) $("#draft").innerHTML = `<div class="wrap">${t("This translation is a draft made with machine help and has not yet been reviewed by a native speaker.")} <a href="#/contribute">${t("Help improve it")}</a></div>`;
     $("#shell-foot").innerHTML = `<div class="wrap"><p>${t("Text, data and diagrams: CC BY 4.0. Code: MIT.")} <a href="https://github.com/${esc(S.config.repo)}" target="_blank" rel="noopener">${t("Source on GitHub")}</a> · <a href="#/contribute">${t("Suggest a change")}</a> · <a href="#/about">${t("About")}</a></p><p>${t("Last updated {d}.", { d: esc(S.db.compiled) })}</p></div>`;
-    $("#menu").onclick = e => { const n = $("#sections"); n.classList.toggle("open"); e.target.setAttribute("aria-expanded", n.classList.contains("open")); };
+    $("#menu").onclick = e => { const open = !$("#shell-top").classList.contains("open"); $("#shell-top").classList.toggle("open", open); e.currentTarget.setAttribute("aria-expanded", open); };
     $("#lang").onchange = e => setLang(e.target.value);
     $("#theme").onchange = e => setTheme(e.target.value);
-    const bar = $("#shell-top");
-    document.documentElement.style.setProperty("--topbar-h", bar.offsetHeight + "px");
+    fitBar();
+  }
+  // Keep the top bar on one line: if the links and menus do not fit beside the title, fold them into the Menu.
+  function fitBar() {
+    const top = $("#shell-top"), bar = $(".bar", top);
+    if (!bar) return;
+    top.classList.remove("compact");
+    const over = bar.scrollWidth > bar.clientWidth + 1;
+    top.classList.toggle("compact", over);
+    if (!over) top.classList.remove("open");
+    document.documentElement.style.setProperty("--topbar-h", top.offsetHeight + "px");
+  }
+  function closeMenu() {
+    const top = $("#shell-top"); if (!top) return;
+    top.classList.remove("open");
+    const m = $("#menu"); if (m) m.setAttribute("aria-expanded", "false");
   }
   async function getJSON(url, fallback) {
     try { const r = await fetch(url); if (!r.ok) throw new Error(r.status); return await r.json(); }
@@ -633,7 +651,7 @@
     document.documentElement.lang = code;
     if (LANG_FONTS[code] && !document.getElementById("font-" + code)) {
       const l = document.createElement("link"); l.rel = "stylesheet"; l.id = "font-" + code;
-      l.href = "https://fonts.googleapis.com/css2?" + LANG_FONTS[code] + "&display=swap"; document.head.appendChild(l);
+      l.href = "https://fonts.googleapis.com/css2?" + LANG_FONTS[code] + "&display=swap"; l.onload = () => setTimeout(fitBar, 300); document.head.appendChild(l);
     }
     if (code === "en") { S.ui = {}; S.content = {}; }
     else {
@@ -641,6 +659,7 @@
       S.content = await getJSON(`data/i18n/${code}.json`, {});
     }
     lastView = ""; shell(); route();
+    setTimeout(fitBar, 500);
   }
 
   async function boot() {
@@ -658,10 +677,12 @@
       const term = e.target.closest("button.term");
       if (term) { e.preventDefault(); openTip(term); return; }
       if (tipEl && !e.target.closest(".tip")) closeTip();
+      if (!e.target.closest("#shell-top")) closeMenu();
     });
     document.addEventListener("keydown", e => { if (e.key === "Escape") closeTip(); });
     window.addEventListener("hashchange", route);
-    window.addEventListener("resize", () => { const bar = $("#shell-top"); if (bar) document.documentElement.style.setProperty("--topbar-h", bar.offsetHeight + "px"); });
+    window.addEventListener("resize", fitBar);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitBar);
     if (saved && langs.includes(saved)) await setLang(saved);
     else { S.lang = "en"; shell(); route(); if (guess && !saved) showLangHint(guess); }
   }
