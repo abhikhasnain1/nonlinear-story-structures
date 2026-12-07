@@ -16,9 +16,9 @@
     config: {}, credits: [], ui: {}, content: {}, lang: "en", termIndex: null
   };
   const LANG_FONTS = {
-    hi: "family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Serif+Devanagari:wght@600",
-    bn: "family=Noto+Sans+Bengali:wght@400;600&family=Noto+Serif+Bengali:wght@600",
-    "zh-Hans": "family=Noto+Sans+SC:wght@400;600&family=Noto+Serif+SC:wght@600"
+    hi: "family=Noto+Sans+Devanagari:wght@400;600;700",
+    bn: "family=Noto+Sans+Bengali:wght@400;600;700",
+    "zh-Hans": "family=Noto+Sans+SC:wght@400;600;700"
   };
 
   /* ---------- text helpers ---------- */
@@ -170,7 +170,7 @@
       const ps = S.db.patterns.filter(p => p.family === f.id && matches(p));
       if (!ps.length) continue;
       shown += ps.length;
-      html += `<section class="family" id="fam-${esc(f.id)}"><header><span class="label">${t("{n} patterns", { n: ps.length })}</span><h2>${esc(famName(f))}</h2><p>${linkTerms(famDesc(f))}</p></header><div class="grid">${ps.map(p => patternCard(p, openId)).join("")}</div></section>`;
+      html += `<section class="family" id="fam-${esc(f.id)}"><header><h2>${esc(famName(f))}</h2><p>${linkTerms(famDesc(f))}</p></header><div class="grid">${ps.map(p => patternCard(p, openId)).join("")}</div></section>`;
     }
     $("#list").innerHTML = shown ? html : `<p class="empty">${t("No pattern matches. Clear the search or pick another family.")}</p>`;
   }
@@ -194,7 +194,7 @@
     const works = S.works.filter(w => (w.shapes || []).some(s => s.pattern === p.id));
     const sample = p.sample && p.sample.nodes ? p.sample : null;
     el.innerHTML = `
-      <div class="top"><div><span class="label">${esc(fam ? famName(fam) : p.family)} · ${esc(t(p.scale))}</span><h2>${esc(patName(p))}</h2></div><button class="close" id="close">${t("Close")}</button></div>
+      <div class="top"><div><h2>${esc(patName(p))}</h2><p class="muted meta-line">${esc(fam ? famName(fam) : p.family)} · ${esc(t(p.scale))}</p></div><button class="close" id="close">${t("Close")}</button></div>
       <p class="plain">${esc(patPlain(p))}</p>
       <div class="actions"><a class="btn small ghost" href="#/compare/${esc(p.id)}/${esc((p.relatedIds || [])[0] || "")}">${t("Compare")}</a>${recipes.length ? `<a class="btn small ghost" href="#/build/${esc(recipes[0].id)}">${t("Build it")}</a>` : ""}<button class="btn small ghost" id="copy-link">${t("Copy link")}</button></div>
       ${also.length ? `<section><span class="label">${t("Also called")}</span><ul class="also">${also.map(a => `<li><b>${esc(a.name)}</b>${a.by ? ` — ${esc(t(a.by))}` : ""}</li>`).join("")}</ul></section>` : ""}
@@ -273,7 +273,6 @@
     const by = c => db.patterns.filter(p => p.confidence === c).length;
     $("#view").innerHTML = `
       <section class="home-hero">
-        <span class="label">${esc(h("hero", "kicker", H.hero.kicker))}</span>
         <h1>${t("Field Guide to Nonlinear Story Structures")}</h1>
         <p class="lead">${esc(h("hero", "lead", H.hero.lead))}</p>
         <div class="cta-row"><a class="btn big" href="#/start">${esc(h("hero", "cta", H.hero.cta))} →</a><a class="btn ghost big" href="#/patterns">${esc(h("hero", "secondary", H.hero.secondary))}</a></div>
@@ -286,7 +285,7 @@
       <section class="block"><h2>${esc(h("why", "title", H.why.title))}</h2>
         <div class="why-grid">${H.why.items.map(it => `<article class="panel"><h3>${esc(h("why-" + it.id, "title", it.title))}</h3><p>${esc(h("why-" + it.id, "text", it.text))}</p></article>`).join("")}</div></section>
       <section class="block"><h2>${esc(h("path", "title", H.path.title))}</h2>
-        <ol class="steps">${H.path.steps.map((st, i) => `<li><a href="${esc(st.href)}"><span class="label">${t("Step {n}", { n: i + 1 })}</span><h3>${esc(h("step-" + st.id, "title", st.title))}</h3><p>${esc(h("step-" + st.id, "text", st.text))}</p></a></li>`).join("")}</ol></section>
+        <ol class="steps">${H.path.steps.map((st, i) => `<li><a href="${esc(st.href)}"><h3>${i + 1}. ${esc(h("step-" + st.id, "title", st.title))}</h3><p>${esc(h("step-" + st.id, "text", st.text))}</p></a></li>`).join("")}</ol></section>
       <section class="block"><h2>${esc(h("what", "title", H.what.title))}</h2>
         <div class="what-grid">${H.what.items.map(it => `<a class="panel link-panel" href="${esc(it.href)}"><h3>${esc(h("what-" + it.id, "title", it.title))}</h3><p>${esc(h("what-" + it.id, "text", it.text))}</p></a>`).join("")}</div></section>
       <section class="block two-col"><div class="prose"><h2>${esc(h("who", "title", H.who.title))}</h2><p>${esc(h("who", "text", H.who.text))}</p></div>
@@ -301,10 +300,10 @@
     if (!pr) { $("#view").innerHTML = `<p class="empty">${t("This page is being written.")}</p>`; return; }
     const tp = (f, fb) => tc("primer", "page", f, fb);
     $("#view").innerHTML = `
-      <div class="page-head"><span class="label">${t("Start here")}</span><h1>${t("How branching stories are built")}</h1><p>${esc(tp("intro", pr.intro))}</p></div>
+      <div class="page-head"><h1>${t("How branching stories are built")}</h1><p>${esc(tp("intro", pr.intro))}</p></div>
       <div class="section-gap">
         <section class="block" style="border:0"><h2>${t("Five parts make every shape")}</h2><p class="muted" style="max-width:78ch">${t("Every pattern in this guide is a different mix of the same five parts. Learn these and every card becomes readable.")}</p></section>
-        <div class="panel-grid">${pr.parts.map((x, i) => `<article class="panel"><span class="label">${t("Part {n}", { n: i + 1 })}</span><h3>${esc(tc("primer", "part-" + x.id, "name", x.name))}</h3><div class="figure">${diagramSvg(x.diagram, x.name)}<p class="cap">${esc(tc("primer", "part-" + x.id, "caption", x.diagram && x.diagram.caption))}</p></div><p>${linkTerms(tc("primer", "part-" + x.id, "plain", x.plain))}</p><p class="muted"><b>${t("Example:")}</b> ${esc(tc("primer", "part-" + x.id, "example", x.example))}</p></article>`).join("")}</div>
+        <div class="panel-grid">${pr.parts.map((x, i) => `<article class="panel"><h3>${i + 1}. ${esc(tc("primer", "part-" + x.id, "name", x.name))}</h3><div class="figure">${diagramSvg(x.diagram, x.name)}<p class="cap">${esc(tc("primer", "part-" + x.id, "caption", x.diagram && x.diagram.caption))}</p></div><p>${linkTerms(tc("primer", "part-" + x.id, "plain", x.plain))}</p><p class="muted"><b>${t("Example:")}</b> ${esc(tc("primer", "part-" + x.id, "example", x.example))}</p></article>`).join("")}</div>
         <section class="block"><h2>${t("How to read a card")}</h2><ol class="prose" style="padding-left:24px">${(pr.howToRead || []).map((s, i) => `<li>${linkTerms(tc("primer", "read-" + i, "text", s))}</li>`).join("")}</ol></section>
         <section class="block"><h2>${t("Families")}</h2><div class="prose"><p>${linkTerms(tp("families", pr.families))}</p></div><div class="pills">${S.db.families.map(f => pill("#/patterns", famName(f))).join("")}</div></section>
         <section class="block"><h2>${t("Classification axes")}</h2><div class="prose"><p>${linkTerms(tp("axes", pr.axes))}</p></div><div class="pills">${S.db.axes.map(a => pill("#/glossary/axis-" + kebab(a.id), tc("axes", a.id, "name", a.name))).join("")}</div></section>
@@ -353,7 +352,7 @@
   }
   function viewChoose() {
     $("#view").innerHTML = `
-      <div class="page-head"><span class="label">${t("Choose a shape")}</span><h1>${t("Which shapes fit my story?")}</h1><p>${t("Answer any of these questions. Skip the ones you are unsure about. Suggestions update as you go, with the reasons for each one.")}</p></div>
+      <div class="page-head"><h1>${t("Which shapes fit my story?")}</h1><p>${t("Answer any of these questions. Skip the ones you are unsure about. Suggestions update as you go, with the reasons for each one.")}</p></div>
       <div class="section-gap">
         <form class="quiz" id="quiz">${QUIZ.map(q => `<div class="q"><fieldset><legend>${t(q.q)}</legend><div class="opts">${q.opts.map(([v, l]) => `<label><input type="radio" name="${q.id}" value="${v}" ${quiz[q.id] === v ? "checked" : ""}> ${t(l)}</label>`).join("")}<label><input type="radio" name="${q.id}" value="" ${!quiz[q.id] ? "checked" : ""}> ${t("Not sure")}</label></div></fieldset></div>`).join("")}</form>
         <section class="block"><h2>${t("Suggestions")}</h2><div id="results"></div></section>
@@ -375,7 +374,7 @@
       const w = S.works.find(x => x.id === id);
       if (!w) { location.hash = "#/works"; return; }
       $("#view").innerHTML = `
-        <div class="page-head"><a class="label" href="#/works">← ${t("Real works")}</a><h1>${esc(w.title)}</h1><p>${esc([w.creator, w.year, w.origin, w.medium].filter(Boolean).join(" · "))}</p></div>
+        <div class="page-head"><h1>${esc(w.title)}</h1><p>${esc([w.creator, w.year, w.origin, w.medium].filter(Boolean).join(" · "))}</p><p><a href="#/works">← ${t("Real works")}</a></p></div>
         <div class="section-gap" style="max-width:1100px">
           <div class="figure">${diagramSvg(w.diagram, w.title)}<p class="cap">${esc(tc("works", w.id, "caption", w.diagram && w.diagram.caption))}</p>${describe(w.diagram, null, tc("works", w.id, "caption", ""))}</div>
           <div class="prose"><p>${linkTerms(tc("works", w.id, "plain", w.plain))}</p><p><b>${t("Lesson:")}</b> ${esc(tc("works", w.id, "lesson", w.lesson))}</p></div>
@@ -385,8 +384,8 @@
       return;
     }
     $("#view").innerHTML = `
-      <div class="page-head"><span class="label">${t("Real works")}</span><h1>${t("How real works combine shapes")}</h1><p>${t("Few works use a single shape. These breakdowns show which shapes a work mixes and what a new author can learn from the mix.")}</p></div>
-      <div class="section-gap"><div class="panel-grid">${S.works.map(w => `<article class="panel"><span class="label">${esc([w.origin, w.year, w.medium].filter(Boolean).join(" · "))}</span><h3><a href="#/works/${esc(w.id)}">${esc(w.title)}</a></h3><div class="figure"><a href="#/works/${esc(w.id)}" aria-label="${esc(w.title)}">${diagramSvg(w.diagram, w.title)}</a></div><p>${esc(tc("works", w.id, "plain", w.plain))}</p><div class="pills">${(w.shapes || []).map(s => pById(s.pattern) ? pill("#/pattern/" + s.pattern, patName(pById(s.pattern))) : "").join("")}</div></article>`).join("")}</div></div>`;
+      <div class="page-head"><h1>${t("How real works combine shapes")}</h1><p>${t("Few works use a single shape. These breakdowns show which shapes a work mixes and what a new author can learn from the mix.")}</p></div>
+      <div class="section-gap"><div class="panel-grid">${S.works.map(w => `<article class="panel"><h3><a href="#/works/${esc(w.id)}">${esc(w.title)}</a></h3><p class="muted meta-line">${esc([w.origin, w.year, w.medium].filter(Boolean).join(" · "))}</p><div class="figure"><a href="#/works/${esc(w.id)}" aria-label="${esc(w.title)}">${diagramSvg(w.diagram, w.title)}</a></div><p>${esc(tc("works", w.id, "plain", w.plain))}</p><div class="pills">${(w.shapes || []).map(s => pById(s.pattern) ? pill("#/pattern/" + s.pattern, patName(pById(s.pattern))) : "").join("")}</div></article>`).join("")}</div></div>`;
   }
 
   /* ---------- Build it ---------- */
@@ -413,7 +412,7 @@
       $("#toolnote").innerHTML = `<a href="${esc(tl.url)}" target="_blank" rel="noopener">${esc(tl.name)}</a> — ${esc(tl.note)}`;
     }
     $("#view").innerHTML = `
-      <div class="page-head"><span class="label">${t("Build it")}</span><h1>${t("Build these shapes in free tools")}</h1><p>${t("Small recipes for the building blocks most shapes are made of, in six free tools. Each pattern card lists the recipes that build it. Badges say whether a recipe was run in the real tool or checked against its documentation.")}</p></div>
+      <div class="page-head"><h1>${t("Build these shapes in free tools")}</h1><p>${t("Small recipes for the building blocks most shapes are made of, in six free tools. Each pattern card lists the recipes that build it. Badges say whether a recipe was run in the real tool or checked against its documentation.")}</p></div>
       <div class="section-gap">
         <div role="tablist" class="tabs" id="tooltabs" aria-label="${esc(t("Tool"))}">${R.tools.map(x => `<button role="tab" data-tool="${esc(x.id)}">${esc(x.name)}</button>`).join("")}</div>
         <p id="toolnote" class="muted"></p>
@@ -428,22 +427,22 @@
   /* ---------- Traditions ---------- */
   function viewTraditions(id) {
     const T = S.traditions;
-    if (!T) { $("#view").innerHTML = `<div class="page-head"><span class="label">${t("Traditions")}</span><h1>${t("Story traditions from around the world")}</h1><p>${t("This page is being researched.")}</p></div>`; return; }
-    const item = x => `<article class="panel" id="trad-${esc(x.id)}"><span class="label">${esc([x.region, x.era].filter(Boolean).join(" · "))}</span><h3>${esc(x.name)}${x.original ? ` <span lang="${esc(x.originalLang || "")}" class="muted" style="font-weight:400">${esc(x.original)}</span>` : ""}</h3>
+    if (!T) { $("#view").innerHTML = `<div class="page-head"><h1>${t("Story traditions from around the world")}</h1><p>${t("This page is being researched.")}</p></div>`; return; }
+    const item = x => `<article class="panel" id="trad-${esc(x.id)}"><h3>${esc(x.name)}${x.original ? ` <span lang="${esc(x.originalLang || "")}" class="muted" style="font-weight:400">${esc(x.original)}</span>` : ""}</h3><p class="muted meta-line">${esc([x.region, x.era].filter(Boolean).join(" · "))}</p>
       ${x.diagram ? `<div class="figure">${diagramSvg(x.diagram, x.name)}<p class="cap">${esc(tc("traditions", x.id, "caption", x.diagram.caption || ""))}</p></div>` : ""}
       <p>${linkTerms(tc("traditions", x.id, "plain", x.plain))}</p>
       ${x.borrow ? `<p><b>${t("What you can borrow:")}</b> ${esc(tc("traditions", x.id, "borrow", x.borrow))}</p>` : ""}
       ${x.cautions ? `<p class="muted"><b>${t("Care:")}</b> ${esc(tc("traditions", x.id, "cautions", x.cautions))}</p>` : ""}
       ${(x.closest || []).length ? `<div class="pills">${x.closest.map(c => pById(c) ? pill("#/pattern/" + c, patName(pById(c))) : "").join("")}</div>` : ""}
       <p>${badge(x.confidence || "sourced", confLabel(x.confidence || "sourced"))} ${x.review ? badge("unverified", t("Community review advised")) : ""} ${(x.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(" · ")}</p></article>`;
-    const scene = x => `<article class="panel" id="scene-${esc(x.id)}"><span class="label">${esc(x.region || "")}</span><h3>${esc(x.language)}</h3><p>${linkTerms(tc("scenes", x.id, "plain", x.plain))}</p>
+    const scene = x => `<article class="panel" id="scene-${esc(x.id)}"><h3>${esc(x.language)}</h3>${x.region ? `<p class="muted meta-line">${esc(x.region)}</p>` : ""}<p>${linkTerms(tc("scenes", x.id, "plain", x.plain))}</p>
       ${(x.platforms || []).length ? `<p><b>${t("Tools and platforms:")}</b> ${esc(x.platforms.join(", "))}</p>` : ""}
       ${(x.communities || []).length ? `<p><b>${t("Communities:")}</b> ${esc(x.communities.join(", "))}</p>` : ""}
       ${(x.works || []).length ? `<ul>${x.works.map(w => `<li><b>${esc(w.title)}</b>${w.note ? " — " + esc(tc("scenes", x.id, "work:" + w.title, w.note)) : ""}</li>`).join("")}</ul>` : ""}
       ${(x.terms || []).length ? `<div class="table-wrap"><table class="diff"><tbody>${x.terms.map(r => `<tr><td lang="${esc(x.lang || "")}">${esc(r.term)}</td><th>${esc(tc("scenes", x.id, "term:" + r.term, r.meaning))}</th></tr>`).join("")}</tbody></table></div>` : ""}
       <p>${(x.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(" · ")}</p></article>`;
     $("#view").innerHTML = `
-      <div class="page-head"><span class="label">${t("Traditions")}</span><h1>${t("Story traditions from around the world")}</h1><p>${esc(tc("traditions", "page", "intro", T.intro))}</p></div>
+      <div class="page-head"><h1>${t("Story traditions from around the world")}</h1><p>${esc(tc("traditions", "page", "intro", T.intro))}</p></div>
       <div class="section-gap">
         <h2>${t("Older traditions with nonlinear shapes")}</h2><div class="panel-grid">${(T.items || []).map(item).join("")}</div>
         <h2>${t("Interactive fiction around the world")}</h2><div class="panel-grid">${(T.scenes || []).map(scene).join("")}</div>
@@ -455,7 +454,7 @@
   const GROUPS = [["basics", "The five parts"], ["site", "Using this guide"], ["evidence", "Evidence levels"], ["scale", "Scale"], ["families", "Families"], ["axes", "Classification axes"], ["node-kinds", "Diagram points"], ["edge-kinds", "Diagram arrows"], ["craft", "Craft terms"], ["systems", "Systems and research"], ["tools-and-genres", "Tools, forms and genres"]];
   function viewGlossary(id) {
     $("#view").innerHTML = `
-      <div class="page-head"><span class="label">${t("Glossary")}</span><h1>${t("Glossary")}</h1><p>${t("Every term used in this guide, in plain words. Dotted-underlined words on pattern cards link here.")}</p><input type="search" id="gq" placeholder="${esc(t("Search the glossary"))}" aria-label="${esc(t("Search the glossary"))}"></div>
+      <div class="page-head"><h1>${t("Glossary")}</h1><p>${t("Every term used in this guide, in plain words. Dotted-underlined words on pattern cards link here.")}</p><input type="search" id="gq" placeholder="${esc(t("Search the glossary"))}" aria-label="${esc(t("Search the glossary"))}"></div>
       <div id="gl"></div>`;
     const draw = q => {
       q = (q || "").toLowerCase();
@@ -480,7 +479,7 @@
     const accessText = a => ({ free: t("Free to read"), paywalled: t("Paywalled"), login: t("Needs login"), "print-only": t("Book or print"), broken: t("Link broken") }[a] || a || t("Not checked"));
     let f = { access: "", level: "" };
     $("#view").innerHTML = `
-      <div class="page-head"><span class="label">${t("Reading list")}</span><h1>${t("Reading list")}</h1><p>${t("Every source this guide draws on, marked by whether you can read it for free.")}</p>
+      <div class="page-head"><h1>${t("Reading list")}</h1><p>${t("Every source this guide draws on, marked by whether you can read it for free.")}</p>
       <div class="row"><select id="ra"><option value="">${t("Any access")}</option><option value="free">${t("Free to read")}</option><option value="paywalled">${t("Paywalled")}</option><option value="print-only">${t("Book or print")}</option></select>
       <select id="rl"><option value="">${t("Any level")}</option><option value="beginner">${t("Beginner")}</option><option value="intermediate">${t("Intermediate")}</option><option value="academic">${t("Academic")}</option></select></div></div>
       <div id="rlist" class="gloss"></div>`;
@@ -500,7 +499,7 @@
     const col = p => `<article class="panel"><h2>${esc(patName(p))}</h2><div class="figure">${diagramSvg(p.diagram, patName(p))}</div><p>${esc(patPlain(p))}</p>${p.cost ? `<p>${badge("cost-" + p.cost.level, costLabel(p.cost.level))}</p>` : ""}<p><a href="#/pattern/${esc(p.id)}">${t("Open the full card")}</a></p></article>`;
     const rows = S.db.axes.map(ax => { const va = (A.axes || {})[ax.id] || "—", vb = (B.axes || {})[ax.id] || "—"; return `<tr class="${va !== vb ? "differs" : ""}"><th>${esc(tc("axes", ax.id, "name", ax.name))}</th><td>${esc(t(va))}</td><td>${esc(t(vb))}</td></tr>`; }).join("");
     $("#view").innerHTML = `
-      <div class="page-head"><span class="label">${t("Compare")}</span><h1>${t("Compare two shapes")}</h1>
+      <div class="page-head"><h1>${t("Compare two shapes")}</h1>
       <div class="row"><select id="ca" aria-label="${esc(t("First shape"))}">${opts(A.id)}</select><select id="cb" aria-label="${esc(t("Second shape"))}">${opts(B.id)}</select></div></div>
       <div class="section-gap"><div class="compare">${col(A)}${col(B)}</div>
       <section class="block"><h2>${t("Where they differ")}</h2><p class="muted">${t("Highlighted rows differ.")}</p><div class="table-wrap"><table class="diff"><thead><tr><th>${t("Axis")}</th><th>${esc(patName(A))}</th><th>${esc(patName(B))}</th></tr></thead><tbody>${rows}</tbody></table></div></section></div>`;
@@ -514,7 +513,7 @@
     const issue = tpl => `https://github.com/${repo}/issues/new?template=${tpl}`;
     const credits = S.credits || [];
     $("#view").innerHTML = `
-      <div class="page-head"><span class="label">${t("Contribute")}</span><h1>${t("Help improve this guide")}</h1><p>${t("This guide grows when writers share what they know: a shape it is missing, a source, a tradition, a correction or a better translation.")}</p></div>
+      <div class="page-head"><h1>${t("Help improve this guide")}</h1><p>${t("This guide grows when writers share what they know: a shape it is missing, a source, a tradition, a correction or a better translation.")}</p></div>
       <div class="section-gap" style="max-width:1100px">
         <div class="panel-grid">
           ${S.config.googleFormUrl ? `<article class="panel"><h3>${t("Use a simple form")}</h3><p>${t("No account needed. Tell us about a shape, a source, a tradition or a mistake.")}</p><p><a class="btn" href="${esc(S.config.googleFormUrl)}" target="_blank" rel="noopener">${t("Open the form")}</a></p></article>` : ""}
@@ -534,7 +533,7 @@
   function viewAbout() {
     const A = S.config.about || {};
     $("#view").innerHTML = `
-      <div class="page-head"><span class="label">${t("About")}</span><h1>${t("About this guide")}</h1></div>
+      <div class="page-head"><h1>${t("About this guide")}</h1></div>
       <div class="section-gap prose">
         ${(A.sections || []).map(s => `<section class="block"><h2>${esc(tc("about", s.id, "title", s.title))}</h2>${(tc("about", s.id, "paragraphs", null) || s.paragraphs).map(x => `<p>${esc(x)}</p>`).join("")}</section>`).join("")}
         <section class="block"><h2>${t("License")}</h2><p>${t("Text, data and diagrams are shared under Creative Commons Attribution 4.0 (CC BY 4.0): you may copy, adapt and use them, including commercially, as long as you credit this guide. The site code and build scripts are under the MIT License.")}</p><p><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://github.com/${esc(S.config.repo)}/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a></p></section>
@@ -604,11 +603,11 @@
     const L = langs.find(l => l.code === S.lang) || langs[0];
     $("#shell-top").innerHTML = `
       <div class="wrap bar">
-        <a class="brand" href="#/">${t("Field Guide to Nonlinear Story Structures")}</a>
+        <a class="brand" href="#/" title="${esc(t("Field Guide to Nonlinear Story Structures"))}">${t("Field Guide")}</a>
         <div class="navwrap" id="navwrap">
           <nav class="sections" id="sections" aria-label="${esc(t("Sections"))}">${NAV.map(([s, href, label]) => `<a data-s="${s}" href="${href}">${t(label)}</a>`).join("")}</nav>
           <div class="tools">
-            <label class="lang"><span class="skip">${t("Colour theme")}</span><select id="theme" aria-label="${esc(t("Colour theme"))}">${[["light", "Light"], ["dark", "Dark"], ["system", "Match device"]].map(([v, l]) => `<option value="${v}" ${(store.get("theme") || "light") === v ? "selected" : ""}>${t(l)}</option>`).join("")}</select></label>
+            <button class="icon-btn" id="theme" type="button"></button>
             <label class="lang"><span class="skip">${t("Language")}</span><select id="lang" aria-label="${esc(t("Language"))}">${langs.map(l => `<option value="${esc(l.code)}" ${l.code === S.lang ? "selected" : ""}>${esc(l.name)}</option>`).join("")}</select></label>
           </div>
         </div>
@@ -619,18 +618,27 @@
     $("#shell-foot").innerHTML = `<div class="wrap"><p>${t("Text, data and diagrams: CC BY 4.0. Code: MIT.")} <a href="https://github.com/${esc(S.config.repo)}" target="_blank" rel="noopener">${t("Source on GitHub")}</a> · <a href="#/contribute">${t("Suggest a change")}</a> · <a href="#/about">${t("About")}</a></p><p>${t("Last updated {d}.", { d: esc(S.db.compiled) })}</p></div>`;
     $("#menu").onclick = e => { const open = !$("#shell-top").classList.contains("open"); $("#shell-top").classList.toggle("open", open); e.currentTarget.setAttribute("aria-expanded", open); };
     $("#lang").onchange = e => setLang(e.target.value);
-    $("#theme").onchange = e => setTheme(e.target.value);
+    $("#theme").onclick = () => { const order = ["light", "dark", "system"]; const cur = document.documentElement.getAttribute("data-theme") || "system"; setTheme(order[(order.indexOf(cur) + 1) % 3]); };
+    paintTheme();
     fitBar();
   }
   // Keep the top bar on one line: if the links and menus do not fit beside the title, fold them into the Menu.
   function fitBar() {
-    const top = $("#shell-top"), bar = $(".bar", top);
-    if (!bar) return;
-    top.classList.remove("compact");
-    const over = bar.scrollWidth > bar.clientWidth + 1;
-    top.classList.toggle("compact", over);
-    if (!over) top.classList.remove("open");
-    document.documentElement.style.setProperty("--topbar-h", top.offsetHeight + "px");
+    const top = $("#shell-top");
+    if (top) document.documentElement.style.setProperty("--topbar-h", top.offsetHeight + "px");
+  }
+  const THEME_ICON = {
+    light: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>',
+    dark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>',
+    system: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16.5V20"/></svg>'
+  };
+  function paintTheme() {
+    const b = $("#theme"); if (!b) return;
+    const cur = document.documentElement.getAttribute("data-theme") || "system";
+    const name = { light: t("Light"), dark: t("Dark"), system: t("Match device") }[cur];
+    b.innerHTML = THEME_ICON[cur];
+    b.setAttribute("aria-label", t("Colour theme") + ": " + name);
+    b.title = t("Colour theme") + ": " + name;
   }
   function closeMenu() {
     const top = $("#shell-top"); if (!top) return;
@@ -645,6 +653,7 @@
     store.set("theme", v);
     if (v === "system") document.documentElement.removeAttribute("data-theme");
     else document.documentElement.setAttribute("data-theme", v);
+    paintTheme();
   }
   async function setLang(code) {
     S.lang = code; store.set("lang", code);

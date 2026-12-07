@@ -37,7 +37,6 @@
  "Any writing cost": "任意写作成本",
  "Families": "家族",
  "All": "全部",
- "{n} patterns": "{n} 种模式",
  "No pattern matches. Clear the search or pick another family.": "没有匹配的模式。请清空搜索，或换一个家族。",
  "Close": "关闭",
  "Compare": "对比",
@@ -76,7 +75,6 @@
  "How branching stories are built": "分支故事是怎样搭起来的",
  "Five parts make every shape": "五个部件组成所有结构",
  "Every pattern in this guide is a different mix of the same five parts. Learn these and every card becomes readable.": "本指南中的每一种模式，都是同样五个部件的不同组合。学会这五个部件，每张卡片就都能看懂。",
- "Part {n}": "部件 {n}",
  "Example:": "例子：",
  "How to read a card": "如何阅读卡片",
  "Classification axes": "分类维度",
@@ -102,7 +100,6 @@
  "good for mysteries": "适合推理悬疑",
  "good for relationships": "适合人物关系",
  "good for journeys": "适合旅程",
- "Choose a shape": "选择一种结构",
  "Answer any of these questions. Skip the ones you are unsure about. Suggestions update as you go, with the reasons for each one.": "回答下面任意问题即可，不确定的可以跳过。建议会随着你的回答更新，并附上每条建议的理由。",
  "Not sure": "不确定",
  "Suggestions": "建议",
@@ -776,5 +773,6 @@
  "Colour theme": "颜色主题",
  "traditions": "种传统",
  "languages": "种语言",
- "Home": "首页"
+ "Home": "首页",
+ "Field Guide": "结构图鉴"
 }

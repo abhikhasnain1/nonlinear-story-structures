@@ -37,7 +37,6 @@
  "Any writing cost": "Cualquier costo de escritura",
  "Families": "Familias",
  "All": "Todas",
- "{n} patterns": "{n} patrones",
  "No pattern matches. Clear the search or pick another family.": "Ningún patrón coincide. Borra la búsqueda o elige otra familia.",
  "Close": "Cerrar",
  "Compare": "Comparar",
@@ -76,7 +75,6 @@
  "How branching stories are built": "Cómo se construyen las historias ramificadas",
  "Five parts make every shape": "Cinco partes forman cada forma",
  "Every pattern in this guide is a different mix of the same five parts. Learn these and every card becomes readable.": "Cada patrón de esta guía es una combinación distinta de las mismas cinco partes. Si las aprendes, podrás leer cualquier ficha.",
- "Part {n}": "Parte {n}",
  "Example:": "Ejemplo:",
  "How to read a card": "Cómo leer una ficha",
  "Classification axes": "Ejes de clasificación",
@@ -102,7 +100,6 @@
  "good for mysteries": "bueno para misterios",
  "good for relationships": "bueno para relaciones",
  "good for journeys": "bueno para viajes",
- "Choose a shape": "Elige una forma",
  "Answer any of these questions. Skip the ones you are unsure about. Suggestions update as you go, with the reasons for each one.": "Responde cualquiera de estas preguntas. Omite las que no tengas claras. Las sugerencias se actualizan a medida que respondes, con las razones de cada una.",
  "Not sure": "No estoy seguro",
  "Suggestions": "Sugerencias",
@@ -776,5 +773,6 @@
  "Colour theme": "Tema de color",
  "traditions": "tradiciones",
  "languages": "idiomas",
- "Home": "Inicio"
+ "Home": "Inicio",
+ "Field Guide": "Guía de campo"
 }
