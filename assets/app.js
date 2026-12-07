@@ -605,7 +605,7 @@
     ta.remove();
   }
   function setNav(section) {
-    $$("nav.sections a").forEach(a => a.setAttribute("aria-current", a.dataset.s === section ? "page" : "false"));
+    $$("nav.sections a, .brand").forEach(a => a.setAttribute("aria-current", a.dataset.s === section ? "page" : "false"));
     closeMenu();
   }
 
@@ -649,13 +649,13 @@
   }
 
   /* ---------- shell ---------- */
-  const NAV = [["home", "#/", "Home"], ["start", "#/start", "Start here"], ["patterns", "#/patterns", "Patterns"], ["choose", "#/choose", "Choose"], ["works", "#/works", "Real works"], ["build", "#/build", "Build it"], ["traditions", "#/traditions", "Traditions"], ["glossary", "#/glossary", "Glossary"], ["reading", "#/reading", "Reading"], ["contribute", "#/contribute", "Contribute"], ["about", "#/about", "About"]];
+  const NAV = [["start", "#/start", "Start here"], ["patterns", "#/patterns", "Patterns"], ["choose", "#/choose", "Choose"], ["works", "#/works", "Real works"], ["build", "#/build", "Build it"], ["traditions", "#/traditions", "Traditions"], ["glossary", "#/glossary", "Glossary"], ["reading", "#/reading", "Reading"], ["contribute", "#/contribute", "Contribute"], ["about", "#/about", "About"]];
   function shell() {
     const langs = S.config.languages || [{ code: "en", name: "English" }];
     const L = langs.find(l => l.code === S.lang) || langs[0];
     $("#shell-top").innerHTML = `
       <div class="wrap bar">
-        <a class="brand" href="#/" title="${esc(t("Field Guide to Nonlinear Story Structures"))}">${t("Field Guide")}</a>
+        <a class="brand" href="#/" data-s="home" title="${esc(t("Field Guide to Nonlinear Story Structures"))}">${t("Home")}</a>
         <div class="navwrap" id="navwrap">
           <nav class="sections" id="sections" aria-label="${esc(t("Sections"))}">${NAV.map(([s, href, label]) => `<a data-s="${s}" href="${href}">${t(label)}</a>`).join("")}</nav>
           <div class="tools">
