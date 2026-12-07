@@ -4591,7 +4591,8 @@
    "edge:a2>b2": "切换到 Nimal",
    "edge:b2>c2": "切换到 Dilu",
    "edge:c3>b3": "切换到 Nimal",
-   "edge:b3>a3": "切换到库马丽姨妈"
+   "edge:b3>a3": "切换到库马丽姨妈",
+   "edge:b1>c1": "切换到 Dilu"
   },
   "parallel-strands-cross-links": {
    "title": "跨越世界的信",
@@ -5806,7 +5807,8 @@
    "edge:p2>v": "计划增加",
    "edge:v>t1": "有一点筹备时打开",
    "edge:v>t2": "有更多筹备时打开",
-   "edge:v>t3": "有大量筹备时打开"
+   "edge:v>t3": "有大量筹备时打开",
+   "edge:p1>p2": "继续准备"
   },
   "grind": {
    "title": "陶轮",

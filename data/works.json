@@ -49,8 +49,8 @@
     },
     {
      "id": "boss",
-     "x": 150,
-     "y": 25,
+     "x": 138,
+     "y": 16,
      "kind": "node",
      "label": "Boss"
     },
@@ -184,8 +184,8 @@
    "nodes": [
     {
      "id": "lon",
-     "x": 25,
-     "y": 55,
+     "x": 22,
+     "y": 52,
      "kind": "hub",
      "label": "London"
     },
@@ -394,7 +394,7 @@
     },
     {
      "id": "e",
-     "x": 145,
+     "x": 151,
      "y": 90,
      "kind": "node",
      "label": "City"
@@ -533,8 +533,8 @@
    "nodes": [
     {
      "id": "box",
-     "x": 35,
-     "y": 60,
+     "x": 32,
+     "y": 54,
      "kind": "hub",
      "label": "Search box"
     },
@@ -692,8 +692,8 @@
    "nodes": [
     {
      "id": "wake",
-     "x": 20,
-     "y": 60,
+     "x": 35,
+     "y": 66,
      "kind": "start",
      "label": "Wake up"
     },
@@ -707,7 +707,7 @@
     {
      "id": "p2",
      "x": 65,
-     "y": 60,
+     "y": 57,
      "kind": "node",
      "label": "Planet"
     },
@@ -882,8 +882,8 @@
     },
     {
      "id": "body",
-     "x": 18,
-     "y": 55,
+     "x": 33,
+     "y": 67,
      "kind": "node",
      "label": "The body"
     },
@@ -932,14 +932,14 @@
     {
      "id": "trib",
      "x": 145,
-     "y": 50,
+     "y": 44,
      "kind": "gate",
      "label": "Tribunal"
     },
     {
      "id": "fort",
-     "x": 180,
-     "y": 50,
+     "x": 183,
+     "y": 41,
      "kind": "node",
      "label": "Sea Fortress"
     },
@@ -1121,14 +1121,14 @@
      "id": "b1",
      "x": 30,
      "y": 60,
-     "kind": "node",
+     "kind": "start",
      "label": "B 10:00"
     },
     {
      "id": "c1",
      "x": 30,
      "y": 95,
-     "kind": "node",
+     "kind": "start",
      "label": "C 10:00"
     },
     {
@@ -1140,8 +1140,8 @@
     },
     {
      "id": "gate",
-     "x": 100,
-     "y": 60,
+     "x": 88,
+     "y": 39,
      "kind": "gate",
      "label": "All safe"
     },
@@ -1168,8 +1168,8 @@
     },
     {
      "id": "next",
-     "x": 185,
-     "y": 60,
+     "x": 173,
+     "y": 45,
      "kind": "end",
      "label": "Next hour"
     }
@@ -1328,7 +1328,7 @@
     {
      "id": "final",
      "x": 165,
-     "y": 55,
+     "y": 67,
      "kind": "gate",
      "label": "Final run"
     },
@@ -1627,7 +1627,7 @@
    "nodes": [
     {
      "id": "s",
-     "x": 20,
+     "x": 26,
      "y": 60,
      "kind": "start",
      "label": "Scene"
@@ -1663,7 +1663,7 @@
     {
      "id": "next",
      "x": 105,
-     "y": 60,
+     "y": 45,
      "kind": "node",
      "label": "Next day"
     },
@@ -1836,8 +1836,8 @@
     },
     {
      "id": "roof",
-     "x": 160,
-     "y": 60,
+     "x": 172,
+     "y": 54,
      "kind": "hub",
      "label": "Final fight"
     },
@@ -2301,7 +2301,7 @@
     {
      "id": "vow",
      "x": 20,
-     "y": 60,
+     "y": 57,
      "kind": "start",
      "label": "King's vow"
     },
@@ -2504,7 +2504,7 @@
     {
      "id": "fin",
      "x": 135,
-     "y": 60,
+     "y": 66,
      "kind": "hub",
      "label": "Second half"
     },
@@ -2657,7 +2657,7 @@
     {
      "id": "d14",
      "x": 120,
-     "y": 60,
+     "y": 57,
      "kind": "node",
      "label": "Night 14"
     },
@@ -2840,7 +2840,7 @@
     {
      "id": "hub",
      "x": 75,
-     "y": 40,
+     "y": 31,
      "kind": "hub",
      "label": "Erlin's Eye"
     },
@@ -3477,7 +3477,7 @@
     },
     {
      "id": "grove",
-     "x": 42,
+     "x": 39,
      "y": 52,
      "kind": "node",
      "label": "Grove"
@@ -3506,7 +3506,7 @@
     {
      "id": "gate2",
      "x": 133,
-     "y": 30,
+     "y": 27,
      "kind": "gate",
      "label": "No return"
     },
@@ -3519,8 +3519,8 @@
     },
     {
      "id": "brain",
-     "x": 160,
-     "y": 55,
+     "x": 154,
+     "y": 70,
      "kind": "node",
      "label": "Elder Brain"
     },
@@ -3541,7 +3541,7 @@
     {
      "id": "end1",
      "x": 182,
-     "y": 86,
+     "y": 80,
      "kind": "end",
      "label": "Ending A"
     },
@@ -3714,14 +3714,14 @@
    "nodes": [
     {
      "id": "recall",
-     "x": 18,
-     "y": 60,
+     "x": 33,
+     "y": 54,
      "kind": "start",
      "label": "Recall"
     },
     {
      "id": "hub",
-     "x": 68,
+     "x": 77,
      "y": 60,
      "kind": "hub",
      "label": "Cascade"
@@ -3736,7 +3736,7 @@
     {
      "id": "q2",
      "x": 110,
-     "y": 25,
+     "y": 28,
      "kind": "node",
      "label": "Lead"
     },
@@ -3763,8 +3763,8 @@
     },
     {
      "id": "stress",
-     "x": 22,
-     "y": 100,
+     "x": 16,
+     "y": 106,
      "kind": "state",
      "label": "Stress"
     },
@@ -3960,8 +3960,8 @@
     },
     {
      "id": "london",
-     "x": 25,
-     "y": 55,
+     "x": 13,
+     "y": 61,
      "kind": "hub",
      "label": "London"
     },
@@ -3974,8 +3974,8 @@
     },
     {
      "id": "p2",
-     "x": 125,
-     "y": 20,
+     "x": 122,
+     "y": 26,
      "kind": "node",
      "label": "Port"
     },
@@ -4193,8 +4193,8 @@
     },
     {
      "id": "clock",
-     "x": 85,
-     "y": 60,
+     "x": 88,
+     "y": 69,
      "kind": "state",
      "label": "Fuel, terror"
     },
@@ -4221,7 +4221,7 @@
     },
     {
      "id": "legacy",
-     "x": 170,
+     "x": 179,
      "y": 60,
      "kind": "state",
      "label": "Legacy"
@@ -4400,14 +4400,14 @@
     },
     {
      "id": "tone",
-     "x": 125,
+     "x": 122,
      "y": 95,
      "kind": "state",
      "label": "Tone"
     },
     {
      "id": "next",
-     "x": 160,
+     "x": 151,
      "y": 60,
      "kind": "node",
      "label": "Next day"
@@ -4533,15 +4533,15 @@
    "nodes": [
     {
      "id": "start",
-     "x": 15,
+     "x": 24,
      "y": 60,
      "kind": "start",
      "label": "Maja gone"
     },
     {
      "id": "boat",
-     "x": 55,
-     "y": 60,
+     "x": 46,
+     "y": 45,
      "kind": "hub",
      "label": "The Boat"
     },
@@ -4554,8 +4554,8 @@
     },
     {
      "id": "issues",
-     "x": 55,
-     "y": 100,
+     "x": 67,
+     "y": 97,
      "kind": "state",
      "label": "Issues"
     },

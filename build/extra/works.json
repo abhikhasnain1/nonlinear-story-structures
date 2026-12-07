@@ -1020,14 +1020,14 @@
           "id": "b1",
           "x": 30,
           "y": 60,
-          "kind": "node",
+          "kind": "start",
           "label": "B 10:00"
         },
         {
           "id": "c1",
           "x": 30,
           "y": 95,
-          "kind": "node",
+          "kind": "start",
           "label": "C 10:00"
         },
         {

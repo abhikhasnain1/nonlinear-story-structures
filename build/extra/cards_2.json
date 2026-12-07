@@ -1548,7 +1548,8 @@
         "a2>b2": "Switch to Nimal",
         "b2>c2": "Switch to Dilu",
         "c3>b3": "Switch to Nimal",
-        "b3>a3": "Switch to Aunt Kumari"
+        "b3>a3": "Switch to Aunt Kumari",
+        "b1>c1": "Switch to Dilu"
       },
       "path": [
         "b1",

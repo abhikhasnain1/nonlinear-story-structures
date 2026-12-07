@@ -155,6 +155,21 @@ def main():
         if "plain" not in p:
             problems.append(f"{pid}: no plain-language sentence")
 
+    # 2b. Point moves that fix drawing problems (written by build/diagram_fix.js).
+    fixes = load("diagram_fixes.json", {})
+
+    def apply_fixes(key, d):
+        for nid, (x, y) in fixes.get(key, {}).items():
+            n = next((m for m in (d or {}).get("nodes", []) if m["id"] == nid), None)
+            if n is None:
+                problems.append(f"diagram fix {key}: unknown point {nid}")
+            else:
+                n["x"], n["y"] = x, y
+
+    for p in db["patterns"]:
+        apply_fixes("pattern:" + p["id"], p.get("diagram"))
+        check_diagram(p["id"] + " (after fixes)", p.get("diagram"), 5)
+
     # 3. Page data.
     out = {}
     glossary = load("glossary.json", [])
@@ -172,6 +187,7 @@ def main():
     primer = load("primer.json")
     if primer:
         for part in primer.get("parts", []):
+            apply_fixes("primer:" + part["id"], part.get("diagram"))
             check_diagram("primer " + part["id"], part.get("diagram"), 2, 10)
         for f in primer.get("firstSteps", []):
             if f["pattern"] not in ids:
@@ -193,6 +209,9 @@ def main():
         for s in w.get("shapes", []):
             if s["pattern"] not in ids:
                 problems.append(f"work {w['id']}: unknown pattern {s['pattern']}")
+    for w in works:
+        apply_fixes("work:" + w["id"], w.get("diagram"))
+        check_diagram("work " + w["id"] + " (after fixes)", w.get("diagram"), 4)
     out["works.json"] = works
 
     recipes = load("recipes.json")
@@ -231,6 +250,7 @@ def main():
     traditions = load("traditions.json")
     if traditions:
         for it in traditions.get("items", []):
+            apply_fixes("tradition:" + it["id"], it.get("diagram"))
             check_diagram("tradition " + it["id"], it.get("diagram"), 3)
             for c in it.get("closest", []):
                 if c not in ids:

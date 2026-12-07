@@ -1749,7 +1749,8 @@
         "p2>v": "Plans grow",
         "v>t1": "Opens with a little planning",
         "v>t2": "Opens with more planning",
-        "v>t3": "Opens with a lot of planning"
+        "v>t3": "Opens with a lot of planning",
+        "p1>p2": "Keep preparing"
       },
       "path": [
         "p1",

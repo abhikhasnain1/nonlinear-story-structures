@@ -9804,7 +9804,7 @@
         "nodes": [
           {
             "id": "w1",
-            "x": 170,
+            "x": 167,
             "y": 60,
             "kind": "hub"
           },
@@ -10454,8 +10454,8 @@
           },
           {
             "id": "v",
-            "x": 100,
-            "y": 58,
+            "x": 97,
+            "y": 64,
             "kind": "state"
           }
         ],
@@ -10695,7 +10695,7 @@
           {
             "id": "k",
             "x": 95,
-            "y": 60,
+            "y": 57,
             "kind": "knowledge"
           },
           {
@@ -11150,8 +11150,8 @@
         "nodes": [
           {
             "id": "s",
-            "x": 15,
-            "y": 60,
+            "x": 24,
+            "y": 54,
             "kind": "start"
           },
           {
@@ -11180,8 +11180,8 @@
           },
           {
             "id": "b2",
-            "x": 95,
-            "y": 60,
+            "x": 98,
+            "y": 57,
             "kind": "node"
           },
           {
@@ -11431,7 +11431,7 @@
           {
             "id": "h",
             "x": 60,
-            "y": 60,
+            "y": 51,
             "kind": "hub"
           },
           {
@@ -12033,8 +12033,8 @@
           },
           {
             "id": "r2",
-            "x": 125,
-            "y": 25,
+            "x": 128,
+            "y": 28,
             "kind": "node"
           },
           {
@@ -12267,8 +12267,8 @@
           },
           {
             "id": "c2b",
-            "x": 85,
-            "y": 60,
+            "x": 82,
+            "y": 63,
             "kind": "node"
           },
           {
@@ -14186,7 +14186,7 @@
           {
             "id": "c",
             "x": 60,
-            "y": 100,
+            "y": 97,
             "kind": "node"
           },
           {
@@ -14412,7 +14412,7 @@
           {
             "id": "b1",
             "x": 80,
-            "y": 105,
+            "y": 102,
             "kind": "node"
           },
           {
@@ -16313,7 +16313,7 @@
           {
             "id": "r1",
             "x": 120,
-            "y": 15,
+            "y": 18,
             "kind": "node"
           },
           {
@@ -19018,7 +19018,7 @@
           },
           {
             "id": "k2",
-            "x": 60,
+            "x": 57,
             "y": 60,
             "kind": "knowledge"
           },
@@ -20564,6 +20564,11 @@
             "kind": "choice"
           },
           {
+            "from": "b1",
+            "to": "c1",
+            "kind": "choice"
+          },
+          {
             "from": "a2",
             "to": "b2",
             "kind": "choice"
@@ -20639,7 +20644,8 @@
           "a2>b2": "Switch to Nimal",
           "b2>c2": "Switch to Dilu",
           "c3>b3": "Switch to Nimal",
-          "b3>a3": "Switch to Aunt Kumari"
+          "b3>a3": "Switch to Aunt Kumari",
+          "b1>c1": "Switch to Dilu"
         },
         "path": [
           "b1",
@@ -29853,7 +29859,7 @@
           {
             "id": "a",
             "x": 60,
-            "y": 25,
+            "y": 19,
             "kind": "node"
           },
           {
@@ -33211,6 +33217,11 @@
         "edges": [
           {
             "from": "p1",
+            "to": "p2",
+            "kind": "flow"
+          },
+          {
+            "from": "p1",
             "to": "v",
             "kind": "state-write"
           },
@@ -33265,7 +33276,8 @@
           "p2>v": "Plans grow",
           "v>t1": "Opens with a little planning",
           "v>t2": "Opens with more planning",
-          "v>t3": "Opens with a lot of planning"
+          "v>t3": "Opens with a lot of planning",
+          "p1>p2": "Keep preparing"
         },
         "path": [
           "p1",
@@ -36876,7 +36888,7 @@
           },
           {
             "id": "fb",
-            "x": 130,
+            "x": 127,
             "y": 95,
             "kind": "node",
             "label": "Frame again"
@@ -37077,8 +37089,8 @@
           },
           {
             "id": "s1",
-            "x": 60,
-            "y": 25,
+            "x": 57,
+            "y": 40,
             "kind": "node",
             "label": "Story 1"
           },
@@ -37305,7 +37317,7 @@
         "nodes": [
           {
             "id": "s",
-            "x": 15,
+            "x": 18,
             "y": 60,
             "kind": "start",
             "label": "Charge"
@@ -37606,8 +37618,8 @@
           },
           {
             "id": "e",
-            "x": 180,
-            "y": 90,
+            "x": 183,
+            "y": 87,
             "kind": "end",
             "label": "Both re-read"
           }
@@ -38046,7 +38058,7 @@
           },
           {
             "id": "q",
-            "x": 120,
+            "x": 123,
             "y": 60,
             "kind": "hub",
             "label": "Question"
@@ -38276,7 +38288,7 @@
           },
           {
             "id": "t3",
-            "x": 120,
+            "x": 117,
             "y": 30,
             "kind": "player-a",
             "label": "Line 3"
@@ -38502,8 +38514,8 @@
           },
           {
             "id": "s1",
-            "x": 40,
-            "y": 75,
+            "x": 49,
+            "y": 72,
             "kind": "node",
             "label": "New intrigue"
           },
@@ -38719,15 +38731,15 @@
           },
           {
             "id": "p",
-            "x": 55,
-            "y": 60,
+            "x": 58,
+            "y": 54,
             "kind": "pool",
             "label": "Repertoire"
           },
           {
             "id": "e1",
             "x": 105,
-            "y": 20,
+            "y": 23,
             "kind": "node",
             "label": "Episode 1"
           },
@@ -38747,8 +38759,8 @@
           },
           {
             "id": "n",
-            "x": 160,
-            "y": 60,
+            "x": 154,
+            "y": 63,
             "kind": "end",
             "label": "Night ends"
           }
@@ -38944,14 +38956,14 @@
           {
             "id": "a",
             "x": 15,
-            "y": 60,
+            "y": 57,
             "kind": "start",
             "label": "Audience"
           },
           {
             "id": "k1",
-            "x": 55,
-            "y": 20,
+            "x": 67,
+            "y": 35,
             "kind": "knowledge",
             "label": "Prompt 1"
           },
@@ -39226,8 +39238,8 @@
           },
           {
             "id": "e",
-            "x": 185,
-            "y": 60,
+            "x": 188,
+            "y": 57,
             "kind": "end",
             "label": "Full picture"
           }
@@ -39680,8 +39692,8 @@
           },
           {
             "id": "t2",
-            "x": 135,
-            "y": 75,
+            "x": 132,
+            "y": 66,
             "kind": "node",
             "label": "Turn B"
           },

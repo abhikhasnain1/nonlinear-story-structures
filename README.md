@@ -44,7 +44,14 @@ python build/build.py patterns.json
 python build/assemble.py
 python build/export_csv.py patterns.json patterns.csv
 python build/passcheck.py
+node build/diagram_fix.js      # nudges points to remove drawing problems (writes build/extra/diagram_fixes.json)
+python build/assemble.py       # again, to apply those moves
+node build/diagram_audit.js    # every diagram, in every language: labels over lines/points/text, lines through points
 ```
+
+`assets/diagram.js` places each label where it collides least with lines, points and other labels, and draws a
+thin background-coloured outline (halo) behind all diagram text. `diagram_audit.js` runs that same code, so what it
+reports is what the page draws.
 
 `build.py` and `assemble.py` refuse to write if something breaks a rule: an unknown family, axis value, source or
 pattern; a diagram edge pointing at a missing point; points closer than 14 units or outside the 200 × 120 box; a

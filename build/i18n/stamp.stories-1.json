@@ -1804,6 +1804,7 @@
  "samples/braided-plot/edge:b2>c2": "Switch to Dilu",
  "samples/braided-plot/edge:c3>b3": "Switch to Nimal",
  "samples/braided-plot/edge:b3>a3": "Switch to Aunt Kumari",
+ "samples/braided-plot/edge:b1>c1": "Switch to Dilu",
  "samples/parallel-strands-cross-links/title": "Letters Across the World",
  "samples/parallel-strands-cross-links/setting": "Two pen friends, one in Ulaanbaatar, Mongolia, one in Valparaíso, Chile",
  "samples/parallel-strands-cross-links/node:a1": "Saraa writes: it is minus thirty here. I am learning Spanish from a library book.",

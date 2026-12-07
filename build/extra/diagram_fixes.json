@@ -1,0 +1,364 @@
+{
+ "pattern:web-ring": {
+  "w1": [
+   167,
+   60
+  ]
+ },
+ "pattern:carousel": {
+  "v": [
+   97,
+   64
+  ]
+ },
+ "pattern:knowledge-gated-time-loop": {
+  "k": [
+   95,
+   57
+  ]
+ },
+ "pattern:timed-schedule-loop": {
+  "s": [
+   24,
+   54
+  ],
+  "b2": [
+   98,
+   57
+  ]
+ },
+ "pattern:collective-rule-loop": {
+  "h": [
+   60,
+   51
+  ]
+ },
+ "pattern:roguelite-narrative-loop": {
+  "r2": [
+   128,
+   28
+  ]
+ },
+ "pattern:re-encounter-loop": {
+  "c2b": [
+   82,
+   63
+  ]
+ },
+ "pattern:tangle": {
+  "c": [
+   60,
+   97
+  ]
+ },
+ "pattern:neighborhood": {
+  "b1": [
+   80,
+   102
+  ]
+ },
+ "pattern:salience-based": {
+  "r1": [
+   120,
+   18
+  ]
+ },
+ "pattern:cloze-deduction-board": {
+  "k2": [
+   57,
+   60
+  ]
+ },
+ "pattern:in-fiction-memory": {
+  "a": [
+   60,
+   19
+  ]
+ },
+ "pattern:nested-frame-tale": {
+  "fb": [
+   127,
+   95
+  ]
+ },
+ "pattern:argument-by-story": {
+  "s1": [
+   57,
+   40
+  ]
+ },
+ "pattern:story-duel-countdown": {
+  "s": [
+   18,
+   60
+  ]
+ },
+ "pattern:present-past-connection": {
+  "e": [
+   183,
+   87
+  ]
+ },
+ "pattern:open-question-ending": {
+  "q": [
+   123,
+   60
+  ]
+ },
+ "pattern:responder-line": {
+  "t3": [
+   117,
+   30
+  ]
+ },
+ "pattern:canon-preserving-side-story": {
+  "s1": [
+   49,
+   72
+  ]
+ },
+ "pattern:sponsor-chosen-episode": {
+  "p": [
+   58,
+   54
+  ],
+  "e1": [
+   105,
+   23
+  ],
+  "n": [
+   154,
+   63
+  ]
+ },
+ "pattern:three-prompt-story": {
+  "a": [
+   15,
+   57
+  ],
+  "k1": [
+   67,
+   35
+  ]
+ },
+ "pattern:paired-editions": {
+  "e": [
+   188,
+   57
+  ]
+ },
+ "pattern:four-beat-turn": {
+  "t2": [
+   132,
+   66
+  ]
+ },
+ "work:hades": {
+  "boss": [
+   138,
+   16
+  ]
+ },
+ "work:fallen-london": {
+  "lon": [
+   22,
+   52
+  ]
+ },
+ "work:80-days": {
+  "e": [
+   151,
+   90
+  ]
+ },
+ "work:her-story": {
+  "box": [
+   32,
+   54
+  ]
+ },
+ "work:outer-wilds": {
+  "wake": [
+   35,
+   66
+  ],
+  "p2": [
+   65,
+   57
+  ]
+ },
+ "work:disco-elysium": {
+  "body": [
+   33,
+   67
+  ],
+  "trib": [
+   145,
+   44
+  ],
+  "fort": [
+   183,
+   41
+  ]
+ },
+ "work:428-shibuya-scramble": {
+  "gate": [
+   88,
+   39
+  ],
+  "next": [
+   173,
+   45
+  ]
+ },
+ "work:mass-effect-2": {
+  "final": [
+   165,
+   67
+  ]
+ },
+ "work:depression-quest": {
+  "s": [
+   26,
+   60
+  ],
+  "next": [
+   105,
+   45
+  ]
+ },
+ "work:a-way-out": {
+  "roof": [
+   172,
+   54
+  ]
+ },
+ "work:one-thousand-and-one-nights": {
+  "vow": [
+   20,
+   57
+  ]
+ },
+ "work:the-invisible-guardian": {
+  "fin": [
+   135,
+   66
+  ]
+ },
+ "work:coffee-talk": {
+  "d14": [
+   120,
+   57
+  ]
+ },
+ "work:citizen-sleeper": {
+  "hub": [
+   75,
+   31
+  ]
+ },
+ "work:baldurs-gate-3": {
+  "grove": [
+   39,
+   52
+  ],
+  "gate2": [
+   133,
+   27
+  ],
+  "brain": [
+   154,
+   70
+  ],
+  "end1": [
+   182,
+   80
+  ]
+ },
+ "work:zero-parades": {
+  "recall": [
+   33,
+   54
+  ],
+  "hub": [
+   77,
+   60
+  ],
+  "q2": [
+   110,
+   28
+  ],
+  "stress": [
+   16,
+   106
+  ]
+ },
+ "work:sunless-sea": {
+  "london": [
+   13,
+   61
+  ],
+  "p2": [
+   122,
+   26
+  ]
+ },
+ "work:sunless-skies": {
+  "clock": [
+   88,
+   69
+  ],
+  "legacy": [
+   179,
+   60
+  ]
+ },
+ "work:mutazione": {
+  "tone": [
+   122,
+   95
+  ],
+  "next": [
+   151,
+   60
+  ]
+ },
+ "work:saltsea-chronicles": {
+  "start": [
+   24,
+   60
+  ],
+  "boat": [
+   46,
+   45
+  ],
+  "issues": [
+   67,
+   97
+  ]
+ },
+ "tradition:book-of-sindibad": {
+  "s": [
+   18,
+   60
+  ]
+ },
+ "tradition:cordel-pelejas": {
+  "a1": [
+   25,
+   28
+  ]
+ },
+ "tradition:dictionary-of-the-khazars": {
+  "g": [
+   100,
+   19
+  ]
+ },
+ "tradition:maqama": {
+  "r": [
+   153,
+   60
+  ]
+ }
+}

@@ -348,7 +348,7 @@ P("braided-plot", "Braided plot (parallel tracks with switches)", "multi-protago
   "br=low rm=constant st=none rv=partial tr=yes sel=player-link gt=none cy=acyclic pv=multi-protagonist pl=one ctl=authored sz=medium ia=external-exploratory",
   "sourced",
   D("a1:40,25 a2:85,25 a3:130,25 a4:175,25,e b1:40,60,s b2:85,60 b3:130,60 b4:175,60,e c1:40,95 c2:85,95 c3:130,95 c4:175,95,e",
-    "a1-a2 a2-a3 a3-a4 b1-b2 b2-b3 b3-b4 c1-c2 c2-c3 c3-c4 b1-a1:c a2-b2:c b2-c2:c c3-b3:c b3-a3:c",
+    "a1-a2 a2-a3 a3-a4 b1-b2 b2-b3 b3-b4 c1-c2 c2-c3 c3-c4 b1-a1:c b1-c1:c a2-b2:c b2-c2:c c3-b3:c b3-a3:c",
     "Three character lanes on one timeline; vertical choice arrows switch viewpoint at the same moment without changing events."),
   aliases="Track-switching | Braided narrative | Parallel tracks",
   twoPlayer="Give each player a lane; switches become moments where one player can watch or step into the other's lane.")

@@ -1104,7 +1104,8 @@
    "edge:p2>v": "Plans grow",
    "edge:v>t1": "Opens with a little planning",
    "edge:v>t2": "Opens with more planning",
-   "edge:v>t3": "Opens with a lot of planning"
+   "edge:v>t3": "Opens with a lot of planning",
+   "edge:p1>p2": "Keep preparing"
   },
   "grind": {
    "title": "The Potter's Wheel",

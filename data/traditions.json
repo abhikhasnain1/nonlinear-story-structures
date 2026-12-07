@@ -414,7 +414,7 @@
     "nodes": [
      {
       "id": "s",
-      "x": 15,
+      "x": 18,
       "y": 60,
       "kind": "start",
       "label": "Accusation"
@@ -1612,7 +1612,7 @@
      {
       "id": "a1",
       "x": 25,
-      "y": 25,
+      "y": 28,
       "kind": "player-a",
       "label": "Poet 1"
      },
@@ -1879,7 +1879,7 @@
      {
       "id": "g",
       "x": 100,
-      "y": 25,
+      "y": 19,
       "kind": "node",
       "label": "Book 2"
      },
@@ -2163,7 +2163,7 @@
      },
      {
       "id": "r",
-      "x": 165,
+      "x": 153,
       "y": 60,
       "kind": "state",
       "label": "Same rogue"

@@ -999,6 +999,7 @@
  "samples/midnight-staircase/edge:v>t1": "Opens with a little planning",
  "samples/midnight-staircase/edge:v>t2": "Opens with more planning",
  "samples/midnight-staircase/edge:v>t3": "Opens with a lot of planning",
+ "samples/midnight-staircase/edge:p1>p2": "Keep preparing",
  "samples/grind/title": "The Potter's Wheel",
  "samples/grind/setting": "A pottery workshop in Jingdezhen, China",
  "samples/grind/node:s": "Xiaoyu joins a pottery workshop as a new student.",

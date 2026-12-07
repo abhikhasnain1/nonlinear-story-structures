@@ -376,7 +376,7 @@ P("midnight-staircase", "Midnight Staircase (accumulator)", "building-blocks", "
   "br=low rm=constant st=core rv=one-way tr=no sel=player-pick-gated gt=quality rp=usually cy=cycles ps=within-run pv=single pl=one ctl=authored sz=small",
   "sourced",
   D("p1:30,30,s p2:30,90 v:80,60,v t1:130,95,g t2:150,60,g t3:170,25,g",
-    "p1-v:w p2-v:w v-t1:R v-t2:R v-t3:R",
+    "p1-p2 p1-v:w p2-v:w v-t1:R v-t2:R v-t3:R",
     "Preparation fills the accumulator; the targets climb a staircase of thresholds, and the player picks when to step off."),
   aliases="Midnight Buffet | Accumulator gate")
 

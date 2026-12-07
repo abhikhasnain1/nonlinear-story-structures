@@ -1104,7 +1104,8 @@
    "edge:p2>v": "Los planes crecen",
    "edge:v>t1": "Se abre con un poco de planificación",
    "edge:v>t2": "Se abre con más planificación",
-   "edge:v>t3": "Se abre con mucha planificación"
+   "edge:v>t3": "Se abre con mucha planificación",
+   "edge:p1>p2": "Seguir preparando"
   },
   "grind": {
    "title": "El torno del alfarero",
