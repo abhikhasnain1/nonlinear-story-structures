@@ -6437,12 +6437,15 @@
    "role:hidden-story": "La historia de un pueblo antiguo yace en ruinas por los planetas, y el jugador la lee en cualquier orden."
   },
   "disco-elysium": {
-   "plain": "Disco Elysium es un juego de rol de detectives ambientado en un barrio pobre de una ciudad. La mayor parte del juego es conversación. Las 24 habilidades del detective le hablan como voces interiores, y las tiradas de dados contra esas habilidades deciden muchos resultados de los diálogos.",
-   "lesson": "Deja que las propias habilidades del personaje hablen dentro del diálogo, y deja claro qué fracasos se pueden arreglar más tarde y cuáles son definitivos.",
-   "caption": "Una voz de habilidad interviene solo si tu habilidad es lo bastante alta. Las pruebas blancas se pueden reintentar más tarde; las rojas ocurren una vez.",
-   "role:passive-skill-voices": "Si una habilidad es lo bastante alta, su voz se une a la conversación sin que el jugador haga nada y puede añadir respuestas nuevas.",
-   "role:retryable-and-one-shot-checks": "Las pruebas blancas se pueden reintentar cuando mejora la habilidad; las rojas solo dan una tirada.",
-   "role:open-map": "El jugador camina libremente por el distrito y elige qué pistas y qué personas seguir."
+   "plain": "Disco Elysium es un juego de rol de detectives ambientado en Martinaise, un barrio pobre de una ciudad. Casi no hay combate: la conversación es la forma principal de jugar. Las 24 habilidades del detective le hablan como voces interiores, y las tiradas de dados contra esas habilidades deciden muchos resultados. El jugador camina libremente por el barrio, el tiempo avanza sobre todo cuando el detective habla o lee, y el caso desemboca en un enfrentamiento violento (el tribunal) y en un encuentro final con el asesino.",
+   "lesson": "Si la conversación es la forma principal de jugar, deja que las propias habilidades del protagonista hablen como personajes, da a algunos fracasos una segunda oportunidad y a otros ninguna, y haz que muchas pistas abiertas lleguen a unos pocos grandes sucesos compartidos.",
+   "caption": "El detective explora el barrio día tras día; las voces de las habilidades y las tiradas de dados dan forma a cada conversación, y todos los caminos se encuentran en el tribunal, la Fortaleza Marina y la evaluación final.",
+   "role:passive-skill-voices": "Las 24 habilidades, en cuatro grupos (Intelecto, Psique, Físico y Motricidad), hablan dentro de las conversaciones cuando su nivel es lo bastante alto, sin que el jugador haga nada, y pueden ofrecer respuestas nuevas.",
+   "role:retryable-and-one-shot-checks": "Las pruebas blancas se pueden volver a intentar cuando la habilidad mejora o la situación cambia; las rojas dan una sola tirada, y un fracaso se queda en la historia.",
+   "role:open-map": "El jugador se mueve libremente por el barrio y elige qué personas y qué pistas seguir; además del caso principal hay varios casos más que aceptar.",
+   "role:simple-faust": "En el Gabinete de Pensamientos (Thought Cabinet) el jugador toma una idea de una conversación y la deja madurar con el tiempo de juego; el pensamiento terminado da una ventaja que también puede traer una desventaja.",
+   "role:branch-and-bottleneck": "Vaya como vaya la investigación, la historia llega a los mismos grandes sucesos: el tribunal entre el sindicato y los mercenarios y, después, el viaje a la Fortaleza Marina para encontrar al asesino.",
+   "role:delayed-branching": "Las acciones anteriores deciden cuántas personas mueren en el tribunal y quién es después el compañero del detective, y la conversación final con su antigua escuadra de policía repasa todo el caso."
   },
   "428-shibuya-scramble": {
    "plain": "428 sigue a cinco personas en la misma zona de Tokio durante diez horas de un mismo día. El tiempo está dividido en bloques de una hora. El jugador pasa de una historia a otra entre las cinco, y una elección en una historia puede bloquear o salvar otra.",
@@ -6520,6 +6523,94 @@
    "role:vignette-structure": "El juego se divide en 14 noches, cada una una escena corta, y el orden de las noches es fijo.",
    "role:parallel-threads": "Varios clientes tienen cada uno su propia historia, y sus visitas se mezclan a lo largo de las noches.",
    "role:gating": "Servir la bebida que necesita un cliente abre más de su historia; equivocarse en noches clave cierra su mejor final."
+  },
+  "citizen-sleeper": {
+   "plain": "Citizen Sleeper es un juego de rol ambientado en Erlin's Eye, una estación espacial. Juegas como un Sleeper, una mente humana en un cuerpo robótico que se va deteriorando poco a poco. Cada día, llamado ciclo, tiras dados y los gastas en acciones en distintos lugares de la estación. La historia no es una sola trama principal: es un conjunto de líneas argumentales, llamadas Drives (impulsos), que sigues con distintas personas, y varias de ellas pueden llevar a un final.",
+   "lesson": "Dale a cada línea argumental su propio reloj de progreso visible y haz que el jugador pague un pequeño costo diario para avanzarla, para que elegir qué historia seguir se convierta en la decisión principal.",
+   "caption": "En cada ciclo tiras dados y los gastas en la estación; el gasto llena relojes que hacen avanzar los Drives, y algunos Drives abren una salida hacia un final.",
+   "role:hub-and-spoke": "La estación es el único lugar al que siempre vuelves; todas las líneas argumentales empiezan en ella y regresan a ella.",
+   "role:parallel-threads": "Los Drives son líneas argumentales separadas, y haces avanzar cada una paso a paso, en el orden que elijas.",
+   "role:questicle": "Los relojes de progreso se llenan al gastar dados o al pasar los ciclos, y un reloj lleno abre la siguiente parte de una línea argumental.",
+   "role:cost-element": "Cada acción cuesta un dado, y tu cuerpo necesita una droga llamada estabilizador, así que tienes que ganar dinero antes de poder seguir la historia.",
+   "role:final-choice-fork": "Algunas líneas argumentales terminan con una elección, por ejemplo marcharse de la estación; aceptarla termina el juego, y rechazarla te deja seguir jugando."
+  },
+  "citizen-sleeper-2-starward-vector": {
+   "plain": "Citizen Sleeper 2 sigue a un Sleeper que escapa de un jefe de banda, Laine, y huye por un cinturón de asteroides en una nave robada llamada the Rig. Vuelas entre pequeñas estaciones en un mapa, y cada parada tiene unas pocas personas y uno o dos trabajos, llamados contratos. Un contrato es una misión corta, como un episodio de una serie de televisión, que haces con hasta dos miembros de la tripulación. Laine te persigue, así que no puedes quedarte mucho tiempo en un mismo sitio, y el juego tiene varios finales.",
+   "lesson": "Si quieres una historia de viaje, ata cada lugar a un episodio corto e independiente y pon a un perseguidor con un reloj, para que el jugador siempre tenga un motivo para marcharse.",
+   "caption": "Desde la nave vuelas entre estaciones o sales a cumplir un contrato y regresas; el estrés y el reloj de Laine se leen cada vez que vuelves.",
+   "role:travel-graph-resource-clock": "El cinturón es un mapa de estaciones, y volar entre ellas cuesta combustible, así que adónde ir después también es una cuestión de provisiones.",
+   "role:hub-and-spoke": "La nave es tu hogar: la dejas para cumplir un contrato y vuelves a ella, y la tripulación cambia a medida que la gente se une y se va.",
+   "role:knobbly-square": "Cada contrato es un episodio independiente que dura varios ciclos y cuesta provisiones en cada ciclo; tiene su propio medidor de estrés, y el trabajo fracasa si ese medidor se llena.",
+   "role:simple-faust": "La acción Forzar (Push) te deja aceptar estrés a cambio de una tirada mejor, y demasiado estrés daña tus dados.",
+   "role:menace": "La persecución de Laine es un reloj que no deja de subir mientras te quedas quieto, así que la amenaza te empuja a seguir moviéndote."
+  },
+  "esoteric-ebb": {
+   "plain": "Esoteric Ebb es un juego de rol en el que eres un clérigo en la ciudad fantástica de Norvik. Una tienda de té ha explotado y tienes cinco días para averiguar por qué antes de las primeras elecciones de la ciudad. Exploras la ciudad, hablas con la gente y aceptas misiones en el orden que quieras, mientras tus seis atributos hablan como voces interiores que discuten entre sí. Las tiradas de dados en las conversaciones deciden muchos resultados, y la investigación lleva a un enfrentamiento final y a la votación.",
+   "lesson": "Deja que los atributos de un personaje hablen como voces, y un simple plazo con misiones libres dentro seguirá sintiéndose personal, porque cada configuración del personaje oye una historia distinta.",
+   "caption": "Sales de la morgue a la ciudad y aceptas misiones en cualquier orden; las tiradas de dados leen las voces de tus atributos, y cuando se acaban los días la historia pasa al enfrentamiento final y a la votación.",
+   "role:passive-skill-voices": "Cada uno de tus seis atributos es una voz con sus propias opiniones, y las voces interrumpen las conversaciones, así que tu configuración cambia cómo piensa y habla el protagonista.",
+   "role:parallel-threads": "Las misiones de la ciudad son abiertas y puedes seguirlas en cualquier orden durante los cinco días.",
+   "role:alternative-nodes": "El tiempo avanza a medida que actúas, y algunos lugares, personas y sucesos solo están ahí a ciertas horas o ciertos días.",
+   "role:delayed-consequence-callback": "Cuando terminas una rama importante de una misión, tus atributos discuten lo que significó y eliges un punto de vista, que te da una dote permanente.",
+   "role:funnel": "Pases como pases los días, la historia se estrecha hacia las elecciones al final del quinto día."
+  },
+  "baldurs-gate-3": {
+   "plain": "Baldur's Gate 3 es un juego de rol basado en Dungeons & Dragons. La historia tiene tres actos, y cada acto es una gran zona que el jugador explora libremente. El juego avisa al jugador antes de que termine cada acto, porque algunos lugares y misiones se cierran a partir de ese momento. Entre combates, el grupo descansa en un campamento, donde los compañeros hablan, reaccionan a las decisiones del jugador y se acercan a él o se marchan.",
+   "lesson": "Dale a cada acto un límite claro y avisa al jugador antes de que se cierre, y dale una base segura donde los personajes reaccionen a lo que acaba de pasar.",
+   "caption": "Tres actos abiertos se unen por compuertas de un solo sentido; desde cualquier acto el grupo vuelve al campamento, donde se registra la aprobación, y la aprobación y las decisiones anteriores dan forma a la elección final.",
+   "role:open-acts-one-way-gates": "El acto 1 (la naturaleza salvaje), el acto 2 (las tierras malditas) y el acto 3 (la ciudad de Baldur's Gate) son zonas abiertas, y el juego muestra un aviso antes de un punto sin retorno que puede cerrar lugares y misiones anteriores.",
+   "role:hub-and-spoke": "Un descanso largo siempre devuelve al grupo al campamento, el lugar donde hablan los compañeros y ocurren muchas escenas personales, antes de que el jugador vuelva a salir.",
+   "role:delayed-branching": "Cada compañero tiene una puntuación de aprobación que las decisiones suben o bajan; una puntuación muy baja hace que el compañero se vaya, y algunos romances y pasos de misiones personales necesitan una puntuación alta.",
+   "role:branch-and-bottleneck": "El guionista principal describe la trama como una telaraña con el final en el centro; muchos caminos por cada acto llevan a los mismos sucesos principales, y en el acto 3 se juntan las decisiones anteriores.",
+   "role:final-choice-fork": "En el desenlace el jugador decide qué hacer con el Cerebro Antiguo (Elder Brain), por ejemplo destruirlo o gobernar o servir a través de él, y esa decisión divide los finales."
+  },
+  "zero-parades": {
+   "plain": "Zero Parades es un juego de rol de espías del estudio que creó Disco Elysium. Salió en PC en mayo de 2026; un Director's Cut llegó a finales de 2026. El jugador es Hershel Wilk, nombre en clave CASCADE, un espía al que envían de vuelta a la ciudad portuaria de Portofiro. Los problemas se resuelven con pruebas de habilidad y dados, no con combate, y las reseñas describen la historia como una red de misiones alrededor del protagonista que preparan una misión final.",
+   "lesson": "Haz que forzar el éxito cueste un recurso que el jugador pueda ver, para que cada tirada arriesgada sea una decisión real sobre lo que el jugador puede permitirse perder.",
+   "caption": "Las pistas por la ciudad preparan la misión final y el equipo para ella; forzar una tirada añade estrés, y la evaluación del supervisor cierra la historia.",
+   "role:passive-skill-voices": "Según las reseñas, las habilidades (quince, en tres facultades: Acción, Relación e Intelecto) hablan como voces en la cabeza del espía y se unen a las conversaciones.",
+   "role:simple-faust": "El jugador puede esforzarse para añadir un dado extra a una tirada difícil, pero eso sube la Fatiga, la Ansiedad o el Delirio, y un medidor lleno baja una habilidad.",
+   "role:any-order-collection-gate": "Una reseña describe las misiones y los personajes de la ciudad como llaves de la misión final, y cerca del final el jugador elige quién se une a esa misión, sabiendo que puede morir.",
+   "role:delayed-branching": "Al final, el supervisor del espía juzga la misión, y el resultado depende de las decisiones anteriores del jugador, sobre todo de lo que le pasó a una persona clave."
+  },
+  "sunless-sea": {
+   "plain": "Sunless Sea es un juego sobre el capitán de un barco de vapor en un oscuro mar subterráneo, en el mismo mundo que Fallen London. El jugador navega desde Londres hasta islas y puertos, y cada lugar guarda sus propias historias cortas, contadas como cartas de texto con opciones. El combustible, la comida y el terror de la tripulación se van agotando mientras el barco viaja. Lo más probable es que el capitán muera, y un nuevo capitán puede continuar con parte de lo que dejó el anterior.",
+   "lesson": "Coloca historias cortas en lugares fijos y deja que un recurso que se agota decida hasta dónde puede llegar el jugador, para que la propia ruta se convierta en su historia.",
+   "caption": "Los viajes salen de Londres hacia puertos que ofrecen storylets; viajar gasta combustible y comida y sube el terror, y el heredero de un capitán muerto vuelve a empezar desde Londres.",
+   "role:quality-based-narrative": "Las historias de cada puerto son pequeños fragmentos narrativos que se abren cuando el capitán tiene los objetos, las habilidades o el progreso de historia adecuados, y muchas necesitan varias visitas.",
+   "role:travel-graph-resource-clock": "Cada viaje entre puertos gasta combustible y comida y sube el terror, así que el mapa del mar funciona como un conjunto de rutas que cuestan algo cada una.",
+   "role:fires-in-the-desert": "Cada isla es un grupo independiente de historias, y el jugador decide la ruta entre ellas a través del agua oscura.",
+   "role:hub-and-spoke": "Londres es el puerto base: los viajes salen de allí hacia las islas y vuelven para descansar, comerciar y repostar.",
+   "role:parallel-threads": "Cada oficial que contratas lleva una historia personal, y haces avanzar cada una a tu propio ritmo mientras navegas.",
+   "role:re-encounter-loop": "Cuando un capitán muere, el siguiente empieza de nuevo, pero puede heredar dinero, una casa, reliquias familiares o el mapa del capitán anterior."
+  },
+  "sunless-skies": {
+   "plain": "Sunless Skies es la secuela de Sunless Sea, ambientada diez años después. Ahora el capitán pilota una locomotora espacial entre puertos de cuatro regiones de un cielo extraño. Las historias vuelven a ser pequeños storylets en cada puerto, y el combustible, las provisiones y el terror de la tripulación limitan cada viaje. Cuando un capitán muere, un sucesor puede heredar gran parte de lo que tenía, y algunas historias terminadas siguen terminadas.",
+   "lesson": "Si la muerte reinicia el juego, decide con claridad qué conserva el siguiente personaje y qué se reinicia, porque esa decisión determina cómo viven los jugadores el fracaso.",
+   "caption": "El capitán viaja entre cuatro regiones mientras se acumulan el combustible gastado y el terror; la muerte deja un legado con el que empieza el siguiente capitán.",
+   "role:quality-based-narrative": "Las historias de los puertos, las misiones de los oficiales y el pasado del capitán son fragmentos narrativos que se abren según las cualidades del capitán, construidos sobre el sistema StoryNexus de Failbetter.",
+   "role:travel-graph-resource-clock": "El combustible y las provisiones bajan en cada viaje, y el terror sube; con 100 de terror el capitán puede morir, y si sobrevive sus pesadillas empeoran.",
+   "role:parallel-threads": "Cada oficial que contratas tiene una misión personal, así que varias historias pequeñas avanzan en paralelo durante el juego.",
+   "role:re-encounter-loop": "En el modo Legado (Legacy) el siguiente capitán recibe la mitad del dinero, la nave, el banco y parte de la experiencia, mientras que el mapa se reordena y hay que descubrirlo de nuevo."
+  },
+  "mutazione": {
+   "plain": "Mutazione es un juego de aventuras sobre Kai, que pasa una semana de verano en una isla extraña con su abuelo enfermo. La historia avanza día a día, y cada parte del día tiene una conversación principal que tiene que ocurrir. A su alrededor, el jugador elige a qué vecinos visitar y qué historias secundarias seguir, y cultiva pequeños jardines musicales. El final es el mismo para todos; la guionista llama a este diseño «múltiples nudos» (multiple middles).",
+   "lesson": "Puedes dar a los jugadores libertad sobre dónde mirar y cómo hablar manteniendo un solo final, lo que ayuda cuando la historia trata temas difíciles como la muerte.",
+   "caption": "En cada momento del día las tramas secundarias son opcionales y la trama A es obligatoria; terminarla hace avanzar el día, y todos los días llevan a un solo final.",
+   "role:phasing": "Cada día se divide en momentos; terminar la conversación principal hace avanzar el tiempo, y las conversaciones que te saltaste desaparecen.",
+   "role:parallel-threads": "Las tramas principales, secundarias y pequeñas sobre los vecinos funcionan como una telenovela, y tú eliges cuáles seguir.",
+   "role:concurrent-nodes": "En un mismo momento del día hay muchos vecinos y un jardín disponibles a la vez, y tú decides adónde ir primero.",
+   "role:expressive-choice-spine": "Las opciones de diálogo cambian el tono de Kai y lo que descubres, pero todas las conversaciones llegan al mismo punto.",
+   "role:funnel": "Todos los nudos distintos llevan a un único final fijo, sostenido por las propias palabras de los personajes."
+  },
+  "saltsea-chronicles": {
+   "plain": "Saltsea Chronicles es un juego de aventuras ambientado en un mundo inundado, donde el jugador guía a toda la tripulación de un barco que busca a su capitana desaparecida. La historia se cuenta en capítulos. En cada capítulo el jugador elige qué isla visitar y qué miembro de la tripulación acompaña al personaje principal, y luego vuelve al barco. Todos los jugadores comparten el misterio central, pero cada tripulación recorre su propio camino a través de él.",
+   "lesson": "Deja que el jugador elija la ruta y los acompañantes manteniendo un único misterio compartido, y dale a cada personaje una base donde todavía pueda crecer.",
+   "caption": "Cada capítulo sale del barco hacia una isla elegida con un compañero elegido y vuelve; las pistas y los conflictos de la tripulación se acumulan hacia un solo final.",
+   "role:hub-and-spoke": "El barco es el centro donde se reúne la tripulación entre capítulos, y cada visita a una isla es un radio que vuelve a él.",
+   "role:vignette-structure": "Cada capítulo es una isla con su propia comunidad e historia, y las decisiones que se toman allí siguen adelante en un pequeño conjunto de estados registrados.",
+   "role:parallel-threads": "Los conflictos entre los miembros de la tripulación son pequeños hilos de relación que pueden resolverse o quedar sin resolver a medida que avanza el viaje.",
+   "role:funnel": "Distintas rutas por las islas llevan a un mismo misterio compartido y a un final, aunque quién llega al final puede variar."
   }
  },
  "traditions": {

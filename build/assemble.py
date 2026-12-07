@@ -179,6 +179,15 @@ def main():
         out["primer.json"] = primer
 
     works = load("works.json", [])
+    # works_add_*.json add entries; one with an existing id replaces that entry.
+    for name in sorted(os.listdir(EXTRA)):
+        if name.startswith("works_add_") and name.endswith(".json"):
+            for w in load(name, []):
+                idx = next((i for i, x in enumerate(works) if x["id"] == w["id"]), None)
+                if idx is None:
+                    works.append(w)
+                else:
+                    works[idx] = w
     for w in works:
         check_diagram("work " + w["id"], w.get("diagram"), 4)
         for s in w.get("shapes", []):

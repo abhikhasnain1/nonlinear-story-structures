@@ -1,0 +1,780 @@
+[
+ {
+  "id": "sunless-sea",
+  "title": "Sunless Sea",
+  "creator": "Failbetter Games",
+  "year": 2015,
+  "origin": "United Kingdom",
+  "medium": "video game",
+  "plain": "Sunless Sea is a game about the captain of a steamship on a dark underground sea, in the same world as Fallen London. The player sails from London to islands and ports, and each place holds its own short stories, told as cards of text with choices. Fuel and food run down and the crew's terror rises as the ship travels. The captain will probably die, and a new captain can continue with some of what the old one left behind.",
+  "shapes": [
+   {
+    "pattern": "quality-based-narrative",
+    "role": "Stories at each port are small storylets that open when the captain has the right items, skills or story progress, and many need repeat visits."
+   },
+   {
+    "pattern": "travel-graph-resource-clock",
+    "role": "Every trip between ports burns fuel and food and raises terror, so the sea map works as a set of routes that each cost something."
+   },
+   {
+    "pattern": "fires-in-the-desert",
+    "role": "Each island is a self-contained group of stories, and the player decides the route between them across the dark water."
+   },
+   {
+    "pattern": "hub-and-spoke",
+    "role": "London is the home port: voyages go out from it to the islands and come back to it to rest, trade and refuel."
+   },
+   {
+    "pattern": "parallel-threads",
+    "role": "Officers you hire each carry a personal story, and you move each one forward at your own pace while you sail."
+   },
+   {
+    "pattern": "re-encounter-loop",
+    "role": "When a captain dies, the next captain starts again but can inherit money, a home, heirlooms or the old captain's map."
+   }
+  ],
+  "lesson": "Put short stories in fixed places and let a draining resource decide how far the player can go, so the route itself becomes the player's own story.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "heir",
+     "x": 25,
+     "y": 100,
+     "kind": "start",
+     "label": "Heir"
+    },
+    {
+     "id": "london",
+     "x": 25,
+     "y": 55,
+     "kind": "hub",
+     "label": "London"
+    },
+    {
+     "id": "p1",
+     "x": 70,
+     "y": 20,
+     "kind": "node",
+     "label": "Port"
+    },
+    {
+     "id": "p2",
+     "x": 125,
+     "y": 20,
+     "kind": "node",
+     "label": "Port"
+    },
+    {
+     "id": "amb",
+     "x": 180,
+     "y": 20,
+     "kind": "end",
+     "label": "Ambition"
+    },
+    {
+     "id": "p3",
+     "x": 80,
+     "y": 100,
+     "kind": "node",
+     "label": "Port"
+    },
+    {
+     "id": "fuel",
+     "x": 85,
+     "y": 60,
+     "kind": "state",
+     "label": "Fuel, food"
+    },
+    {
+     "id": "terror",
+     "x": 130,
+     "y": 60,
+     "kind": "state",
+     "label": "Terror"
+    },
+    {
+     "id": "death",
+     "x": 130,
+     "y": 100,
+     "kind": "bad-end",
+     "label": "Death"
+    },
+    {
+     "id": "pool",
+     "x": 180,
+     "y": 75,
+     "kind": "pool",
+     "label": "Storylets"
+    }
+   ],
+   "edges": [
+    {
+     "from": "heir",
+     "to": "london",
+     "kind": "flow"
+    },
+    {
+     "from": "london",
+     "to": "p1",
+     "kind": "flow"
+    },
+    {
+     "from": "p1",
+     "to": "p2",
+     "kind": "flow"
+    },
+    {
+     "from": "p2",
+     "to": "amb",
+     "kind": "gate"
+    },
+    {
+     "from": "london",
+     "to": "p3",
+     "kind": "flow"
+    },
+    {
+     "from": "p3",
+     "to": "london",
+     "kind": "return"
+    },
+    {
+     "from": "p2",
+     "to": "london",
+     "kind": "return"
+    },
+    {
+     "from": "p1",
+     "to": "fuel",
+     "kind": "state-write"
+    },
+    {
+     "from": "p2",
+     "to": "terror",
+     "kind": "state-write"
+    },
+    {
+     "from": "fuel",
+     "to": "death",
+     "kind": "gate"
+    },
+    {
+     "from": "terror",
+     "to": "pool",
+     "kind": "state-read"
+    },
+    {
+     "from": "pool",
+     "to": "p2",
+     "kind": "select"
+    },
+    {
+     "from": "death",
+     "to": "heir",
+     "kind": "loop"
+    }
+   ],
+   "groups": [
+    {
+     "label": "One voyage",
+     "x": 50,
+     "y": 5,
+     "w": 95,
+     "h": 32,
+     "kind": "loop"
+    }
+   ],
+   "caption": "Voyages leave London for ports that offer storylets; travel drains fuel and food and raises terror, and a dead captain's heir starts again from London."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Sunless Sea",
+    "url": "https://en.wikipedia.org/wiki/Sunless_Sea"
+   },
+   {
+    "title": "Steam: Sunless Sea store page",
+    "url": "https://store.steampowered.com/app/304650/SUNLESS_SEA/"
+   },
+   {
+    "title": "Failbetter Games: How will Sunless Sea look? (2013)",
+    "url": "https://www.failbettergames.com/news/how-will-sunless-sea-look"
+   },
+   {
+    "title": "Game Developer: Sunless Sea, 80 Days and the rise of modular storytelling",
+    "url": "https://www.gamedeveloper.com/design/-i-sunless-sea-i-i-80-days-i-and-the-rise-of-modular-storytelling"
+   },
+   {
+    "title": "Failbetter Games: Sunless Sea vs Sunless Skies: death, legacies and repetition",
+    "url": "https://www.failbettergames.com/news/sunless-sea-vs-sunless-skies-death-legacies-and-repetition"
+   }
+  ],
+  "confidence": "sourced"
+ },
+ {
+  "id": "sunless-skies",
+  "title": "Sunless Skies",
+  "creator": "Failbetter Games",
+  "year": 2019,
+  "origin": "United Kingdom",
+  "medium": "video game",
+  "plain": "Sunless Skies is the sequel to Sunless Sea, set ten years later. The captain now flies a space locomotive between ports in four regions of a strange sky. Stories are again small storylets at each port, and fuel, supplies and the crew's terror limit each journey. When a captain dies, a successor can inherit a large part of what they had, and some finished stories stay finished.",
+  "shapes": [
+   {
+    "pattern": "quality-based-narrative",
+    "role": "Port stories, officer quests and the captain's past are storylets that open from the captain's qualities, built on Failbetter's StoryNexus system."
+   },
+   {
+    "pattern": "travel-graph-resource-clock",
+    "role": "Fuel and supplies run down on every journey, and terror rises; at 100 terror the captain may die, and if they live their nightmares get worse."
+   },
+   {
+    "pattern": "parallel-threads",
+    "role": "Each officer you hire has a personal quest, so several small stories move forward side by side during play."
+   },
+   {
+    "pattern": "re-encounter-loop",
+    "role": "In Legacy mode the next captain gets half the money, the ship, the bank and part of the experience, while the map is shuffled and must be found again."
+   }
+  ],
+  "lesson": "If death restarts the game, decide clearly what the next character keeps and what is reset, because that choice shapes how players feel about failing.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "cap",
+     "x": 20,
+     "y": 60,
+     "kind": "start",
+     "label": "Captain"
+    },
+    {
+     "id": "reach",
+     "x": 60,
+     "y": 25,
+     "kind": "node",
+     "label": "The Reach"
+    },
+    {
+     "id": "albion",
+     "x": 110,
+     "y": 25,
+     "kind": "node",
+     "label": "Albion"
+    },
+    {
+     "id": "eleu",
+     "x": 110,
+     "y": 95,
+     "kind": "node",
+     "label": "Eleutheria"
+    },
+    {
+     "id": "blue",
+     "x": 60,
+     "y": 95,
+     "kind": "node",
+     "label": "Blue Kingdom"
+    },
+    {
+     "id": "clock",
+     "x": 85,
+     "y": 60,
+     "kind": "state",
+     "label": "Fuel, terror"
+    },
+    {
+     "id": "pool",
+     "x": 135,
+     "y": 60,
+     "kind": "pool",
+     "label": "Storylets"
+    },
+    {
+     "id": "amb",
+     "x": 170,
+     "y": 25,
+     "kind": "end",
+     "label": "Ambition"
+    },
+    {
+     "id": "death",
+     "x": 170,
+     "y": 95,
+     "kind": "bad-end",
+     "label": "Death"
+    },
+    {
+     "id": "legacy",
+     "x": 170,
+     "y": 60,
+     "kind": "state",
+     "label": "Legacy"
+    }
+   ],
+   "edges": [
+    {
+     "from": "cap",
+     "to": "reach",
+     "kind": "flow"
+    },
+    {
+     "from": "reach",
+     "to": "albion",
+     "kind": "flow"
+    },
+    {
+     "from": "albion",
+     "to": "eleu",
+     "kind": "flow"
+    },
+    {
+     "from": "eleu",
+     "to": "blue",
+     "kind": "flow"
+    },
+    {
+     "from": "blue",
+     "to": "reach",
+     "kind": "return"
+    },
+    {
+     "from": "reach",
+     "to": "clock",
+     "kind": "state-write"
+    },
+    {
+     "from": "clock",
+     "to": "death",
+     "kind": "gate"
+    },
+    {
+     "from": "pool",
+     "to": "albion",
+     "kind": "select"
+    },
+    {
+     "from": "pool",
+     "to": "eleu",
+     "kind": "select"
+    },
+    {
+     "from": "albion",
+     "to": "amb",
+     "kind": "gate"
+    },
+    {
+     "from": "death",
+     "to": "legacy",
+     "kind": "state-write"
+    },
+    {
+     "from": "legacy",
+     "to": "cap",
+     "kind": "loop"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Legacy",
+     "x": 152,
+     "y": 45,
+     "w": 38,
+     "h": 65,
+     "kind": "loop"
+    }
+   ],
+   "caption": "The captain travels between four regions while fuel and terror build up; death writes a legacy that the next captain starts with."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Sunless Skies",
+    "url": "https://en.wikipedia.org/wiki/Sunless_Skies"
+   },
+   {
+    "title": "Steam: Sunless Skies: Sovereign Edition store page",
+    "url": "https://store.steampowered.com/app/596970/Sunless_Skies_Sovereign_Edition/"
+   },
+   {
+    "title": "Failbetter Games: Sunless Sea vs Sunless Skies: death, legacies and repetition",
+    "url": "https://www.failbettergames.com/news/sunless-sea-vs-sunless-skies-death-legacies-and-repetition"
+   },
+   {
+    "title": "Failbetter Games: Redesigning the Reach",
+    "url": "https://www.failbettergames.com/news/redesigning-the-reach"
+   }
+  ],
+  "confidence": "partly-sourced"
+ },
+ {
+  "id": "mutazione",
+  "title": "Mutazione",
+  "creator": "Die Gute Fabrik (writer Hannah Nicklin)",
+  "year": 2019,
+  "origin": "Denmark",
+  "medium": "video game",
+  "plain": "Mutazione is an adventure game about Kai, who spends a summer week on a strange island with her sick grandfather. The story moves forward day by day, and each part of a day has one main conversation that must happen. Around it, the player chooses which neighbours to visit and which side stories to follow, and grows small musical gardens. The ending is the same for everyone; the writer calls this design 'multiple middles'.",
+  "shapes": [
+   {
+    "pattern": "phasing",
+    "role": "Each day is split into times of day; finishing the main conversation moves time forward, and the conversations you skipped are gone."
+   },
+   {
+    "pattern": "parallel-threads",
+    "role": "Main, secondary and small plots about the villagers run like a soap opera, and you choose which ones to follow."
+   },
+   {
+    "pattern": "concurrent-nodes",
+    "role": "Within one time of day many villagers and a garden are available at once, and you decide where to walk first."
+   },
+   {
+    "pattern": "expressive-choice-spine",
+    "role": "Dialogue choices change Kai's tone and what you learn, but every conversation reaches the same point."
+   },
+   {
+    "pattern": "funnel",
+    "role": "All the different middles lead to one fixed ending, carried by the characters' own words."
+   }
+  ],
+  "lesson": "You can give players freedom in where they look and how they speak while keeping one ending, which helps when the story handles hard themes such as death.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "arrive",
+     "x": 15,
+     "y": 60,
+     "kind": "start",
+     "label": "Arrive"
+    },
+    {
+     "id": "town",
+     "x": 50,
+     "y": 60,
+     "kind": "hub",
+     "label": "Town"
+    },
+    {
+     "id": "bplot",
+     "x": 85,
+     "y": 25,
+     "kind": "node",
+     "label": "B plot"
+    },
+    {
+     "id": "cplot",
+     "x": 85,
+     "y": 95,
+     "kind": "node",
+     "label": "C plot"
+    },
+    {
+     "id": "garden",
+     "x": 125,
+     "y": 25,
+     "kind": "state",
+     "label": "Garden"
+    },
+    {
+     "id": "aplot",
+     "x": 125,
+     "y": 60,
+     "kind": "gate",
+     "label": "A plot"
+    },
+    {
+     "id": "tone",
+     "x": 125,
+     "y": 95,
+     "kind": "state",
+     "label": "Tone"
+    },
+    {
+     "id": "next",
+     "x": 160,
+     "y": 60,
+     "kind": "node",
+     "label": "Next day"
+    },
+    {
+     "id": "end",
+     "x": 180,
+     "y": 95,
+     "kind": "end",
+     "label": "Fixed end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "arrive",
+     "to": "town",
+     "kind": "flow"
+    },
+    {
+     "from": "town",
+     "to": "bplot",
+     "kind": "optional"
+    },
+    {
+     "from": "town",
+     "to": "cplot",
+     "kind": "optional"
+    },
+    {
+     "from": "bplot",
+     "to": "garden",
+     "kind": "state-write"
+    },
+    {
+     "from": "town",
+     "to": "aplot",
+     "kind": "flow"
+    },
+    {
+     "from": "cplot",
+     "to": "tone",
+     "kind": "state-write"
+    },
+    {
+     "from": "aplot",
+     "to": "tone",
+     "kind": "state-write"
+    },
+    {
+     "from": "aplot",
+     "to": "next",
+     "kind": "gate"
+    },
+    {
+     "from": "next",
+     "to": "town",
+     "kind": "loop"
+    },
+    {
+     "from": "next",
+     "to": "end",
+     "kind": "flow"
+    }
+   ],
+   "groups": [
+    {
+     "label": "One time of day",
+     "x": 35,
+     "y": 8,
+     "w": 105,
+     "h": 104,
+     "kind": "loop"
+    }
+   ],
+   "caption": "In each time of day side plots are optional and the A plot is required; finishing it moves the day on, and all days lead to one ending."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Mutazione",
+    "url": "https://en.wikipedia.org/wiki/Mutazione"
+   },
+   {
+    "title": "Die Gute Fabrik: #Craft: Multiple Middles (Hannah Nicklin, 2020)",
+    "url": "https://gutefabrik.com/craft-multiple-middles/"
+   },
+   {
+    "title": "Die Gute Fabrik: Narrative design sliding doors - gardens and storytelling in Mutazione (Hannah Nicklin, 2020)",
+    "url": "https://gutefabrik.com/narrative-design-sliding-doors-gardens/"
+   }
+  ],
+  "confidence": "sourced"
+ },
+ {
+  "id": "saltsea-chronicles",
+  "title": "Saltsea Chronicles",
+  "creator": "Die Gute Fabrik (director Hannah Nicklin)",
+  "year": 2023,
+  "origin": "Denmark",
+  "medium": "video game",
+  "plain": "Saltsea Chronicles is an adventure game set in a flooded world, where the player guides a whole ship's crew searching for their missing captain. The story is told in chapters. In each chapter the player chooses which island to visit and which crew member goes with the lead character, then returns to the boat. All players share the central mystery, but each crew takes its own route through it.",
+  "shapes": [
+   {
+    "pattern": "hub-and-spoke",
+    "role": "The boat is the hub where the crew gathers between chapters, and each island visit is a spoke that returns to it."
+   },
+   {
+    "pattern": "vignette-structure",
+    "role": "Each chapter is one island with its own community and story, and choices made there carry forward in a small set of tracked states."
+   },
+   {
+    "pattern": "parallel-threads",
+    "role": "Issues between crew members are small relationship threads that can be resolved or left unresolved as the voyage goes on."
+   },
+   {
+    "pattern": "funnel",
+    "role": "Different routes through the islands lead toward one shared mystery and ending, though who reaches the end can differ."
+   }
+  ],
+  "lesson": "Let the player choose the route and the companions while keeping one shared mystery, and give every character a home base where they can still grow.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "start",
+     "x": 15,
+     "y": 60,
+     "kind": "start",
+     "label": "Maja gone"
+    },
+    {
+     "id": "boat",
+     "x": 55,
+     "y": 60,
+     "kind": "hub",
+     "label": "The Boat"
+    },
+    {
+     "id": "crew",
+     "x": 55,
+     "y": 20,
+     "kind": "pool",
+     "label": "Crew pick"
+    },
+    {
+     "id": "issues",
+     "x": 55,
+     "y": 100,
+     "kind": "state",
+     "label": "Issues"
+    },
+    {
+     "id": "i1",
+     "x": 100,
+     "y": 20,
+     "kind": "node",
+     "label": "Island"
+    },
+    {
+     "id": "i2",
+     "x": 100,
+     "y": 60,
+     "kind": "node",
+     "label": "Island"
+    },
+    {
+     "id": "i3",
+     "x": 100,
+     "y": 100,
+     "kind": "node",
+     "label": "Island"
+    },
+    {
+     "id": "log",
+     "x": 145,
+     "y": 100,
+     "kind": "knowledge",
+     "label": "Murl's Log"
+    },
+    {
+     "id": "end",
+     "x": 180,
+     "y": 60,
+     "kind": "end",
+     "label": "Ending"
+    }
+   ],
+   "edges": [
+    {
+     "from": "start",
+     "to": "boat",
+     "kind": "flow"
+    },
+    {
+     "from": "boat",
+     "to": "i1",
+     "kind": "choice"
+    },
+    {
+     "from": "boat",
+     "to": "i2",
+     "kind": "choice"
+    },
+    {
+     "from": "boat",
+     "to": "i3",
+     "kind": "choice"
+    },
+    {
+     "from": "i1",
+     "to": "boat",
+     "kind": "return"
+    },
+    {
+     "from": "i2",
+     "to": "boat",
+     "kind": "return"
+    },
+    {
+     "from": "i3",
+     "to": "boat",
+     "kind": "return"
+    },
+    {
+     "from": "crew",
+     "to": "boat",
+     "kind": "select"
+    },
+    {
+     "from": "boat",
+     "to": "issues",
+     "kind": "state-write"
+    },
+    {
+     "from": "issues",
+     "to": "crew",
+     "kind": "state-read"
+    },
+    {
+     "from": "i3",
+     "to": "log",
+     "kind": "state-write"
+    },
+    {
+     "from": "log",
+     "to": "end",
+     "kind": "state-read"
+    },
+    {
+     "from": "boat",
+     "to": "end",
+     "kind": "gate"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Each chapter",
+     "x": 38,
+     "y": 8,
+     "w": 80,
+     "h": 104,
+     "kind": "loop"
+    }
+   ],
+   "caption": "Each chapter leaves the boat for one chosen island with a chosen crewmate and comes back; clues and crew issues build toward one ending."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Saltsea Chronicles",
+    "url": "https://en.wikipedia.org/wiki/Saltsea_Chronicles"
+   },
+   {
+    "title": "Steam: Saltsea Chronicles store page",
+    "url": "https://store.steampowered.com/app/1419620/Saltsea_Chronicles/"
+   },
+   {
+    "title": "Game Developer: Deep dive: designing a narrative for multiple middles and multiple heroes in Saltsea Chronicles (Hannah Nicklin)",
+    "url": "https://www.gamedeveloper.com/design/deep-dive-designing-the-narrative-for-multiple-middles-and-multiple-heroes-in-saltsea-chronicles"
+   }
+  ],
+  "confidence": "sourced"
+ }
+]

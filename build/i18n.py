@@ -245,5 +245,64 @@ def merge():
         print("merged", lang)
 
 
+def _get(d, path):
+    for k in path:
+        d = d[k]
+    return d
+
+
+def _set(d, path, v):
+    for k in path[:-1]:
+        d = d.setdefault(k, {})
+    d[path[-1]] = v
+
+
+def _paths(o, prefix=()):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            yield from _paths(v, prefix + (k,)) if isinstance(v, dict) else [prefix + (k,)]
+
+
+def missing():
+    """Write build/i18n/missing.<lang>.json: only the English text each translation lacks, or whose English changed."""
+    for lang in LANGS:
+        todo = {}
+        for name in PARTS:
+            src = read(os.path.join(I18N, f"source.{name}.json"), {})
+            tr = read(os.path.join(I18N, f"{lang}.{name}.json"), {})
+            stamp = read(os.path.join(I18N, f"stamp.{name}.json"), {})
+            tp = set(_paths(tr))
+            for path in _paths(src):
+                key = "/".join(path)
+                changed = key in stamp and stamp[key] != _get(src, path)
+                if path not in tp or changed:
+                    _set(todo.setdefault(name, {}), path, _get(src, path))
+        write(os.path.join(I18N, f"missing.{lang}.json"), todo)
+        print(lang, sum(len(list(_paths(v))) for v in todo.values()), "strings to translate")
+
+
+def fill():
+    """Merge build/i18n/missing.<lang>.json (now translated) into the part files, drop keys the source no longer has,
+    and record the English each translation was made from (stamp files) so later edits are noticed."""
+    for lang in LANGS:
+        done = read(os.path.join(I18N, f"missing.{lang}.json"), {})
+        for name in PARTS:
+            src = read(os.path.join(I18N, f"source.{name}.json"), {})
+            path_tr = os.path.join(I18N, f"{lang}.{name}.json")
+            tr = read(path_tr, {})
+            for path in _paths(done.get(name, {})):
+                _set(tr, path, _get(done[name], path))
+            keep = set(_paths(src))
+            clean = {}
+            for path in _paths(tr):
+                if path in keep:
+                    _set(clean, path, _get(tr, path))
+            write(path_tr, clean)
+        print("filled", lang)
+    for name in PARTS:
+        src = read(os.path.join(I18N, f"source.{name}.json"), {})
+        write(os.path.join(I18N, f"stamp.{name}.json"), {"/".join(p): _get(src, p) for p in _paths(src)})
+
+
 if __name__ == "__main__":
-    {"extract": extract, "merge": merge, "check": check}[sys.argv[1]]()
+    {"extract": extract, "merge": merge, "check": check, "missing": missing, "fill": fill}[sys.argv[1]]()

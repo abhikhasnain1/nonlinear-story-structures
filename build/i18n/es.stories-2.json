@@ -1714,8 +1714,8 @@
    "lesson": "Cuando el mundo se reinicia, haz que el conocimiento sea lo que perdura, y deja que el jugador explore en cualquier orden."
   },
   "disco-elysium": {
-   "plain": "Disco Elysium es un juego de rol de detectives ambientado en un barrio pobre de una ciudad. La mayor parte del juego es conversación. Las 24 habilidades del detective le hablan como voces interiores, y las tiradas de dados contra esas habilidades deciden muchos resultados de los diálogos.",
-   "lesson": "Deja que las propias habilidades del personaje hablen dentro del diálogo, y deja claro qué fracasos se pueden arreglar más tarde y cuáles son definitivos."
+   "plain": "Disco Elysium es un juego de rol de detectives ambientado en Martinaise, un barrio pobre de una ciudad. Casi no hay combate: la conversación es la forma principal de jugar. Las 24 habilidades del detective le hablan como voces interiores, y las tiradas de dados contra esas habilidades deciden muchos resultados. El jugador camina libremente por el barrio, el tiempo avanza sobre todo cuando el detective habla o lee, y el caso desemboca en un enfrentamiento violento (el tribunal) y en un encuentro final con el asesino.",
+   "lesson": "Si la conversación es la forma principal de jugar, deja que las propias habilidades del protagonista hablen como personajes, da a algunos fracasos una segunda oportunidad y a otros ninguna, y haz que muchas pistas abiertas lleguen a unos pocos grandes sucesos compartidos."
   },
   "428-shibuya-scramble": {
    "plain": "428 sigue a cinco personas en la misma zona de Tokio durante diez horas de un mismo día. El tiempo está dividido en bloques de una hora. El jugador pasa de una historia a otra entre las cinco, y una elección en una historia puede bloquear o salvar otra.",
@@ -1756,6 +1756,42 @@
   "coffee-talk": {
    "plain": "Coffee Talk es una novela visual tranquila en la que el jugador atiende una cafetería nocturna durante 14 días. Los clientes entran, piden bebidas y hablan de su vida. Preparar la bebida correcta ayuda a que un cliente se abra, y las bebidas equivocadas en momentos clave pueden llevar la historia de un cliente a un desenlace más triste.",
    "lesson": "Una tarea pequeña y repetida, como preparar una bebida, puede ser la elección que da forma a una historia, sin ningún menú de opciones de diálogo."
+  },
+  "citizen-sleeper": {
+   "plain": "Citizen Sleeper es un juego de rol ambientado en Erlin's Eye, una estación espacial. Juegas como un Sleeper, una mente humana en un cuerpo robótico que se va deteriorando poco a poco. Cada día, llamado ciclo, tiras dados y los gastas en acciones en distintos lugares de la estación. La historia no es una sola trama principal: es un conjunto de líneas argumentales, llamadas Drives (impulsos), que sigues con distintas personas, y varias de ellas pueden llevar a un final.",
+   "lesson": "Dale a cada línea argumental su propio reloj de progreso visible y haz que el jugador pague un pequeño costo diario para avanzarla, para que elegir qué historia seguir se convierta en la decisión principal."
+  },
+  "citizen-sleeper-2-starward-vector": {
+   "plain": "Citizen Sleeper 2 sigue a un Sleeper que escapa de un jefe de banda, Laine, y huye por un cinturón de asteroides en una nave robada llamada the Rig. Vuelas entre pequeñas estaciones en un mapa, y cada parada tiene unas pocas personas y uno o dos trabajos, llamados contratos. Un contrato es una misión corta, como un episodio de una serie de televisión, que haces con hasta dos miembros de la tripulación. Laine te persigue, así que no puedes quedarte mucho tiempo en un mismo sitio, y el juego tiene varios finales.",
+   "lesson": "Si quieres una historia de viaje, ata cada lugar a un episodio corto e independiente y pon a un perseguidor con un reloj, para que el jugador siempre tenga un motivo para marcharse."
+  },
+  "esoteric-ebb": {
+   "plain": "Esoteric Ebb es un juego de rol en el que eres un clérigo en la ciudad fantástica de Norvik. Una tienda de té ha explotado y tienes cinco días para averiguar por qué antes de las primeras elecciones de la ciudad. Exploras la ciudad, hablas con la gente y aceptas misiones en el orden que quieras, mientras tus seis atributos hablan como voces interiores que discuten entre sí. Las tiradas de dados en las conversaciones deciden muchos resultados, y la investigación lleva a un enfrentamiento final y a la votación.",
+   "lesson": "Deja que los atributos de un personaje hablen como voces, y un simple plazo con misiones libres dentro seguirá sintiéndose personal, porque cada configuración del personaje oye una historia distinta."
+  },
+  "baldurs-gate-3": {
+   "plain": "Baldur's Gate 3 es un juego de rol basado en Dungeons & Dragons. La historia tiene tres actos, y cada acto es una gran zona que el jugador explora libremente. El juego avisa al jugador antes de que termine cada acto, porque algunos lugares y misiones se cierran a partir de ese momento. Entre combates, el grupo descansa en un campamento, donde los compañeros hablan, reaccionan a las decisiones del jugador y se acercan a él o se marchan.",
+   "lesson": "Dale a cada acto un límite claro y avisa al jugador antes de que se cierre, y dale una base segura donde los personajes reaccionen a lo que acaba de pasar."
+  },
+  "zero-parades": {
+   "plain": "Zero Parades es un juego de rol de espías del estudio que creó Disco Elysium. Salió en PC en mayo de 2026; un Director's Cut llegó a finales de 2026. El jugador es Hershel Wilk, nombre en clave CASCADE, un espía al que envían de vuelta a la ciudad portuaria de Portofiro. Los problemas se resuelven con pruebas de habilidad y dados, no con combate, y las reseñas describen la historia como una red de misiones alrededor del protagonista que preparan una misión final.",
+   "lesson": "Haz que forzar el éxito cueste un recurso que el jugador pueda ver, para que cada tirada arriesgada sea una decisión real sobre lo que el jugador puede permitirse perder."
+  },
+  "sunless-sea": {
+   "plain": "Sunless Sea es un juego sobre el capitán de un barco de vapor en un oscuro mar subterráneo, en el mismo mundo que Fallen London. El jugador navega desde Londres hasta islas y puertos, y cada lugar guarda sus propias historias cortas, contadas como cartas de texto con opciones. El combustible, la comida y el terror de la tripulación se van agotando mientras el barco viaja. Lo más probable es que el capitán muera, y un nuevo capitán puede continuar con parte de lo que dejó el anterior.",
+   "lesson": "Coloca historias cortas en lugares fijos y deja que un recurso que se agota decida hasta dónde puede llegar el jugador, para que la propia ruta se convierta en su historia."
+  },
+  "sunless-skies": {
+   "plain": "Sunless Skies es la secuela de Sunless Sea, ambientada diez años después. Ahora el capitán pilota una locomotora espacial entre puertos de cuatro regiones de un cielo extraño. Las historias vuelven a ser pequeños storylets en cada puerto, y el combustible, las provisiones y el terror de la tripulación limitan cada viaje. Cuando un capitán muere, un sucesor puede heredar gran parte de lo que tenía, y algunas historias terminadas siguen terminadas.",
+   "lesson": "Si la muerte reinicia el juego, decide con claridad qué conserva el siguiente personaje y qué se reinicia, porque esa decisión determina cómo viven los jugadores el fracaso."
+  },
+  "mutazione": {
+   "plain": "Mutazione es un juego de aventuras sobre Kai, que pasa una semana de verano en una isla extraña con su abuelo enfermo. La historia avanza día a día, y cada parte del día tiene una conversación principal que tiene que ocurrir. A su alrededor, el jugador elige a qué vecinos visitar y qué historias secundarias seguir, y cultiva pequeños jardines musicales. El final es el mismo para todos; la guionista llama a este diseño «múltiples nudos» (multiple middles).",
+   "lesson": "Puedes dar a los jugadores libertad sobre dónde mirar y cómo hablar manteniendo un solo final, lo que ayuda cuando la historia trata temas difíciles como la muerte."
+  },
+  "saltsea-chronicles": {
+   "plain": "Saltsea Chronicles es un juego de aventuras ambientado en un mundo inundado, donde el jugador guía a toda la tripulación de un barco que busca a su capitana desaparecida. La historia se cuenta en capítulos. En cada capítulo el jugador elige qué isla visitar y qué miembro de la tripulación acompaña al personaje principal, y luego vuelve al barco. Todos los jugadores comparten el misterio central, pero cada tripulación recorre su propio camino a través de él.",
+   "lesson": "Deja que el jugador elija la ruta y los acompañantes manteniendo un único misterio compartido, y dale a cada personaje una base donde todavía pueda crecer."
   }
  },
  "traditions": {

@@ -834,137 +834,226 @@
   "year": 2019,
   "origin": "Estonia / United Kingdom",
   "medium": "video game (role-playing)",
-  "plain": "Disco Elysium is a detective role-playing game set in a poor city district. Most of the game is conversation. The detective's 24 skills speak to him as inner voices, and dice rolls against those skills decide many dialogue outcomes.",
+  "plain": "Disco Elysium is a detective role-playing game set in Martinaise, a poor district of a city. There is almost no combat; conversation is the main way to play. The detective's 24 skills speak to him as inner voices, and dice rolls against those skills decide many outcomes. The player walks freely around the district, time moves forward mostly when the detective talks or reads, and the case builds to a violent standoff (the tribunal) and a final meeting with the killer.",
   "shapes": [
    {
     "pattern": "passive-skill-voices",
-    "role": "If a skill is high enough, its voice joins the conversation with no action from the player and can add new replies."
+    "role": "The 24 skills, in four groups (Intellect, Psyche, Physique, Motorics), speak inside conversations when their level is high enough, with no action from the player, and can offer new replies."
    },
    {
     "pattern": "retryable-and-one-shot-checks",
-    "role": "White checks can be tried again after the skill improves; red checks give one roll only."
+    "role": "White checks can be tried again after the skill improves or the situation changes; red checks give one roll only, and a failure stays in the story."
+   },
+   {
+    "pattern": "simple-faust",
+    "role": "In the Thought Cabinet the player takes an idea from a conversation and lets it develop over game time; the finished thought gives a bonus that can also bring a drawback."
    },
    {
     "pattern": "open-map",
-    "role": "The player walks freely around the district and chooses which leads and people to follow."
+    "role": "The player moves freely around the district and chooses which people and leads to follow; besides the main case there are several other cases to take on."
+   },
+   {
+    "pattern": "branch-and-bottleneck",
+    "role": "However the investigation goes, the story reaches the same large events: the tribunal between the union and the mercenaries, and then the trip to the Sea Fortress to find the killer."
+   },
+   {
+    "pattern": "delayed-branching",
+    "role": "Earlier actions decide how many people die at the tribunal and who is the detective's partner afterwards, and the final talk with the detective's old police squad looks back over the whole case."
    }
   ],
-  "lesson": "Let the character's own abilities speak inside the dialogue, and make it clear which failures can be fixed later and which are final.",
+  "lesson": "If conversation is the main way to play, let the hero's own skills speak as characters, give some failures a second chance and some none, and let many open leads arrive at a few shared, large events.",
   "diagram": {
    "width": 200,
    "height": 120,
    "nodes": [
     {
-     "id": "npc",
-     "x": 22,
-     "y": 60,
+     "id": "wake",
+     "x": 18,
+     "y": 20,
      "kind": "start",
-     "label": "NPC line"
+     "label": "Wake up"
+    },
+    {
+     "id": "dist",
+     "x": 60,
+     "y": 50,
+     "kind": "hub",
+     "label": "Martinaise"
+    },
+    {
+     "id": "body",
+     "x": 18,
+     "y": 55,
+     "kind": "node",
+     "label": "The body"
+    },
+    {
+     "id": "union",
+     "x": 60,
+     "y": 15,
+     "kind": "node",
+     "label": "Union"
+    },
+    {
+     "id": "side",
+     "x": 100,
+     "y": 18,
+     "kind": "node",
+     "label": "Side cases"
+    },
+    {
+     "id": "next",
+     "x": 102,
+     "y": 52,
+     "kind": "node",
+     "label": "Next day"
     },
     {
      "id": "voice",
-     "x": 65,
-     "y": 25,
-     "kind": "node",
-     "label": "Skill voice"
+     "x": 100,
+     "y": 88,
+     "kind": "knowledge",
+     "label": "Skill voices"
     },
     {
-     "id": "skill",
-     "x": 65,
-     "y": 100,
+     "id": "check",
+     "x": 60,
+     "y": 95,
+     "kind": "gate",
+     "label": "Dice check"
+    },
+    {
+     "id": "thought",
+     "x": 18,
+     "y": 95,
      "kind": "state",
-     "label": "Skill levels"
+     "label": "Thoughts"
     },
     {
-     "id": "reply",
-     "x": 105,
-     "y": 60,
-     "kind": "hub",
-     "label": "Your reply"
-    },
-    {
-     "id": "white",
+     "id": "trib",
      "x": 145,
-     "y": 30,
+     "y": 50,
      "kind": "gate",
-     "label": "White check"
+     "label": "Tribunal"
     },
     {
-     "id": "red",
-     "x": 145,
-     "y": 90,
-     "kind": "gate",
-     "label": "Red check"
-    },
-    {
-     "id": "retry",
+     "id": "fort",
      "x": 180,
-     "y": 30,
+     "y": 50,
      "kind": "node",
-     "label": "Retry later"
+     "label": "Sea Fortress"
     },
     {
-     "id": "once",
-     "x": 180,
-     "y": 90,
+     "id": "end",
+     "x": 165,
+     "y": 95,
      "kind": "end",
-     "label": "One outcome"
+     "label": "Squad review"
     }
    ],
    "edges": [
     {
-     "from": "npc",
-     "to": "voice",
+     "from": "wake",
+     "to": "dist",
      "kind": "flow"
     },
     {
-     "from": "skill",
-     "to": "voice",
-     "kind": "state-read"
-    },
-    {
-     "from": "voice",
-     "to": "reply",
-     "kind": "optional"
-    },
-    {
-     "from": "npc",
-     "to": "reply",
-     "kind": "flow"
-    },
-    {
-     "from": "reply",
-     "to": "white",
+     "from": "dist",
+     "to": "body",
      "kind": "choice"
     },
     {
-     "from": "reply",
-     "to": "red",
-     "kind": "choice"
-    },
-    {
-     "from": "white",
-     "to": "retry",
-     "kind": "flow"
-    },
-    {
-     "from": "retry",
-     "to": "white",
+     "from": "body",
+     "to": "dist",
      "kind": "return"
     },
     {
-     "from": "skill",
-     "to": "red",
+     "from": "dist",
+     "to": "union",
+     "kind": "choice"
+    },
+    {
+     "from": "union",
+     "to": "dist",
+     "kind": "return"
+    },
+    {
+     "from": "dist",
+     "to": "side",
+     "kind": "optional"
+    },
+    {
+     "from": "side",
+     "to": "dist",
+     "kind": "return"
+    },
+    {
+     "from": "dist",
+     "to": "next",
+     "kind": "loop"
+    },
+    {
+     "from": "next",
+     "to": "dist",
+     "kind": "loop"
+    },
+    {
+     "from": "voice",
+     "to": "dist",
+     "kind": "optional"
+    },
+    {
+     "from": "dist",
+     "to": "check",
+     "kind": "choice"
+    },
+    {
+     "from": "check",
+     "to": "dist",
+     "kind": "return"
+    },
+    {
+     "from": "dist",
+     "to": "thought",
+     "kind": "state-write"
+    },
+    {
+     "from": "thought",
+     "to": "check",
      "kind": "state-read"
     },
     {
-     "from": "red",
-     "to": "once",
+     "from": "union",
+     "to": "trib",
+     "kind": "state-write"
+    },
+    {
+     "from": "dist",
+     "to": "trib",
+     "kind": "gate"
+    },
+    {
+     "from": "trib",
+     "to": "fort",
+     "kind": "flow"
+    },
+    {
+     "from": "fort",
+     "to": "end",
      "kind": "flow"
     }
    ],
-   "groups": [],
-   "caption": "A skill voice joins only if your skill is high enough. White checks can be tried again later; red checks happen once."
+   "groups": [
+    {
+     "label": "Days",
+     "x": 40,
+     "y": 36,
+     "w": 82,
+     "h": 30,
+     "kind": "loop"
+    }
+   ],
+   "caption": "The detective explores the district day after day; skill voices and dice checks shape each talk, and every path meets at the tribunal, the Sea Fortress and the final review."
   },
   "sources": [
    {
@@ -978,6 +1067,18 @@
    {
     "title": "Disco Elysium devblog: Active skill checks",
     "url": "https://discoelysium.com/devblog/2016/10/06/active-skill-checks"
+   },
+   {
+    "title": "Marshall Sandoval-Clark, Game Narrative Review: Disco Elysium: The Final Cut (GDC 2023)",
+    "url": "https://media.gdcvault.com/gdc2023/GNR/Sandoval-Clark_GDCPaper.pdf"
+   },
+   {
+    "title": "GameAnalytics: Disco Elysium Rezzed 2018 interview",
+    "url": "https://www.gameanalytics.com/blog/disco-elysium-rezzed-2018-interview"
+   },
+   {
+    "title": "Gamepressure guide: Disco Elysium, is there a time limit?",
+    "url": "https://www.gamepressure.com/disco-elysium/is-there-time-limit/z3e3fe"
    }
   ],
   "confidence": "sourced"
@@ -2686,5 +2787,1907 @@
    }
   ],
   "confidence": "partly-sourced"
+ },
+ {
+  "id": "citizen-sleeper",
+  "title": "Citizen Sleeper",
+  "creator": "Jump Over The Age (Gareth Damian Martin)",
+  "year": 2022,
+  "origin": "United Kingdom",
+  "medium": "video game",
+  "plain": "Citizen Sleeper is a role-playing game set on Erlin's Eye, a space station. You play a Sleeper, a human mind in a robot body that slowly breaks down. Each day, called a cycle, you roll dice and spend them on actions at places around the station. The story is not one main plot: it is a set of storylines, called Drives, that you follow with different people, and several of them can lead to an ending.",
+  "shapes": [
+   {
+    "pattern": "hub-and-spoke",
+    "role": "The station is the one place you always return to; every storyline starts from it and comes back to it."
+   },
+   {
+    "pattern": "parallel-threads",
+    "role": "The Drives are separate storylines, and you move each one forward a step at a time, in any order you choose."
+   },
+   {
+    "pattern": "questicle",
+    "role": "Progress clocks fill as you spend dice or as cycles pass, and a full clock opens the next part of a storyline."
+   },
+   {
+    "pattern": "cost-element",
+    "role": "Each action costs a die, and your body needs a drug called stabilizer, so you must earn money before you can follow the story."
+   },
+   {
+    "pattern": "final-choice-fork",
+    "role": "Some storylines end with a choice, for example to leave the station, and taking it ends the game while refusing it lets you play on."
+   }
+  ],
+  "lesson": "Give each storyline its own visible progress clock, and make the player pay a small daily cost to advance it, so that choosing which story to follow becomes the main decision.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "dice",
+     "x": 30,
+     "y": 22,
+     "kind": "state",
+     "label": "Dice"
+    },
+    {
+     "id": "cond",
+     "x": 30,
+     "y": 55,
+     "kind": "state",
+     "label": "Condition"
+    },
+    {
+     "id": "hub",
+     "x": 75,
+     "y": 40,
+     "kind": "hub",
+     "label": "Erlin's Eye"
+    },
+    {
+     "id": "d1",
+     "x": 125,
+     "y": 25,
+     "kind": "node",
+     "label": "Drive"
+    },
+    {
+     "id": "d2",
+     "x": 125,
+     "y": 60,
+     "kind": "node",
+     "label": "Drive"
+    },
+    {
+     "id": "d3",
+     "x": 125,
+     "y": 95,
+     "kind": "node",
+     "label": "Drive"
+    },
+    {
+     "id": "clk",
+     "x": 75,
+     "y": 95,
+     "kind": "state",
+     "label": "Clocks"
+    },
+    {
+     "id": "e1",
+     "x": 175,
+     "y": 25,
+     "kind": "end",
+     "label": "Leave"
+    },
+    {
+     "id": "e2",
+     "x": 175,
+     "y": 60,
+     "kind": "end",
+     "label": "Ending"
+    }
+   ],
+   "edges": [
+    {
+     "from": "dice",
+     "to": "hub",
+     "kind": "state-read"
+    },
+    {
+     "from": "hub",
+     "to": "cond",
+     "kind": "state-write"
+    },
+    {
+     "from": "cond",
+     "to": "dice",
+     "kind": "state-read"
+    },
+    {
+     "from": "hub",
+     "to": "d1",
+     "kind": "choice"
+    },
+    {
+     "from": "hub",
+     "to": "d2",
+     "kind": "choice"
+    },
+    {
+     "from": "hub",
+     "to": "d3",
+     "kind": "choice"
+    },
+    {
+     "from": "d1",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "d2",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "d3",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "hub",
+     "to": "clk",
+     "kind": "state-write"
+    },
+    {
+     "from": "clk",
+     "to": "d3",
+     "kind": "state-read"
+    },
+    {
+     "from": "d1",
+     "to": "e1",
+     "kind": "gate"
+    },
+    {
+     "from": "d2",
+     "to": "e2",
+     "kind": "gate"
+    }
+   ],
+   "groups": [
+    {
+     "label": "One cycle",
+     "x": 10,
+     "y": 8,
+     "w": 92,
+     "h": 62,
+     "kind": "loop"
+    },
+    {
+     "label": "Drives",
+     "x": 108,
+     "y": 10,
+     "w": 36,
+     "h": 102,
+     "kind": "pool"
+    }
+   ],
+   "caption": "Each cycle you roll dice and spend them at the station; the spending fills clocks that move the Drives forward, and some Drives open an exit to an ending."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Citizen Sleeper",
+    "url": "https://en.wikipedia.org/wiki/Citizen_Sleeper"
+   },
+   {
+    "title": "Game Developer: How Citizen Sleeper was inspired by tabletop RPGs and gig work",
+    "url": "https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work"
+   },
+   {
+    "title": "Push Square: Citizen Sleeper review",
+    "url": "https://www.pushsquare.com/reviews/ps5/citizen-sleeper"
+   },
+   {
+    "title": "PC Gamer: Citizen Sleeper review",
+    "url": "https://www.pcgamer.com/citizen-sleeper-review/"
+   },
+   {
+    "title": "Press Start: Citizen Sleeper review",
+    "url": "https://press-start.com.au/reviews/ps5-reviews/2023/03/29/citizen-sleeper-review-slick-and-succinct-sci-fi/"
+   },
+   {
+    "title": "The Northern Light: Hitbox review, Citizen Sleeper",
+    "url": "https://www.thenorthernlight.org/stories/hitbox-review-citizen-sleeper"
+   }
+  ],
+  "confidence": "sourced"
+ },
+ {
+  "id": "citizen-sleeper-2-starward-vector",
+  "title": "Citizen Sleeper 2: Starward Vector",
+  "creator": "Jump Over The Age (Gareth Damian Martin)",
+  "year": 2025,
+  "origin": "United Kingdom",
+  "medium": "video game",
+  "plain": "Citizen Sleeper 2 follows a Sleeper who escapes a gang leader, Laine, and flees across an asteroid belt in a stolen ship called the Rig. You fly between small stations on a map, and each stop has a few people and one or two jobs, called contracts. A contract is a short mission, like one episode of a TV series, that you take with up to two crew members. Laine follows you, so you cannot stay in one place for long, and the game has several endings.",
+  "shapes": [
+   {
+    "pattern": "travel-graph-resource-clock",
+    "role": "The belt is a map of stations, and flying between them costs fuel, so where you go next is also a question of supplies."
+   },
+   {
+    "pattern": "hub-and-spoke",
+    "role": "The ship is your home: you leave it for a contract and come back to it, and the crew changes as people join and leave."
+   },
+   {
+    "pattern": "knobbly-square",
+    "role": "Each contract is a self-contained episode that lasts several cycles and costs supplies each cycle; it has its own stress track, and the job fails if that track fills."
+   },
+   {
+    "pattern": "simple-faust",
+    "role": "The Push action lets you take on stress in exchange for a better roll, and too much stress damages your dice."
+   },
+   {
+    "pattern": "menace",
+    "role": "Laine's pursuit is a clock that keeps rising while you stay still, so the threat pushes you to keep moving."
+   }
+  ],
+  "lesson": "If you want a travelling story, tie each place to a short self-contained episode and put a pursuer on a clock, so that the player always has a reason to leave.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "rig",
+     "x": 45,
+     "y": 60,
+     "kind": "hub",
+     "label": "The Rig"
+    },
+    {
+     "id": "lai",
+     "x": 45,
+     "y": 20,
+     "kind": "state",
+     "label": "Laine clock"
+    },
+    {
+     "id": "st1",
+     "x": 95,
+     "y": 22,
+     "kind": "node",
+     "label": "Station"
+    },
+    {
+     "id": "st2",
+     "x": 145,
+     "y": 22,
+     "kind": "node",
+     "label": "Station"
+    },
+    {
+     "id": "con",
+     "x": 95,
+     "y": 95,
+     "kind": "node",
+     "label": "Contract"
+    },
+    {
+     "id": "cst",
+     "x": 145,
+     "y": 95,
+     "kind": "state",
+     "label": "Job stress"
+    },
+    {
+     "id": "crew",
+     "x": 95,
+     "y": 60,
+     "kind": "pool",
+     "label": "Crew"
+    },
+    {
+     "id": "str",
+     "x": 15,
+     "y": 95,
+     "kind": "state",
+     "label": "Stress"
+    },
+    {
+     "id": "end",
+     "x": 180,
+     "y": 60,
+     "kind": "end",
+     "label": "Endings"
+    }
+   ],
+   "edges": [
+    {
+     "from": "rig",
+     "to": "st1",
+     "kind": "flow"
+    },
+    {
+     "from": "st1",
+     "to": "st2",
+     "kind": "flow"
+    },
+    {
+     "from": "st2",
+     "to": "st1",
+     "kind": "return"
+    },
+    {
+     "from": "st1",
+     "to": "rig",
+     "kind": "return"
+    },
+    {
+     "from": "rig",
+     "to": "con",
+     "kind": "choice"
+    },
+    {
+     "from": "con",
+     "to": "rig",
+     "kind": "return"
+    },
+    {
+     "from": "crew",
+     "to": "con",
+     "kind": "select"
+    },
+    {
+     "from": "con",
+     "to": "cst",
+     "kind": "state-write"
+    },
+    {
+     "from": "rig",
+     "to": "lai",
+     "kind": "state-write"
+    },
+    {
+     "from": "lai",
+     "to": "rig",
+     "kind": "state-read"
+    },
+    {
+     "from": "rig",
+     "to": "str",
+     "kind": "state-write"
+    },
+    {
+     "from": "str",
+     "to": "rig",
+     "kind": "state-read"
+    },
+    {
+     "from": "st2",
+     "to": "end",
+     "kind": "gate"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Starward Belt",
+     "x": 78,
+     "y": 8,
+     "w": 84,
+     "h": 28,
+     "kind": "act"
+    },
+    {
+     "label": "Contract",
+     "x": 78,
+     "y": 82,
+     "w": 84,
+     "h": 28,
+     "kind": "loop"
+    }
+   ],
+   "caption": "From the ship you fly between stations or go out on a contract and come back; stress and Laine's clock are read each time you return."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Citizen Sleeper 2: Starward Vector",
+    "url": "https://en.wikipedia.org/wiki/Citizen_Sleeper_2:_Starward_Vector"
+   },
+   {
+    "title": "Superjump: Citizen Sleeper 2 hands-on preview and interview with Gareth Damian Martin",
+    "url": "https://superjumpmagazine.com/citizen-sleeper-2-hands-on-preview-interview-with-gareth-damian-martin"
+   },
+   {
+    "title": "AV Club: Bodies and long-term harm, Gareth Damian Martin discusses Citizen Sleeper 2",
+    "url": "https://www.avclub.com/bodies-and-long-term-harm-gareth-damian-martin-discusses-citizen-sleeper-2"
+   },
+   {
+    "title": "Nintendo Life: Citizen Sleeper dev talks sequels, stress and his own take on Mass Effect",
+    "url": "https://www.nintendolife.com/features/citizen-sleeper-dev-talks-sequels-stress-and-creating-my-own-take-on-the-mass-effect-series"
+   },
+   {
+    "title": "Inverse: Citizen Sleeper 2 review",
+    "url": "https://www.inverse.com/gaming/citizen-sleeper-2-review"
+   },
+   {
+    "title": "PCGamesN: Citizen Sleeper 2 review",
+    "url": "https://www.pcgamesn.com/citizen-sleeper-2/review"
+   }
+  ],
+  "confidence": "partly-sourced"
+ },
+ {
+  "id": "esoteric-ebb",
+  "title": "Esoteric Ebb",
+  "creator": "Christoffer Bodegård (published by Raw Fury)",
+  "year": 2026,
+  "origin": "Sweden",
+  "medium": "video game",
+  "plain": "Esoteric Ebb is a role-playing game in which you play a cleric in the fantasy city of Norvik. A tea shop has exploded, and you have five days to find out why before the city's first election. You explore the city, talk to people and take quests in your own order, while your six character stats speak as inner voices that argue with each other. Dice rolls in conversation decide many outcomes, and the investigation leads to a final confrontation and the vote.",
+  "shapes": [
+   {
+    "pattern": "passive-skill-voices",
+    "role": "Each of your six stats is a voice with its own opinions, and the voices break into conversations, so your build changes how the hero thinks and talks."
+   },
+   {
+    "pattern": "parallel-threads",
+    "role": "Quests in the city are open-ended and you can follow them in any order during the five days."
+   },
+   {
+    "pattern": "alternative-nodes",
+    "role": "Time moves as you act, and some places, people and events are only there at certain hours or on certain days."
+   },
+   {
+    "pattern": "delayed-consequence-callback",
+    "role": "When a major quest branch is finished, your stats discuss what it meant and you choose one view, which gives a lasting feat."
+   },
+   {
+    "pattern": "funnel",
+    "role": "However you spend the days, the story narrows toward the election at the end of the fifth day."
+   }
+  ],
+  "lesson": "Let a character's stats speak as voices, and a simple deadline with free quests inside it will still feel personal, because each build hears a different story.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "st",
+     "x": 20,
+     "y": 20,
+     "kind": "start",
+     "label": "Morgue"
+    },
+    {
+     "id": "days",
+     "x": 95,
+     "y": 20,
+     "kind": "state",
+     "label": "Days 1-5"
+    },
+    {
+     "id": "pil",
+     "x": 145,
+     "y": 20,
+     "kind": "gate",
+     "label": "Pillar"
+    },
+    {
+     "id": "vote",
+     "x": 182,
+     "y": 20,
+     "kind": "end",
+     "label": "Vote"
+    },
+    {
+     "id": "hub",
+     "x": 95,
+     "y": 60,
+     "kind": "hub",
+     "label": "Norvik"
+    },
+    {
+     "id": "q1",
+     "x": 45,
+     "y": 60,
+     "kind": "node",
+     "label": "Quest"
+    },
+    {
+     "id": "q2",
+     "x": 145,
+     "y": 60,
+     "kind": "node",
+     "label": "Quest"
+    },
+    {
+     "id": "voi",
+     "x": 30,
+     "y": 100,
+     "kind": "knowledge",
+     "label": "Six voices"
+    },
+    {
+     "id": "chk",
+     "x": 95,
+     "y": 100,
+     "kind": "gate",
+     "label": "d20 check"
+    },
+    {
+     "id": "tree",
+     "x": 160,
+     "y": 100,
+     "kind": "state",
+     "label": "Quest Tree"
+    }
+   ],
+   "edges": [
+    {
+     "from": "st",
+     "to": "hub",
+     "kind": "flow"
+    },
+    {
+     "from": "hub",
+     "to": "q1",
+     "kind": "choice"
+    },
+    {
+     "from": "q1",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "hub",
+     "to": "q2",
+     "kind": "choice"
+    },
+    {
+     "from": "q2",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "hub",
+     "to": "days",
+     "kind": "state-write"
+    },
+    {
+     "from": "days",
+     "to": "pil",
+     "kind": "gate"
+    },
+    {
+     "from": "pil",
+     "to": "vote",
+     "kind": "flow"
+    },
+    {
+     "from": "voi",
+     "to": "chk",
+     "kind": "state-read"
+    },
+    {
+     "from": "q1",
+     "to": "chk",
+     "kind": "flow"
+    },
+    {
+     "from": "chk",
+     "to": "q2",
+     "kind": "gate"
+    },
+    {
+     "from": "q2",
+     "to": "tree",
+     "kind": "state-write"
+    },
+    {
+     "from": "tree",
+     "to": "hub",
+     "kind": "state-read"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Five days",
+     "x": 8,
+     "y": 40,
+     "w": 174,
+     "h": 38,
+     "kind": "loop"
+    }
+   ],
+   "caption": "You leave the morgue into the city and take quests in any order; dice checks read your stat voices, and when the days run out the story moves to the final confrontation and the vote."
+  },
+  "sources": [
+   {
+    "title": "Steam: Esoteric Ebb",
+    "url": "https://store.steampowered.com/app/2057760/Esoteric_Ebb/"
+   },
+   {
+    "title": "Wikipedia: Esoteric Ebb",
+    "url": "https://en.wikipedia.org/wiki/Esoteric_Ebb"
+   },
+   {
+    "title": "RPGFan: Esoteric Ebb review",
+    "url": "https://www.rpgfan.com/review/esoteric-ebb/"
+   },
+   {
+    "title": "CGMagazine: Esoteric Ebb (PC) review",
+    "url": "https://www.cgmagonline.com/review/game/esoteric-ebb-pc/"
+   },
+   {
+    "title": "TheSixthAxis: Esoteric Ebb review",
+    "url": "https://www.thesixthaxis.com/2026/03/03/esoteric-ebb-review/"
+   },
+   {
+    "title": "Gematsu: Esoteric Ebb launches March 3",
+    "url": "https://www.gematsu.com/2026/02/esoteric-ebb-launches-march-3"
+   },
+   {
+    "title": "Into Indie Games (fan guide): Esoteric Ebb gameplay guide",
+    "url": "https://intoindiegames.com/walkthroughs/tips-tricks/esoteric-ebb-gameplay-guide/"
+   }
+  ],
+  "confidence": "partly-sourced"
+ },
+ {
+  "id": "baldurs-gate-3",
+  "title": "Baldur's Gate 3",
+  "creator": "Larian Studios",
+  "year": 2023,
+  "origin": "Belgium",
+  "medium": "video game (role-playing)",
+  "plain": "Baldur's Gate 3 is a role-playing game based on Dungeons & Dragons. The story has three acts, and each act is one large area that the player explores freely. The game warns the player before each act ends, because some places and quests close after that point. Between fights, the party rests at a camp, where companions talk, react to the player's choices, and grow closer or leave.",
+  "shapes": [
+   {
+    "pattern": "open-acts-one-way-gates",
+    "role": "Act 1 (the wilderness), Act 2 (the cursed lands) and Act 3 (the city of Baldur's Gate) are each open areas, and the game shows a warning before a point of no return that can lock out earlier places and quests."
+   },
+   {
+    "pattern": "hub-and-spoke",
+    "role": "A long rest always sends the party back to camp, the place where companions talk and many personal scenes happen, before the player goes out again."
+   },
+   {
+    "pattern": "delayed-branching",
+    "role": "Each companion keeps an approval score that choices raise or lower; a very low score makes the companion leave, and some romances and personal quest steps need a high score."
+   },
+   {
+    "pattern": "branch-and-bottleneck",
+    "role": "The lead writer describes the plot as a spiderweb with the ending at its centre; many routes through each act lead to the same main events, and Act 3 is where earlier choices come together."
+   },
+   {
+    "pattern": "final-choice-fork",
+    "role": "At the finale the player decides what to do with the Elder Brain, for example to destroy it or to rule or serve through it, and that decision splits the endings."
+   }
+  ],
+  "lesson": "Give each act a clear border and warn the player before it closes, and give the player a safe home base where characters react to what just happened.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "crash",
+     "x": 20,
+     "y": 25,
+     "kind": "start",
+     "label": "Crash"
+    },
+    {
+     "id": "grove",
+     "x": 42,
+     "y": 52,
+     "kind": "node",
+     "label": "Grove"
+    },
+    {
+     "id": "gate1",
+     "x": 68,
+     "y": 30,
+     "kind": "gate",
+     "label": "No return"
+    },
+    {
+     "id": "moon",
+     "x": 100,
+     "y": 25,
+     "kind": "node",
+     "label": "Moonrise"
+    },
+    {
+     "id": "shar",
+     "x": 100,
+     "y": 55,
+     "kind": "node",
+     "label": "Gauntlet"
+    },
+    {
+     "id": "gate2",
+     "x": 133,
+     "y": 30,
+     "kind": "gate",
+     "label": "No return"
+    },
+    {
+     "id": "city",
+     "x": 160,
+     "y": 25,
+     "kind": "node",
+     "label": "The city"
+    },
+    {
+     "id": "brain",
+     "x": 160,
+     "y": 55,
+     "kind": "node",
+     "label": "Elder Brain"
+    },
+    {
+     "id": "camp",
+     "x": 100,
+     "y": 98,
+     "kind": "hub",
+     "label": "Camp"
+    },
+    {
+     "id": "appr",
+     "x": 40,
+     "y": 98,
+     "kind": "state",
+     "label": "Approval"
+    },
+    {
+     "id": "end1",
+     "x": 182,
+     "y": 86,
+     "kind": "end",
+     "label": "Ending A"
+    },
+    {
+     "id": "end2",
+     "x": 182,
+     "y": 106,
+     "kind": "end",
+     "label": "Ending B"
+    }
+   ],
+   "edges": [
+    {
+     "from": "crash",
+     "to": "grove",
+     "kind": "flow"
+    },
+    {
+     "from": "grove",
+     "to": "gate1",
+     "kind": "flow"
+    },
+    {
+     "from": "gate1",
+     "to": "moon",
+     "kind": "gate"
+    },
+    {
+     "from": "moon",
+     "to": "shar",
+     "kind": "flow"
+    },
+    {
+     "from": "shar",
+     "to": "gate2",
+     "kind": "flow"
+    },
+    {
+     "from": "gate2",
+     "to": "city",
+     "kind": "gate"
+    },
+    {
+     "from": "city",
+     "to": "brain",
+     "kind": "flow"
+    },
+    {
+     "from": "brain",
+     "to": "end1",
+     "kind": "choice"
+    },
+    {
+     "from": "brain",
+     "to": "end2",
+     "kind": "choice"
+    },
+    {
+     "from": "grove",
+     "to": "camp",
+     "kind": "return"
+    },
+    {
+     "from": "shar",
+     "to": "camp",
+     "kind": "return"
+    },
+    {
+     "from": "city",
+     "to": "camp",
+     "kind": "return"
+    },
+    {
+     "from": "camp",
+     "to": "appr",
+     "kind": "state-write"
+    },
+    {
+     "from": "appr",
+     "to": "brain",
+     "kind": "state-read"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Act 1",
+     "x": 5,
+     "y": 8,
+     "w": 56,
+     "h": 68,
+     "kind": "act"
+    },
+    {
+     "label": "Act 2",
+     "x": 75,
+     "y": 8,
+     "w": 52,
+     "h": 68,
+     "kind": "act"
+    },
+    {
+     "label": "Act 3",
+     "x": 139,
+     "y": 8,
+     "w": 56,
+     "h": 68,
+     "kind": "act"
+    }
+   ],
+   "caption": "Three open acts are joined by one-way gates; from any act the party returns to camp, where approval is written, and approval and earlier choices shape the final choice."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Baldur's Gate 3",
+    "url": "https://en.wikipedia.org/wiki/Baldur%27s_Gate_3"
+   },
+   {
+    "title": "GamesRadar+: Baldur's Gate 3's lead writer on the \"spiderweb\" formation of the game's endings",
+    "url": "https://www.gamesradar.com/baldurs-gate-3s-lead-writer-on-the-spiderweb-formation-of-the-games-17000-endings"
+   },
+   {
+    "title": "TechRadar: Baldur's Gate 3 senior dev discusses players' feelings towards Act 3",
+    "url": "https://www.techradar.com/gaming/consoles-pc/baldurs-gate-3-senior-dev-discusses-players-feelings-towards-act-3-this-shift-is-something-thats-challenging-to-overcome"
+   },
+   {
+    "title": "GameRevolution: Baldur's Gate 3 points of no return (guide)",
+    "url": "https://www.gamerevolution.com/guides/943674-baldurs-gate-points-of-no-return-can-i-return-to-locations"
+   },
+   {
+    "title": "bg3.wiki (fan wiki): Approval",
+    "url": "https://bg3.wiki/wiki/Approval"
+   },
+   {
+    "title": "bg3.wiki (fan wiki): Dark Urge",
+    "url": "https://bg3.wiki/wiki/Dark_Urge"
+   }
+  ],
+  "confidence": "sourced"
+ },
+ {
+  "id": "zero-parades",
+  "title": "Zero Parades: For Dead Spies",
+  "creator": "ZA/UM",
+  "year": 2026,
+  "origin": "United Kingdom",
+  "medium": "video game (role-playing)",
+  "plain": "Zero Parades is a spy role-playing game from the studio that made Disco Elysium. It came out on PC in May 2026; a Director's Cut followed in late 2026. The player is Hershel Wilk, code name CASCADE, a spy sent back to the port city of Portofiro. Problems are solved with skill checks and dice, not combat, and reviewers describe the story as a web of quests around the hero that prepare a final assignment.",
+  "shapes": [
+   {
+    "pattern": "passive-skill-voices",
+    "role": "Reviewers report that the skills (fifteen, in three faculties: Action, Relation and Intellect) speak as voices in the spy's head and join conversations."
+   },
+   {
+    "pattern": "simple-faust",
+    "role": "The player can exert effort to add an extra die to a hard roll, but this raises Fatigue, Anxiety or Delirium, and a full meter lowers a skill."
+   },
+   {
+    "pattern": "any-order-collection-gate",
+    "role": "A reviewer describes quests and characters around the city as keys to the final assignment, and near the end the player chooses who joins that assignment, knowing they may die."
+   },
+   {
+    "pattern": "delayed-branching",
+    "role": "At the end the spy's handler judges the mission, and the result depends on the player's earlier choices, above all on what happened to one key person."
+   }
+  ],
+  "lesson": "Make a push for success cost a resource the player can see, so that each risky roll is a real choice about what the player can afford to lose.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "recall",
+     "x": 18,
+     "y": 60,
+     "kind": "start",
+     "label": "Recall"
+    },
+    {
+     "id": "hub",
+     "x": 68,
+     "y": 60,
+     "kind": "hub",
+     "label": "Cascade"
+    },
+    {
+     "id": "q1",
+     "x": 68,
+     "y": 20,
+     "kind": "node",
+     "label": "Lead"
+    },
+    {
+     "id": "q2",
+     "x": 110,
+     "y": 25,
+     "kind": "node",
+     "label": "Lead"
+    },
+    {
+     "id": "q3",
+     "x": 112,
+     "y": 95,
+     "kind": "node",
+     "label": "Lead"
+    },
+    {
+     "id": "voice",
+     "x": 68,
+     "y": 100,
+     "kind": "knowledge",
+     "label": "Inner voices"
+    },
+    {
+     "id": "roll",
+     "x": 22,
+     "y": 22,
+     "kind": "gate",
+     "label": "Dice roll"
+    },
+    {
+     "id": "stress",
+     "x": 22,
+     "y": 100,
+     "kind": "state",
+     "label": "Stress"
+    },
+    {
+     "id": "team",
+     "x": 148,
+     "y": 25,
+     "kind": "pool",
+     "label": "Team pick"
+    },
+    {
+     "id": "final",
+     "x": 150,
+     "y": 62,
+     "kind": "gate",
+     "label": "Final task"
+    },
+    {
+     "id": "eval",
+     "x": 182,
+     "y": 92,
+     "kind": "end",
+     "label": "Evaluation"
+    }
+   ],
+   "edges": [
+    {
+     "from": "recall",
+     "to": "hub",
+     "kind": "flow"
+    },
+    {
+     "from": "hub",
+     "to": "q1",
+     "kind": "choice"
+    },
+    {
+     "from": "hub",
+     "to": "q2",
+     "kind": "choice"
+    },
+    {
+     "from": "hub",
+     "to": "q3",
+     "kind": "choice"
+    },
+    {
+     "from": "q1",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "q3",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "q1",
+     "to": "team",
+     "kind": "state-write"
+    },
+    {
+     "from": "q2",
+     "to": "team",
+     "kind": "state-write"
+    },
+    {
+     "from": "q3",
+     "to": "final",
+     "kind": "state-write"
+    },
+    {
+     "from": "hub",
+     "to": "final",
+     "kind": "gate"
+    },
+    {
+     "from": "team",
+     "to": "final",
+     "kind": "select"
+    },
+    {
+     "from": "final",
+     "to": "eval",
+     "kind": "flow"
+    },
+    {
+     "from": "hub",
+     "to": "roll",
+     "kind": "choice"
+    },
+    {
+     "from": "roll",
+     "to": "stress",
+     "kind": "state-write"
+    },
+    {
+     "from": "stress",
+     "to": "roll",
+     "kind": "state-read"
+    },
+    {
+     "from": "voice",
+     "to": "hub",
+     "kind": "optional"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Portofiro",
+     "x": 45,
+     "y": 6,
+     "w": 85,
+     "h": 108,
+     "kind": "act"
+    }
+   ],
+   "caption": "Leads around the city prepare the final task and the team for it; pushing a dice roll adds stress, and the handler's evaluation ends the story."
+  },
+  "sources": [
+   {
+    "title": "Steam: ZERO PARADES (official store page)",
+    "url": "https://store.steampowered.com/app/2863680/ZERO_PARADES/"
+   },
+   {
+    "title": "Wikipedia: Zero Parades: For Dead Spies",
+    "url": "https://en.wikipedia.org/wiki/Zero_Parades:_For_Dead_Spies"
+   },
+   {
+    "title": "Siliconera: Review: Zero Parades understands the assignment",
+    "url": "https://www.siliconera.com/review-zero-parades-understands-the-assignment/"
+   },
+   {
+    "title": "RPG Site: Zero Parades: For Dead Spies review",
+    "url": "https://rpgsite.net/review/20391-zero-parades-for-dead-spies-review"
+   },
+   {
+    "title": "Kotaku: Zero Parades: For Dead Spies review",
+    "url": "https://kotaku.com/zero-parades-for-dead-spies-review-zaum-disco-elysium-pc-steam-2000697108"
+   },
+   {
+    "title": "Gematsu: Zero Parades for PS5 launches November 3 alongside Director's Cut update",
+    "url": "https://www.gematsu.com/2026/09/zero-parades-for-dead-spies-for-ps5-launches-november-3-alongside-directors-cut-update"
+   }
+  ],
+  "confidence": "partly-sourced"
+ },
+ {
+  "id": "sunless-sea",
+  "title": "Sunless Sea",
+  "creator": "Failbetter Games",
+  "year": 2015,
+  "origin": "United Kingdom",
+  "medium": "video game",
+  "plain": "Sunless Sea is a game about the captain of a steamship on a dark underground sea, in the same world as Fallen London. The player sails from London to islands and ports, and each place holds its own short stories, told as cards of text with choices. Fuel and food run down and the crew's terror rises as the ship travels. The captain will probably die, and a new captain can continue with some of what the old one left behind.",
+  "shapes": [
+   {
+    "pattern": "quality-based-narrative",
+    "role": "Stories at each port are small storylets that open when the captain has the right items, skills or story progress, and many need repeat visits."
+   },
+   {
+    "pattern": "travel-graph-resource-clock",
+    "role": "Every trip between ports burns fuel and food and raises terror, so the sea map works as a set of routes that each cost something."
+   },
+   {
+    "pattern": "fires-in-the-desert",
+    "role": "Each island is a self-contained group of stories, and the player decides the route between them across the dark water."
+   },
+   {
+    "pattern": "hub-and-spoke",
+    "role": "London is the home port: voyages go out from it to the islands and come back to it to rest, trade and refuel."
+   },
+   {
+    "pattern": "parallel-threads",
+    "role": "Officers you hire each carry a personal story, and you move each one forward at your own pace while you sail."
+   },
+   {
+    "pattern": "re-encounter-loop",
+    "role": "When a captain dies, the next captain starts again but can inherit money, a home, heirlooms or the old captain's map."
+   }
+  ],
+  "lesson": "Put short stories in fixed places and let a draining resource decide how far the player can go, so the route itself becomes the player's own story.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "heir",
+     "x": 25,
+     "y": 100,
+     "kind": "start",
+     "label": "Heir"
+    },
+    {
+     "id": "london",
+     "x": 25,
+     "y": 55,
+     "kind": "hub",
+     "label": "London"
+    },
+    {
+     "id": "p1",
+     "x": 70,
+     "y": 20,
+     "kind": "node",
+     "label": "Port"
+    },
+    {
+     "id": "p2",
+     "x": 125,
+     "y": 20,
+     "kind": "node",
+     "label": "Port"
+    },
+    {
+     "id": "amb",
+     "x": 180,
+     "y": 20,
+     "kind": "end",
+     "label": "Ambition"
+    },
+    {
+     "id": "p3",
+     "x": 80,
+     "y": 100,
+     "kind": "node",
+     "label": "Port"
+    },
+    {
+     "id": "fuel",
+     "x": 85,
+     "y": 60,
+     "kind": "state",
+     "label": "Fuel, food"
+    },
+    {
+     "id": "terror",
+     "x": 130,
+     "y": 60,
+     "kind": "state",
+     "label": "Terror"
+    },
+    {
+     "id": "death",
+     "x": 130,
+     "y": 100,
+     "kind": "bad-end",
+     "label": "Death"
+    },
+    {
+     "id": "pool",
+     "x": 180,
+     "y": 75,
+     "kind": "pool",
+     "label": "Storylets"
+    }
+   ],
+   "edges": [
+    {
+     "from": "heir",
+     "to": "london",
+     "kind": "flow"
+    },
+    {
+     "from": "london",
+     "to": "p1",
+     "kind": "flow"
+    },
+    {
+     "from": "p1",
+     "to": "p2",
+     "kind": "flow"
+    },
+    {
+     "from": "p2",
+     "to": "amb",
+     "kind": "gate"
+    },
+    {
+     "from": "london",
+     "to": "p3",
+     "kind": "flow"
+    },
+    {
+     "from": "p3",
+     "to": "london",
+     "kind": "return"
+    },
+    {
+     "from": "p2",
+     "to": "london",
+     "kind": "return"
+    },
+    {
+     "from": "p1",
+     "to": "fuel",
+     "kind": "state-write"
+    },
+    {
+     "from": "p2",
+     "to": "terror",
+     "kind": "state-write"
+    },
+    {
+     "from": "fuel",
+     "to": "death",
+     "kind": "gate"
+    },
+    {
+     "from": "terror",
+     "to": "pool",
+     "kind": "state-read"
+    },
+    {
+     "from": "pool",
+     "to": "p2",
+     "kind": "select"
+    },
+    {
+     "from": "death",
+     "to": "heir",
+     "kind": "loop"
+    }
+   ],
+   "groups": [
+    {
+     "label": "One voyage",
+     "x": 50,
+     "y": 5,
+     "w": 95,
+     "h": 32,
+     "kind": "loop"
+    }
+   ],
+   "caption": "Voyages leave London for ports that offer storylets; travel drains fuel and food and raises terror, and a dead captain's heir starts again from London."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Sunless Sea",
+    "url": "https://en.wikipedia.org/wiki/Sunless_Sea"
+   },
+   {
+    "title": "Steam: Sunless Sea store page",
+    "url": "https://store.steampowered.com/app/304650/SUNLESS_SEA/"
+   },
+   {
+    "title": "Failbetter Games: How will Sunless Sea look? (2013)",
+    "url": "https://www.failbettergames.com/news/how-will-sunless-sea-look"
+   },
+   {
+    "title": "Game Developer: Sunless Sea, 80 Days and the rise of modular storytelling",
+    "url": "https://www.gamedeveloper.com/design/-i-sunless-sea-i-i-80-days-i-and-the-rise-of-modular-storytelling"
+   },
+   {
+    "title": "Failbetter Games: Sunless Sea vs Sunless Skies: death, legacies and repetition",
+    "url": "https://www.failbettergames.com/news/sunless-sea-vs-sunless-skies-death-legacies-and-repetition"
+   }
+  ],
+  "confidence": "sourced"
+ },
+ {
+  "id": "sunless-skies",
+  "title": "Sunless Skies",
+  "creator": "Failbetter Games",
+  "year": 2019,
+  "origin": "United Kingdom",
+  "medium": "video game",
+  "plain": "Sunless Skies is the sequel to Sunless Sea, set ten years later. The captain now flies a space locomotive between ports in four regions of a strange sky. Stories are again small storylets at each port, and fuel, supplies and the crew's terror limit each journey. When a captain dies, a successor can inherit a large part of what they had, and some finished stories stay finished.",
+  "shapes": [
+   {
+    "pattern": "quality-based-narrative",
+    "role": "Port stories, officer quests and the captain's past are storylets that open from the captain's qualities, built on Failbetter's StoryNexus system."
+   },
+   {
+    "pattern": "travel-graph-resource-clock",
+    "role": "Fuel and supplies run down on every journey, and terror rises; at 100 terror the captain may die, and if they live their nightmares get worse."
+   },
+   {
+    "pattern": "parallel-threads",
+    "role": "Each officer you hire has a personal quest, so several small stories move forward side by side during play."
+   },
+   {
+    "pattern": "re-encounter-loop",
+    "role": "In Legacy mode the next captain gets half the money, the ship, the bank and part of the experience, while the map is shuffled and must be found again."
+   }
+  ],
+  "lesson": "If death restarts the game, decide clearly what the next character keeps and what is reset, because that choice shapes how players feel about failing.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "cap",
+     "x": 20,
+     "y": 60,
+     "kind": "start",
+     "label": "Captain"
+    },
+    {
+     "id": "reach",
+     "x": 60,
+     "y": 25,
+     "kind": "node",
+     "label": "The Reach"
+    },
+    {
+     "id": "albion",
+     "x": 110,
+     "y": 25,
+     "kind": "node",
+     "label": "Albion"
+    },
+    {
+     "id": "eleu",
+     "x": 110,
+     "y": 95,
+     "kind": "node",
+     "label": "Eleutheria"
+    },
+    {
+     "id": "blue",
+     "x": 60,
+     "y": 95,
+     "kind": "node",
+     "label": "Blue Kingdom"
+    },
+    {
+     "id": "clock",
+     "x": 85,
+     "y": 60,
+     "kind": "state",
+     "label": "Fuel, terror"
+    },
+    {
+     "id": "pool",
+     "x": 135,
+     "y": 60,
+     "kind": "pool",
+     "label": "Storylets"
+    },
+    {
+     "id": "amb",
+     "x": 170,
+     "y": 25,
+     "kind": "end",
+     "label": "Ambition"
+    },
+    {
+     "id": "death",
+     "x": 170,
+     "y": 95,
+     "kind": "bad-end",
+     "label": "Death"
+    },
+    {
+     "id": "legacy",
+     "x": 170,
+     "y": 60,
+     "kind": "state",
+     "label": "Legacy"
+    }
+   ],
+   "edges": [
+    {
+     "from": "cap",
+     "to": "reach",
+     "kind": "flow"
+    },
+    {
+     "from": "reach",
+     "to": "albion",
+     "kind": "flow"
+    },
+    {
+     "from": "albion",
+     "to": "eleu",
+     "kind": "flow"
+    },
+    {
+     "from": "eleu",
+     "to": "blue",
+     "kind": "flow"
+    },
+    {
+     "from": "blue",
+     "to": "reach",
+     "kind": "return"
+    },
+    {
+     "from": "reach",
+     "to": "clock",
+     "kind": "state-write"
+    },
+    {
+     "from": "clock",
+     "to": "death",
+     "kind": "gate"
+    },
+    {
+     "from": "pool",
+     "to": "albion",
+     "kind": "select"
+    },
+    {
+     "from": "pool",
+     "to": "eleu",
+     "kind": "select"
+    },
+    {
+     "from": "albion",
+     "to": "amb",
+     "kind": "gate"
+    },
+    {
+     "from": "death",
+     "to": "legacy",
+     "kind": "state-write"
+    },
+    {
+     "from": "legacy",
+     "to": "cap",
+     "kind": "loop"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Legacy",
+     "x": 152,
+     "y": 45,
+     "w": 38,
+     "h": 65,
+     "kind": "loop"
+    }
+   ],
+   "caption": "The captain travels between four regions while fuel and terror build up; death writes a legacy that the next captain starts with."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Sunless Skies",
+    "url": "https://en.wikipedia.org/wiki/Sunless_Skies"
+   },
+   {
+    "title": "Steam: Sunless Skies: Sovereign Edition store page",
+    "url": "https://store.steampowered.com/app/596970/Sunless_Skies_Sovereign_Edition/"
+   },
+   {
+    "title": "Failbetter Games: Sunless Sea vs Sunless Skies: death, legacies and repetition",
+    "url": "https://www.failbettergames.com/news/sunless-sea-vs-sunless-skies-death-legacies-and-repetition"
+   },
+   {
+    "title": "Failbetter Games: Redesigning the Reach",
+    "url": "https://www.failbettergames.com/news/redesigning-the-reach"
+   }
+  ],
+  "confidence": "partly-sourced"
+ },
+ {
+  "id": "mutazione",
+  "title": "Mutazione",
+  "creator": "Die Gute Fabrik (writer Hannah Nicklin)",
+  "year": 2019,
+  "origin": "Denmark",
+  "medium": "video game",
+  "plain": "Mutazione is an adventure game about Kai, who spends a summer week on a strange island with her sick grandfather. The story moves forward day by day, and each part of a day has one main conversation that must happen. Around it, the player chooses which neighbours to visit and which side stories to follow, and grows small musical gardens. The ending is the same for everyone; the writer calls this design 'multiple middles'.",
+  "shapes": [
+   {
+    "pattern": "phasing",
+    "role": "Each day is split into times of day; finishing the main conversation moves time forward, and the conversations you skipped are gone."
+   },
+   {
+    "pattern": "parallel-threads",
+    "role": "Main, secondary and small plots about the villagers run like a soap opera, and you choose which ones to follow."
+   },
+   {
+    "pattern": "concurrent-nodes",
+    "role": "Within one time of day many villagers and a garden are available at once, and you decide where to walk first."
+   },
+   {
+    "pattern": "expressive-choice-spine",
+    "role": "Dialogue choices change Kai's tone and what you learn, but every conversation reaches the same point."
+   },
+   {
+    "pattern": "funnel",
+    "role": "All the different middles lead to one fixed ending, carried by the characters' own words."
+   }
+  ],
+  "lesson": "You can give players freedom in where they look and how they speak while keeping one ending, which helps when the story handles hard themes such as death.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "arrive",
+     "x": 15,
+     "y": 60,
+     "kind": "start",
+     "label": "Arrive"
+    },
+    {
+     "id": "town",
+     "x": 50,
+     "y": 60,
+     "kind": "hub",
+     "label": "Town"
+    },
+    {
+     "id": "bplot",
+     "x": 85,
+     "y": 25,
+     "kind": "node",
+     "label": "B plot"
+    },
+    {
+     "id": "cplot",
+     "x": 85,
+     "y": 95,
+     "kind": "node",
+     "label": "C plot"
+    },
+    {
+     "id": "garden",
+     "x": 125,
+     "y": 25,
+     "kind": "state",
+     "label": "Garden"
+    },
+    {
+     "id": "aplot",
+     "x": 125,
+     "y": 60,
+     "kind": "gate",
+     "label": "A plot"
+    },
+    {
+     "id": "tone",
+     "x": 125,
+     "y": 95,
+     "kind": "state",
+     "label": "Tone"
+    },
+    {
+     "id": "next",
+     "x": 160,
+     "y": 60,
+     "kind": "node",
+     "label": "Next day"
+    },
+    {
+     "id": "end",
+     "x": 180,
+     "y": 95,
+     "kind": "end",
+     "label": "Fixed end"
+    }
+   ],
+   "edges": [
+    {
+     "from": "arrive",
+     "to": "town",
+     "kind": "flow"
+    },
+    {
+     "from": "town",
+     "to": "bplot",
+     "kind": "optional"
+    },
+    {
+     "from": "town",
+     "to": "cplot",
+     "kind": "optional"
+    },
+    {
+     "from": "bplot",
+     "to": "garden",
+     "kind": "state-write"
+    },
+    {
+     "from": "town",
+     "to": "aplot",
+     "kind": "flow"
+    },
+    {
+     "from": "cplot",
+     "to": "tone",
+     "kind": "state-write"
+    },
+    {
+     "from": "aplot",
+     "to": "tone",
+     "kind": "state-write"
+    },
+    {
+     "from": "aplot",
+     "to": "next",
+     "kind": "gate"
+    },
+    {
+     "from": "next",
+     "to": "town",
+     "kind": "loop"
+    },
+    {
+     "from": "next",
+     "to": "end",
+     "kind": "flow"
+    }
+   ],
+   "groups": [
+    {
+     "label": "One time of day",
+     "x": 35,
+     "y": 8,
+     "w": 105,
+     "h": 104,
+     "kind": "loop"
+    }
+   ],
+   "caption": "In each time of day side plots are optional and the A plot is required; finishing it moves the day on, and all days lead to one ending."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Mutazione",
+    "url": "https://en.wikipedia.org/wiki/Mutazione"
+   },
+   {
+    "title": "Die Gute Fabrik: #Craft: Multiple Middles (Hannah Nicklin, 2020)",
+    "url": "https://gutefabrik.com/craft-multiple-middles/"
+   },
+   {
+    "title": "Die Gute Fabrik: Narrative design sliding doors - gardens and storytelling in Mutazione (Hannah Nicklin, 2020)",
+    "url": "https://gutefabrik.com/narrative-design-sliding-doors-gardens/"
+   }
+  ],
+  "confidence": "sourced"
+ },
+ {
+  "id": "saltsea-chronicles",
+  "title": "Saltsea Chronicles",
+  "creator": "Die Gute Fabrik (director Hannah Nicklin)",
+  "year": 2023,
+  "origin": "Denmark",
+  "medium": "video game",
+  "plain": "Saltsea Chronicles is an adventure game set in a flooded world, where the player guides a whole ship's crew searching for their missing captain. The story is told in chapters. In each chapter the player chooses which island to visit and which crew member goes with the lead character, then returns to the boat. All players share the central mystery, but each crew takes its own route through it.",
+  "shapes": [
+   {
+    "pattern": "hub-and-spoke",
+    "role": "The boat is the hub where the crew gathers between chapters, and each island visit is a spoke that returns to it."
+   },
+   {
+    "pattern": "vignette-structure",
+    "role": "Each chapter is one island with its own community and story, and choices made there carry forward in a small set of tracked states."
+   },
+   {
+    "pattern": "parallel-threads",
+    "role": "Issues between crew members are small relationship threads that can be resolved or left unresolved as the voyage goes on."
+   },
+   {
+    "pattern": "funnel",
+    "role": "Different routes through the islands lead toward one shared mystery and ending, though who reaches the end can differ."
+   }
+  ],
+  "lesson": "Let the player choose the route and the companions while keeping one shared mystery, and give every character a home base where they can still grow.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "start",
+     "x": 15,
+     "y": 60,
+     "kind": "start",
+     "label": "Maja gone"
+    },
+    {
+     "id": "boat",
+     "x": 55,
+     "y": 60,
+     "kind": "hub",
+     "label": "The Boat"
+    },
+    {
+     "id": "crew",
+     "x": 55,
+     "y": 20,
+     "kind": "pool",
+     "label": "Crew pick"
+    },
+    {
+     "id": "issues",
+     "x": 55,
+     "y": 100,
+     "kind": "state",
+     "label": "Issues"
+    },
+    {
+     "id": "i1",
+     "x": 100,
+     "y": 20,
+     "kind": "node",
+     "label": "Island"
+    },
+    {
+     "id": "i2",
+     "x": 100,
+     "y": 60,
+     "kind": "node",
+     "label": "Island"
+    },
+    {
+     "id": "i3",
+     "x": 100,
+     "y": 100,
+     "kind": "node",
+     "label": "Island"
+    },
+    {
+     "id": "log",
+     "x": 145,
+     "y": 100,
+     "kind": "knowledge",
+     "label": "Murl's Log"
+    },
+    {
+     "id": "end",
+     "x": 180,
+     "y": 60,
+     "kind": "end",
+     "label": "Ending"
+    }
+   ],
+   "edges": [
+    {
+     "from": "start",
+     "to": "boat",
+     "kind": "flow"
+    },
+    {
+     "from": "boat",
+     "to": "i1",
+     "kind": "choice"
+    },
+    {
+     "from": "boat",
+     "to": "i2",
+     "kind": "choice"
+    },
+    {
+     "from": "boat",
+     "to": "i3",
+     "kind": "choice"
+    },
+    {
+     "from": "i1",
+     "to": "boat",
+     "kind": "return"
+    },
+    {
+     "from": "i2",
+     "to": "boat",
+     "kind": "return"
+    },
+    {
+     "from": "i3",
+     "to": "boat",
+     "kind": "return"
+    },
+    {
+     "from": "crew",
+     "to": "boat",
+     "kind": "select"
+    },
+    {
+     "from": "boat",
+     "to": "issues",
+     "kind": "state-write"
+    },
+    {
+     "from": "issues",
+     "to": "crew",
+     "kind": "state-read"
+    },
+    {
+     "from": "i3",
+     "to": "log",
+     "kind": "state-write"
+    },
+    {
+     "from": "log",
+     "to": "end",
+     "kind": "state-read"
+    },
+    {
+     "from": "boat",
+     "to": "end",
+     "kind": "gate"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Each chapter",
+     "x": 38,
+     "y": 8,
+     "w": 80,
+     "h": 104,
+     "kind": "loop"
+    }
+   ],
+   "caption": "Each chapter leaves the boat for one chosen island with a chosen crewmate and comes back; clues and crew issues build toward one ending."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Saltsea Chronicles",
+    "url": "https://en.wikipedia.org/wiki/Saltsea_Chronicles"
+   },
+   {
+    "title": "Steam: Saltsea Chronicles store page",
+    "url": "https://store.steampowered.com/app/1419620/Saltsea_Chronicles/"
+   },
+   {
+    "title": "Game Developer: Deep dive: designing a narrative for multiple middles and multiple heroes in Saltsea Chronicles (Hannah Nicklin)",
+    "url": "https://www.gamedeveloper.com/design/deep-dive-designing-the-narrative-for-multiple-middles-and-multiple-heroes-in-saltsea-chronicles"
+   }
+  ],
+  "confidence": "sourced"
  }
 ]

@@ -1714,8 +1714,8 @@
    "lesson": "When the world resets, make knowledge the thing that lasts, and let the player explore in any order."
   },
   "disco-elysium": {
-   "plain": "Disco Elysium is a detective role-playing game set in a poor city district. Most of the game is conversation. The detective's 24 skills speak to him as inner voices, and dice rolls against those skills decide many dialogue outcomes.",
-   "lesson": "Let the character's own abilities speak inside the dialogue, and make it clear which failures can be fixed later and which are final."
+   "plain": "Disco Elysium is a detective role-playing game set in Martinaise, a poor district of a city. There is almost no combat; conversation is the main way to play. The detective's 24 skills speak to him as inner voices, and dice rolls against those skills decide many outcomes. The player walks freely around the district, time moves forward mostly when the detective talks or reads, and the case builds to a violent standoff (the tribunal) and a final meeting with the killer.",
+   "lesson": "If conversation is the main way to play, let the hero's own skills speak as characters, give some failures a second chance and some none, and let many open leads arrive at a few shared, large events."
   },
   "428-shibuya-scramble": {
    "plain": "428 follows five people in the same part of Tokyo over ten hours of one day. Time is cut into one-hour blocks. The player switches between the five stories, and a choice in one story can block or rescue another.",
@@ -1756,6 +1756,42 @@
   "coffee-talk": {
    "plain": "Coffee Talk is a quiet visual novel in which the player runs a late-night coffee shop for 14 days. Customers come in, order drinks and talk about their lives. Making the right drink helps a customer open up, and wrong drinks at key moments can lead a customer's story to a sadder outcome.",
    "lesson": "A small, repeated task like making a drink can be the choice that shapes a story, without any menu of dialogue options."
+  },
+  "citizen-sleeper": {
+   "plain": "Citizen Sleeper is a role-playing game set on Erlin's Eye, a space station. You play a Sleeper, a human mind in a robot body that slowly breaks down. Each day, called a cycle, you roll dice and spend them on actions at places around the station. The story is not one main plot: it is a set of storylines, called Drives, that you follow with different people, and several of them can lead to an ending.",
+   "lesson": "Give each storyline its own visible progress clock, and make the player pay a small daily cost to advance it, so that choosing which story to follow becomes the main decision."
+  },
+  "citizen-sleeper-2-starward-vector": {
+   "plain": "Citizen Sleeper 2 follows a Sleeper who escapes a gang leader, Laine, and flees across an asteroid belt in a stolen ship called the Rig. You fly between small stations on a map, and each stop has a few people and one or two jobs, called contracts. A contract is a short mission, like one episode of a TV series, that you take with up to two crew members. Laine follows you, so you cannot stay in one place for long, and the game has several endings.",
+   "lesson": "If you want a travelling story, tie each place to a short self-contained episode and put a pursuer on a clock, so that the player always has a reason to leave."
+  },
+  "esoteric-ebb": {
+   "plain": "Esoteric Ebb is a role-playing game in which you play a cleric in the fantasy city of Norvik. A tea shop has exploded, and you have five days to find out why before the city's first election. You explore the city, talk to people and take quests in your own order, while your six character stats speak as inner voices that argue with each other. Dice rolls in conversation decide many outcomes, and the investigation leads to a final confrontation and the vote.",
+   "lesson": "Let a character's stats speak as voices, and a simple deadline with free quests inside it will still feel personal, because each build hears a different story."
+  },
+  "baldurs-gate-3": {
+   "plain": "Baldur's Gate 3 is a role-playing game based on Dungeons & Dragons. The story has three acts, and each act is one large area that the player explores freely. The game warns the player before each act ends, because some places and quests close after that point. Between fights, the party rests at a camp, where companions talk, react to the player's choices, and grow closer or leave.",
+   "lesson": "Give each act a clear border and warn the player before it closes, and give the player a safe home base where characters react to what just happened."
+  },
+  "zero-parades": {
+   "plain": "Zero Parades is a spy role-playing game from the studio that made Disco Elysium. It came out on PC in May 2026; a Director's Cut followed in late 2026. The player is Hershel Wilk, code name CASCADE, a spy sent back to the port city of Portofiro. Problems are solved with skill checks and dice, not combat, and reviewers describe the story as a web of quests around the hero that prepare a final assignment.",
+   "lesson": "Make a push for success cost a resource the player can see, so that each risky roll is a real choice about what the player can afford to lose."
+  },
+  "sunless-sea": {
+   "plain": "Sunless Sea is a game about the captain of a steamship on a dark underground sea, in the same world as Fallen London. The player sails from London to islands and ports, and each place holds its own short stories, told as cards of text with choices. Fuel and food run down and the crew's terror rises as the ship travels. The captain will probably die, and a new captain can continue with some of what the old one left behind.",
+   "lesson": "Put short stories in fixed places and let a draining resource decide how far the player can go, so the route itself becomes the player's own story."
+  },
+  "sunless-skies": {
+   "plain": "Sunless Skies is the sequel to Sunless Sea, set ten years later. The captain now flies a space locomotive between ports in four regions of a strange sky. Stories are again small storylets at each port, and fuel, supplies and the crew's terror limit each journey. When a captain dies, a successor can inherit a large part of what they had, and some finished stories stay finished.",
+   "lesson": "If death restarts the game, decide clearly what the next character keeps and what is reset, because that choice shapes how players feel about failing."
+  },
+  "mutazione": {
+   "plain": "Mutazione is an adventure game about Kai, who spends a summer week on a strange island with her sick grandfather. The story moves forward day by day, and each part of a day has one main conversation that must happen. Around it, the player chooses which neighbours to visit and which side stories to follow, and grows small musical gardens. The ending is the same for everyone; the writer calls this design 'multiple middles'.",
+   "lesson": "You can give players freedom in where they look and how they speak while keeping one ending, which helps when the story handles hard themes such as death."
+  },
+  "saltsea-chronicles": {
+   "plain": "Saltsea Chronicles is an adventure game set in a flooded world, where the player guides a whole ship's crew searching for their missing captain. The story is told in chapters. In each chapter the player chooses which island to visit and which crew member goes with the lead character, then returns to the boat. All players share the central mystery, but each crew takes its own route through it.",
+   "lesson": "Let the player choose the route and the companions while keeping one shared mystery, and give every character a home base where they can still grow."
   }
  },
  "traditions": {

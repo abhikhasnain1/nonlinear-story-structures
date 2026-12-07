@@ -1,0 +1,737 @@
+[
+ {
+  "id": "baldurs-gate-3",
+  "title": "Baldur's Gate 3",
+  "creator": "Larian Studios",
+  "year": 2023,
+  "origin": "Belgium",
+  "medium": "video game (role-playing)",
+  "plain": "Baldur's Gate 3 is a role-playing game based on Dungeons & Dragons. The story has three acts, and each act is one large area that the player explores freely. The game warns the player before each act ends, because some places and quests close after that point. Between fights, the party rests at a camp, where companions talk, react to the player's choices, and grow closer or leave.",
+  "shapes": [
+   {
+    "pattern": "open-acts-one-way-gates",
+    "role": "Act 1 (the wilderness), Act 2 (the cursed lands) and Act 3 (the city of Baldur's Gate) are each open areas, and the game shows a warning before a point of no return that can lock out earlier places and quests."
+   },
+   {
+    "pattern": "hub-and-spoke",
+    "role": "A long rest always sends the party back to camp, the place where companions talk and many personal scenes happen, before the player goes out again."
+   },
+   {
+    "pattern": "delayed-branching",
+    "role": "Each companion keeps an approval score that choices raise or lower; a very low score makes the companion leave, and some romances and personal quest steps need a high score."
+   },
+   {
+    "pattern": "branch-and-bottleneck",
+    "role": "The lead writer describes the plot as a spiderweb with the ending at its centre; many routes through each act lead to the same main events, and Act 3 is where earlier choices come together."
+   },
+   {
+    "pattern": "final-choice-fork",
+    "role": "At the finale the player decides what to do with the Elder Brain, for example to destroy it or to rule or serve through it, and that decision splits the endings."
+   }
+  ],
+  "lesson": "Give each act a clear border and warn the player before it closes, and give the player a safe home base where characters react to what just happened.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "crash",
+     "x": 20,
+     "y": 25,
+     "kind": "start",
+     "label": "Crash"
+    },
+    {
+     "id": "grove",
+     "x": 42,
+     "y": 52,
+     "kind": "node",
+     "label": "Grove"
+    },
+    {
+     "id": "gate1",
+     "x": 68,
+     "y": 30,
+     "kind": "gate",
+     "label": "No return"
+    },
+    {
+     "id": "moon",
+     "x": 100,
+     "y": 25,
+     "kind": "node",
+     "label": "Moonrise"
+    },
+    {
+     "id": "shar",
+     "x": 100,
+     "y": 55,
+     "kind": "node",
+     "label": "Gauntlet"
+    },
+    {
+     "id": "gate2",
+     "x": 133,
+     "y": 30,
+     "kind": "gate",
+     "label": "No return"
+    },
+    {
+     "id": "city",
+     "x": 160,
+     "y": 25,
+     "kind": "node",
+     "label": "The city"
+    },
+    {
+     "id": "brain",
+     "x": 160,
+     "y": 55,
+     "kind": "node",
+     "label": "Elder Brain"
+    },
+    {
+     "id": "camp",
+     "x": 100,
+     "y": 98,
+     "kind": "hub",
+     "label": "Camp"
+    },
+    {
+     "id": "appr",
+     "x": 40,
+     "y": 98,
+     "kind": "state",
+     "label": "Approval"
+    },
+    {
+     "id": "end1",
+     "x": 182,
+     "y": 86,
+     "kind": "end",
+     "label": "Ending A"
+    },
+    {
+     "id": "end2",
+     "x": 182,
+     "y": 106,
+     "kind": "end",
+     "label": "Ending B"
+    }
+   ],
+   "edges": [
+    {
+     "from": "crash",
+     "to": "grove",
+     "kind": "flow"
+    },
+    {
+     "from": "grove",
+     "to": "gate1",
+     "kind": "flow"
+    },
+    {
+     "from": "gate1",
+     "to": "moon",
+     "kind": "gate"
+    },
+    {
+     "from": "moon",
+     "to": "shar",
+     "kind": "flow"
+    },
+    {
+     "from": "shar",
+     "to": "gate2",
+     "kind": "flow"
+    },
+    {
+     "from": "gate2",
+     "to": "city",
+     "kind": "gate"
+    },
+    {
+     "from": "city",
+     "to": "brain",
+     "kind": "flow"
+    },
+    {
+     "from": "brain",
+     "to": "end1",
+     "kind": "choice"
+    },
+    {
+     "from": "brain",
+     "to": "end2",
+     "kind": "choice"
+    },
+    {
+     "from": "grove",
+     "to": "camp",
+     "kind": "return"
+    },
+    {
+     "from": "shar",
+     "to": "camp",
+     "kind": "return"
+    },
+    {
+     "from": "city",
+     "to": "camp",
+     "kind": "return"
+    },
+    {
+     "from": "camp",
+     "to": "appr",
+     "kind": "state-write"
+    },
+    {
+     "from": "appr",
+     "to": "brain",
+     "kind": "state-read"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Act 1",
+     "x": 5,
+     "y": 8,
+     "w": 56,
+     "h": 68,
+     "kind": "act"
+    },
+    {
+     "label": "Act 2",
+     "x": 75,
+     "y": 8,
+     "w": 52,
+     "h": 68,
+     "kind": "act"
+    },
+    {
+     "label": "Act 3",
+     "x": 139,
+     "y": 8,
+     "w": 56,
+     "h": 68,
+     "kind": "act"
+    }
+   ],
+   "caption": "Three open acts are joined by one-way gates; from any act the party returns to camp, where approval is written, and approval and earlier choices shape the final choice."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Baldur's Gate 3",
+    "url": "https://en.wikipedia.org/wiki/Baldur%27s_Gate_3"
+   },
+   {
+    "title": "GamesRadar+: Baldur's Gate 3's lead writer on the \"spiderweb\" formation of the game's endings",
+    "url": "https://www.gamesradar.com/baldurs-gate-3s-lead-writer-on-the-spiderweb-formation-of-the-games-17000-endings"
+   },
+   {
+    "title": "TechRadar: Baldur's Gate 3 senior dev discusses players' feelings towards Act 3",
+    "url": "https://www.techradar.com/gaming/consoles-pc/baldurs-gate-3-senior-dev-discusses-players-feelings-towards-act-3-this-shift-is-something-thats-challenging-to-overcome"
+   },
+   {
+    "title": "GameRevolution: Baldur's Gate 3 points of no return (guide)",
+    "url": "https://www.gamerevolution.com/guides/943674-baldurs-gate-points-of-no-return-can-i-return-to-locations"
+   },
+   {
+    "title": "bg3.wiki (fan wiki): Approval",
+    "url": "https://bg3.wiki/wiki/Approval"
+   },
+   {
+    "title": "bg3.wiki (fan wiki): Dark Urge",
+    "url": "https://bg3.wiki/wiki/Dark_Urge"
+   }
+  ],
+  "confidence": "sourced"
+ },
+ {
+  "id": "disco-elysium",
+  "title": "Disco Elysium",
+  "creator": "ZA/UM",
+  "year": 2019,
+  "origin": "Estonia / United Kingdom",
+  "medium": "video game (role-playing)",
+  "plain": "Disco Elysium is a detective role-playing game set in Martinaise, a poor district of a city. There is almost no combat; conversation is the main way to play. The detective's 24 skills speak to him as inner voices, and dice rolls against those skills decide many outcomes. The player walks freely around the district, time moves forward mostly when the detective talks or reads, and the case builds to a violent standoff (the tribunal) and a final meeting with the killer.",
+  "shapes": [
+   {
+    "pattern": "passive-skill-voices",
+    "role": "The 24 skills, in four groups (Intellect, Psyche, Physique, Motorics), speak inside conversations when their level is high enough, with no action from the player, and can offer new replies."
+   },
+   {
+    "pattern": "retryable-and-one-shot-checks",
+    "role": "White checks can be tried again after the skill improves or the situation changes; red checks give one roll only, and a failure stays in the story."
+   },
+   {
+    "pattern": "simple-faust",
+    "role": "In the Thought Cabinet the player takes an idea from a conversation and lets it develop over game time; the finished thought gives a bonus that can also bring a drawback."
+   },
+   {
+    "pattern": "open-map",
+    "role": "The player moves freely around the district and chooses which people and leads to follow; besides the main case there are several other cases to take on."
+   },
+   {
+    "pattern": "branch-and-bottleneck",
+    "role": "However the investigation goes, the story reaches the same large events: the tribunal between the union and the mercenaries, and then the trip to the Sea Fortress to find the killer."
+   },
+   {
+    "pattern": "delayed-branching",
+    "role": "Earlier actions decide how many people die at the tribunal and who is the detective's partner afterwards, and the final talk with the detective's old police squad looks back over the whole case."
+   }
+  ],
+  "lesson": "If conversation is the main way to play, let the hero's own skills speak as characters, give some failures a second chance and some none, and let many open leads arrive at a few shared, large events.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "wake",
+     "x": 18,
+     "y": 20,
+     "kind": "start",
+     "label": "Wake up"
+    },
+    {
+     "id": "dist",
+     "x": 60,
+     "y": 50,
+     "kind": "hub",
+     "label": "Martinaise"
+    },
+    {
+     "id": "body",
+     "x": 18,
+     "y": 55,
+     "kind": "node",
+     "label": "The body"
+    },
+    {
+     "id": "union",
+     "x": 60,
+     "y": 15,
+     "kind": "node",
+     "label": "Union"
+    },
+    {
+     "id": "side",
+     "x": 100,
+     "y": 18,
+     "kind": "node",
+     "label": "Side cases"
+    },
+    {
+     "id": "next",
+     "x": 102,
+     "y": 52,
+     "kind": "node",
+     "label": "Next day"
+    },
+    {
+     "id": "voice",
+     "x": 100,
+     "y": 88,
+     "kind": "knowledge",
+     "label": "Skill voices"
+    },
+    {
+     "id": "check",
+     "x": 60,
+     "y": 95,
+     "kind": "gate",
+     "label": "Dice check"
+    },
+    {
+     "id": "thought",
+     "x": 18,
+     "y": 95,
+     "kind": "state",
+     "label": "Thoughts"
+    },
+    {
+     "id": "trib",
+     "x": 145,
+     "y": 50,
+     "kind": "gate",
+     "label": "Tribunal"
+    },
+    {
+     "id": "fort",
+     "x": 180,
+     "y": 50,
+     "kind": "node",
+     "label": "Sea Fortress"
+    },
+    {
+     "id": "end",
+     "x": 165,
+     "y": 95,
+     "kind": "end",
+     "label": "Squad review"
+    }
+   ],
+   "edges": [
+    {
+     "from": "wake",
+     "to": "dist",
+     "kind": "flow"
+    },
+    {
+     "from": "dist",
+     "to": "body",
+     "kind": "choice"
+    },
+    {
+     "from": "body",
+     "to": "dist",
+     "kind": "return"
+    },
+    {
+     "from": "dist",
+     "to": "union",
+     "kind": "choice"
+    },
+    {
+     "from": "union",
+     "to": "dist",
+     "kind": "return"
+    },
+    {
+     "from": "dist",
+     "to": "side",
+     "kind": "optional"
+    },
+    {
+     "from": "side",
+     "to": "dist",
+     "kind": "return"
+    },
+    {
+     "from": "dist",
+     "to": "next",
+     "kind": "loop"
+    },
+    {
+     "from": "next",
+     "to": "dist",
+     "kind": "loop"
+    },
+    {
+     "from": "voice",
+     "to": "dist",
+     "kind": "optional"
+    },
+    {
+     "from": "dist",
+     "to": "check",
+     "kind": "choice"
+    },
+    {
+     "from": "check",
+     "to": "dist",
+     "kind": "return"
+    },
+    {
+     "from": "dist",
+     "to": "thought",
+     "kind": "state-write"
+    },
+    {
+     "from": "thought",
+     "to": "check",
+     "kind": "state-read"
+    },
+    {
+     "from": "union",
+     "to": "trib",
+     "kind": "state-write"
+    },
+    {
+     "from": "dist",
+     "to": "trib",
+     "kind": "gate"
+    },
+    {
+     "from": "trib",
+     "to": "fort",
+     "kind": "flow"
+    },
+    {
+     "from": "fort",
+     "to": "end",
+     "kind": "flow"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Days",
+     "x": 40,
+     "y": 36,
+     "w": 82,
+     "h": 30,
+     "kind": "loop"
+    }
+   ],
+   "caption": "The detective explores the district day after day; skill voices and dice checks shape each talk, and every path meets at the tribunal, the Sea Fortress and the final review."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Disco Elysium",
+    "url": "https://en.wikipedia.org/wiki/Disco_Elysium"
+   },
+   {
+    "title": "Disco Elysium devblog: On skill checks",
+    "url": "https://discoelysium.com/devblog/2016/09/19/on-skill-checks"
+   },
+   {
+    "title": "Disco Elysium devblog: Active skill checks",
+    "url": "https://discoelysium.com/devblog/2016/10/06/active-skill-checks"
+   },
+   {
+    "title": "Marshall Sandoval-Clark, Game Narrative Review: Disco Elysium: The Final Cut (GDC 2023)",
+    "url": "https://media.gdcvault.com/gdc2023/GNR/Sandoval-Clark_GDCPaper.pdf"
+   },
+   {
+    "title": "GameAnalytics: Disco Elysium Rezzed 2018 interview",
+    "url": "https://www.gameanalytics.com/blog/disco-elysium-rezzed-2018-interview"
+   },
+   {
+    "title": "Gamepressure guide: Disco Elysium, is there a time limit?",
+    "url": "https://www.gamepressure.com/disco-elysium/is-there-time-limit/z3e3fe"
+   }
+  ],
+  "confidence": "sourced"
+ },
+ {
+  "id": "zero-parades",
+  "title": "Zero Parades: For Dead Spies",
+  "creator": "ZA/UM",
+  "year": 2026,
+  "origin": "United Kingdom",
+  "medium": "video game (role-playing)",
+  "plain": "Zero Parades is a spy role-playing game from the studio that made Disco Elysium. It came out on PC in May 2026; a Director's Cut followed in late 2026. The player is Hershel Wilk, code name CASCADE, a spy sent back to the port city of Portofiro. Problems are solved with skill checks and dice, not combat, and reviewers describe the story as a web of quests around the hero that prepare a final assignment.",
+  "shapes": [
+   {
+    "pattern": "passive-skill-voices",
+    "role": "Reviewers report that the skills (fifteen, in three faculties: Action, Relation and Intellect) speak as voices in the spy's head and join conversations."
+   },
+   {
+    "pattern": "simple-faust",
+    "role": "The player can exert effort to add an extra die to a hard roll, but this raises Fatigue, Anxiety or Delirium, and a full meter lowers a skill."
+   },
+   {
+    "pattern": "any-order-collection-gate",
+    "role": "A reviewer describes quests and characters around the city as keys to the final assignment, and near the end the player chooses who joins that assignment, knowing they may die."
+   },
+   {
+    "pattern": "delayed-branching",
+    "role": "At the end the spy's handler judges the mission, and the result depends on the player's earlier choices, above all on what happened to one key person."
+   }
+  ],
+  "lesson": "Make a push for success cost a resource the player can see, so that each risky roll is a real choice about what the player can afford to lose.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "recall",
+     "x": 18,
+     "y": 60,
+     "kind": "start",
+     "label": "Recall"
+    },
+    {
+     "id": "hub",
+     "x": 68,
+     "y": 60,
+     "kind": "hub",
+     "label": "Cascade"
+    },
+    {
+     "id": "q1",
+     "x": 68,
+     "y": 20,
+     "kind": "node",
+     "label": "Lead"
+    },
+    {
+     "id": "q2",
+     "x": 110,
+     "y": 25,
+     "kind": "node",
+     "label": "Lead"
+    },
+    {
+     "id": "q3",
+     "x": 112,
+     "y": 95,
+     "kind": "node",
+     "label": "Lead"
+    },
+    {
+     "id": "voice",
+     "x": 68,
+     "y": 100,
+     "kind": "knowledge",
+     "label": "Inner voices"
+    },
+    {
+     "id": "roll",
+     "x": 22,
+     "y": 22,
+     "kind": "gate",
+     "label": "Dice roll"
+    },
+    {
+     "id": "stress",
+     "x": 22,
+     "y": 100,
+     "kind": "state",
+     "label": "Stress"
+    },
+    {
+     "id": "team",
+     "x": 148,
+     "y": 25,
+     "kind": "pool",
+     "label": "Team pick"
+    },
+    {
+     "id": "final",
+     "x": 150,
+     "y": 62,
+     "kind": "gate",
+     "label": "Final task"
+    },
+    {
+     "id": "eval",
+     "x": 182,
+     "y": 92,
+     "kind": "end",
+     "label": "Evaluation"
+    }
+   ],
+   "edges": [
+    {
+     "from": "recall",
+     "to": "hub",
+     "kind": "flow"
+    },
+    {
+     "from": "hub",
+     "to": "q1",
+     "kind": "choice"
+    },
+    {
+     "from": "hub",
+     "to": "q2",
+     "kind": "choice"
+    },
+    {
+     "from": "hub",
+     "to": "q3",
+     "kind": "choice"
+    },
+    {
+     "from": "q1",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "q3",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "q1",
+     "to": "team",
+     "kind": "state-write"
+    },
+    {
+     "from": "q2",
+     "to": "team",
+     "kind": "state-write"
+    },
+    {
+     "from": "q3",
+     "to": "final",
+     "kind": "state-write"
+    },
+    {
+     "from": "hub",
+     "to": "final",
+     "kind": "gate"
+    },
+    {
+     "from": "team",
+     "to": "final",
+     "kind": "select"
+    },
+    {
+     "from": "final",
+     "to": "eval",
+     "kind": "flow"
+    },
+    {
+     "from": "hub",
+     "to": "roll",
+     "kind": "choice"
+    },
+    {
+     "from": "roll",
+     "to": "stress",
+     "kind": "state-write"
+    },
+    {
+     "from": "stress",
+     "to": "roll",
+     "kind": "state-read"
+    },
+    {
+     "from": "voice",
+     "to": "hub",
+     "kind": "optional"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Portofiro",
+     "x": 45,
+     "y": 6,
+     "w": 85,
+     "h": 108,
+     "kind": "act"
+    }
+   ],
+   "caption": "Leads around the city prepare the final task and the team for it; pushing a dice roll adds stress, and the handler's evaluation ends the story."
+  },
+  "sources": [
+   {
+    "title": "Steam: ZERO PARADES (official store page)",
+    "url": "https://store.steampowered.com/app/2863680/ZERO_PARADES/"
+   },
+   {
+    "title": "Wikipedia: Zero Parades: For Dead Spies",
+    "url": "https://en.wikipedia.org/wiki/Zero_Parades:_For_Dead_Spies"
+   },
+   {
+    "title": "Siliconera: Review: Zero Parades understands the assignment",
+    "url": "https://www.siliconera.com/review-zero-parades-understands-the-assignment/"
+   },
+   {
+    "title": "RPG Site: Zero Parades: For Dead Spies review",
+    "url": "https://rpgsite.net/review/20391-zero-parades-for-dead-spies-review"
+   },
+   {
+    "title": "Kotaku: Zero Parades: For Dead Spies review",
+    "url": "https://kotaku.com/zero-parades-for-dead-spies-review-zaum-disco-elysium-pc-steam-2000697108"
+   },
+   {
+    "title": "Gematsu: Zero Parades for PS5 launches November 3 alongside Director's Cut update",
+    "url": "https://www.gematsu.com/2026/09/zero-parades-for-dead-spies-for-ps5-launches-november-3-alongside-directors-cut-update"
+   }
+  ],
+  "confidence": "partly-sourced"
+ }
+]

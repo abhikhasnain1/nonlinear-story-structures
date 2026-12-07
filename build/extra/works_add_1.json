@@ -1,0 +1,647 @@
+[
+ {
+  "id": "citizen-sleeper",
+  "title": "Citizen Sleeper",
+  "creator": "Jump Over The Age (Gareth Damian Martin)",
+  "year": 2022,
+  "origin": "United Kingdom",
+  "medium": "video game",
+  "plain": "Citizen Sleeper is a role-playing game set on Erlin's Eye, a space station. You play a Sleeper, a human mind in a robot body that slowly breaks down. Each day, called a cycle, you roll dice and spend them on actions at places around the station. The story is not one main plot: it is a set of storylines, called Drives, that you follow with different people, and several of them can lead to an ending.",
+  "shapes": [
+   {
+    "pattern": "hub-and-spoke",
+    "role": "The station is the one place you always return to; every storyline starts from it and comes back to it."
+   },
+   {
+    "pattern": "parallel-threads",
+    "role": "The Drives are separate storylines, and you move each one forward a step at a time, in any order you choose."
+   },
+   {
+    "pattern": "questicle",
+    "role": "Progress clocks fill as you spend dice or as cycles pass, and a full clock opens the next part of a storyline."
+   },
+   {
+    "pattern": "cost-element",
+    "role": "Each action costs a die, and your body needs a drug called stabilizer, so you must earn money before you can follow the story."
+   },
+   {
+    "pattern": "final-choice-fork",
+    "role": "Some storylines end with a choice, for example to leave the station, and taking it ends the game while refusing it lets you play on."
+   }
+  ],
+  "lesson": "Give each storyline its own visible progress clock, and make the player pay a small daily cost to advance it, so that choosing which story to follow becomes the main decision.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "dice",
+     "x": 30,
+     "y": 22,
+     "kind": "state",
+     "label": "Dice"
+    },
+    {
+     "id": "cond",
+     "x": 30,
+     "y": 55,
+     "kind": "state",
+     "label": "Condition"
+    },
+    {
+     "id": "hub",
+     "x": 75,
+     "y": 40,
+     "kind": "hub",
+     "label": "Erlin's Eye"
+    },
+    {
+     "id": "d1",
+     "x": 125,
+     "y": 25,
+     "kind": "node",
+     "label": "Drive"
+    },
+    {
+     "id": "d2",
+     "x": 125,
+     "y": 60,
+     "kind": "node",
+     "label": "Drive"
+    },
+    {
+     "id": "d3",
+     "x": 125,
+     "y": 95,
+     "kind": "node",
+     "label": "Drive"
+    },
+    {
+     "id": "clk",
+     "x": 75,
+     "y": 95,
+     "kind": "state",
+     "label": "Clocks"
+    },
+    {
+     "id": "e1",
+     "x": 175,
+     "y": 25,
+     "kind": "end",
+     "label": "Leave"
+    },
+    {
+     "id": "e2",
+     "x": 175,
+     "y": 60,
+     "kind": "end",
+     "label": "Ending"
+    }
+   ],
+   "edges": [
+    {
+     "from": "dice",
+     "to": "hub",
+     "kind": "state-read"
+    },
+    {
+     "from": "hub",
+     "to": "cond",
+     "kind": "state-write"
+    },
+    {
+     "from": "cond",
+     "to": "dice",
+     "kind": "state-read"
+    },
+    {
+     "from": "hub",
+     "to": "d1",
+     "kind": "choice"
+    },
+    {
+     "from": "hub",
+     "to": "d2",
+     "kind": "choice"
+    },
+    {
+     "from": "hub",
+     "to": "d3",
+     "kind": "choice"
+    },
+    {
+     "from": "d1",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "d2",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "d3",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "hub",
+     "to": "clk",
+     "kind": "state-write"
+    },
+    {
+     "from": "clk",
+     "to": "d3",
+     "kind": "state-read"
+    },
+    {
+     "from": "d1",
+     "to": "e1",
+     "kind": "gate"
+    },
+    {
+     "from": "d2",
+     "to": "e2",
+     "kind": "gate"
+    }
+   ],
+   "groups": [
+    {
+     "label": "One cycle",
+     "x": 10,
+     "y": 8,
+     "w": 92,
+     "h": 62,
+     "kind": "loop"
+    },
+    {
+     "label": "Drives",
+     "x": 108,
+     "y": 10,
+     "w": 36,
+     "h": 102,
+     "kind": "pool"
+    }
+   ],
+   "caption": "Each cycle you roll dice and spend them at the station; the spending fills clocks that move the Drives forward, and some Drives open an exit to an ending."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Citizen Sleeper",
+    "url": "https://en.wikipedia.org/wiki/Citizen_Sleeper"
+   },
+   {
+    "title": "Game Developer: How Citizen Sleeper was inspired by tabletop RPGs and gig work",
+    "url": "https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work"
+   },
+   {
+    "title": "Push Square: Citizen Sleeper review",
+    "url": "https://www.pushsquare.com/reviews/ps5/citizen-sleeper"
+   },
+   {
+    "title": "PC Gamer: Citizen Sleeper review",
+    "url": "https://www.pcgamer.com/citizen-sleeper-review/"
+   },
+   {
+    "title": "Press Start: Citizen Sleeper review",
+    "url": "https://press-start.com.au/reviews/ps5-reviews/2023/03/29/citizen-sleeper-review-slick-and-succinct-sci-fi/"
+   },
+   {
+    "title": "The Northern Light: Hitbox review, Citizen Sleeper",
+    "url": "https://www.thenorthernlight.org/stories/hitbox-review-citizen-sleeper"
+   }
+  ],
+  "confidence": "sourced"
+ },
+ {
+  "id": "citizen-sleeper-2-starward-vector",
+  "title": "Citizen Sleeper 2: Starward Vector",
+  "creator": "Jump Over The Age (Gareth Damian Martin)",
+  "year": 2025,
+  "origin": "United Kingdom",
+  "medium": "video game",
+  "plain": "Citizen Sleeper 2 follows a Sleeper who escapes a gang leader, Laine, and flees across an asteroid belt in a stolen ship called the Rig. You fly between small stations on a map, and each stop has a few people and one or two jobs, called contracts. A contract is a short mission, like one episode of a TV series, that you take with up to two crew members. Laine follows you, so you cannot stay in one place for long, and the game has several endings.",
+  "shapes": [
+   {
+    "pattern": "travel-graph-resource-clock",
+    "role": "The belt is a map of stations, and flying between them costs fuel, so where you go next is also a question of supplies."
+   },
+   {
+    "pattern": "hub-and-spoke",
+    "role": "The ship is your home: you leave it for a contract and come back to it, and the crew changes as people join and leave."
+   },
+   {
+    "pattern": "knobbly-square",
+    "role": "Each contract is a self-contained episode that lasts several cycles and costs supplies each cycle; it has its own stress track, and the job fails if that track fills."
+   },
+   {
+    "pattern": "simple-faust",
+    "role": "The Push action lets you take on stress in exchange for a better roll, and too much stress damages your dice."
+   },
+   {
+    "pattern": "menace",
+    "role": "Laine's pursuit is a clock that keeps rising while you stay still, so the threat pushes you to keep moving."
+   }
+  ],
+  "lesson": "If you want a travelling story, tie each place to a short self-contained episode and put a pursuer on a clock, so that the player always has a reason to leave.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "rig",
+     "x": 45,
+     "y": 60,
+     "kind": "hub",
+     "label": "The Rig"
+    },
+    {
+     "id": "lai",
+     "x": 45,
+     "y": 20,
+     "kind": "state",
+     "label": "Laine clock"
+    },
+    {
+     "id": "st1",
+     "x": 95,
+     "y": 22,
+     "kind": "node",
+     "label": "Station"
+    },
+    {
+     "id": "st2",
+     "x": 145,
+     "y": 22,
+     "kind": "node",
+     "label": "Station"
+    },
+    {
+     "id": "con",
+     "x": 95,
+     "y": 95,
+     "kind": "node",
+     "label": "Contract"
+    },
+    {
+     "id": "cst",
+     "x": 145,
+     "y": 95,
+     "kind": "state",
+     "label": "Job stress"
+    },
+    {
+     "id": "crew",
+     "x": 95,
+     "y": 60,
+     "kind": "pool",
+     "label": "Crew"
+    },
+    {
+     "id": "str",
+     "x": 15,
+     "y": 95,
+     "kind": "state",
+     "label": "Stress"
+    },
+    {
+     "id": "end",
+     "x": 180,
+     "y": 60,
+     "kind": "end",
+     "label": "Endings"
+    }
+   ],
+   "edges": [
+    {
+     "from": "rig",
+     "to": "st1",
+     "kind": "flow"
+    },
+    {
+     "from": "st1",
+     "to": "st2",
+     "kind": "flow"
+    },
+    {
+     "from": "st2",
+     "to": "st1",
+     "kind": "return"
+    },
+    {
+     "from": "st1",
+     "to": "rig",
+     "kind": "return"
+    },
+    {
+     "from": "rig",
+     "to": "con",
+     "kind": "choice"
+    },
+    {
+     "from": "con",
+     "to": "rig",
+     "kind": "return"
+    },
+    {
+     "from": "crew",
+     "to": "con",
+     "kind": "select"
+    },
+    {
+     "from": "con",
+     "to": "cst",
+     "kind": "state-write"
+    },
+    {
+     "from": "rig",
+     "to": "lai",
+     "kind": "state-write"
+    },
+    {
+     "from": "lai",
+     "to": "rig",
+     "kind": "state-read"
+    },
+    {
+     "from": "rig",
+     "to": "str",
+     "kind": "state-write"
+    },
+    {
+     "from": "str",
+     "to": "rig",
+     "kind": "state-read"
+    },
+    {
+     "from": "st2",
+     "to": "end",
+     "kind": "gate"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Starward Belt",
+     "x": 78,
+     "y": 8,
+     "w": 84,
+     "h": 28,
+     "kind": "act"
+    },
+    {
+     "label": "Contract",
+     "x": 78,
+     "y": 82,
+     "w": 84,
+     "h": 28,
+     "kind": "loop"
+    }
+   ],
+   "caption": "From the ship you fly between stations or go out on a contract and come back; stress and Laine's clock are read each time you return."
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Citizen Sleeper 2: Starward Vector",
+    "url": "https://en.wikipedia.org/wiki/Citizen_Sleeper_2:_Starward_Vector"
+   },
+   {
+    "title": "Superjump: Citizen Sleeper 2 hands-on preview and interview with Gareth Damian Martin",
+    "url": "https://superjumpmagazine.com/citizen-sleeper-2-hands-on-preview-interview-with-gareth-damian-martin"
+   },
+   {
+    "title": "AV Club: Bodies and long-term harm, Gareth Damian Martin discusses Citizen Sleeper 2",
+    "url": "https://www.avclub.com/bodies-and-long-term-harm-gareth-damian-martin-discusses-citizen-sleeper-2"
+   },
+   {
+    "title": "Nintendo Life: Citizen Sleeper dev talks sequels, stress and his own take on Mass Effect",
+    "url": "https://www.nintendolife.com/features/citizen-sleeper-dev-talks-sequels-stress-and-creating-my-own-take-on-the-mass-effect-series"
+   },
+   {
+    "title": "Inverse: Citizen Sleeper 2 review",
+    "url": "https://www.inverse.com/gaming/citizen-sleeper-2-review"
+   },
+   {
+    "title": "PCGamesN: Citizen Sleeper 2 review",
+    "url": "https://www.pcgamesn.com/citizen-sleeper-2/review"
+   }
+  ],
+  "confidence": "partly-sourced"
+ },
+ {
+  "id": "esoteric-ebb",
+  "title": "Esoteric Ebb",
+  "creator": "Christoffer Bodegård (published by Raw Fury)",
+  "year": 2026,
+  "origin": "Sweden",
+  "medium": "video game",
+  "plain": "Esoteric Ebb is a role-playing game in which you play a cleric in the fantasy city of Norvik. A tea shop has exploded, and you have five days to find out why before the city's first election. You explore the city, talk to people and take quests in your own order, while your six character stats speak as inner voices that argue with each other. Dice rolls in conversation decide many outcomes, and the investigation leads to a final confrontation and the vote.",
+  "shapes": [
+   {
+    "pattern": "passive-skill-voices",
+    "role": "Each of your six stats is a voice with its own opinions, and the voices break into conversations, so your build changes how the hero thinks and talks."
+   },
+   {
+    "pattern": "parallel-threads",
+    "role": "Quests in the city are open-ended and you can follow them in any order during the five days."
+   },
+   {
+    "pattern": "alternative-nodes",
+    "role": "Time moves as you act, and some places, people and events are only there at certain hours or on certain days."
+   },
+   {
+    "pattern": "delayed-consequence-callback",
+    "role": "When a major quest branch is finished, your stats discuss what it meant and you choose one view, which gives a lasting feat."
+   },
+   {
+    "pattern": "funnel",
+    "role": "However you spend the days, the story narrows toward the election at the end of the fifth day."
+   }
+  ],
+  "lesson": "Let a character's stats speak as voices, and a simple deadline with free quests inside it will still feel personal, because each build hears a different story.",
+  "diagram": {
+   "width": 200,
+   "height": 120,
+   "nodes": [
+    {
+     "id": "st",
+     "x": 20,
+     "y": 20,
+     "kind": "start",
+     "label": "Morgue"
+    },
+    {
+     "id": "days",
+     "x": 95,
+     "y": 20,
+     "kind": "state",
+     "label": "Days 1-5"
+    },
+    {
+     "id": "pil",
+     "x": 145,
+     "y": 20,
+     "kind": "gate",
+     "label": "Pillar"
+    },
+    {
+     "id": "vote",
+     "x": 182,
+     "y": 20,
+     "kind": "end",
+     "label": "Vote"
+    },
+    {
+     "id": "hub",
+     "x": 95,
+     "y": 60,
+     "kind": "hub",
+     "label": "Norvik"
+    },
+    {
+     "id": "q1",
+     "x": 45,
+     "y": 60,
+     "kind": "node",
+     "label": "Quest"
+    },
+    {
+     "id": "q2",
+     "x": 145,
+     "y": 60,
+     "kind": "node",
+     "label": "Quest"
+    },
+    {
+     "id": "voi",
+     "x": 30,
+     "y": 100,
+     "kind": "knowledge",
+     "label": "Six voices"
+    },
+    {
+     "id": "chk",
+     "x": 95,
+     "y": 100,
+     "kind": "gate",
+     "label": "d20 check"
+    },
+    {
+     "id": "tree",
+     "x": 160,
+     "y": 100,
+     "kind": "state",
+     "label": "Quest Tree"
+    }
+   ],
+   "edges": [
+    {
+     "from": "st",
+     "to": "hub",
+     "kind": "flow"
+    },
+    {
+     "from": "hub",
+     "to": "q1",
+     "kind": "choice"
+    },
+    {
+     "from": "q1",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "hub",
+     "to": "q2",
+     "kind": "choice"
+    },
+    {
+     "from": "q2",
+     "to": "hub",
+     "kind": "return"
+    },
+    {
+     "from": "hub",
+     "to": "days",
+     "kind": "state-write"
+    },
+    {
+     "from": "days",
+     "to": "pil",
+     "kind": "gate"
+    },
+    {
+     "from": "pil",
+     "to": "vote",
+     "kind": "flow"
+    },
+    {
+     "from": "voi",
+     "to": "chk",
+     "kind": "state-read"
+    },
+    {
+     "from": "q1",
+     "to": "chk",
+     "kind": "flow"
+    },
+    {
+     "from": "chk",
+     "to": "q2",
+     "kind": "gate"
+    },
+    {
+     "from": "q2",
+     "to": "tree",
+     "kind": "state-write"
+    },
+    {
+     "from": "tree",
+     "to": "hub",
+     "kind": "state-read"
+    }
+   ],
+   "groups": [
+    {
+     "label": "Five days",
+     "x": 8,
+     "y": 40,
+     "w": 174,
+     "h": 38,
+     "kind": "loop"
+    }
+   ],
+   "caption": "You leave the morgue into the city and take quests in any order; dice checks read your stat voices, and when the days run out the story moves to the final confrontation and the vote."
+  },
+  "sources": [
+   {
+    "title": "Steam: Esoteric Ebb",
+    "url": "https://store.steampowered.com/app/2057760/Esoteric_Ebb/"
+   },
+   {
+    "title": "Wikipedia: Esoteric Ebb",
+    "url": "https://en.wikipedia.org/wiki/Esoteric_Ebb"
+   },
+   {
+    "title": "RPGFan: Esoteric Ebb review",
+    "url": "https://www.rpgfan.com/review/esoteric-ebb/"
+   },
+   {
+    "title": "CGMagazine: Esoteric Ebb (PC) review",
+    "url": "https://www.cgmagonline.com/review/game/esoteric-ebb-pc/"
+   },
+   {
+    "title": "TheSixthAxis: Esoteric Ebb review",
+    "url": "https://www.thesixthaxis.com/2026/03/03/esoteric-ebb-review/"
+   },
+   {
+    "title": "Gematsu: Esoteric Ebb launches March 3",
+    "url": "https://www.gematsu.com/2026/02/esoteric-ebb-launches-march-3"
+   },
+   {
+    "title": "Into Indie Games (fan guide): Esoteric Ebb gameplay guide",
+    "url": "https://intoindiegames.com/walkthroughs/tips-tricks/esoteric-ebb-gameplay-guide/"
+   }
+  ],
+  "confidence": "partly-sourced"
+ }
+]
