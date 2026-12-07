@@ -304,6 +304,9 @@
       <div class="section-gap">
         <section class="block" style="border:0"><h2>${t("Five parts make every shape")}</h2><p class="muted" style="max-width:78ch">${t("Every pattern in this guide is a different mix of the same five parts. Learn these and every card becomes readable.")}</p></section>
         <div class="panel-grid">${pr.parts.map((x, i) => `<article class="panel"><h3>${i + 1}. ${esc(tc("primer", "part-" + x.id, "name", x.name))}</h3><div class="figure">${diagramSvg(x.diagram, x.name)}<p class="cap">${esc(tc("primer", "part-" + x.id, "caption", x.diagram && x.diagram.caption))}</p></div><p>${linkTerms(tc("primer", "part-" + x.id, "plain", x.plain))}</p><p class="muted"><b>${t("Example:")}</b> ${esc(tc("primer", "part-" + x.id, "example", x.example))}</p></article>`).join("")}</div>
+        ${pr.ways ? `<section class="block" id="ways"><h2>${esc(tc("primer", "ways", "title", pr.ways.title))}</h2><div class="prose"><p>${esc(tc("primer", "ways", "intro", pr.ways.intro))}</p></div></section>
+        <div class="panel-grid">${pr.ways.items.map(w => `<article class="panel" id="way-${esc(w.id)}"><h3>${esc(tc("primer", "way-" + w.id, "name", w.name))}</h3>${w.diagram ? `<div class="figure">${diagramSvg(w.diagram, w.name)}<p class="cap">${esc(tc("primer", "way-" + w.id, "caption", w.diagram.caption))}</p></div>` : ""}<p>${linkTerms(tc("primer", "way-" + w.id, "plain", w.plain))}</p><p class="muted"><b>${t("Example:")}</b> ${esc(tc("primer", "way-" + w.id, "example", w.example))}</p>${(w.see || []).length ? `<div class="pills">${w.see.map(p => pById(p) ? pill("#/pattern/" + p, patName(pById(p))) : "").join("")}</div>` : ""}</article>`).join("")}</div>
+        <div class="prose"><p>${esc(tc("primer", "ways", "note", pr.ways.note))} <a href="#/glossary/storylet">${t("Storylet in the glossary")}</a></p></div>` : ""}
         <section class="block"><h2>${t("How to read a card")}</h2><ol class="prose" style="padding-left:24px">${(pr.howToRead || []).map((s, i) => `<li>${linkTerms(tc("primer", "read-" + i, "text", s))}</li>`).join("")}</ol></section>
         <section class="block"><h2>${t("Families")}</h2><div class="prose"><p>${linkTerms(tp("families", pr.families))}</p></div><div class="pills">${S.db.families.map(f => pill("#/patterns", famName(f))).join("")}</div></section>
         <section class="block"><h2>${t("Classification axes")}</h2><div class="prose"><p>${linkTerms(tp("axes", pr.axes))}</p></div><div class="pills">${S.db.axes.map(a => pill("#/glossary/axis-" + kebab(a.id), tc("axes", a.id, "name", a.name))).join("")}</div></section>
@@ -453,21 +456,49 @@
   /* ---------- Glossary ---------- */
   const GROUPS = [["basics", "The five parts"], ["site", "Using this guide"], ["evidence", "Evidence levels"], ["scale", "Scale"], ["families", "Families"], ["axes", "Classification axes"], ["node-kinds", "Diagram points"], ["edge-kinds", "Diagram arrows"], ["craft", "Craft terms"], ["systems", "Systems and research"], ["tools-and-genres", "Tools, forms and genres"]];
   function viewGlossary(id) {
+    let mode = store.get("glossary-mode") || "az";
     $("#view").innerHTML = `
-      <div class="page-head"><h1>${t("Glossary")}</h1><p>${t("Every term used in this guide, in plain words. Dotted-underlined words on pattern cards link here.")}</p><input type="search" id="gq" placeholder="${esc(t("Search the glossary"))}" aria-label="${esc(t("Search the glossary"))}"></div>
+      <div class="page-head"><h1>${t("Glossary")}</h1><p>${t("Every term used in this guide, in plain words. Shaded words on pattern cards link here.")}</p>
+        <div class="row"><input type="search" id="gq" placeholder="${esc(t("Search the glossary"))}" aria-label="${esc(t("Search the glossary"))}">
+        <div class="tabs" role="tablist" id="gmode" aria-label="${esc(t("Order"))}"><button role="tab" data-mode="az">${t("A to Z")}</button><button role="tab" data-mode="topic">${t("By topic")}</button></div></div>
+        <nav class="letters" id="letters" aria-label="${esc(t("Jump to letter"))}"></nav></div>
       <div id="gl"></div>`;
+    const termOf = x => tc("glossary", x.id, "term", x.term);
+    const collator = new Intl.Collator(S.lang === "zh-Hans" ? "zh-Hans-u-co-pinyin" : S.lang, { sensitivity: "base" });
+    const latin = /^[A-Za-zÀ-ÿ]/;
+    const article = x => `<article id="g-${esc(x.id)}"><h3>${esc(termOf(x))}</h3><div class="body"><p><b>${esc(tc("glossary", x.id, "short", x.short))}</b></p><p>${esc(tc("glossary", x.id, "long", x.long))}</p>
+          ${(x.seePatterns || []).length ? `<div class="pills">${x.seePatterns.map(p => pById(p) ? pill("#/pattern/" + p, patName(pById(p))) : "").join("")}</div>` : ""}
+          ${(x.seeTerms || []).length ? `<p class="muted">${t("See also:")} ${x.seeTerms.map(s => gById(s) ? `<a href="#/glossary/${esc(s)}">${esc(termOf(gById(s)))}</a>` : "").join(", ")}</p>` : ""}</div></article>`;
     const draw = q => {
       q = (q || "").toLowerCase();
-      $("#gl").innerHTML = GROUPS.map(([g, title]) => {
-        const items = S.glossary.filter(x => x.group === g && (!q || (x.term + " " + x.short + " " + tc("glossary", x.id, "term", "") + " " + (x.match || []).join(" ")).toLowerCase().includes(q)));
-        if (!items.length) return "";
-        return `<section class="section-gap"><h2>${t(title)}</h2><div class="gloss">${items.map(x => `<article id="g-${esc(x.id)}"><h3>${esc(tc("glossary", x.id, "term", x.term))}</h3><div class="body"><p><b>${esc(tc("glossary", x.id, "short", x.short))}</b></p><p>${esc(tc("glossary", x.id, "long", x.long))}</p>
-          ${(x.seePatterns || []).length ? `<div class="pills">${x.seePatterns.map(p => pById(p) ? pill("#/pattern/" + p, patName(pById(p))) : "").join("")}</div>` : ""}
-          ${(x.seeTerms || []).length ? `<p class="muted">${t("See also:")} ${x.seeTerms.map(s => gById(s) ? `<a href="#/glossary/${esc(s)}">${esc(tc("glossary", s, "term", gById(s).term))}</a>` : "").join(", ")}</p>` : ""}</div></article>`).join("")}</div></section>`;
-      }).join("") || `<p class="empty">${t("No term matches.")}</p>`;
+      const hit = x => !q || (x.term + " " + x.short + " " + termOf(x) + " " + (x.match || []).join(" ")).toLowerCase().includes(q);
+      $$("#gmode button").forEach(b => b.setAttribute("aria-selected", b.dataset.mode === mode));
+      let html = "", letters = [];
+      if (mode === "topic") {
+        html = GROUPS.map(([g, title]) => {
+          const items = S.glossary.filter(x => x.group === g && hit(x));
+          return items.length ? `<section class="section-gap"><h2>${t(title)}</h2><div class="gloss">${items.map(article).join("")}</div></section>` : "";
+        }).join("");
+      } else {
+        const items = S.glossary.filter(hit).sort((a, b) => collator.compare(termOf(a), termOf(b)));
+        const useLetters = items.length && items.every(x => latin.test(termOf(x)) || /^[0-9]/.test(termOf(x)));
+        if (useLetters) {
+          const groups = {};
+          items.forEach(x => { const L = termOf(x).normalize("NFD")[0].toUpperCase(); (groups[L] = groups[L] || []).push(x); });
+          letters = Object.keys(groups);
+          html = letters.map(L => `<section class="section-gap" id="letter-${esc(L)}"><h2>${esc(L)}</h2><div class="gloss">${groups[L].map(article).join("")}</div></section>`).join("");
+        } else {
+          html = `<section class="section-gap"><div class="gloss">${items.map(article).join("")}</div></section>`;
+        }
+      }
+      $("#letters").innerHTML = letters.map(L => `<a href="#/glossary" data-letter="${esc(L)}">${esc(L)}</a>`).join("");
+      $("#letters").hidden = !letters.length;
+      $("#gl").innerHTML = html || `<p class="empty">${t("No term matches.")}</p>`;
     };
     draw("");
     $("#gq").addEventListener("input", e => draw(e.target.value));
+    $("#gmode").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; mode = b.dataset.mode; store.set("glossary-mode", mode); draw($("#gq").value); });
+    $("#letters").addEventListener("click", e => { const a = e.target.closest("[data-letter]"); if (!a) return; e.preventDefault(); const el = document.getElementById("letter-" + a.dataset.letter); if (el) el.scrollIntoView({ block: "start" }); });
     if (id) { const el = document.getElementById("g-" + id); if (el) { el.scrollIntoView({ block: "start" }); el.style.background = "var(--aurora-soft)"; } }
   }
 

@@ -373,5 +373,233 @@
       "pattern": "knowledge-gated-time-loop",
       "why": "A loop where only what the player learns survives. It shows how state can live in the player's head."
     }
-  ]
+  ],
+  "ways": {
+    "title": "Three ways to decide what comes next",
+    "intro": "Every interactive story needs a rule for what the reader sees next. Most works use one of these three, or mix them.",
+    "items": [
+      {
+        "id": "links",
+        "name": "Links",
+        "plain": "The author draws every arrow. Each scene lists the scenes it can lead to, and the reader picks one. Most choose-your-path books, Twine stories and dialogue trees work this way.",
+        "example": "'Open the door' goes to page 12. 'Walk away' goes to page 30.",
+        "see": [
+          "time-cave",
+          "branch-and-bottleneck"
+        ],
+        "diagram": {
+          "width": 200,
+          "height": 120,
+          "nodes": [
+            {
+              "id": "a",
+              "x": 30,
+              "y": 60,
+              "kind": "start"
+            },
+            {
+              "id": "b",
+              "x": 95,
+              "y": 30,
+              "kind": "node"
+            },
+            {
+              "id": "c",
+              "x": 95,
+              "y": 90,
+              "kind": "node"
+            },
+            {
+              "id": "d",
+              "x": 165,
+              "y": 30,
+              "kind": "end"
+            },
+            {
+              "id": "e",
+              "x": 165,
+              "y": 90,
+              "kind": "end"
+            }
+          ],
+          "edges": [
+            {
+              "from": "a",
+              "to": "b",
+              "kind": "choice"
+            },
+            {
+              "from": "a",
+              "to": "c",
+              "kind": "choice"
+            },
+            {
+              "from": "b",
+              "to": "d",
+              "kind": "flow"
+            },
+            {
+              "from": "c",
+              "to": "e",
+              "kind": "flow"
+            }
+          ],
+          "caption": "Every arrow is drawn by the author; the reader picks among them."
+        }
+      },
+      {
+        "id": "conditions",
+        "name": "Links with conditions",
+        "plain": "The author still draws the arrows, but some only open when something is true: the reader has a key, has met a character, or has enough of a number. The story remembers what happened and uses it to open or close paths.",
+        "example": "The vault door appears only if you found the code earlier.",
+        "see": [
+          "locking-unlocking",
+          "conditional-link",
+          "delayed-consequence-callback"
+        ],
+        "diagram": {
+          "width": 200,
+          "height": 120,
+          "nodes": [
+            {
+              "id": "a",
+              "x": 30,
+              "y": 45,
+              "kind": "start"
+            },
+            {
+              "id": "b",
+              "x": 90,
+              "y": 45,
+              "kind": "node"
+            },
+            {
+              "id": "v",
+              "x": 90,
+              "y": 95,
+              "kind": "state"
+            },
+            {
+              "id": "g",
+              "x": 140,
+              "y": 45,
+              "kind": "gate"
+            },
+            {
+              "id": "e",
+              "x": 180,
+              "y": 45,
+              "kind": "end"
+            }
+          ],
+          "edges": [
+            {
+              "from": "a",
+              "to": "b",
+              "kind": "choice"
+            },
+            {
+              "from": "b",
+              "to": "v",
+              "kind": "state-write"
+            },
+            {
+              "from": "v",
+              "to": "g",
+              "kind": "state-read"
+            },
+            {
+              "from": "b",
+              "to": "g",
+              "kind": "gate"
+            },
+            {
+              "from": "g",
+              "to": "e",
+              "kind": "flow"
+            }
+          ],
+          "caption": "The arrow to the locked scene opens only when the stored fact is true."
+        }
+      },
+      {
+        "id": "storylets",
+        "name": "Storylets",
+        "plain": "There are no fixed arrows. The author writes many small scenes called storylets. Each storylet says when it can appear (its conditions) and what it changes (its effects). At each moment the game gathers every storylet whose conditions are true, and either the reader picks one or the game picks the best fit. The order is not drawn in advance; it grows out of what the reader has done.",
+        "example": "A market scene appears whenever you have money. A rumour appears after your third visit to the tavern. A wedding appears only once two characters trust each other.",
+        "see": [
+          "quality-based-narrative",
+          "salience-based",
+          "line-level-storylets",
+          "prioritised-event-pool"
+        ],
+        "diagram": {
+          "width": 200,
+          "height": 120,
+          "nodes": [
+            {
+              "id": "v",
+              "x": 30,
+              "y": 60,
+              "kind": "state"
+            },
+            {
+              "id": "p",
+              "x": 85,
+              "y": 60,
+              "kind": "pool"
+            },
+            {
+              "id": "s1",
+              "x": 150,
+              "y": 25,
+              "kind": "node"
+            },
+            {
+              "id": "s2",
+              "x": 150,
+              "y": 60,
+              "kind": "node"
+            },
+            {
+              "id": "s3",
+              "x": 150,
+              "y": 95,
+              "kind": "node"
+            }
+          ],
+          "edges": [
+            {
+              "from": "v",
+              "to": "p",
+              "kind": "state-read"
+            },
+            {
+              "from": "p",
+              "to": "s1",
+              "kind": "select"
+            },
+            {
+              "from": "p",
+              "to": "s2",
+              "kind": "select"
+            },
+            {
+              "from": "p",
+              "to": "s3",
+              "kind": "select"
+            },
+            {
+              "from": "s2",
+              "to": "v",
+              "kind": "state-write",
+              "bend": 0.35
+            }
+          ],
+          "caption": "The story's state decides which storylets in the pool can appear; playing one changes the state."
+        }
+      }
+    ],
+    "note": "Storylets are why some games feel open and reactive without an enormous branching tree: adding a new storylet rarely breaks the old ones. Fallen London and the conversations in Hades are built this way."
+  }
 }

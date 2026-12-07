@@ -189,6 +189,12 @@ def main():
         for part in primer.get("parts", []):
             apply_fixes("primer:" + part["id"], part.get("diagram"))
             check_diagram("primer " + part["id"], part.get("diagram"), 2, 10)
+        for w in (primer.get("ways") or {}).get("items", []):
+            apply_fixes("primer:way-" + w["id"], w.get("diagram"))
+            check_diagram("primer way " + w["id"], w.get("diagram"), 2, 10)
+            for pid in w.get("see", []):
+                if pid not in ids:
+                    problems.append(f"primer way {w['id']}: unknown pattern {pid}")
         for f in primer.get("firstSteps", []):
             if f["pattern"] not in ids:
                 problems.append(f"primer: unknown pattern {f['pattern']}")

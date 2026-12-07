@@ -477,8 +477,8 @@
    "caption": "Las compuertas (cuadrados cerrados) solo se abren cuando se lee el conocimiento aprendido en otro lugar (nodos k); las zonas se enlazan en ambos sentidos."
   },
   "quality-based-narrative": {
-   "name": "Narrativa basada en cualidades (fragmentos narrativos, módulos flotantes)",
-   "plain": "No hay un camino fijo. La historia está formada por muchas escenas pequeñas, y cada una aparece en tu menú solo cuando tus números, como habilidades o confianza, son lo bastante altos.",
+   "name": "Fragmentos narrativos (narrativa basada en cualidades)",
+   "plain": "No hay un camino fijo. La historia está formada por muchas escenas pequeñas llamadas fragmentos narrativos, y cada una aparece en tu menú solo cuando tus números, como habilidades o confianza, son lo bastante altos.",
    "costNote": "Cada escena pequeña es barata, pero una historia satisfactoria necesita muchas. También debes llevar la cuenta de qué números abren qué escenas.",
    "keepSmall": "Usa solo dos o tres números, escribe de diez a quince escenas pequeñas y añade una escena nueva cada vez que un número alcance un nivel nuevo.",
    "caption": "El menú (centro) ofrece los fragmentos narrativos que permitan las cualidades; jugar uno escribe cualidades, que abren los fragmentos con compuerta (rombos), incluida la acusación que cierra el arco."
@@ -2484,6 +2484,29 @@
   },
   "first-knowledge-gated-time-loop": {
    "why": "Un bucle en el que solo se conserva lo que aprende el jugador. Muestra cómo el estado puede vivir en la cabeza del jugador."
+  },
+  "ways": {
+   "title": "Tres maneras de decidir qué viene después",
+   "intro": "Toda historia interactiva necesita una regla que decida qué ve el lector a continuación. La mayoría de las obras usa una de estas tres, o las combina.",
+   "note": "Gracias a los fragmentos narrativos, algunos juegos se sienten abiertos y atentos a lo que haces sin un enorme árbol de ramas: añadir un fragmento nuevo casi nunca rompe los anteriores. Fallen London y las conversaciones de Hades están construidos así."
+  },
+  "way-links": {
+   "name": "Enlaces",
+   "plain": "El autor dibuja cada flecha. Cada escena indica a qué escenas puede llevar, y el lector elige una. Así funcionan la mayoría de los libros de «elige tu camino», las historias de Twine y los árboles de diálogo.",
+   "example": "«Abrir la puerta» lleva a la página 12. «Marcharse» lleva a la página 30.",
+   "caption": "El autor dibuja cada flecha; el lector elige entre ellas."
+  },
+  "way-conditions": {
+   "name": "Enlaces con condiciones",
+   "plain": "El autor sigue dibujando las flechas, pero algunas solo se abren cuando algo se cumple: el lector tiene una llave, ha conocido a un personaje o tiene suficiente de un número. La historia recuerda lo que pasó y lo usa para abrir o cerrar caminos.",
+   "example": "La puerta de la cámara acorazada solo aparece si antes encontraste el código.",
+   "caption": "La flecha hacia la escena cerrada solo se abre cuando el dato guardado es verdadero."
+  },
+  "way-storylets": {
+   "name": "Fragmentos narrativos",
+   "plain": "No hay flechas fijas. El autor escribe muchas escenas pequeñas llamadas fragmentos narrativos. Cada fragmento dice cuándo puede aparecer (sus condiciones) y qué cambia (sus efectos). En cada momento, el juego reúne todos los fragmentos cuyas condiciones se cumplen, y el lector elige uno o el juego elige el que mejor encaja. El orden no está dibujado de antemano: surge de lo que ha hecho el lector.",
+   "example": "Una escena de mercado aparece siempre que tienes dinero. Un rumor aparece después de tu tercera visita a la taberna. Una boda aparece solo cuando dos personajes confían el uno en el otro.",
+   "caption": "El estado de la historia decide qué fragmentos del conjunto pueden aparecer; jugar uno cambia el estado."
   }
  },
  "families": {
@@ -6909,8 +6932,8 @@
    "secondary": "Ver los patrones"
   },
   "origin": {
-   "title": "Empezó con tres formas",
-   "text": "Un centro del que sales y al que vuelves. Un círculo en el que el último momento lleva de nuevo al primero. Un mundo en el que cada lugar se conecta con todos los demás. Los escritores dibujan estas formas en papel todo el tiempo, pero pocas veces conocen sus nombres, su historia o las decenas de formas que hay a su lado."
+   "title": "Tres formas que muchos escritores ya dibujan",
+   "text": "Un centro del que sales y al que vuelves. Un círculo en el que el último momento lleva de nuevo al primero. Un mundo en el que cada lugar se conecta con todos los demás. Muchos escritores dibujan formas así en papel antes de conocer sus nombres, su origen o las muchas otras formas que hay a su lado. Esta guía parte de formas como estas y traza el mapa del resto."
   },
   "why": {
    "title": "Por qué hace falta esta guía"

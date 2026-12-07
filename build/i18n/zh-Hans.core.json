@@ -130,7 +130,6 @@
   "Communities:": "社区：",
   "Older traditions with nonlinear shapes": "具有非线性结构的古老传统",
   "Interactive fiction around the world": "世界各地的互动小说",
-  "Every term used in this guide, in plain words. Dotted-underlined words on pattern cards link here.": "本指南用到的所有术语，都用简单的话解释。模式卡片上带虚线下划线的词会链接到这里。",
   "Search the glossary": "搜索术语表",
   "See also:": "另见：",
   "No term matches.": "没有匹配的术语。",
@@ -251,7 +250,13 @@
   "article": "文章",
   "forum": "论坛",
   "Comes from": "出自",
-  "Community review advised": "建议请相关社群审阅"
+  "Community review advised": "建议请相关社群审阅",
+  "Storylet in the glossary": "术语表中的“故事片段”",
+  "Every term used in this guide, in plain words. Shaded words on pattern cards link here.": "本指南用到的所有术语，都用简单的话解释。模式卡片上带底色的词会链接到这里。",
+  "Order": "排序",
+  "A to Z": "按字母顺序",
+  "By topic": "按主题",
+  "Jump to letter": "跳到字母"
  },
  "patterns": {
   "linear-sequence": {
@@ -615,8 +620,8 @@
    "keepSmall": "用两三条知识，每条打开一扇门，并记下每条线索在哪里、打开哪扇门。"
   },
   "quality-based-narrative": {
-   "name": "基于属性的叙事（故事片段、浮动模块，Quality-based narrative）",
-   "plain": "没有固定路线。故事由许多小场景组成，每个场景只有在你的数值（比如技能或信任度）足够高时，才会出现在你的菜单上。",
+   "name": "故事片段（基于属性的叙事）",
+   "plain": "没有固定路线。故事由许多叫作故事片段的小场景组成，每个场景只有在你的数值（比如技能或信任度）足够高时，才会出现在你的菜单上。",
    "costNote": "每个小场景都很便宜，但一个让人满意的故事需要很多个。你还必须记录哪些数值会打开哪些场景。",
    "keepSmall": "只用两三个数值，写十到十五个小场景，每当某个数值达到新的等级，就加入一个新场景。"
   },
@@ -2262,6 +2267,29 @@
   },
   "first-knowledge-gated-time-loop": {
    "why": "一种只有玩家学到的东西才能保留下来的循环。它说明状态也可以存在于玩家的脑子里。"
+  },
+  "ways": {
+   "title": "决定接下来发生什么的三种方式",
+   "intro": "每个互动故事都需要一条规则，来决定读者接下来看到什么。大多数作品会用这三种中的一种，或者把它们混在一起用。",
+   "note": "正是因为故事片段，有些游戏不需要庞大的分支树，也能让人觉得开放、处处有回应：添加一个新的故事片段，很少会破坏原有的片段。《Fallen London》和《Hades》里的对话就是这样搭建的。"
+  },
+  "way-links": {
+   "name": "链接",
+   "plain": "作者画出每一个箭头。每个场景都列出它能通向哪些场景，由读者从中挑一个。大多数“选择你的路线”书、Twine 故事和对话树都是这样运作的。",
+   "example": "“打开门”通向第 12 页。“转身离开”通向第 30 页。",
+   "caption": "每个箭头都由作者画出；读者在其中挑选。"
+  },
+  "way-conditions": {
+   "name": "带条件的链接",
+   "plain": "箭头仍由作者来画，但有些箭头只有在某件事成立时才会打开：读者有一把钥匙、见过某个角色，或者某个数值足够高。故事会记住发生过的事，并用它来打开或关闭路线。",
+   "example": "只有你之前找到了密码，宝库的门才会出现。",
+   "caption": "通往上锁场景的箭头，只有在存储的事实成立时才会打开。"
+  },
+  "way-storylets": {
+   "name": "故事片段",
+   "plain": "没有固定的箭头。作者写下许多叫作故事片段的小场景。每个故事片段写明它何时可以出现（它的条件），以及它会改变什么（它的效果）。在每个时刻，游戏会收集所有条件成立的故事片段，然后由读者挑一个，或者由游戏挑出最合适的那个。顺序不是事先画好的，而是从读者做过的事情中生长出来的。",
+   "example": "只要你有钱，就会出现一个集市场景。你第三次去酒馆之后，会出现一条传闻。只有当两个角色彼此信任时，才会出现一场婚礼。",
+   "caption": "故事的状态决定素材池中哪些故事片段可以出现；播放其中一个又会改变状态。"
   }
  },
  "families": {

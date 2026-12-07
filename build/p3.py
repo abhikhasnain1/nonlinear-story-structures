@@ -1,7 +1,7 @@
 from common import P, D
 
 # ---------------------------------------------------------------- state-driven
-P("quality-based-narrative", "Quality-based narrative (storylets, floating modules)", "state-driven", "macro",
+P("quality-based-narrative", "Storylets (quality-based narrative)", "state-driven", "macro",
   "There is no tree or through-line: discrete storylets become available when their quality requirements are met, and the player picks which to play.",
   "A pool of storylets, each = content + prerequisites on qualities + effects on qualities. Qualities are numeric variables (inventory, skills, story progress; every item is also a quality). A menu shows every storylet whose requirements hold; the player picks one; its effects change qualities, which changes the menu. Storylets can be played in any order and often repeatedly; edges exist only implicitly as state conditions. Kreminski & Wardrip-Fruin describe the design space on four axes: precondition type, repeatability, internal structure and content selection architecture.",
   "Core: qualities gate everything; progress qualities track multi-storylet arcs by hand.",

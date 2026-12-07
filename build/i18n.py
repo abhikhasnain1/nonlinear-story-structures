@@ -89,6 +89,10 @@ def extract():
         core["primer"]["page"] = {k: pr[k] for k in ("intro", "families", "axes", "scale", "evidence") if k in pr}
         for part in pr.get("parts", []):
             core["primer"]["part-" + part["id"]] = {"name": part["name"], "plain": part["plain"], "example": part["example"], "caption": (part.get("diagram") or {}).get("caption", "")}
+        if pr.get("ways"):
+            core["primer"]["ways"] = {k: pr["ways"][k] for k in ("title", "intro", "note")}
+            for w in pr["ways"]["items"]:
+                core["primer"]["way-" + w["id"]] = {"name": w["name"], "plain": w["plain"], "example": w["example"], "caption": (w.get("diagram") or {}).get("caption", "")}
         for i, s in enumerate(pr.get("howToRead", [])):
             core["primer"]["read-" + str(i)] = {"text": s}
         for f in pr.get("firstSteps", []):

@@ -253,3 +253,9 @@ footer.site .wrap { display: grid; gap: 10px; }
 .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 32px; padding-block: 32px; }
 .home-help { display: grid; gap: 16px; padding-block: 32px; }
 .block > h2 { margin-bottom: 4px; }
+
+/* Glossary letter bar */
+.letters { display: flex; flex-wrap: wrap; gap: 2px; }
+.letters a { font-family: var(--mono); font-size: 15px; padding: 4px 9px; border-radius: var(--r); color: var(--ink); }
+.letters a:hover { background: var(--paper); text-decoration: none; }
+.gloss article, .section-gap[id^="letter-"] { scroll-margin-top: calc(var(--topbar-h, 60px) + 16px); }

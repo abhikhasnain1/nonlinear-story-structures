@@ -6,9 +6,13 @@
     "secondary": "Browse the patterns"
   },
   "origin": {
-    "title": "It began with three shapes",
-    "text": "A hub you leave and return to. A circle where the last moment leads back to the first. A world where every place connects to every other. Writers draw these on paper all the time, but they rarely know the names, the history, or the dozens of other shapes beside them.",
-    "patterns": ["hub-and-spoke", "ouroboros", "complete-graph"]
+    "title": "Three shapes many writers already sketch",
+    "text": "A hub you leave and return to. A circle where the last moment leads back to the first. A world where every place connects to every other. Many writers draw shapes like these on paper before they know their names, where they come from, or the many other shapes beside them. This guide starts from shapes like these and maps the rest.",
+    "patterns": [
+      "hub-and-spoke",
+      "ouroboros",
+      "complete-graph"
+    ]
   },
   "why": {
     "title": "Why this guide is needed",
@@ -38,14 +42,54 @@
   "what": {
     "title": "What you will find here",
     "items": [
-      { "id": "patterns", "href": "#/patterns", "title": "Patterns", "text": "Every shape drawn as a diagram, explained in one plain sentence, with its writing cost, a tip for keeping it small, a tiny story you can play, its other names and its sources." },
-      { "id": "start", "href": "#/start", "title": "Start here", "text": "The five parts every shape is built from, and how to read a card." },
-      { "id": "choose", "href": "#/choose", "title": "Which shapes fit my story?", "text": "Answer a few questions and get suggestions, with the reasons for each." },
-      { "id": "works", "href": "#/works", "title": "Real works", "text": "How real games, books and traditions combine several shapes at once." },
-      { "id": "build", "href": "#/build", "title": "Build it", "text": "Short recipes for free tools: Twine (in two story formats), ink, ChoiceScript, Ren'Py and Yarn Spinner." },
-      { "id": "traditions", "href": "#/traditions", "title": "Traditions", "text": "Storytelling traditions and interactive-fiction communities from around the world." },
-      { "id": "glossary", "href": "#/glossary", "title": "Glossary", "text": "Every term in plain words." },
-      { "id": "reading", "href": "#/reading", "title": "Reading list", "text": "Every source, marked by whether you can read it for free." }
+      {
+        "id": "patterns",
+        "href": "#/patterns",
+        "title": "Patterns",
+        "text": "Every shape drawn as a diagram, explained in one plain sentence, with its writing cost, a tip for keeping it small, a tiny story you can play, its other names and its sources."
+      },
+      {
+        "id": "start",
+        "href": "#/start",
+        "title": "Start here",
+        "text": "The five parts every shape is built from, and how to read a card."
+      },
+      {
+        "id": "choose",
+        "href": "#/choose",
+        "title": "Which shapes fit my story?",
+        "text": "Answer a few questions and get suggestions, with the reasons for each."
+      },
+      {
+        "id": "works",
+        "href": "#/works",
+        "title": "Real works",
+        "text": "How real games, books and traditions combine several shapes at once."
+      },
+      {
+        "id": "build",
+        "href": "#/build",
+        "title": "Build it",
+        "text": "Short recipes for free tools: Twine (in two story formats), ink, ChoiceScript, Ren'Py and Yarn Spinner."
+      },
+      {
+        "id": "traditions",
+        "href": "#/traditions",
+        "title": "Traditions",
+        "text": "Storytelling traditions and interactive-fiction communities from around the world."
+      },
+      {
+        "id": "glossary",
+        "href": "#/glossary",
+        "title": "Glossary",
+        "text": "Every term in plain words."
+      },
+      {
+        "id": "reading",
+        "href": "#/reading",
+        "title": "Reading list",
+        "text": "Every source, marked by whether you can read it for free."
+      }
     ]
   },
   "who": {
@@ -55,10 +99,30 @@
   "path": {
     "title": "Where to begin",
     "steps": [
-      { "id": "s1", "href": "#/start", "title": "Learn the five parts", "text": "Units, links, gates, state and the rule that picks what comes next." },
-      { "id": "s2", "href": "#/choose", "title": "Find shapes that fit", "text": "Tell the guide about your story and see which shapes suit it." },
-      { "id": "s3", "href": "#/patterns", "title": "Read the cards", "text": "Play each sample story and check what the shape costs to write." },
-      { "id": "s4", "href": "#/build", "title": "Build a small one", "text": "Copy a recipe into a free tool and make a first draft in an afternoon." }
+      {
+        "id": "s1",
+        "href": "#/start",
+        "title": "Learn the five parts",
+        "text": "Units, links, gates, state and the rule that picks what comes next."
+      },
+      {
+        "id": "s2",
+        "href": "#/choose",
+        "title": "Find shapes that fit",
+        "text": "Tell the guide about your story and see which shapes suit it."
+      },
+      {
+        "id": "s3",
+        "href": "#/patterns",
+        "title": "Read the cards",
+        "text": "Play each sample story and check what the shape costs to write."
+      },
+      {
+        "id": "s4",
+        "href": "#/build",
+        "title": "Build a small one",
+        "text": "Copy a recipe into a free tool and make a first draft in an afternoon."
+      }
     ]
   },
   "honesty": {

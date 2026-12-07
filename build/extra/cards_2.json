@@ -452,15 +452,11 @@
     }
   },
   "quality-based-narrative": {
-    "plain": "There is no fixed path. The story is many small scenes, and each one appears on your menu only when your numbers, such as skills or trust, are high enough.",
+    "plain": "There is no fixed path. The story is many small scenes called storylets, and each one appears on your menu only when your numbers, such as skills or trust, are high enough.",
     "alsoCalled": [
       {
         "name": "QBN",
         "by": "Emily Short"
-      },
-      {
-        "name": "Storylets",
-        "by": "Failbetter Games (Alexis Kennedy)"
       },
       {
         "name": "Floating modules",

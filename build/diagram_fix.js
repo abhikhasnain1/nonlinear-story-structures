@@ -22,6 +22,7 @@ function diagrams() {
   for (const w of read("data/works.json")) out.push(["work:" + w.id, w.diagram]);
   for (const it of read("data/traditions.json").items || []) if (it.diagram) out.push(["tradition:" + it.id, it.diagram]);
   for (const part of read("data/primer.json").parts || []) out.push(["primer:" + part.id, part.diagram]);
+  for (const w of (read("data/primer.json").ways || {}).items || []) out.push(["primer:" + "way-" + w.id, w.diagram]);
   return out;
 }
 

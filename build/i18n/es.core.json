@@ -130,7 +130,6 @@
   "Communities:": "Comunidades:",
   "Older traditions with nonlinear shapes": "Tradiciones antiguas con formas no lineales",
   "Interactive fiction around the world": "La ficción interactiva en el mundo",
-  "Every term used in this guide, in plain words. Dotted-underlined words on pattern cards link here.": "Todos los términos de esta guía, con palabras sencillas. Las palabras con subrayado punteado en las fichas de patrones enlazan aquí.",
   "Search the glossary": "Buscar en el glosario",
   "See also:": "Ver también:",
   "No term matches.": "Ningún término coincide.",
@@ -251,7 +250,13 @@
   "article": "artículo",
   "forum": "foro",
   "Comes from": "Procede de",
-  "Community review advised": "Se recomienda revisión de la comunidad"
+  "Community review advised": "Se recomienda revisión de la comunidad",
+  "Storylet in the glossary": "Fragmento narrativo en el glosario",
+  "Every term used in this guide, in plain words. Shaded words on pattern cards link here.": "Todos los términos de esta guía, con palabras sencillas. Las palabras sombreadas en las fichas de patrones enlazan aquí.",
+  "Order": "Orden",
+  "A to Z": "De la A a la Z",
+  "By topic": "Por tema",
+  "Jump to letter": "Ir a la letra"
  },
  "patterns": {
   "linear-sequence": {
@@ -615,8 +620,8 @@
    "keepSmall": "Usa dos o tres conocimientos, cada uno de los cuales abre una puerta, y anota dónde está cada pista y qué puerta abre."
   },
   "quality-based-narrative": {
-   "name": "Narrativa basada en cualidades (fragmentos narrativos, módulos flotantes)",
-   "plain": "No hay un camino fijo. La historia está formada por muchas escenas pequeñas, y cada una aparece en tu menú solo cuando tus números, como habilidades o confianza, son lo bastante altos.",
+   "name": "Fragmentos narrativos (narrativa basada en cualidades)",
+   "plain": "No hay un camino fijo. La historia está formada por muchas escenas pequeñas llamadas fragmentos narrativos, y cada una aparece en tu menú solo cuando tus números, como habilidades o confianza, son lo bastante altos.",
    "costNote": "Cada escena pequeña es barata, pero una historia satisfactoria necesita muchas. También debes llevar la cuenta de qué números abren qué escenas.",
    "keepSmall": "Usa solo dos o tres números, escribe de diez a quince escenas pequeñas y añade una escena nueva cada vez que un número alcance un nivel nuevo."
   },
@@ -2262,6 +2267,29 @@
   },
   "first-knowledge-gated-time-loop": {
    "why": "Un bucle en el que solo se conserva lo que aprende el jugador. Muestra cómo el estado puede vivir en la cabeza del jugador."
+  },
+  "ways": {
+   "title": "Tres maneras de decidir qué viene después",
+   "intro": "Toda historia interactiva necesita una regla que decida qué ve el lector a continuación. La mayoría de las obras usa una de estas tres, o las combina.",
+   "note": "Gracias a los fragmentos narrativos, algunos juegos se sienten abiertos y atentos a lo que haces sin un enorme árbol de ramas: añadir un fragmento nuevo casi nunca rompe los anteriores. Fallen London y las conversaciones de Hades están construidos así."
+  },
+  "way-links": {
+   "name": "Enlaces",
+   "plain": "El autor dibuja cada flecha. Cada escena indica a qué escenas puede llevar, y el lector elige una. Así funcionan la mayoría de los libros de «elige tu camino», las historias de Twine y los árboles de diálogo.",
+   "example": "«Abrir la puerta» lleva a la página 12. «Marcharse» lleva a la página 30.",
+   "caption": "El autor dibuja cada flecha; el lector elige entre ellas."
+  },
+  "way-conditions": {
+   "name": "Enlaces con condiciones",
+   "plain": "El autor sigue dibujando las flechas, pero algunas solo se abren cuando algo se cumple: el lector tiene una llave, ha conocido a un personaje o tiene suficiente de un número. La historia recuerda lo que pasó y lo usa para abrir o cerrar caminos.",
+   "example": "La puerta de la cámara acorazada solo aparece si antes encontraste el código.",
+   "caption": "La flecha hacia la escena cerrada solo se abre cuando el dato guardado es verdadero."
+  },
+  "way-storylets": {
+   "name": "Fragmentos narrativos",
+   "plain": "No hay flechas fijas. El autor escribe muchas escenas pequeñas llamadas fragmentos narrativos. Cada fragmento dice cuándo puede aparecer (sus condiciones) y qué cambia (sus efectos). En cada momento, el juego reúne todos los fragmentos cuyas condiciones se cumplen, y el lector elige uno o el juego elige el que mejor encaja. El orden no está dibujado de antemano: surge de lo que ha hecho el lector.",
+   "example": "Una escena de mercado aparece siempre que tienes dinero. Un rumor aparece después de tu tercera visita a la taberna. Una boda aparece solo cuando dos personajes confían el uno en el otro.",
+   "caption": "El estado de la historia decide qué fragmentos del conjunto pueden aparecer; jugar uno cambia el estado."
   }
  },
  "families": {
