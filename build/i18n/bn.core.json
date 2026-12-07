@@ -252,7 +252,9 @@
   "docs": "ডকুমেন্টেশন",
   "wiki": "উইকি",
   "article": "নিবন্ধ",
-  "forum": "ফোরাম"
+  "forum": "ফোরাম",
+  "Comes from": "কোথা থেকে এসেছে",
+  "Community review advised": "সম্প্রদায়ের পর্যালোচনা প্রয়োজন"
  },
  "patterns": {
   "linear-sequence": {

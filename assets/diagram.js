@@ -92,14 +92,14 @@
 
   function render(d, opts = {}) {
     if (!d || !d.nodes) return "";
-    const p = "dg" + (++uid), W = d.width || 200, H = d.height || 120;
+    const p = "dg" + (++uid), W = d.width || 200, H = d.height || 120, tx = opts.text || (s => s);
     const nodes = Object.fromEntries(d.nodes.map(n => [n.id, n]));
     const pairs = {};
     (d.edges || []).forEach(e => { const k = [e.from, e.to].sort().join("|"); pairs[k] = (pairs[k] || 0) + 1; });
     const groups = (d.groups || []).map(g => {
       const c = GROUP[g.kind] || "var(--line-strong)";
       return `<rect x="${g.x}" y="${g.y}" width="${g.w}" height="${g.h}" rx="3" fill="none" stroke="${c}" stroke-width=".7" stroke-dasharray="2 2" opacity=".85"/>` +
-        (g.label ? `<text x="${g.x + 3}" y="${g.y + 6.5}" font-family="${FONT}" font-size="5" fill="${c}">${esc(g.label)}</text>` : "");
+        (g.label ? `<text x="${g.x + 3}" y="${g.y + 6.5}" font-family="${FONT}" font-size="5" fill="${c}">${esc(tx(g.label))}</text>` : "");
     }).join("");
     const edges = (d.edges || []).map(e => {
       const st = EDGE[e.kind] || EDGE.choice, kind = EDGE[e.kind] ? e.kind : "choice";
@@ -109,7 +109,7 @@
       return `<g class="edge" data-e="${esc(e.from)}>${esc(e.to)}"><path d="${geo.d}" fill="none" stroke="${st.color}" stroke-width="${st.w}"${dash} marker-end="url(#${p}-${kind})"/>${glyph(st.glyph, geo.mx, geo.my, st.color)}</g>`;
     }).join("");
     const nodeSvg = d.nodes.map(n => {
-      const lbl = n.label ? `<text x="${n.x}" y="${n.y + radius(n) + 6.5}" text-anchor="middle" font-family="${FONT}" font-size="5.2" fill="var(--muted)">${esc(n.label)}</text>` : "";
+      const lbl = n.label ? `<text x="${n.x}" y="${n.y + radius(n) + 6.5}" text-anchor="middle" font-family="${FONT}" font-size="5.2" fill="var(--muted)">${esc(tx(n.label))}</text>` : "";
       const hit = opts.interactive ? `<circle class="n-hit" cx="${n.x}" cy="${n.y}" r="${radius(n) + 5}" fill="transparent" data-n="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(opts.nodeLabel ? opts.nodeLabel(n) : n.id)}"/>` : "";
       return `<g class="node" data-n="${esc(n.id)}">${nodeShape(n)}${lbl}${hit}</g>`;
     }).join("");

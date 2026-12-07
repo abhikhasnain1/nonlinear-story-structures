@@ -1,0 +1,1587 @@
+{
+ "ui": {
+  "none": "无",
+  "low": "低",
+  "medium": "中",
+  "high": "高",
+  "rare": "少见",
+  "periodic": "定期",
+  "constant": "持续",
+  "light": "轻度",
+  "heavy": "重度",
+  "core": "核心",
+  "one-way": "单向",
+  "partial": "部分",
+  "free": "自由",
+  "yes": "是",
+  "no": "否",
+  "player-link": "玩家点链接",
+  "random": "随机",
+  "weighted-random": "加权随机",
+  "salience": "显著性",
+  "pathfinding": "寻路",
+  "drama-manager": "戏剧管理器",
+  "simulation": "模拟",
+  "query": "查询",
+  "timer-or-event": "计时或事件",
+  "flag": "标记",
+  "quality": "属性",
+  "knowledge": "知识",
+  "location": "位置",
+  "meta": "元",
+  "player-count": "玩家人数",
+  "never": "从不",
+  "sometimes": "有时",
+  "usually": "通常",
+  "author-chosen": "由作者决定",
+  "acyclic": "无回环",
+  "cycles": "有回环",
+  "closure-cycle": "收束回环",
+  "reset-loop": "重置循环",
+  "within-run": "仅限本轮",
+  "save-flags": "存档标记",
+  "player-knowledge": "玩家知识",
+  "in-fiction-memory": "故事内记忆",
+  "meta-file": "元文件",
+  "single": "单一",
+  "counterpoint": "对位",
+  "mirror": "镜像",
+  "montage": "蒙太奇",
+  "multi-protagonist": "多主角",
+  "one": "一人",
+  "two": "两人",
+  "many": "多人",
+  "shared": "共享",
+  "hidden-choice": "隐藏选择",
+  "asymmetric": "不对称",
+  "authored": "作者编写",
+  "hybrid": "混合",
+  "generative": "生成式",
+  "small": "小",
+  "large": "大",
+  "external-exploratory": "外部-探索型",
+  "external-ontological": "外部-本体型",
+  "internal-exploratory": "内部-探索型",
+  "internal-ontological": "内部-本体型",
+  "epic": "史诗型",
+  "dramatic": "戏剧型",
+  "epistemic": "认知型",
+  "mixed": "混合",
+  "Mark Bernstein": "Mark Bernstein",
+  "Alfieri and Madison (Blooloop)": "Alfieri 与 Madison（Blooloop）",
+  "Millard, Hargood, Jewell and Weal": "Millard、Hargood、Jewell 与 Weal",
+  "theme-park design": "主题公园设计",
+  "Sam Kabo Ashwell": "Sam Kabo Ashwell",
+  "Christian Swinehart": "Christian Swinehart",
+  "Marie-Laure Ryan": "Marie-Laure Ryan",
+  "Bronwin Patrickson; Chris Crawford": "Bronwin Patrickson；Chris Crawford",
+  "Vignette 1": "小故事 1",
+  "Vignette 2": "小故事 2",
+  "Vignette 3": "小故事 3",
+  "cut scene": "过场动画",
+  "Marie-Laure Ryan; Mark Bernstein": "Marie-Laure Ryan；Mark Bernstein",
+  "Emily Short": "Emily Short",
+  "Chris Crawford": "Chris Crawford",
+  "Section A": "区段 A",
+  "Section B": "区段 B",
+  "Section C": "区段 C",
+  "Strayspark": "Strayspark",
+  "Hargood, Hunt, Weal and Millard": "Hargood、Hunt、Weal 与 Millard",
+  "similar choice": "相似的选择",
+  "common route": "共通线",
+  "Towards the End Sky": "《Towards the End Sky》",
+  "Act 2": "第 2 幕",
+  "Act 3 (same place)": "第 3 幕（同一地点）",
+  "cluster": "集群",
+  "Sam Kabo Ashwell; David E. Millard": "Sam Kabo Ashwell；David E. Millard",
+  "Act 1": "第 1 幕",
+  "Act 3": "第 3 幕",
+  "frame: the journal": "框架：日志",
+  "work": "作品",
+  "contour": "等高线",
+  "one loop": "一个回环",
+  "Andrew Plotkin": "Andrew Plotkin",
+  "All The Tropes": "All The Tropes",
+  "Day 1": "第 1 天",
+  "Day 2": "第 2 天",
+  "Day 3": "第 3 天",
+  "morning": "早上",
+  "noon": "中午",
+  "afternoon": "下午",
+  "evening": "晚上",
+  "mathematics": "数学",
+  "hypertext research": "超文本研究",
+  "Janet Murray": "Janet Murray",
+  "plain": "平原",
+  "neighbourhood": "街区",
+  "game players and critics": "玩家与评论者",
+  "Failbetter Games (Alexis Kennedy)": "Failbetter Games（Alexis Kennedy）",
+  "rules (most specific wins)": "规则（最具体者胜出）",
+  "Elan Ruskin (Valve)": "Elan Ruskin（Valve）",
+  "Yarn Spinner": "Yarn Spinner",
+  "Max Kreminski and Noah Wardrip-Fruin": "Max Kreminski 与 Noah Wardrip-Fruin",
+  "deck (weighted by state)": "牌组（按状态加权）",
+  "interactive drama research": "互动戏剧研究",
+  "Riedl, Li, Ai and Ram": "Riedl、Li、Ai 与 Ram",
+  "RimWorld community": "RimWorld 社区",
+  "ledger": "账本",
+  "segment": "填空段",
+  "explored space (atemporal)": "探索空间（无时序）",
+  "buried story (linear)": "埋藏的故事（线性）",
+  "game designers": "游戏设计师",
+  "Act I": "第一幕",
+  "Act II": "第二幕",
+  "hour 10:00": "10:00 时段",
+  "hour 11:00": "11:00 时段",
+  "lane A": "轨道 A",
+  "lane B": "轨道 B",
+  "lane C": "轨道 C",
+  "voice 1": "声音 1",
+  "voice 2": "声音 2",
+  "main thread": "主线",
+  "player A": "玩家 A",
+  "player B": "玩家 B",
+  "computer science (a Petri net is a map of places and tokens)": "计算机科学（Petri 网是由库所和令牌组成的图）",
+  "Bandai Namco": "Bandai Namco",
+  "only A sees": "仅 A 可见",
+  "only B sees": "仅 B 可见",
+  "PC Gamer": "PC Gamer",
+  "Alexander Freed": "Alexander Freed",
+  "Frangie (GDC Game Narrative Review)": "Frangie（GDC Game Narrative Review）",
+  "players of BioWare games": "BioWare 游戏的玩家",
+  "parser interactive-fiction community": "解析器互动小说社区",
+  "quip pool": "短句池",
+  "Richard Evans and Emily Short": "Richard Evans 与 Emily Short",
+  "line group": "台词组",
+  "Game Developer (inkle)": "Game Developer（inkle）",
+  "Aimee Zhang": "Aimee Zhang",
+  "choice window": "选择窗口",
+  "GamesRadar / Wikipedia": "GamesRadar / 维基百科",
+  "game writers": "游戏编剧",
+  "ZA/UM": "ZA/UM",
+  "Game Developer": "Game Developer",
+  "players and critics": "玩家与评论者",
+  "GamesBeat": "GamesBeat",
+  "Dan Fabulich": "Dan Fabulich",
+  "puzzle-game players": "解谜游戏玩家",
+  "StrategyWiki": "StrategyWiki",
+  "role-playing game design": "角色扮演游戏设计",
+  "visual-novel players": "视觉小说玩家",
+  "visual-novel fans (Fuwanovel forums)": "视觉小说爱好者（Fuwanovel 论坛）",
+  "visual-novel fans": "视觉小说爱好者",
+  "run 1: character A": "第 1 轮：角色 A",
+  "run 2: character B": "第 2 轮：角色 B",
+  "Wikipedia": "维基百科",
+  "frame: found footage": "框架：寻获录像",
+  "island": "孤岛",
+  "gamebook readers": "游戏书读者",
+  "one screen": "同一屏",
+  "one passage with deeper layers": "一段文字及其深层",
+  "web and interactive-fiction writers": "网页与互动小说作者",
+  "inkle": "inkle",
+  "role-playing game players": "角色扮演游戏玩家",
+  "square": "方块",
+  "knobbly square": "凹凸方块",
+  "Chapter 1": "第 1 章",
+  "Chapter 2": "第 2 章",
+  "StoryPlaces": "StoryPlaces",
+  "David E. Millard": "David E. Millard",
+  "thread 1": "线索 1",
+  "thread 2": "线索 2",
+  "Hargood, Millard and colleagues": "Hargood、Millard 等人",
+  "available at once": "同时开放",
+  "one version shows": "只显示一个版本",
+  "thread A": "线索 A",
+  "thread B": "线索 B",
+  "collection": "合集",
+  "hypertext and programming": "超文本与编程",
+  "Frame": "框架",
+  "Tale": "故事",
+  "Inner tale": "内层故事",
+  "Tale resumes": "故事继续",
+  "Frame again": "回到框架",
+  "Next tale": "下一个故事",
+  "Frame ends": "框架结束",
+  "Outer frame": "外层框架",
+  "Readers of One Thousand and One Nights": "《一千零一夜》的读者",
+  "Scholars of the Panchatantra": "《五卷书》研究者",
+  "Dispute": "争论",
+  "Story 1": "故事 1",
+  "Story 2": "故事 2",
+  "Listener": "听者",
+  "Opinion": "看法",
+  "Agrees": "同意",
+  "Refuses": "拒绝",
+  "Readers of the Panchatantra and Hitopadesha": "《五卷书》与《益世嘉言集》的读者",
+  "Charge": "指控",
+  "Tale A1": "故事 A1",
+  "Tale B1": "故事 B1",
+  "Tale A2": "故事 A2",
+  "Tale B2": "故事 B2",
+  "Rounds left": "剩余轮数",
+  "Verdict": "裁决",
+  "Kept": "保住",
+  "Lost": "失去",
+  "Side A": "A 方",
+  "Side B": "B 方",
+  "Book of Sindibad tradition (Persian, Arabic, European versions)": "《辛迪巴德之书》传统（波斯语、阿拉伯语和欧洲版本）",
+  "Brazilian cordel poets": "巴西绳文学诗人",
+  "Present": "现在",
+  "Past begins": "过去开始",
+  "Past turn": "过去的转折",
+  "Past ends": "过去结束",
+  "Who was who": "谁是谁",
+  "Both re-read": "两边重读",
+  "Past": "过去",
+  "Pali Jataka commentary": "巴利文《本生经》注释",
+  "Scene 1": "场景 1",
+  "Scene 2": "场景 2",
+  "Scene 3": "场景 3",
+  "Scene 4": "场景 4",
+  "Scene 5": "场景 5",
+  "Scene 6": "场景 6",
+  "Offers": "候选",
+  "Japanese renku poets": "日本连句诗人",
+  "Story": "故事",
+  "Trouble": "困境",
+  "Three helps": "三次相助",
+  "Question": "问题",
+  "Debate": "辩论",
+  "Verdict 1": "判断 1",
+  "Verdict 2": "判断 2",
+  "Verdict 3": "判断 3",
+  "Many African storytelling peoples (as gathered by William Bascom)": "许多非洲讲故事的民族（William Bascom 整理）",
+  "Line 1": "第 1 句",
+  "Yes!": "是啊！",
+  "Line 2": "第 2 句",
+  "Really?": "真的？",
+  "Line 3": "第 3 句",
+  "Go on": "接着讲",
+  "Tale done": "故事讲完",
+  "Teller": "讲述者",
+  "Responder": "应答者",
+  "Mande jeli (jali) performers": "曼德杰利（jali）表演者",
+  "Canon A": "正史 A",
+  "Canon B": "正史 B",
+  "Canon end": "正史结局",
+  "New intrigue": "新的情节",
+  "Path 1": "路线 1",
+  "Path 2": "路线 2",
+  "Canon check": "正史检查",
+  "Javanese and Balinese wayang dalang": "爪哇和巴厘的哇扬达朗",
+  "Host picks": "主人选定",
+  "Repertoire": "剧目",
+  "Episode 1": "第 1 集",
+  "Episode 2": "第 2 集",
+  "Episode 3": "第 3 集",
+  "Night ends": "当晚结束",
+  "Yakshagana performers (Karnataka)": "夜叉歌舞剧表演者（卡纳塔克邦）",
+  "Javanese wayang dalang": "爪哇哇扬达朗",
+  "Audience": "观众",
+  "Prompt 1": "题目 1",
+  "Prompt 2": "题目 2",
+  "Prompt 3": "题目 3",
+  "Opening": "开场",
+  "Middle": "中段",
+  "All used?": "都用上了？",
+  "Punchline": "包袱",
+  "Japanese rakugo performers": "日本落语表演者",
+  "Shared text": "共同文本",
+  "Copy A": "副本 A",
+  "Copy B": "副本 B",
+  "Passage A": "段落 A",
+  "Passage B": "段落 B",
+  "Full picture": "完整图景",
+  "Player A": "玩家 A",
+  "Player B": "玩家 B",
+  "Milorad Pavić, Dictionary of the Khazars": "Milorad Pavić，《哈扎尔辞典》",
+  "Ch 1": "第 1 章",
+  "Ch 2": "第 2 章",
+  "Ch 3": "第 3 章",
+  "End A": "结局 A",
+  "Extra 1": "附加章 1",
+  "Extra 2": "附加章 2",
+  "Extra 3": "附加章 3",
+  "Extra 4": "附加章 4",
+  "Julio Cortázar, Rayuela": "Julio Cortázar，《跳房子》",
+  "Pool": "素材池",
+  "Introduce": "引入",
+  "Develop": "展开",
+  "Turn A": "转折 A",
+  "Turn B": "转折 B",
+  "Conclude": "收尾",
+  "One unit": "一个单元",
+  "Japanese composition teaching": "日本作文教学",
+  "Chinese poetics": "中国诗学",
+  "Writer 1": "作者 1",
+  "Writer 2": "作者 2",
+  "Writer 3": "作者 3",
+  "Writer 4": "作者 4",
+  "Ending": "结局",
+  "Text so far": "已写的文本",
+  "Writers and publishers of collective novels": "集体小说的作者与出版者",
+  "House": "冥王之家",
+  "Room": "房间",
+  "Boss": "头目",
+  "Surface": "地面",
+  "Talk pool": "对话池",
+  "Bonds": "羁绊",
+  "One run": "一轮",
+  "London": "伦敦",
+  "Storylet": "故事片段",
+  "Qualities": "属性",
+  "Menace": "威胁值",
+  "Side area": "旁支区域",
+  "Quest 1": "任务 1",
+  "Quest 2": "任务 2",
+  "Quest end": "任务结束",
+  "Questicle": "小任务线",
+  "City": "城市",
+  "Days, money": "天数、金钱",
+  "Weave inside": "城内编织",
+  "Search box": "搜索框",
+  "Clip": "片段",
+  "Your theory": "你的推理",
+  "Done?": "结束了？",
+  "Interview clips": "审讯片段",
+  "Wake up": "醒来",
+  "Planet": "星球",
+  "Supernova": "超新星",
+  "Ship log": "飞船日志",
+  "The Eye": "宇宙之眼",
+  "22 minutes": "22 分钟",
+  "NPC line": "NPC 台词",
+  "Skill voice": "技能之声",
+  "Skill levels": "技能等级",
+  "Your reply": "你的回答",
+  "White check": "白色检定",
+  "Red check": "红色检定",
+  "Retry later": "稍后重试",
+  "One outcome": "唯一结果",
+  "A 10:00": "A 10:00",
+  "B 10:00": "B 10:00",
+  "C 10:00": "C 10:00",
+  "Bad end": "坏结局",
+  "All safe": "全员安全",
+  "A 11:00": "A 11:00",
+  "B 11:00": "B 11:00",
+  "C 11:00": "C 11:00",
+  "Next hour": "下一小时",
+  "10:00 block": "10:00 时段",
+  "11:00 block": "11:00 时段",
+  "Ship": "飞船",
+  "Recruit": "招募",
+  "Loyalty": "忠诚",
+  "Upgrades": "升级",
+  "Prepared?": "准备好了？",
+  "Final run": "最终任务",
+  "Who lives": "谁能活下来",
+  "Talk wheel": "对话轮盘",
+  "Kara ch.": "Kara 章",
+  "Connor ch.": "Connor 章",
+  "Markus ch.": "Markus 章",
+  "Peace": "和平",
+  "War": "战争",
+  "Kara": "Kara",
+  "Connor": "Connor",
+  "Markus": "Markus",
+  "Scene": "场景",
+  "Option": "选项",
+  "Crossed out": "被划掉",
+  "Depression": "抑郁程度",
+  "Next day": "第二天",
+  "Therapy?": "去治疗？",
+  "Leo": "Leo",
+  "Vincent": "Vincent",
+  "Both agree": "两人同意",
+  "Leo's way": "Leo 的办法",
+  "Vince's way": "Vince 的办法",
+  "Same place": "同一地点",
+  "Final fight": "最终对决",
+  "Leo lives": "Leo 活下来",
+  "Vince lives": "Vince 活下来",
+  "Player 1": "玩家 1",
+  "Player 2": "玩家 2",
+  "Ch. 1": "第 1 章",
+  "Ch. 2-55": "第 2-55 章",
+  "Ch. 56": "第 56 章",
+  "Ch. 73": "第 73 章",
+  "Ch. 57-155": "第 57-155 章",
+  "Ch. 58": "第 58 章",
+  "Ch. 131": "第 131 章",
+  "First reading": "第一种读法",
+  "Expendable": "可略章节",
+  "Confession": "供词",
+  "Visit": "拜访",
+  "Murder": "谋杀",
+  "Arrest": "被捕",
+  "Event": "事件",
+  "Future": "未来",
+  "The confession": "供词",
+  "The imagined novel": "想象中的小说",
+  "King's vow": "国王的誓言",
+  "Night": "夜晚",
+  "Sinbad": "辛巴达",
+  "Fisherman": "渔夫",
+  "Wazir tale": "宰相的故事",
+  "Three tales": "三个故事",
+  "Dawn pause": "天亮暂停",
+  "Spared": "免于一死",
+  "Tales inside tales": "故事中的故事",
+  "Chapter": "章节",
+  "10 seconds": "10 秒",
+  "Game over": "游戏结束",
+  "Standing": "处境",
+  "Second half": "下半部",
+  "Night 1": "第 1 夜",
+  "Nights 2-13": "第 2-13 夜",
+  "Night 14": "第 14 夜",
+  "Right drink?": "饮料对吗？",
+  "Opened up": "敞开心扉",
+  "Thread A": "线索 A",
+  "Thread B": "线索 B",
+  "Best end": "最好结局",
+  "Other end": "其他结局",
+  "Customer threads": "客人的线索",
+  "Tale A": "故事 A",
+  "Night 2": "第 2 夜",
+  "Tale A ends": "故事 A 结束",
+  "Tale in tale": "故事中的故事",
+  "More nights": "更多夜晚",
+  "Frame: the nights": "框架：一夜夜",
+  "Teacher": "老师",
+  "Book frame": "本卷框架",
+  "Argument": "论点",
+  "Cited tale": "引用的故事",
+  "Deeper tale": "更深一层",
+  "Next book": "下一卷",
+  "Lesson": "教训",
+  "Accusation": "指控",
+  "Her tale": "她的故事",
+  "Sage's tale": "贤者的故事",
+  "Days left": "剩余天数",
+  "Day 7": "第 7 天",
+  "He speaks": "他开口",
+  "Truth": "真相",
+  "Ki": "起（ki）",
+  "Shō": "承（shō）",
+  "Ten": "转（ten）",
+  "Ketsu": "合（ketsu）",
+  "New view": "新的眼光",
+  "Hokku": "发句",
+  "Verse 2": "第 2 句",
+  "Verse 3": "第 3 句",
+  "Verse 4": "第 4 句",
+  "Verse 5": "第 5 句",
+  "Verse 6": "第 6 句",
+  "Leader": "主持人",
+  "Author 1": "作者 1",
+  "Author 2": "作者 2",
+  "Author 3": "作者 3",
+  "Author 4": "作者 4",
+  "Solution": "解答",
+  "View 1": "观点 1",
+  "View 2": "观点 2",
+  "View 3": "观点 3",
+  "Session 1": "第 1 场",
+  "Session 2": "第 2 场",
+  "Session 3": "第 3 场",
+  "Novel ends": "小说结束",
+  "Comment": "评论",
+  "Makura": "枕",
+  "Theme 1": "题 1",
+  "Theme 2": "题 2",
+  "Theme 3": "题 3",
+  "Hondai": "本题",
+  "All 3 used": "三题都用上",
+  "Ochi": "落",
+  "Poet 1": "诗人 1",
+  "Poet 2": "诗人 2",
+  "Pamphlet": "小册子",
+  "Ch 2-55": "第 2-55 章",
+  "Ch 56": "第 56 章",
+  "Ch 73": "第 73 章",
+  "Jumps": "跳读",
+  "Ch 58": "第 58 章",
+  "Ch 131": "第 131 章",
+  "Book 1": "第 1 本书",
+  "Book 2": "第 2 本书",
+  "Book 3": "第 3 本书",
+  "Same debate": "同一场辩论",
+  "Edition A": "版本 A",
+  "Edition B": "版本 B",
+  "Fork": "岔路",
+  "Way 1": "路 1",
+  "Way 2": "路 2",
+  "Result": "结果",
+  "Narrator": "叙述者",
+  "Same rogue": "同一个无赖"
+ },
+ "patterns": {
+  "linear-sequence": {
+   "caption": "从左往右读：一条从起点到终点、没有选择的单链。"
+  },
+  "deadly-gauntlet": {
+   "caption": "主干从左往右延伸；它下方的每一个落点都是一次死亡，会剪掉这条路；最后一个选择决定结局。",
+   "tags": [
+    "只有玩家犯错时，故事才会分支"
+   ]
+  },
+  "friendly-gauntlet": {
+   "caption": "主干上方或下方的每个小凸起都是一段绕行，会在下一个主干节点汇合回来。"
+  },
+  "string-of-pearls": {
+   "caption": "底部的线是固定情节；上方的每个回环都是一段可选的支线，最后回到它的那颗珍珠。",
+   "tags": [
+    "带可选支线内容的线性故事"
+   ]
+  },
+  "predetermined-arc-variations": {
+   "caption": "中间那条线上是固定的阶段；每个阶段都可以用不同的方法（上方或下方）通过；失败会绕回去重试。"
+  },
+  "scripted-trajectory-gated-problems": {
+   "caption": "每道上锁的门槛都必须解开才能往右走；错误的尝试会落到下方再返回；只有最后一道门槛会分岔。",
+   "tags": [
+    "经典文字冒险（玩家输入指令）的常用模型"
+   ]
+  },
+  "expressive-choice-spine": {
+   "caption": "每对选项都马上汇合到下一个场景；不同的只是写进下方状态存储的语气。",
+   "tags": [
+    "选择改变的是语气，而不是结果"
+   ]
+  },
+  "vignette-structure": {
+   "caption": "三个章节框排成一行；分支只留在各自的框里；只有状态存储把选择带到后面。"
+  },
+  "cut-scene-alternation": {
+   "caption": "带框的节点是过场动画；在它们之间，可玩节点会绕回自身，直到通过为止。",
+   "tags": [
+    "有时被戏称为“便秘的故事”，因为情节只在不可玩的场景里推进"
+   ]
+  },
+  "time-cave": {
+   "caption": "一棵从左往右读的二叉树；没有任何汇合；每片叶子都是一个独立的好结局或坏结局。"
+  },
+  "delta": {
+   "caption": "路线从一个入口像河流三角洲一样散开；每个节点都是一个可选的地点，没有一个是结局。",
+   "tags": [
+    "常见于读者要在真实地点走动的基于位置的故事"
+   ]
+  },
+  "sieve": {
+   "caption": "两层选择（一个有向无环图：中间的选项从两边都能到达）把读者分进三个区段中的一个。"
+  },
+  "final-choice-fork": {
+   "caption": "一路直走到最后一个节点，它一下子展开成所有结局。"
+  },
+  "branch-and-bottleneck": {
+   "caption": "分支散开，又在共同的瓶颈处收拢；状态存储记住汇合时忘掉的东西，并选出结局。"
+  },
+  "split-join": {
+   "caption": "一次分开，两段短短的平行路线，一次汇合：菱形。"
+  },
+  "invisible-bottleneck": {
+   "caption": "两条从不相交的轨道；阴影列标出两边遇到相似选择的位置。",
+   "tags": [
+    "“精致的尸体”式瓶颈：分开的分支被写得彼此相像（名字来自一种每人添画一部分的绘画游戏）"
+   ]
+  },
+  "sorting-hat": {
+   "caption": "左边是一段短的“分支再汇合”共通部分，然后是一个分院节点，再接三条长长的线性路线。"
+  },
+  "vn-early-branching": {
+   "caption": "一段很短的共通主干，然后两条路线不断分支，各自通向自己的好结局和坏结局。"
+  },
+  "vn-late-branching": {
+   "caption": "长主干上的每个选择都只是给状态存储加分；最右边的分岔读取这些分数。"
+  },
+  "ladder-structure": {
+   "caption": "顶部的横杆是主线情节；向下的每一级都是一个可选出口，进入一条再也不回来的角色线。"
+  },
+  "act-split-mirrored": {
+   "caption": "一个分幕级别的选择，然后是两段平行的战役；第 3 幕的框在两边是同一座城市，但两条路线从不汇合。",
+   "tags": [
+    "两半互为镜像"
+   ]
+  },
+  "quest": {
+   "caption": "三个紧密的集群（框）由单条路线相连；分支朝着唯一的胜利结局重新汇合。"
+  },
+  "funnel": {
+   "caption": "四个早期选项分两步收拢成一个结局。"
+  },
+  "hourglass": {
+   "caption": "先宽，然后是一个收腰节点，再变宽。注意：调研笔记中没有出处为这种结构命名。"
+  },
+  "overview-and-tour": {
+   "caption": "上面的路径是只有一个节点的概览；下面的路径是详细的导览；两条都到达同一个节点。"
+  },
+  "delayed-branching": {
+   "caption": "选择马上汇合（上面那条线），但每个选择都会写入数值；右边的门槛读取这些数值来决定结果。",
+   "tags": [
+    "后果由数值（游戏记录的数字）承载，而不是立即分支"
+   ]
+  },
+  "hub-and-spoke": {
+   "caption": "放射状：中心的枢纽把玩家沿每根辐条送出去，每根辐条都会返回；一条带门槛的边通向结局。"
+  },
+  "hub-final-exam": {
+   "caption": "枢纽周围的任务写入标记；带门槛的出口开始最终任务，其中每个检查点读取标记，决定谁能活下来。",
+   "tags": [
+    "延迟的生存矩阵：每个可选任务都在终局中逐个决定一个角色能否挺过去",
+    "终局前的不归点"
+   ]
+  },
+  "open-acts-one-way-gates": {
+   "caption": "三个分幕框，每个都是一个可以自由漫游的小枢纽；框之间的门槛是单向的（第 1 幕有两个可替代的出口）。",
+   "tags": [
+    "分幕之间的不归点"
+   ]
+  },
+  "anthology-hub": {
+   "caption": "底部的线穿过整座房子（框架）；每个房间在上方打开一个不同的小故事，然后回到房子里。"
+  },
+  "loop-and-grow": {
+   "caption": "这个环被一遍又一遍地走；每一圈都写入中央的状态存储，它会解锁旁边的门槛，最后打开出口。"
+  },
+  "ouroboros": {
+   "caption": "一个环：每个节点通向下一个，最后一个又通回第一个。"
+  },
+  "cycle": {
+   "caption": "读者绕着菱形走一圈；回来时，从 c 出去的带门槛链接打开一条新路。"
+  },
+  "joyces-cycle": {
+   "caption": "和普通回环一样的环，但在第一圈学到的知识，才是在第二圈打开出口的关键。"
+  },
+  "douglas-cycle": {
+   "caption": "一条路进入一个没有出口的环；无尽的回返就是作品已经结束的信号。"
+  },
+  "web-ring": {
+   "caption": "每个枢纽都是一部完整的作品；一个链接进、一个链接出，把它们连成一个大环。"
+  },
+  "contour": {
+   "caption": "两个由交错回环组成的框；在框内读者可以自由绕圈；一条链接把两个框连起来。"
+  },
+  "mobius-loop": {
+   "caption": "一个“8”字形：左边的环是第一遍阅读，右边的环是从另一面看到的同样事件。没有出处为这种结构命名。"
+  },
+  "carousel": {
+   "caption": "学期按顺时针推进，计时状态存储在计数；到最后，任一个终局故事片段都会重置计时，旋转木马再转一圈。"
+  },
+  "knowledge-gated-time-loop": {
+   "caption": "世界被探索到时间耗尽，然后重置回起点；只有知识节点能保留下来，而终局门槛需要它。",
+   "tags": [
+    "知识就像升级：学到一个事实就能开路，而不是获得一件物品"
+   ]
+  },
+  "knowledge-only-loop": {
+   "caption": "三种不同的失败都绕回起点；只有知识存储保留下来，用来打开最后的门槛。",
+   "tags": [
+    "只有主角在循环之间保留记忆；世界会忘记"
+   ]
+  },
+  "timed-schedule-loop": {
+   "caption": "列是天数，行是按日程行动的角色；时钟会重置左边的一切，只有永久存储除外。",
+   "tags": [
+    "就像一款探索游戏，只不过解锁的是时间而不是地点"
+   ]
+  },
+  "collective-rule-loop": {
+   "caption": "在小镇枢纽里四处交谈；某些行为会触发规则并重置回起点；你学到的东西会打开更深的结局。",
+   "tags": [
+    "犯规重置循环：只要打破任何一条规则，整个循环就重新开始"
+   ]
+  },
+  "space-time-grid-loop": {
+   "caption": "列是一天中的时段，行是不同街区；每走一步时间都会推进；只有一条穿过网格的完美路线能结束循环，否则就重置。"
+  },
+  "roguelite-narrative-loop": {
+   "caption": "每一轮向右推进，死亡会绕回枢纽；素材池根据本轮状态存储挑选在枢纽里播放哪段故事；一个里程碑门槛最终通向出口。"
+  },
+  "re-encounter-loop": {
+   "caption": "每一章都重演同一间小屋；结局汇入“Long Quiet”枢纽，它会绕回第 1 章，直到计数器填满。"
+  },
+  "reset-to-earlier": {
+   "caption": "坏结局会绕回去：一个回到前一个节点，一个一直回到起点。"
+  },
+  "complete-graph": {
+   "caption": "六个地点，每两个之间都直接相连（链接是双向的）。",
+   "tags": [
+    "一个每个地点都与其他所有地点相连的世界"
+   ]
+  },
+  "network": {
+   "caption": "一团单向链接，有好几条回路；大多数节点都有很多种到达方式，而且没有结局。"
+  },
+  "maze": {
+   "caption": "有死胡同（叉号）和两个回环的走廊；只有一条路线能到达右上角的出口。"
+  },
+  "open-map": {
+   "caption": "由双向道路连接的地点；没有强制的顺序；一个带门槛的出口读取隐藏状态。"
+  },
+  "action-space": {
+   "caption": "双向地图上的地点（枢纽）；每个地点都有自己的小冒险，在那里开始，也在那里结束。"
+  },
+  "plain": {
+   "caption": "框里的一切从一开始就都能访问，顺序随意；节点之间互不相通。"
+  },
+  "tangle": {
+   "caption": "链接到处交叉，看不出任何逻辑；读者无法判断任何一个链接会通向哪里。",
+   "tags": [
+    "机器乱麻：由电脑而不是读者决定走哪条链接"
+   ]
+  },
+  "neighborhood": {
+   "caption": "三个街区，每个都围绕一个地标；地标之间互相连接。"
+  },
+  "travel-graph-resource-clock": {
+   "caption": "地图上的城市，每一段都要选择路线；旅行会消耗资源时钟（状态存储），它决定你能否按时到达。",
+   "tags": [
+    "要花钱、健康和时间的路线选择",
+    "防御式写作：无论你以什么顺序到达，每个地方都说得通"
+   ]
+  },
+  "lattice-grid": {
+   "caption": "一个网格：每一步向右走一列，留在同一行或移到相邻的一行。"
+  },
+  "combinatorial-shuffle": {
+   "caption": "牌组把片段随机发到阅读线上，然后按顺序阅读。"
+  },
+  "combinatorial-matrix": {
+   "caption": "三列可互换的部件，每个部件都链接到下一列的所有部件。"
+  },
+  "metroidbrainia": {
+   "caption": "门槛（上锁的方块）只有在读取了别处学到的知识（k 节点）后才会打开；区域之间双向相连。"
+  },
+  "quality-based-narrative": {
+   "caption": "菜单（枢纽）提供属性允许的所有故事片段；玩一个就会写入属性，从而解锁带门槛的故事片段（菱形），其中包括结束这条故事弧的指认。"
+  },
+  "salience-based": {
+   "caption": "一个事件查询事实；每条匹配的规则都是候选；最具体的那条（这里是 r3）被说出来，并写入新的事实。"
+  },
+  "waypoint-narrative": {
+   "caption": "普通箭头是 NPC 通往目标话题的路线；选择箭头是玩家把话题拉开；每次绕开后都会重新回到目标方向。"
+  },
+  "goal-pathfinding-selection": {
+   "caption": "挑选箭头是规划器为故事规格中的目标找到的路径；虚线箭头是它考虑过的其他选择。",
+   "tags": [
+    "StoryAssembler 系统那种风格的场景挑选"
+   ]
+  },
+  "weighted-deck": {
+   "caption": "状态给牌组加权；一张牌被发到桌上；无论哪种回答都会写入状态，改变下一次发牌。"
+  },
+  "random-selection-pool": {
+   "caption": "这一轮的每一步，都从当前状态允许的素材池单元中随机抽取一个来填充。"
+  },
+  "drama-manager-beats": {
+   "caption": "节拍沿一条张力弧排列（危机在最高处）；下方的戏剧管理器读取玩家行动状态，从素材池中逐个挑选节拍。"
+  },
+  "generative-planner": {
+   "caption": "上面那条线是计划；一致的行动（c1）无害地返回；例外的行动（ex）打破计划，规划器修复出一条新路线。"
+  },
+  "emergent-simulation": {
+   "caption": "角色和物品围绕着共享状态：每一个都读取它来决定自己能做什么，再把结果写回去；故事就是这个循环。"
+  },
+  "ai-storyteller": {
+   "caption": "导演读取殖民地状态，从素材池中发出事件；事件的高度画出节奏曲线（威胁、休息、更大的威胁）。"
+  },
+  "parametrized-storylets": {
+   "caption": "一个模板查询数据库；把它绑定到不同角色，就产生不同的实例，它们再把结果写回去。"
+  },
+  "database-narrative": {
+   "caption": "搜索框（枢纽）只能通过查询找到片段；片段之间从不互相链接；“已看过”集合让玩家可以宣布自己看完了。",
+   "tags": [
+    "按录像文字记录中说过的词搜索",
+    "关键词搜索只显示每段对话的一方"
+   ]
+  },
+  "deduction-ledger": {
+   "caption": "场景打开场景（左边）；推理填进账本（框里）；门槛每次只确认三条。",
+   "tags": [
+    "答案只按三个一组检查"
+   ]
+  },
+  "cloze-deduction-board": {
+   "caption": "在场景中探索找词，把词填进填空段（框）；所有填空段都锁定后，下一个案件打开。"
+  },
+  "hidden-story": {
+   "caption": "上面的框：你可以按任意顺序漫游的空间；下面的框：固定的过去故事，一块一块被揭开。"
+  },
+  "narrative-architecture": {
+   "caption": "双向地图上的地点，每个地点都藏着自己的小故事（k 节点），四处看看就能发现。"
+  },
+  "jigsaw-reconstruction": {
+   "caption": "上面：你阅读的顺序；下面：事情发生的顺序；读者自己画出对应关系。",
+   "tags": [
+    "故事是固定的；链接只改变你阅读它的顺序"
+   ]
+  },
+  "any-order-collection-gate": {
+   "caption": "从枢纽出发，按任意顺序找到三条线索，每条都写入状态存储；三条都到手后，指认才会开放。"
+  },
+  "unverifiable-judgement": {
+   "caption": "从这一幕的枢纽出发调查，直到时间耗尽，然后指认一名嫌疑人；这个裁决会被带进下一幕。",
+   "tags": [
+    "你在没有证据的情况下指认某人，而游戏从不确认真相"
+   ]
+  },
+  "braided-plot": {
+   "caption": "三条角色轨道共用一条时间线；竖直的选择箭头在同一时刻切换视角，而不改变事件。"
+  },
+  "parallel-strands-cross-links": {
+   "caption": "两个声音从左往右读；每个段落都和它下方或上方的搭档配对。"
+  },
+  "time-block-braid": {
+   "caption": "三位主角处在同一个小时里（左边的框）；从一条轨道跳出会改变另一条；所有人都必须活下来，才能通过这个小时的门槛。",
+   "tags": [
+    "一个角色的行动可能救下或困住另一个角色"
+   ]
+  },
+  "survivor-vector-braid": {
+   "caption": "章节在三条角色轨道之间来回切换；死亡被写入状态存储，它会删减后面的章节并决定结局。",
+   "tags": [
+    "任何一位主角都可能退出故事，而故事仍会继续",
+    "小选择在后面产生大影响",
+    "每章结束后的流程图会显示你走过和错过的路"
+   ]
+  },
+  "counterpoint": {
+   "caption": "上方的声音和下方的声音轮流发声；每个节拍都回应前一个。"
+  },
+  "mirrorworld": {
+   "caption": "上面的线是主线故事；虚线链接落入下方它的倒影，倒影用另一个声音继续讲下去。"
+  },
+  "rashomon": {
+   "caption": "从事件出发，选择听谁的版本；所有版本都会汇合并绕回来，让你再听另一个。"
+  },
+  "token-net-sync-barriers": {
+   "caption": "每名玩家在自己的轨道上移动；上锁的方块是共同场景，要等两个令牌都到齐，然后再把它们分开送出。",
+   "tags": [
+    "共同场景要等到足够多的玩家在场才开始"
+   ]
+  },
+  "matchmaking-then-braid": {
+   "caption": "一个共同的开头，一个分院门槛给每名玩家分配一条角色轨道，然后是一个共同场景。",
+   "tags": [
+    "早期的行动把玩家分进不同角色或队伍"
+   ]
+  },
+  "parallel-split-cross-effects": {
+   "caption": "两条轨道同时进行；跨玩家箭头是一条轨道里的隐藏选择，它会改变另一条轨道里发生的事。",
+   "tags": [
+    "另一名玩家的选择对你是隐藏的"
+   ]
+  },
+  "two-player-interleave": {
+   "caption": "节拍在两条轨道之间来回跳动；每名玩家回应对方刚刚做的事。"
+  },
+  "faust-tea-party": {
+   "caption": "A 发出邀请；如果 B 接受，两名玩家的属性都会改变；如果 B 拒绝，什么都不会写入。"
+  },
+  "faust-ham-and-eggs": {
+   "caption": "和茶会一样的邀请，但即使 B 拒绝，也会在 A 的状态存储里写下一笔损失。",
+   "tags": [
+    "即使邀请被拒绝，邀请者也要付出代价"
+   ]
+  },
+  "coop-to-adversarial-fork": {
+   "caption": "两条轨道不断在共同场景中相遇；最后的门槛是两名玩家之间的对决，每人各有一个结局。",
+   "tags": [
+    "这个故事从一开始就是为两名玩家打造的"
+   ]
+  },
+  "asymmetric-information": {
+   "caption": "只有 A 能读到上面的线索，只有 B 能读到下面的线索；他们必须交流，共同的门槛才会打开。"
+  },
+  "pass-the-pad": {
+   "caption": "一条场景主干；手柄被传给拥有该场景角色的那名玩家。"
+  },
+  "conversation-hub": {
+   "caption": "话题从菜单向外辐射，又回到菜单；聊完一个话题会解锁另一个（菱形）；有一个选项用于离开。"
+  },
+  "waterfall": {
+   "caption": "每个箭头都指向右边：对话一层层往前落，有时汇合，从不返回。"
+  },
+  "mass-effect-wheel": {
+   "caption": "三个语气选项都通向下一句台词，同时为道德值计分；“调查”是一个会返回的小枢纽；受数值门槛限制的选项需要足够的分数。",
+   "tags": [
+    "友善和强硬的选项总是出现在同一个位置",
+    "你的角色将要说的话的简短概括",
+    "一个用来提问的额外侧边菜单",
+    "需要足够友善或强硬点数的说服选项"
+   ]
+  },
+  "nested-hub": {
+   "caption": "右边的枢纽是左边枢纽里的一个话题；离开它就回到外层菜单。"
+  },
+  "choice-limited-hub": {
+   "caption": "五个话题，但有预算：每选一个，计数器就加一，计满后门槛把对话推向下一步。"
+  },
+  "exhaustible-topic-list": {
+   "caption": "o1-o3 用过一次就消失，最下面的选项常驻，当一次性选项全部用完时，带门槛的兜底内容会自动触发。",
+   "tags": [
+    "用过后就消失的一次性选项",
+    "一直可用的常驻选项",
+    "什么都不剩时会运行的隐藏兜底选项"
+   ]
+  },
+  "ask-tell-topics": {
+   "caption": "NPC 枢纽回答输入的关键词（搜索箭头）；任何未知的内容都落到默认回复。"
+  },
+  "threaded-quips": {
+   "caption": "虚线箭头是软性的“接续”链接；限制性问题（上锁的方块）只允许它自己的回答，直到选出一个为止。",
+   "tags": [
+    "相关台词说完后马上可用的接续台词",
+    "必须先回答才能继续的问题"
+   ]
+  },
+  "versu-social-practice": {
+   "caption": "惯例（上方）向每位说话者建议行动；所有人都读写共享的对话情境；违反惯例会更新听者的评价（k）。",
+   "tags": [
+    "角色会注意到有人违反社交规则，比如打断别人说话"
+   ]
+  },
+  "line-level-storylets": {
+   "caption": "跳进台词组后，选出一句台词：条件成立时选带门槛的台词，否则选底部永远成立的兜底台词。",
+   "tags": [
+    "匹配条件最多的台词胜出（显著性）",
+    "总有一句安全的默认台词"
+   ]
+  },
+  "train-of-thought": {
+   "caption": "玩家移动时（上方），学到的东西设定最新的念头（k）；素材池提供这个念头触发的台词。",
+   "tags": [
+    "台词需要某些事实，而另一些事实会阻止它们"
+   ]
+  },
+  "always-available-companion": {
+   "caption": "在世界里行走时（上方），玩家随时可以打开无线电；情境（状态存储）决定频道播放哪段对话。",
+   "tags": [
+    "你所在的地方决定对话内容"
+   ]
+  },
+  "walk-and-talk-interrupt": {
+   "caption": "NPC 在上方一直说下去；框标出回复可以插话的窗口，插话之后对话继续。"
+  },
+  "timed-choice": {
+   "caption": "两个说话选项，外加一条超时边（带门槛），计时结束时通向沉默。",
+   "tags": [
+    "沉默也是一个真正的选择"
+   ]
+  },
+  "passive-skill-voices": {
+   "caption": "如果技能存储通过隐藏检定，一个技能之声（菱形）就会插话并提供额外选项；玩家也可以不说出来。",
+   "tags": [
+    "玩家永远看不到的隐藏技能掷骰"
+   ]
+  },
+  "retryable-and-one-shot-checks": {
+   "caption": "上面：白色检定，失败后会在技能存储提升时绕回去；下面：红色检定，只掷一次，成功或失败。",
+   "tags": [
+    "白色检定：之后可以再试",
+    "红色检定：只能试一次"
+   ]
+  },
+  "prioritised-event-pool": {
+   "caption": "条件把对话筛进独特池（优先、只播一次）和填充池；角色从两个池中抽取。",
+   "tags": [
+    "重要消息只播一次",
+    "闲聊可以重复"
+   ]
+  },
+  "delayed-consequence-callback": {
+   "caption": "选择马上汇合，但被记住的标记（状态存储）之后会挑选播放哪个版本的台词。",
+   "tags": [
+    "一个被记住的选择（回响标记）",
+    "可能让人觉得选择很大，改变却很小"
+   ]
+  },
+  "cross-examination": {
+   "caption": "证词循环播放；追问会返回；在 s3 出示正确证据就能攻破它；出示错误证据会扣血，直到游戏结束。",
+   "tags": [
+    "追问一句证词或出示证据",
+    "出示错误证据要付出代价"
+   ]
+  },
+  "persuasion-ladder": {
+   "caption": "每一级都读取计量条才能往上爬；检定失败会掉到失败结局。没有出处为这种模式命名。",
+   "tags": [
+    "每一步都检定一个信任或技能数值"
+   ]
+  },
+  "emotional-state-machine": {
+   "caption": "情绪是节点；选择让 NPC 在情绪之间移动；只有某些情绪能通向成交。",
+   "tags": [
+    "显示并评判情绪（就像在 Versu 中）"
+   ]
+  },
+  "frame-reset-narrator": {
+   "caption": "每个结局都绕回起点；叙述者的记忆（状态存储）改变下一次起点说的话。",
+   "tags": [
+    "一个记得你不听话的叙述者"
+   ]
+  },
+  "knowledge-gated-flowchart": {
+   "caption": "一棵可以四处跳转的树；上锁的分支（上锁的方块）只有在其他分支末端收集到知识后才会打开。",
+   "tags": [
+    "可以跳转的场景地图（流程图导航）",
+    "在分支之间携带的线索"
+   ]
+  },
+  "locked-true-route": {
+   "caption": "普通路线把结局写进存档之外的存储；集齐之后，真结局路线的门槛才会打开。",
+   "tags": [
+    "看过的结局被保存在存档之外"
+   ]
+  },
+  "route-chain": {
+   "caption": "一段序章，三条路线；完成路线 1 解锁路线 2，路线 2 解锁路线 3。",
+   "tags": [
+    "固定的路线顺序",
+    "共同的开头是必须先走的一步"
+   ]
+  },
+  "perspective-shift-ng-plus": {
+   "caption": "第 1 周目（上方）和第 2 周目（下方）从两个角度讲述同样的事件；第 3 轮接着讲下去；最后的结局需要两边的最终选择。",
+   "tags": [
+    "新周目：带着新的意义重玩",
+    "看过的结局会被继承"
+   ]
+  },
+  "in-fiction-memory": {
+   "caption": "两个存储：存档（上方）在重置时被清空；隐藏存储（下方）保留下来，下一轮会读取它。",
+   "tags": [
+    "一次仍会留下痕迹的完全重置（True Reset）"
+   ]
+  },
+  "meta-restart": {
+   "caption": "每一幕都以一次破坏性的重启结束（循环箭头）；磁盘上的文件（状态存储）记下发生过的事，并控制好结局的门槛。",
+   "tags": [
+    "记忆保存在游戏文件里，而不是存档里"
+   ]
+  },
+  "genre-shifting-acts": {
+   "caption": "一个外层框架里有三个分幕框，各有不同的失败规则（循环、自由返回、检查点）；第 1 幕的数据会传到第 3 幕。",
+   "tags": [
+    "每个部分都有自己的失败规则",
+    "前面部分的东西会在后面回来"
+   ]
+  },
+  "world-line-backtracking": {
+   "caption": "改变会推动计量条，并在下方打开女主角结局；真结局需要沿主干往回走（返回箭头），回到正确的计量值。",
+   "tags": [
+    "撤销你的改变，才能到达真结局"
+   ]
+  },
+  "island-ending": {
+   "caption": "没有任何选择通向那个带框的结局；只有翻阅整本书（搜索箭头）才能找到它。"
+  },
+  "peripheral-interactivity": {
+   "caption": "下方的故事线从不改变；上方的界面可以从任何位置访问，并总会回到你原来的地方。",
+   "tags": [
+    "故事位于一个界面框架之内"
+   ]
+  },
+  "navigational-feint": {
+   "caption": "远处的节点从一开始就显示出来（来自 a 的带门槛箭头），但要到后来才能从 c 到达。"
+  },
+  "missing-link": {
+   "caption": "每个上方节点都向下链接到它的搭档，只有 a3 例外：这个规律让缺失的链接格外显眼。"
+  },
+  "montage": {
+   "caption": "三个空间在同一屏上一起打开（框），并排进行，然后进入下一屏。"
+  },
+  "holographic": {
+   "caption": "上面的线是表层文本；段落向下打开更深的层次，又折回到同一个地方。"
+  },
+  "constructive-hypertext": {
+   "caption": "读者（下方的枢纽）把新节点写进现有的图，其他人随后在其中穿行。",
+   "tags": [
+    "读者成为共同作者"
+   ]
+  },
+  "fractal-nested": {
+   "caption": "一个由三个小菱形组成的大菱形。笔记中没有出处为这种结构命名。"
+  },
+  "reactive-infinite-loop": {
+   "caption": "文本自己循环；外部数据（中心）在循环中不断改写它。",
+   "tags": [
+    "会改写自身的文本",
+    "使用来自外部世界的数据"
+   ]
+  },
+  "weave": {
+   "caption": "选项散开后马上汇聚回来；下方的选项里还嵌着一个自己的编织。",
+   "tags": [
+    "始终向前推进"
+   ]
+  },
+  "questicle": {
+   "caption": "每个冒险故事片段都会提高进度属性；后面的片段和结尾会读取它。",
+   "tags": [
+    "一个进度计数器控制整个故事"
+   ]
+  },
+  "mark-of-cain": {
+   "caption": "完成故事会写下印记；这个故事的每个故事片段都会读取它并消失。",
+   "tags": [
+    "一个只能玩一次的故事"
+   ]
+  },
+  "midnight-staircase": {
+   "caption": "准备工作填满累积器；目标沿着一级级门槛向上爬，由玩家决定何时停下。",
+   "tags": [
+    "一个不断填满、解锁更大奖励的计数器（累积器）",
+    "午夜自助餐（Midnight Buffet）：一个相关的变体"
+   ]
+  },
+  "grind": {
+   "caption": "重复训练用的故事片段来提升技能；技能够高时门槛放行，否则绕回去。"
+  },
+  "menace": {
+   "caption": "麻烦在威胁值存储里不断累积；超过阈值后，门槛把你送进威胁轮，它会把数值降下来并让你返回。",
+   "tags": [
+    "威胁轮：你恢复的地方"
+   ]
+  },
+  "wheel": {
+   "caption": "中间的牌组把牌发到轮子四周；每张牌都回到牌组，直到出口打开。",
+   "tags": [
+    "旅行轮：用一副事件牌讲述的旅程"
+   ]
+  },
+  "square-set-piece": {
+   "caption": "一段短的固定段落，在节奏图上作为一个方块。"
+  },
+  "knobbly-square": {
+   "caption": "在一个方块内部，行动会绕回故事片段，直到玩家选择离开。",
+   "tags": [
+    "出发前的准备（整装场景）"
+   ]
+  },
+  "rhombus-aftermath": {
+   "caption": "步子越来越短，朝着悬念结尾越爬越快。"
+  },
+  "cost-element": {
+   "caption": "从别处取来资源才能通过代价门槛；付得多或少会写入胜算，之后的对决会读取它。",
+   "tags": [
+    "关联代价的选择：现在多付出，换来之后更好的胜算",
+    "一趟故意拖慢你的差事"
+   ]
+  },
+  "simple-faust": {
+   "caption": "接受提议会同时写下代价和奖赏；拒绝则什么都不改变。"
+  },
+  "fires-in-the-desert": {
+   "caption": "一堆堆孤立的篝火，彼此之间没有路；只有中间起控制作用的属性把它们联系起来。",
+   "tags": [
+    "由玩家选择顺序"
+   ]
+  },
+  "phasing": {
+   "caption": "每个章节框会一次打开它所有的节点；它的触发器（上锁的方块）关闭这个框并打开下一个。"
+  },
+  "locking-unlocking": {
+   "caption": "读了 a 会解锁 c（带门槛的箭头）；读了 b 会给 x 上锁。"
+  },
+  "gating": {
+   "caption": "两条线索；线索 1 中的门槛只有在读者访问过线索 2 中标记的场景后才会打开。",
+   "tags": [
+    "连接两条平行线索",
+    "让几条故事线保持同步"
+   ]
+  },
+  "concurrent-nodes": {
+   "caption": "框里的三个节点同时开放；按任意顺序读完再继续。"
+  },
+  "alternative-nodes": {
+   "caption": "同一时刻的三个版本（框）；条件只显示其中一个，然后故事继续。",
+   "tags": [
+    "由情境选择，而不是由读者选择",
+    "只显示一个版本"
+   ]
+  },
+  "parallel-threads": {
+   "caption": "两条互相独立、在时间上错开的线索；读者可以随意交替阅读。"
+  },
+  "flashback-uncommon-pattern": {
+   "caption": "四个节点（入口之后）和四条上锁关系（带门槛的箭头）；具体连线只是示意。",
+   "tags": [
+    "一种少见模式：只属于一部作品",
+    "在那部作品里反复使用"
+   ]
+  },
+  "trail": {
+   "caption": "一条路径（实线）在一个更大的合集中曲折穿行；其他条目（x）在旁边，可以到达，但不在路径上。"
+  },
+  "conditional-link": {
+   "caption": "链接（菱形）检查之前访问过什么，再把读者送到这个或那个目标。",
+   "tags": [
+    "如果这样，就那样"
+   ]
+  },
+  "nested-frame-tale": {
+   "caption": "框架为讲一个故事而暂停；这个故事又为一个内层故事而暂停。每一层都回到它停下的地方。",
+   "tags": [
+    "框架",
+    "嵌套",
+    "返回"
+   ]
+  },
+  "argument-by-story": {
+   "caption": "在争论中挑一个故事来讲。每个故事都会改变听者的看法。再讲一个，或者让听者做决定。",
+   "tags": [
+    "说服",
+    "先例",
+    "对话"
+   ]
+  },
+  "story-duel-countdown": {
+   "caption": "A 方和 B 方用故事相互回应。计数器不断减少，到零时，裁决看谁说动了裁判。",
+   "tags": [
+    "双人",
+    "比赛",
+    "倒计时"
+   ]
+  },
+  "present-past-connection": {
+   "caption": "一件现在的事引出一个过去的故事。联系把过去的人对应到现在的人，于是两者都被重新解读。",
+   "tags": [
+    "闪回",
+    "揭示",
+    "框架"
+   ]
+  },
+  "link-and-shift-chain": {
+   "caption": "流程线：每个场景都和前一个相连。门槛线：每个场景都必须离开再前一个场景。下一个场景从候选中选出。",
+   "tags": [
+    "序列",
+    "程序化",
+    "共同创作"
+   ]
+  },
+  "open-question-ending": {
+   "caption": "一个固定的故事以一个问题结束。玩家讨论并选出一个判断。没有哪个判断被标为正确。",
+   "tags": [
+    "结局",
+    "讨论",
+    "课堂"
+   ]
+  },
+  "responder-line": {
+   "caption": "讲述者说一句；应答者回应；讲述者继续讲。应答者掌控的是节奏，而不是情节。",
+   "tags": [
+    "双人",
+    "节奏",
+    "一呼一应"
+   ]
+  },
+  "canon-preserving-side-story": {
+   "caption": "外传离开已知的故事，自由分支，但必须通过正史检查，才能在下一个已知事件处汇合回去。",
+   "tags": [
+    "扩展",
+    "同人作品",
+    "固定结果"
+   ]
+  },
+  "sponsor-chosen-episode": {
+   "caption": "开演之前，主人从剧目中选定一集。它一直演到结束。下一场，再选新的一集。",
+   "tags": [
+    "分集",
+    "场次",
+    "选择"
+   ]
+  },
+  "three-prompt-story": {
+   "caption": "观众给出三个题目。故事的每个部分用上一个。只有三个都用上了，结尾才会打开。",
+   "tags": [
+    "即兴",
+    "题目",
+    "重玩"
+   ]
+  },
+  "paired-editions": {
+   "caption": "两个副本几乎所有文字都相同。只有一段不同。读者只有通过对比，才能看到全貌。",
+   "tags": [
+    "双人",
+    "秘密",
+    "对比"
+   ]
+  },
+  "two-reading-orders": {
+   "caption": "顺序 A 沿上面一路直走到结束。顺序 B 从一个附加章开始，在两行之间穿梭，最后在一个回环中结束。",
+   "tags": [
+    "阅读顺序",
+    "重玩",
+    "印刷品"
+   ]
+  },
+  "four-beat-turn": {
+   "caption": "从素材池中抽出一个四拍单元。第三拍向旁边转折；这里由玩家选择转向哪边。然后这个单元回到素材池。",
+   "tags": [
+    "模板",
+    "故事片段",
+    "短篇形式"
+   ]
+  },
+  "relay-story": {
+   "caption": "每位作者添上一部分，再把已写的文本传下去。没有人共享计划。",
+   "tags": [
+    "共同创作",
+    "多人",
+    "没有计划"
+   ]
+  }
+ },
+ "works": {
+  "hades": {
+   "caption": "每一轮都从冥王之家出发。死亡把主角送回来，在那里，游戏从一个对话池中挑出一段对话，挑选时会读取你的羁绊。",
+   "role:roguelite-narrative-loop": "死亡把主角送回冥王之家，每次回来都有新的对话，所以一轮失败了，故事仍在推进。",
+   "role:prioritised-event-pool": "每个角色都有一个可能对话的池子；游戏挑出条件已满足的一段，所以玩家遇到场景的顺序各不相同。",
+   "role:loop-and-grow": "同一个循环不断重复，但与角色之间不断加深的羁绊，会在之后的轮次中打开新的场景和任务。"
+  },
+  "fallen-london": {
+   "caption": "故事片段写入并读取属性。威胁值太高会把你送进旁支区域。小任务线是一串由单个进度属性控制门槛的故事片段。",
+   "role:quality-based-narrative": "当玩家的属性达到某些数值时，故事片段就会解锁，所以玩家搭出属于自己的事件链。",
+   "role:questicle": "较长的故事是一串故事片段，由一个从开头走到结尾的进度属性控制。",
+   "role:menace": "失败会提高“创伤”（Wounds）或“丑闻”（Scandal）之类的威胁值属性；如果某个属性太高，玩家会被送到一个旁支区域，直到它再降下来。",
+   "role:grind": "有些目标要求玩家反复进行准备用的故事片段，把一个属性练上去，关键时刻才会开放。"
+  },
+  "80-days": {
+   "caption": "路线是城市之间的选择。每一段旅程都要花费天数和金钱。每座城市里的文本都是一个小小的编织。",
+   "role:travel-graph-resource-clock": "城市是地图上的点，路线要花费天数和金钱，所以时钟决定了哪些路线可行。",
+   "role:quest": "许多路线在世界各地分开又汇合，但都朝着同一个目标：回到伦敦。",
+   "role:weave": "在每座城市里，场景都是用 ink 写的，选项把文本分开，汇聚又把它收拢回来。"
+  },
+  "her-story": {
+   "caption": "搜索从素材池中调出片段。你学到的东西给了你新的搜索词，直到你觉得自己知道得够多了为止。",
+   "role:database-narrative": "片段之间没有链接；玩家只能通过搜索片段文字记录中的词来找到它们。",
+   "role:jigsaw-reconstruction": "片段不按顺序出现，玩家必须把它们排成一条时间线，才能弄懂发生了什么。",
+   "role:hidden-story": "过去的事件是固定的；玩家无法改变，只能揭开它们。"
+  },
+  "outer-wilds": {
+   "caption": "每一次探访都以超新星爆发结束，循环重新开始。只有飞船日志保留你学到的东西，它会打开最后的路。",
+   "role:knowledge-gated-time-loop": "每个循环都会重置世界，只有当玩家知道得足够多、能在一个循环内采取行动时，通往结局的路才会打开。",
+   "role:metroidbrainia": "打开新地方的钥匙不是新工具或新能力，而是知识。",
+   "role:hidden-story": "一个古老民族的故事散落在各个星球的废墟中，玩家可以按任意顺序阅读。"
+  },
+  "disco-elysium": {
+   "caption": "只有技能够高，技能之声才会加入。白色检定之后可以再试；红色检定只有一次。",
+   "role:passive-skill-voices": "如果某项技能够高，它的声音会在玩家什么都不做的情况下加入对话，并可能带来新的回答。",
+   "role:retryable-and-one-shot-checks": "白色检定在技能提升后可以再试；红色检定只能掷一次。",
+   "role:open-map": "玩家在街区里自由行走，自己选择追查哪些线索、去找哪些人。"
+  },
+  "428-shibuya-scramble": {
+   "caption": "图中显示了五个故事中的三个。从 A 跳转可以解除 B 的阻碍。选错会导致坏结局。所有人都安全后，下一小时才会开放。",
+   "role:time-block-braid": "只有当五个人都走到当前这一小时的末尾，下一小时才会开放。",
+   "role:deadly-gauntlet": "许多选择会导致坏结局，让一个故事停下来，直到玩家回去做出不同的选择。",
+   "role:parallel-threads": "五个独立的故事并排进行，玩家通过文本中标出的名字在它们之间跳转。"
+  },
+  "mass-effect-2": {
+   "caption": "从飞船出发的辐条可以按任意顺序完成。每条都会写入一个标记，最终任务读取这些标记来决定谁能活下来。",
+   "role:hub-and-spoke": "飞船是枢纽，招募任务和忠诚任务是辐条，玩家可以按许多种顺序去完成。",
+   "role:hub-final-exam": "最终任务会逐个检查飞船升级、忠诚度和分配给每位队员的工作。",
+   "role:mass-effect-wheel": "对话使用轮盘，每个回答的位置显示了它的语气。"
+  },
+  "detroit-become-human": {
+   "caption": "章节在三条轨道之间切换。每一章都会写下谁还活着，之后的章节和结局会读取这些信息。",
+   "role:survivor-vector-braid": "章节在三位主角之间轮换，结局取决于谁还活着，以及每个人做过什么。",
+   "role:branch-and-bottleneck": "每一章内部都会分支，然后故事在下一个固定章节重新汇合。",
+   "role:reset-to-earlier": "玩家可以倒回到一章中的某些节点，尝试另一条路。"
+  },
+  "depression-quest": {
+   "caption": "抑郁程度会锁住一些选项，它们仍然可见，但被划掉。场景汇聚到第二天，后来的选择通向几个不同的结局。",
+   "role:gating": "每个场景下方显示的抑郁程度决定哪些选项可选、哪些被划掉。",
+   "role:branch-and-bottleneck": "日常场景会分支，然后进入角色人生的下一个共同阶段，状态把后果一路带向几个结局之一。"
+  },
+  "a-way-out": {
+   "caption": "两名玩家必须同意采用 Leo 的办法或 Vincent 的办法，两条路随后汇合。最后的对决按哪个人活下来把结局分开。",
+   "role:coop-to-adversarial-fork": "整个游戏都是合作的，但最后一个场景让两名玩家彼此对抗，胜者决定尾声。",
+   "role:split-join": "在一次投票中，故事分成 Leo 的办法或 Vincent 的办法，两条路都通回同一个地方。"
+  },
+  "rayuela-hopscotch": {
+   "caption": "上面：读第 1 到 56 章，然后停下。第二种读法：从第 73 章开始，在可略章节中跳进跳出，直到第 58 章和第 131 章互相指向对方。",
+   "role:linear-sequence": "第一种读法是从第 1 章到第 56 章的一条普通单链。",
+   "role:string-of-pearls": "第二种读法在主要章节之间插入可略章节，作为支线访问，它们增加深度，但不改变情节。",
+   "role:douglas-cycle": "跳读的路线最后陷入第 58 章和第 131 章之间一个永远解不开的回环，这就是这本书的结局。"
+  },
+  "garden-of-forking-paths": {
+   "caption": "上面：故事本身，是一条单线。下面：故事里描述的那部小说，其中每个事件都分成它所有可能的未来。",
+   "role:linear-sequence": "间谍的供词沿着一条固定的线推进，从他的逃亡到谋杀，再到被捕。",
+   "role:time-cave": "故事里那部想象中的小说不选择单一的结果；每个事件都分成几个永不汇合的未来。"
+  },
+  "one-thousand-and-one-nights": {
+   "caption": "框架一夜又一夜地循环。每一夜都会打开一个故事，有些故事里面又打开别的故事。",
+   "role:anthology-hub": "每一夜都回到同一个框架，从那里开始一个新的、独立完整的故事，并在那里结束。",
+   "role:fractal-nested": "故事套着故事，有时套好几层，每一层都有自己的讲述者。"
+  },
+  "the-invisible-guardian": {
+   "caption": "一个限时选择可能让故事结束；玩家随后倒回到较早的章节。选择会改变主角的处境，下半部有四种结局。",
+   "role:timed-choice": "关键决定时画面会定格，玩家有大约十秒钟来选择。",
+   "role:deadly-gauntlet": "有些选择会让故事立刻以游戏结束收场，剪掉主线上的这条路。",
+   "role:reset-to-earlier": "遇到提前的结局后，玩家回到较早的章节，做出不同的选择。",
+   "role:final-choice-fork": "后来推出的下半部通向四种可能的结局。"
+  },
+  "coffee-talk": {
+   "caption": "夜晚按固定顺序进行。每做对一杯饮料，就能让一位客人敞开心扉，这些线索决定你走到哪个结局。",
+   "role:vignette-structure": "游戏分成 14 个夜晚，每一夜都是一个短场景，夜晚的顺序是固定的。",
+   "role:parallel-threads": "几位客人各有自己的故事，他们的来访在各个夜晚中交织在一起。",
+   "role:gating": "端上客人需要的饮料，会打开他们更多的故事；在关键的夜晚做错，就会关闭他们最好的结局。"
+  }
+ },
+ "traditions": {
+  "thousand-and-one-nights": {
+   "caption": "每一夜都会开始一个故事，并在天亮时停下，没有讲完。第二天晚上再把它讲完。有些故事会打开另一个故事，然后再回来。"
+  },
+  "panchatantra": {
+   "caption": "一个教导的框架容纳五卷书。在一卷书里，一个角色通过讲故事来辩论，这个故事里可能还套着另一个故事，然后辩论继续。"
+  },
+  "book-of-sindibad": {
+   "caption": "每一天，指控者讲一个故事，一位贤者用另一个故事回应。天数不断倒数，直到王子可以开口说话。"
+  },
+  "kishotenketsu": {
+   "caption": "四拍排成一行。第三拍（转）向旁边转折，结尾要在它带来的新眼光下重新理解。"
+  },
+  "renku": {
+   "caption": "实线：每一句都和前一句相连。门槛线：每一句都必须离开再前一句。由主持人在提交的诗句中挑选。"
+  },
+  "chain-novel": {
+   "caption": "每位作者添上一部分，再把已写的文本传下去。没有人看得到结局的计划。"
+  },
+  "dilemma-tales": {
+   "caption": "一条故事线以一个问题结束。听众争论，每种看法都是一条出路。没有哪一种是正确答案。"
+  },
+  "pingshu": {
+   "caption": "一部长篇小说分成许多场来讲。讲述者会暂时跳出来评论几句，然后接着讲。"
+  },
+  "rakugo-sandaibanashi": {
+   "caption": "开场之后，主体故事必须用上观众给的全部三个题目，才能抖出包袱。"
+  },
+  "cordel-pelejas": {
+   "caption": "两位诗人一节一节地相互应答。这场比赛之后会印成小册子。"
+  },
+  "rayuela": {
+   "caption": "上面：第一种读法，第 1 到 56 章。下面：跳房子读法，从第 73 章开始，在整本书中跳读，最后在第 58 章和第 131 章之间循环。"
+  },
+  "dictionary-of-the-khazars": {
+   "caption": "三本书互相指向，讲述同一场辩论。两个版本只在一段文字上不同。"
+  },
+  "garden-of-forking-paths": {
+   "caption": "每一个岔路都被同时选择，所以所有分支一起存在。这些线是流程，不是选择。"
+  },
+  "maqama": {
+   "caption": "叙述者在每一集里都遇到同一个无赖。每一集都是完整的。"
+  }
+ },
+ "scenes": {
+  "russian-if": {
+   "work:Возвращение квантового кота (Returning the Quantum Cat), P. Kosyh": "一款收录在 IF Archive 中的 INSTEAD 游戏；没有找到关于其结构的描述。",
+   "term:интерактивная литература": "互动文学；社区自己的叫法，比如 KRIL 比赛的名称中就用了它",
+   "term:текстовые игры": "文字游戏",
+   "term:текстовые приключенческие игры": "文字冒险游戏"
+  },
+  "chinese-if": {
+   "work:隐形守护者 (The Invisible Guardian)": "一部橙光游戏的真人重制版。攻略列出了一百多条分支剧情、许多章节结局和三个主要结局。",
+   "work:《完蛋！我被美女包围了！》 (2023)": "一款第一人称真人互动游戏，有六位可攻略的女主角；对话选择会打开不同的分支和结局。",
+   "work:《清宫计》": "这部宫斗热门作品让橙光转向女性受众；没有找到关于结构的细节。",
+   "term:互动小说": "互动小说（橙光对自己的描述）",
+   "term:互动影游": "互动影视游戏",
+   "term:分支剧情": "分支剧情",
+   "term:结局": "结局",
+   "term:世界线": "世界线；攻略中用来指《隐形守护者》的一条路线",
+   "term:真结局 / TE": "真结局（True End）",
+   "term:好感度": "好感度",
+   "term:存档": "存档；橙光出售存档位",
+   "term:共通线": "共通线（很可能如此，但没有在有出处的页面上得到确认）",
+   "term:个人线": "个人线（很可能如此，但没有在有出处的页面上得到确认）"
+  },
+  "japanese-if": {
+   "work:弟切草 (Otogirisō, 1992)": "每次重玩都会出现新的选项。看完全部 10 个结局后，书签会变成粉色。",
+   "work:かまいたちの夜 (Kamaitachi no Yoru, 1994)": "一部被大雪困住的推理故事，有许多分支和许多坏结局；玩家要输入凶手的名字。",
+   "work:428 〜封鎖された渋谷で〜 (2008)": "五个故事并排进行，由角色之间的“JUMP”系统连接起来。",
+   "work:火吹山の魔法使い (The Warlock of Firetop Mountain, 1982 Japanese edition)": "在社会思想社开启了“战斗幻想”（Fighting Fantasy）系列。",
+   "term:ノベルゲーム": "novel game（文字冒险游戏）；总称",
+   "term:サウンドノベル": "音响小说（Chunsoft 的商标）",
+   "term:ビジュアルノベル": "视觉小说",
+   "term:選択肢": "选项",
+   "term:分岐": "分支",
+   "term:共通ルート": "共通线，分岔之前共享的部分",
+   "term:個別ルート": "个人线，分岔之后的部分",
+   "term:フラグ": "flag（标记）；记录哪条路线会打开",
+   "term:周回": "多周目重玩",
+   "term:ゲームブック": "游戏书",
+   "term:トゥルーエンド": "真结局（标准用语，但没有在有出处的页面上得到确认）",
+   "term:フローチャート": "流程图（标准用语，但没有在有出处的页面上得到确认）",
+   "term:ザッピング": "zapping，在不同角色的故事之间切换（标准用语，但没有在有出处的页面上得到确认）"
+  },
+  "korean-if": {
+   "work:수상한 메신저 (Mystic Messenger, Cheritz, 2016)": "角色路线（出处说有 6 条或 7 条）通过在现实时间开放的聊天室讲述。",
+   "work:Lovelife: 로맨스 연애 스토리": "一款多结局视觉小说应用。",
+   "work:러브 어페어즈 (Love Affairs)": "一款每周更新新故事的乙女恋爱应用。",
+   "term:인터랙티브 스토리": "互动故事",
+   "term:선택형 스토리": "选择式故事",
+   "term:스토리 게임": "故事游戏",
+   "term:멀티엔딩": "多结局",
+   "term:비주얼 노블": "视觉小说",
+   "term:공통 루트 / 개별 루트": "共通线 / 个人线（没有在有出处的页面上找到）"
+  },
+  "spanish-if": {
+   "work:Ofrenda a la Pincoya (Incanus)": "2008 年 Premios Hispanos 最佳故事；似乎取材于智利奇洛埃（Chilote）民间传说。没有找到关于结构的细节。",
+   "work:Gamer viejo (Strollersoft)": "在 2024 年 CAAD 奖中赢得社区投票的最佳互动故事。",
+   "term:aventura conversacional": "指令式文字冒险（社区用语）",
+   "term:ficción interactiva": "互动小说",
+   "term:relato interactivo": "互动故事",
+   "term:librojuego": "游戏书（Fundéu 提议的用语）",
+   "term:elige tu propia aventura": "选择你自己的冒险"
+  },
+  "french-if": {
+   "work:Le comte et la communiste (deBeauharnais)": "2025 年比赛的冠军；一款 Inform 7 指令式游戏。没有找到关于结构的细节。",
+   "term:fiction interactive": "互动小说"
+  },
+  "german-if": {
+   "work:Staub (IkeC)": "2024 年 Grand Prix 冠军；指令式游戏。",
+   "work:Gefeuert (Olaf Nowacki)": "2025 年 Grand Prix 冠军；指令式游戏。",
+   "term:Textadventure": "文字冒险"
+  },
+  "italian-if": {
+   "work:Samurai Kan (Pierdomenico Baccalario, EL, 2025)": "为这种形式命名的出版社推出的一部新 librogame。",
+   "term:librogame": "游戏书（原本是一套丛书的名字）",
+   "term:avventura testuale": "文字冒险"
+  },
+  "polish-gamebooks": {
+   "work:Kosmolot Podróżnik (Starship Traveller), 1985": "在月刊《Fikcje》上重印；波兰游戏书的突破之作。",
+   "term:gra paragrafowa / paragrafówka": "游戏书（字面意思是“段落游戏”）",
+   "term:gra książkowa": "游戏书（字面意思是“书本游戏”）",
+   "term:fantasolo": "波兰早期对游戏书的叫法",
+   "term:paragraf": "游戏书中编了号的段落"
+  },
+  "brazilian-if": {
+   "work:O que fazer?": "一款为 Game Jam Antifascista 制作的 Twine 游戏。",
+   "term:jogo de texto": "文字游戏（itch.io 标签）",
+   "term:ficção interativa": "互动小说"
+  },
+  "indonesian-filipino": {
+   "work:Coffee Talk (Toge Productions, Indonesia)": "以阅读对话为主，中间穿插调制饮料的小游戏。",
+   "work:Until Then (Polychroma Games, Philippines)": "取材于制作者在菲律宾的童年，混用他加禄语和英语。",
+   "work:Memorya": "一款用菲律宾语制作的小型 Ren'Py 视觉小说。"
+  },
+  "indian-languages": {
+   "work:Ajana Path": "一款用 Twine 制作的孟加拉语短篇恐怖游戏。",
+   "work:This is a Story of a Girl (Suditi Sircar)": "取材于孟加拉的 Shakchunni 女鬼；正在开发中。",
+   "work:Venba (Visai Games, 2023)": "讲述加拿大的一个泰米尔家庭；英文，基本是线性的，没有分支。",
+   "term:शाखा (shākhā)": "分支（直译）",
+   "term:विकल्प (vikalp)": "选择（直译）",
+   "term:अंत (ant)": "结局（直译）",
+   "term:चक्र (chakra)": "循环或回环（直译）",
+   "term:শাখা (shākhā)": "分支，孟加拉语（直译）",
+   "term:বিকল্প (bikalpa)": "选择，孟加拉语（直译）",
+   "term:পথ (path)": "路线，孟加拉语（直译）"
+  },
+  "arabic-if": {
+   "work:لــصّ الــرحيق (Nectar Thief, Arabic edition)": "一款简短的网页写作游戏。",
+   "work:The Dragon and the Djinn (Athar Fikry, Egypt, 2022)": "一部 71 万词的 Choice of Games 故事；第 2 章会从四个地点之一开始，一个核心选择有三种走法。"
+  }
+ }
+}

@@ -84,17 +84,17 @@
 
   /* ---------- shared pieces ---------- */
   function diagramSvg(d, name, opts = {}) {
-    return D.render(d, Object.assign({ label: t("Diagram of {name}", { name }) }, opts));
+    return D.render(d, Object.assign({ label: t("Diagram of {name}", { name }), text: x => t(x) }, opts));
   }
-  function describe(d, sample) {
+  function describe(d, sample, caption) {
     if (!d) return "";
     const kindName = k => tc("glossary", "kind-" + k, "term", (gById("kind-" + k) || {}).term || k);
     const edgeName = k => tc("glossary", "edge-" + k, "term", (gById("edge-" + k) || {}).term || k);
-    const name = n => (n.label ? n.label + " " : "") + "(" + kindName(n.kind) + (sample && sample.nodes && sample.nodes[n.id] ? ": " + sample.nodes[n.id] : "") + ")";
+    const name = n => (n.label ? t(n.label) + " " : "") + "(" + kindName(n.kind) + (sample && sample.nodes && sample.nodes[n.id] ? ": " + sample.nodes[n.id] : "") + ")";
     const nodes = Object.fromEntries(d.nodes.map(n => [n.id, n]));
     const items = d.edges.filter(e => nodes[e.from] && nodes[e.to]).map(e => `<li>${esc(e.from)} → ${esc(e.to)} — ${esc(edgeName(e.kind))}${sample && sample.edges && sample.edges[e.from + ">" + e.to] ? ": " + esc(sample.edges[e.from + ">" + e.to]) : ""}</li>`).join("");
     const nodeList = d.nodes.map(n => `<li><b>${esc(n.id)}</b>: ${esc(name(n))}</li>`).join("");
-    return `<details class="desc"><summary>${t("Text description of the diagram")}</summary><p class="cap" style="margin-top:8px">${esc(d.caption || "")}</p><p class="label" style="margin-top:8px">${t("Points")}</p><ol>${nodeList}</ol><p class="label" style="margin-top:8px">${t("Connections")}</p><ol>${items}</ol></details>`;
+    return `<details class="desc"><summary>${t("Text description of the diagram")}</summary><p class="cap" style="margin-top:8px">${esc(caption || d.caption || "")}</p><p class="label" style="margin-top:8px">${t("Points")}</p><ol>${nodeList}</ol><p class="label" style="margin-top:8px">${t("Connections")}</p><ol>${items}</ol></details>`;
   }
   function legendHtml() {
     const L = D.legendItems();
@@ -197,10 +197,10 @@
       <div class="top"><div><span class="label">${esc(fam ? famName(fam) : p.family)} · ${esc(t(p.scale))}</span><h2>${esc(patName(p))}</h2></div><button class="close" id="close">${t("Close")}</button></div>
       <p class="plain">${esc(patPlain(p))}</p>
       <div class="actions"><a class="btn small ghost" href="#/compare/${esc(p.id)}/${esc((p.relatedIds || [])[0] || "")}">${t("Compare")}</a>${recipes.length ? `<a class="btn small ghost" href="#/build/${esc(recipes[0].id)}">${t("Build it")}</a>` : ""}<button class="btn small ghost" id="copy-link">${t("Copy link")}</button></div>
-      ${also.length ? `<section><span class="label">${t("Also called")}</span><ul class="also">${also.map(a => `<li><b>${esc(a.name)}</b>${a.by ? ` — ${esc(a.by)}` : ""}</li>`).join("")}</ul></section>` : ""}
+      ${also.length ? `<section><span class="label">${t("Also called")}</span><ul class="also">${also.map(a => `<li><b>${esc(a.name)}</b>${a.by ? ` — ${esc(t(a.by))}` : ""}</li>`).join("")}</ul></section>` : ""}
       ${p.localNames && p.localNames.length ? `<section><span class="label">${t("Names in other languages")}</span><ul class="also">${p.localNames.map(a => `<li><b lang="${esc(a.lang)}">${esc(a.term)}</b> — ${esc(a.language)}${a.note ? ", " + esc(a.note) : ""}</li>`).join("")}</ul></section>` : ""}
-      ${p.tags && p.tags.length ? `<section><span class="label">${t("Features")}</span><div class="pills">${p.tags.map(x => `<span class="pill">${esc(x)}</span>`).join("")}</div></section>` : ""}
-      <div class="figure" id="fig">${diagramSvg(p.diagram, patName(p), { interactive: !!sample, nodeLabel: n => (sample && sample.nodes[n.id]) || n.id })}<p class="cap">${esc(p.diagram && p.diagram.caption)}</p>${describe(p.diagram, sample)}</div>
+      ${p.tags && p.tags.length ? `<section><span class="label">${t("Features")}</span><div class="pills">${tc("patterns", p.id, "tags", p.tags).map(x => `<span class="pill">${esc(x)}</span>`).join("")}</div></section>` : ""}
+      <div class="figure" id="fig">${diagramSvg(p.diagram, patName(p), { interactive: !!sample, nodeLabel: n => (sample && sample.nodes[n.id]) || n.id })}<p class="cap">${esc(tc("patterns", p.id, "caption", p.diagram && p.diagram.caption))}</p>${describe(p.diagram, sample, tc("patterns", p.id, "caption", ""))}</div>
       ${sample ? `<section><span class="label">${t("Sample story")}</span><h3>${esc(tc("samples", p.id, "title", sample.title))}</h3><p class="muted">${esc(tc("samples", p.id, "setting", sample.setting))}</p><div class="player" id="player"></div></section>` : ""}
       ${p.cost ? `<section><span class="label">${t("What it costs to write")}</span><div class="costbox"><div>${badge("cost-" + p.cost.level, costLabel(p.cost.level))} <span class="label">${esc(t("Grows: {g}", { g: t(p.cost.growth) }))}</span></div><p>${esc(tc("patterns", p.id, "costNote", p.cost.note))}</p>${p.keepSmall ? `<p><b>${t("Keep it small:")}</b> ${esc(tc("patterns", p.id, "keepSmall", p.keepSmall))}</p>` : ""}</div></section>` : ""}
       <section><span class="label">${t("Structure")}</span><p>${linkTerms(p.structure, seen)}</p></section>
@@ -213,7 +213,7 @@
       ${p.origin && p.origin.tradition ? `<section><span class="label">${t("Comes from")}</span><p><a href="#/traditions/${esc(p.origin.tradition)}">${esc((((S.traditions || {}).items || []).find(x => x.id === p.origin.tradition) || {}).name || p.origin.tradition)}</a>${p.origin.region ? ` <span class="muted">(${esc(p.origin.region)})</span>` : ""}</p></section>` : ""}
       ${works.length ? `<section><span class="label">${t("Seen in these works")}</span><div class="pills">${works.map(w => pill("#/works/" + w.id, w.title)).join("")}</div></section>` : ""}
       <section><span class="label">${t("Where the name comes from")}</span>${named ? `<ul>${named}</ul>` : `<p>${t("No published source found so far names this shape.")}</p>`}<p>${badge(p.confidence, confLabel(p.confidence))} <a href="#/glossary/${esc(p.confidence)}">${t("What this means")}</a></p></section>
-      ${p.axes ? `<section><span class="label"><a href="#/glossary/classification-axis">${t("Classification")}</a></span><dl class="axes">${Object.entries(p.axes).map(([k, v]) => `<dt><a href="#/glossary/axis-${esc(kebab(k))}">${esc(tc("axes", k, "name", (axisById(k) || { name: k }).name))}</a></dt><dd>${esc(v)}</dd>`).join("")}</dl></section>` : ""}
+      ${p.axes ? `<section><span class="label"><a href="#/glossary/classification-axis">${t("Classification")}</a></span><dl class="axes">${Object.entries(p.axes).map(([k, v]) => `<dt><a href="#/glossary/axis-${esc(kebab(k))}">${esc(tc("axes", k, "name", (axisById(k) || { name: k }).name))}</a></dt><dd>${esc(t(v))}</dd>`).join("")}</dl></section>` : ""}
       ${(p.relatedIds || []).length ? `<section><span class="label">${t("Related shapes")}</span><div class="pills">${p.relatedIds.map(r => pById(r) ? pill("#/pattern/" + r, patName(pById(r))) : "").join("")}</div></section>` : ""}`;
     el.hidden = false; $("#layout").classList.add("open");
     $("#close").onclick = () => { location.hash = "#/"; };
@@ -345,9 +345,9 @@
       $("#view").innerHTML = `
         <div class="page-head"><a class="label" href="#/works">← ${t("Real works")}</a><h1>${esc(w.title)}</h1><p>${esc([w.creator, w.year, w.origin, w.medium].filter(Boolean).join(" · "))}</p></div>
         <div class="section-gap" style="max-width:1100px">
-          <div class="figure">${diagramSvg(w.diagram, w.title)}<p class="cap">${esc(w.diagram && w.diagram.caption)}</p>${describe(w.diagram)}</div>
+          <div class="figure">${diagramSvg(w.diagram, w.title)}<p class="cap">${esc(tc("works", w.id, "caption", w.diagram && w.diagram.caption))}</p>${describe(w.diagram, null, tc("works", w.id, "caption", ""))}</div>
           <div class="prose"><p>${linkTerms(tc("works", w.id, "plain", w.plain))}</p><p><b>${t("Lesson:")}</b> ${esc(tc("works", w.id, "lesson", w.lesson))}</p></div>
-          <section class="block"><h2>${t("Shapes it combines")}</h2><div class="grid">${(w.shapes || []).map(s => { const p = pById(s.pattern); return p ? `<a class="card" href="#/pattern/${esc(p.id)}">${diagramSvg(p.diagram, patName(p))}<h3>${esc(patName(p))}</h3><p class="sum">${esc(s.role)}</p></a>` : ""; }).join("")}</div></section>
+          <section class="block"><h2>${t("Shapes it combines")}</h2><div class="grid">${(w.shapes || []).map(s => { const p = pById(s.pattern); return p ? `<a class="card" href="#/pattern/${esc(p.id)}">${diagramSvg(p.diagram, patName(p))}<h3>${esc(patName(p))}</h3><p class="sum">${esc(tc("works", w.id, "role:" + s.pattern, s.role))}</p></a>` : ""; }).join("")}</div></section>
           <section class="block"><h2>${t("Sources")}</h2><ul>${(w.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul><p>${badge(w.confidence, confLabel(w.confidence))}</p></section>
         </div>`;
       return;
@@ -398,7 +398,7 @@
     const T = S.traditions;
     if (!T) { $("#view").innerHTML = `<div class="page-head"><span class="label">${t("Traditions")}</span><h1>${t("Story traditions from around the world")}</h1><p>${t("This page is being researched.")}</p></div>`; return; }
     const item = x => `<article class="panel" id="trad-${esc(x.id)}"><span class="label">${esc([x.region, x.era].filter(Boolean).join(" · "))}</span><h3>${esc(x.name)}${x.original ? ` <span lang="${esc(x.originalLang || "")}" class="muted" style="font-weight:400">${esc(x.original)}</span>` : ""}</h3>
-      ${x.diagram ? `<div class="figure">${diagramSvg(x.diagram, x.name)}<p class="cap">${esc(x.diagram.caption || "")}</p></div>` : ""}
+      ${x.diagram ? `<div class="figure">${diagramSvg(x.diagram, x.name)}<p class="cap">${esc(tc("traditions", x.id, "caption", x.diagram.caption || ""))}</p></div>` : ""}
       <p>${linkTerms(tc("traditions", x.id, "plain", x.plain))}</p>
       ${x.borrow ? `<p><b>${t("What you can borrow:")}</b> ${esc(tc("traditions", x.id, "borrow", x.borrow))}</p>` : ""}
       ${x.cautions ? `<p class="muted"><b>${t("Care:")}</b> ${esc(tc("traditions", x.id, "cautions", x.cautions))}</p>` : ""}
@@ -407,8 +407,8 @@
     const scene = x => `<article class="panel" id="scene-${esc(x.id)}"><span class="label">${esc(x.region || "")}</span><h3>${esc(x.language)}</h3><p>${linkTerms(tc("scenes", x.id, "plain", x.plain))}</p>
       ${(x.platforms || []).length ? `<p><b>${t("Tools and platforms:")}</b> ${esc(x.platforms.join(", "))}</p>` : ""}
       ${(x.communities || []).length ? `<p><b>${t("Communities:")}</b> ${esc(x.communities.join(", "))}</p>` : ""}
-      ${(x.works || []).length ? `<ul>${x.works.map(w => `<li><b>${esc(w.title)}</b>${w.note ? " — " + esc(w.note) : ""}</li>`).join("")}</ul>` : ""}
-      ${(x.terms || []).length ? `<div class="table-wrap"><table class="diff"><tbody>${x.terms.map(r => `<tr><td lang="${esc(x.lang || "")}">${esc(r.term)}</td><th>${esc(r.meaning)}</th></tr>`).join("")}</tbody></table></div>` : ""}
+      ${(x.works || []).length ? `<ul>${x.works.map(w => `<li><b>${esc(w.title)}</b>${w.note ? " — " + esc(tc("scenes", x.id, "work:" + w.title, w.note)) : ""}</li>`).join("")}</ul>` : ""}
+      ${(x.terms || []).length ? `<div class="table-wrap"><table class="diff"><tbody>${x.terms.map(r => `<tr><td lang="${esc(x.lang || "")}">${esc(r.term)}</td><th>${esc(tc("scenes", x.id, "term:" + r.term, r.meaning))}</th></tr>`).join("")}</tbody></table></div>` : ""}
       <p>${(x.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(" · ")}</p></article>`;
     $("#view").innerHTML = `
       <div class="page-head"><span class="label">${t("Traditions")}</span><h1>${t("Story traditions from around the world")}</h1><p>${esc(tc("traditions", "page", "intro", T.intro))}</p></div>
@@ -466,7 +466,7 @@
     const opts = sel => S.db.patterns.map(p => `<option value="${esc(p.id)}" ${p.id === sel ? "selected" : ""}>${esc(patName(p))}</option>`).join("");
     const A = pById(a) || S.db.patterns[0], B = pById(b) || S.db.patterns[1];
     const col = p => `<article class="panel"><h2>${esc(patName(p))}</h2><div class="figure">${diagramSvg(p.diagram, patName(p))}</div><p>${esc(patPlain(p))}</p>${p.cost ? `<p>${badge("cost-" + p.cost.level, costLabel(p.cost.level))}</p>` : ""}<p><a href="#/pattern/${esc(p.id)}">${t("Open the full card")}</a></p></article>`;
-    const rows = S.db.axes.map(ax => { const va = (A.axes || {})[ax.id] || "—", vb = (B.axes || {})[ax.id] || "—"; return `<tr class="${va !== vb ? "differs" : ""}"><th>${esc(tc("axes", ax.id, "name", ax.name))}</th><td>${esc(va)}</td><td>${esc(vb)}</td></tr>`; }).join("");
+    const rows = S.db.axes.map(ax => { const va = (A.axes || {})[ax.id] || "—", vb = (B.axes || {})[ax.id] || "—"; return `<tr class="${va !== vb ? "differs" : ""}"><th>${esc(tc("axes", ax.id, "name", ax.name))}</th><td>${esc(t(va))}</td><td>${esc(t(vb))}</td></tr>`; }).join("");
     $("#view").innerHTML = `
       <div class="page-head"><span class="label">${t("Compare")}</span><h1>${t("Compare two shapes")}</h1>
       <div class="row"><select id="ca" aria-label="${esc(t("First shape"))}">${opts(A.id)}</select><select id="cb" aria-label="${esc(t("Second shape"))}">${opts(B.id)}</select></div></div>

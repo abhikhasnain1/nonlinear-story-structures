@@ -252,7 +252,9 @@
   "docs": "दस्तावेज़",
   "wiki": "विकि",
   "article": "लेख",
-  "forum": "फ़ोरम"
+  "forum": "फ़ोरम",
+  "Comes from": "कहाँ से आया",
+  "Community review advised": "समुदाय से समीक्षा की सलाह"
  },
  "patterns": {
   "linear-sequence": {

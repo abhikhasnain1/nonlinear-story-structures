@@ -100,6 +100,7 @@ def extract():
         for sc in trad.get("scenes", []):
             stories["scenes"][sc["id"]] = {"plain": sc["plain"]}
     write(os.path.join(I18N, "source.core.json"), core)
+    write(os.path.join(I18N, "source.extra.json"), extra_part(db, works, trad, pr, set(core["ui"])))
     ids = list(stories["samples"])
     half = len(ids) // 2
     write(os.path.join(I18N, "source.stories-1.json"), {"samples": {k: stories["samples"][k] for k in ids[:half]}})
@@ -111,6 +112,62 @@ def extract():
         os.remove(old)
     words = lambda o: sum(len(str(v).split()) for v in walk(o))
     print("core words:", words(core), " stories words:", words(stories))
+
+
+def extra_part(db, works, trad, pr, have_ui):
+    """Short diagram text, tags, axis values and credits (added after the first translation round)."""
+    ui = {}
+
+    def add(x):
+        if x and isinstance(x, str) and x not in have_ui:
+            ui[x] = x
+
+    def labels(d):
+        for n in (d or {}).get("nodes", []):
+            add(n.get("label"))
+        for g in (d or {}).get("groups", []):
+            add(g.get("label"))
+
+    for a in db["axes"]:
+        for v in a["values"]:
+            add(v)
+    pats = {}
+    for p in db["patterns"]:
+        labels(p.get("diagram"))
+        for a in p.get("alsoCalled", []):
+            add(a.get("by"))
+        e = {}
+        if (p.get("diagram") or {}).get("caption"):
+            e["caption"] = p["diagram"]["caption"]
+        if p.get("tags"):
+            e["tags"] = p["tags"]
+        if e:
+            pats[p["id"]] = e
+    wk = {}
+    for w in works:
+        labels(w.get("diagram"))
+        e = {"caption": (w.get("diagram") or {}).get("caption", "")}
+        for sh in w.get("shapes", []):
+            e["role:" + sh["pattern"]] = sh["role"]
+        wk[w["id"]] = e
+    td, sc = {}, {}
+    for it in (trad or {}).get("items", []):
+        if it.get("diagram"):
+            labels(it["diagram"])
+            if it["diagram"].get("caption"):
+                td[it["id"]] = {"caption": it["diagram"]["caption"]}
+    for x in (trad or {}).get("scenes", []):
+        e = {}
+        for w in x.get("works", []):
+            if w.get("note"):
+                e["work:" + w["title"]] = w["note"]
+        for r in x.get("terms", []):
+            e["term:" + r["term"]] = r["meaning"]
+        if e:
+            sc[x["id"]] = e
+    for part in (pr or {}).get("parts", []):
+        labels(part.get("diagram"))
+    return {"ui": ui, "patterns": pats, "works": wk, "traditions": td, "scenes": sc}
 
 
 def walk(o):
@@ -132,7 +189,7 @@ def keys(o, prefix=""):
     return out
 
 
-PARTS = ("core", "stories-1", "stories-2")
+PARTS = ("core", "stories-1", "stories-2", "extra")
 
 
 def deep_merge(a, b):

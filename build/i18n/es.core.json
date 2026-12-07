@@ -252,7 +252,9 @@
   "docs": "documentación",
   "wiki": "wiki",
   "article": "artículo",
-  "forum": "foro"
+  "forum": "foro",
+  "Comes from": "Procede de",
+  "Community review advised": "Se recomienda revisión de la comunidad"
  },
  "patterns": {
   "linear-sequence": {

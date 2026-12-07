@@ -1,0 +1,1587 @@
+{
+ "ui": {
+  "none": "none",
+  "low": "low",
+  "medium": "medium",
+  "high": "high",
+  "rare": "rare",
+  "periodic": "periodic",
+  "constant": "constant",
+  "light": "light",
+  "heavy": "heavy",
+  "core": "core",
+  "one-way": "one-way",
+  "partial": "partial",
+  "free": "free",
+  "yes": "yes",
+  "no": "no",
+  "player-link": "player-link",
+  "random": "random",
+  "weighted-random": "weighted-random",
+  "salience": "salience",
+  "pathfinding": "pathfinding",
+  "drama-manager": "drama-manager",
+  "simulation": "simulation",
+  "query": "query",
+  "timer-or-event": "timer-or-event",
+  "flag": "flag",
+  "quality": "quality",
+  "knowledge": "knowledge",
+  "location": "location",
+  "meta": "meta",
+  "player-count": "player-count",
+  "never": "never",
+  "sometimes": "sometimes",
+  "usually": "usually",
+  "author-chosen": "author-chosen",
+  "acyclic": "acyclic",
+  "cycles": "cycles",
+  "closure-cycle": "closure-cycle",
+  "reset-loop": "reset-loop",
+  "within-run": "within-run",
+  "save-flags": "save-flags",
+  "player-knowledge": "player-knowledge",
+  "in-fiction-memory": "in-fiction-memory",
+  "meta-file": "meta-file",
+  "single": "single",
+  "counterpoint": "counterpoint",
+  "mirror": "mirror",
+  "montage": "montage",
+  "multi-protagonist": "multi-protagonist",
+  "one": "one",
+  "two": "two",
+  "many": "many",
+  "shared": "shared",
+  "hidden-choice": "hidden-choice",
+  "asymmetric": "asymmetric",
+  "authored": "authored",
+  "hybrid": "hybrid",
+  "generative": "generative",
+  "small": "small",
+  "large": "large",
+  "external-exploratory": "external-exploratory",
+  "external-ontological": "external-ontological",
+  "internal-exploratory": "internal-exploratory",
+  "internal-ontological": "internal-ontological",
+  "epic": "epic",
+  "dramatic": "dramatic",
+  "epistemic": "epistemic",
+  "mixed": "mixed",
+  "Mark Bernstein": "Mark Bernstein",
+  "Alfieri and Madison (Blooloop)": "Alfieri and Madison (Blooloop)",
+  "Millard, Hargood, Jewell and Weal": "Millard, Hargood, Jewell and Weal",
+  "theme-park design": "theme-park design",
+  "Sam Kabo Ashwell": "Sam Kabo Ashwell",
+  "Christian Swinehart": "Christian Swinehart",
+  "Marie-Laure Ryan": "Marie-Laure Ryan",
+  "Bronwin Patrickson; Chris Crawford": "Bronwin Patrickson; Chris Crawford",
+  "Vignette 1": "Vignette 1",
+  "Vignette 2": "Vignette 2",
+  "Vignette 3": "Vignette 3",
+  "cut scene": "cut scene",
+  "Marie-Laure Ryan; Mark Bernstein": "Marie-Laure Ryan; Mark Bernstein",
+  "Emily Short": "Emily Short",
+  "Chris Crawford": "Chris Crawford",
+  "Section A": "Section A",
+  "Section B": "Section B",
+  "Section C": "Section C",
+  "Strayspark": "Strayspark",
+  "Hargood, Hunt, Weal and Millard": "Hargood, Hunt, Weal and Millard",
+  "similar choice": "similar choice",
+  "common route": "common route",
+  "Towards the End Sky": "Towards the End Sky",
+  "Act 2": "Act 2",
+  "Act 3 (same place)": "Act 3 (same place)",
+  "cluster": "cluster",
+  "Sam Kabo Ashwell; David E. Millard": "Sam Kabo Ashwell; David E. Millard",
+  "Act 1": "Act 1",
+  "Act 3": "Act 3",
+  "frame: the journal": "frame: the journal",
+  "work": "work",
+  "contour": "contour",
+  "one loop": "one loop",
+  "Andrew Plotkin": "Andrew Plotkin",
+  "All The Tropes": "All The Tropes",
+  "Day 1": "Day 1",
+  "Day 2": "Day 2",
+  "Day 3": "Day 3",
+  "morning": "morning",
+  "noon": "noon",
+  "afternoon": "afternoon",
+  "evening": "evening",
+  "mathematics": "mathematics",
+  "hypertext research": "hypertext research",
+  "Janet Murray": "Janet Murray",
+  "plain": "plain",
+  "neighbourhood": "neighbourhood",
+  "game players and critics": "game players and critics",
+  "Failbetter Games (Alexis Kennedy)": "Failbetter Games (Alexis Kennedy)",
+  "rules (most specific wins)": "rules (most specific wins)",
+  "Elan Ruskin (Valve)": "Elan Ruskin (Valve)",
+  "Yarn Spinner": "Yarn Spinner",
+  "Max Kreminski and Noah Wardrip-Fruin": "Max Kreminski and Noah Wardrip-Fruin",
+  "deck (weighted by state)": "deck (weighted by state)",
+  "interactive drama research": "interactive drama research",
+  "Riedl, Li, Ai and Ram": "Riedl, Li, Ai and Ram",
+  "RimWorld community": "RimWorld community",
+  "ledger": "ledger",
+  "segment": "segment",
+  "explored space (atemporal)": "explored space (atemporal)",
+  "buried story (linear)": "buried story (linear)",
+  "game designers": "game designers",
+  "Act I": "Act I",
+  "Act II": "Act II",
+  "hour 10:00": "hour 10:00",
+  "hour 11:00": "hour 11:00",
+  "lane A": "lane A",
+  "lane B": "lane B",
+  "lane C": "lane C",
+  "voice 1": "voice 1",
+  "voice 2": "voice 2",
+  "main thread": "main thread",
+  "player A": "player A",
+  "player B": "player B",
+  "computer science (a Petri net is a map of places and tokens)": "computer science (a Petri net is a map of places and tokens)",
+  "Bandai Namco": "Bandai Namco",
+  "only A sees": "only A sees",
+  "only B sees": "only B sees",
+  "PC Gamer": "PC Gamer",
+  "Alexander Freed": "Alexander Freed",
+  "Frangie (GDC Game Narrative Review)": "Frangie (GDC Game Narrative Review)",
+  "players of BioWare games": "players of BioWare games",
+  "parser interactive-fiction community": "parser interactive-fiction community",
+  "quip pool": "quip pool",
+  "Richard Evans and Emily Short": "Richard Evans and Emily Short",
+  "line group": "line group",
+  "Game Developer (inkle)": "Game Developer (inkle)",
+  "Aimee Zhang": "Aimee Zhang",
+  "choice window": "choice window",
+  "GamesRadar / Wikipedia": "GamesRadar / Wikipedia",
+  "game writers": "game writers",
+  "ZA/UM": "ZA/UM",
+  "Game Developer": "Game Developer",
+  "players and critics": "players and critics",
+  "GamesBeat": "GamesBeat",
+  "Dan Fabulich": "Dan Fabulich",
+  "puzzle-game players": "puzzle-game players",
+  "StrategyWiki": "StrategyWiki",
+  "role-playing game design": "role-playing game design",
+  "visual-novel players": "visual-novel players",
+  "visual-novel fans (Fuwanovel forums)": "visual-novel fans (Fuwanovel forums)",
+  "visual-novel fans": "visual-novel fans",
+  "run 1: character A": "run 1: character A",
+  "run 2: character B": "run 2: character B",
+  "Wikipedia": "Wikipedia",
+  "frame: found footage": "frame: found footage",
+  "island": "island",
+  "gamebook readers": "gamebook readers",
+  "one screen": "one screen",
+  "one passage with deeper layers": "one passage with deeper layers",
+  "web and interactive-fiction writers": "web and interactive-fiction writers",
+  "inkle": "inkle",
+  "role-playing game players": "role-playing game players",
+  "square": "square",
+  "knobbly square": "knobbly square",
+  "Chapter 1": "Chapter 1",
+  "Chapter 2": "Chapter 2",
+  "StoryPlaces": "StoryPlaces",
+  "David E. Millard": "David E. Millard",
+  "thread 1": "thread 1",
+  "thread 2": "thread 2",
+  "Hargood, Millard and colleagues": "Hargood, Millard and colleagues",
+  "available at once": "available at once",
+  "one version shows": "one version shows",
+  "thread A": "thread A",
+  "thread B": "thread B",
+  "collection": "collection",
+  "hypertext and programming": "hypertext and programming",
+  "Frame": "Frame",
+  "Tale": "Tale",
+  "Inner tale": "Inner tale",
+  "Tale resumes": "Tale resumes",
+  "Frame again": "Frame again",
+  "Next tale": "Next tale",
+  "Frame ends": "Frame ends",
+  "Outer frame": "Outer frame",
+  "Readers of One Thousand and One Nights": "Readers of One Thousand and One Nights",
+  "Scholars of the Panchatantra": "Scholars of the Panchatantra",
+  "Dispute": "Dispute",
+  "Story 1": "Story 1",
+  "Story 2": "Story 2",
+  "Listener": "Listener",
+  "Opinion": "Opinion",
+  "Agrees": "Agrees",
+  "Refuses": "Refuses",
+  "Readers of the Panchatantra and Hitopadesha": "Readers of the Panchatantra and Hitopadesha",
+  "Charge": "Charge",
+  "Tale A1": "Tale A1",
+  "Tale B1": "Tale B1",
+  "Tale A2": "Tale A2",
+  "Tale B2": "Tale B2",
+  "Rounds left": "Rounds left",
+  "Verdict": "Verdict",
+  "Kept": "Kept",
+  "Lost": "Lost",
+  "Side A": "Side A",
+  "Side B": "Side B",
+  "Book of Sindibad tradition (Persian, Arabic, European versions)": "Book of Sindibad tradition (Persian, Arabic, European versions)",
+  "Brazilian cordel poets": "Brazilian cordel poets",
+  "Present": "Present",
+  "Past begins": "Past begins",
+  "Past turn": "Past turn",
+  "Past ends": "Past ends",
+  "Who was who": "Who was who",
+  "Both re-read": "Both re-read",
+  "Past": "Past",
+  "Pali Jataka commentary": "Pali Jataka commentary",
+  "Scene 1": "Scene 1",
+  "Scene 2": "Scene 2",
+  "Scene 3": "Scene 3",
+  "Scene 4": "Scene 4",
+  "Scene 5": "Scene 5",
+  "Scene 6": "Scene 6",
+  "Offers": "Offers",
+  "Japanese renku poets": "Japanese renku poets",
+  "Story": "Story",
+  "Trouble": "Trouble",
+  "Three helps": "Three helps",
+  "Question": "Question",
+  "Debate": "Debate",
+  "Verdict 1": "Verdict 1",
+  "Verdict 2": "Verdict 2",
+  "Verdict 3": "Verdict 3",
+  "Many African storytelling peoples (as gathered by William Bascom)": "Many African storytelling peoples (as gathered by William Bascom)",
+  "Line 1": "Line 1",
+  "Yes!": "Yes!",
+  "Line 2": "Line 2",
+  "Really?": "Really?",
+  "Line 3": "Line 3",
+  "Go on": "Go on",
+  "Tale done": "Tale done",
+  "Teller": "Teller",
+  "Responder": "Responder",
+  "Mande jeli (jali) performers": "Mande jeli (jali) performers",
+  "Canon A": "Canon A",
+  "Canon B": "Canon B",
+  "Canon end": "Canon end",
+  "New intrigue": "New intrigue",
+  "Path 1": "Path 1",
+  "Path 2": "Path 2",
+  "Canon check": "Canon check",
+  "Javanese and Balinese wayang dalang": "Javanese and Balinese wayang dalang",
+  "Host picks": "Host picks",
+  "Repertoire": "Repertoire",
+  "Episode 1": "Episode 1",
+  "Episode 2": "Episode 2",
+  "Episode 3": "Episode 3",
+  "Night ends": "Night ends",
+  "Yakshagana performers (Karnataka)": "Yakshagana performers (Karnataka)",
+  "Javanese wayang dalang": "Javanese wayang dalang",
+  "Audience": "Audience",
+  "Prompt 1": "Prompt 1",
+  "Prompt 2": "Prompt 2",
+  "Prompt 3": "Prompt 3",
+  "Opening": "Opening",
+  "Middle": "Middle",
+  "All used?": "All used?",
+  "Punchline": "Punchline",
+  "Japanese rakugo performers": "Japanese rakugo performers",
+  "Shared text": "Shared text",
+  "Copy A": "Copy A",
+  "Copy B": "Copy B",
+  "Passage A": "Passage A",
+  "Passage B": "Passage B",
+  "Full picture": "Full picture",
+  "Player A": "Player A",
+  "Player B": "Player B",
+  "Milorad Pavić, Dictionary of the Khazars": "Milorad Pavić, Dictionary of the Khazars",
+  "Ch 1": "Ch 1",
+  "Ch 2": "Ch 2",
+  "Ch 3": "Ch 3",
+  "End A": "End A",
+  "Extra 1": "Extra 1",
+  "Extra 2": "Extra 2",
+  "Extra 3": "Extra 3",
+  "Extra 4": "Extra 4",
+  "Julio Cortázar, Rayuela": "Julio Cortázar, Rayuela",
+  "Pool": "Pool",
+  "Introduce": "Introduce",
+  "Develop": "Develop",
+  "Turn A": "Turn A",
+  "Turn B": "Turn B",
+  "Conclude": "Conclude",
+  "One unit": "One unit",
+  "Japanese composition teaching": "Japanese composition teaching",
+  "Chinese poetics": "Chinese poetics",
+  "Writer 1": "Writer 1",
+  "Writer 2": "Writer 2",
+  "Writer 3": "Writer 3",
+  "Writer 4": "Writer 4",
+  "Ending": "Ending",
+  "Text so far": "Text so far",
+  "Writers and publishers of collective novels": "Writers and publishers of collective novels",
+  "House": "House",
+  "Room": "Room",
+  "Boss": "Boss",
+  "Surface": "Surface",
+  "Talk pool": "Talk pool",
+  "Bonds": "Bonds",
+  "One run": "One run",
+  "London": "London",
+  "Storylet": "Storylet",
+  "Qualities": "Qualities",
+  "Menace": "Menace",
+  "Side area": "Side area",
+  "Quest 1": "Quest 1",
+  "Quest 2": "Quest 2",
+  "Quest end": "Quest end",
+  "Questicle": "Questicle",
+  "City": "City",
+  "Days, money": "Days, money",
+  "Weave inside": "Weave inside",
+  "Search box": "Search box",
+  "Clip": "Clip",
+  "Your theory": "Your theory",
+  "Done?": "Done?",
+  "Interview clips": "Interview clips",
+  "Wake up": "Wake up",
+  "Planet": "Planet",
+  "Supernova": "Supernova",
+  "Ship log": "Ship log",
+  "The Eye": "The Eye",
+  "22 minutes": "22 minutes",
+  "NPC line": "NPC line",
+  "Skill voice": "Skill voice",
+  "Skill levels": "Skill levels",
+  "Your reply": "Your reply",
+  "White check": "White check",
+  "Red check": "Red check",
+  "Retry later": "Retry later",
+  "One outcome": "One outcome",
+  "A 10:00": "A 10:00",
+  "B 10:00": "B 10:00",
+  "C 10:00": "C 10:00",
+  "Bad end": "Bad end",
+  "All safe": "All safe",
+  "A 11:00": "A 11:00",
+  "B 11:00": "B 11:00",
+  "C 11:00": "C 11:00",
+  "Next hour": "Next hour",
+  "10:00 block": "10:00 block",
+  "11:00 block": "11:00 block",
+  "Ship": "Ship",
+  "Recruit": "Recruit",
+  "Loyalty": "Loyalty",
+  "Upgrades": "Upgrades",
+  "Prepared?": "Prepared?",
+  "Final run": "Final run",
+  "Who lives": "Who lives",
+  "Talk wheel": "Talk wheel",
+  "Kara ch.": "Kara ch.",
+  "Connor ch.": "Connor ch.",
+  "Markus ch.": "Markus ch.",
+  "Peace": "Peace",
+  "War": "War",
+  "Kara": "Kara",
+  "Connor": "Connor",
+  "Markus": "Markus",
+  "Scene": "Scene",
+  "Option": "Option",
+  "Crossed out": "Crossed out",
+  "Depression": "Depression",
+  "Next day": "Next day",
+  "Therapy?": "Therapy?",
+  "Leo": "Leo",
+  "Vincent": "Vincent",
+  "Both agree": "Both agree",
+  "Leo's way": "Leo's way",
+  "Vince's way": "Vince's way",
+  "Same place": "Same place",
+  "Final fight": "Final fight",
+  "Leo lives": "Leo lives",
+  "Vince lives": "Vince lives",
+  "Player 1": "Player 1",
+  "Player 2": "Player 2",
+  "Ch. 1": "Ch. 1",
+  "Ch. 2-55": "Ch. 2-55",
+  "Ch. 56": "Ch. 56",
+  "Ch. 73": "Ch. 73",
+  "Ch. 57-155": "Ch. 57-155",
+  "Ch. 58": "Ch. 58",
+  "Ch. 131": "Ch. 131",
+  "First reading": "First reading",
+  "Expendable": "Expendable",
+  "Confession": "Confession",
+  "Visit": "Visit",
+  "Murder": "Murder",
+  "Arrest": "Arrest",
+  "Event": "Event",
+  "Future": "Future",
+  "The confession": "The confession",
+  "The imagined novel": "The imagined novel",
+  "King's vow": "King's vow",
+  "Night": "Night",
+  "Sinbad": "Sinbad",
+  "Fisherman": "Fisherman",
+  "Wazir tale": "Wazir tale",
+  "Three tales": "Three tales",
+  "Dawn pause": "Dawn pause",
+  "Spared": "Spared",
+  "Tales inside tales": "Tales inside tales",
+  "Chapter": "Chapter",
+  "10 seconds": "10 seconds",
+  "Game over": "Game over",
+  "Standing": "Standing",
+  "Second half": "Second half",
+  "Night 1": "Night 1",
+  "Nights 2-13": "Nights 2-13",
+  "Night 14": "Night 14",
+  "Right drink?": "Right drink?",
+  "Opened up": "Opened up",
+  "Thread A": "Thread A",
+  "Thread B": "Thread B",
+  "Best end": "Best end",
+  "Other end": "Other end",
+  "Customer threads": "Customer threads",
+  "Tale A": "Tale A",
+  "Night 2": "Night 2",
+  "Tale A ends": "Tale A ends",
+  "Tale in tale": "Tale in tale",
+  "More nights": "More nights",
+  "Frame: the nights": "Frame: the nights",
+  "Teacher": "Teacher",
+  "Book frame": "Book frame",
+  "Argument": "Argument",
+  "Cited tale": "Cited tale",
+  "Deeper tale": "Deeper tale",
+  "Next book": "Next book",
+  "Lesson": "Lesson",
+  "Accusation": "Accusation",
+  "Her tale": "Her tale",
+  "Sage's tale": "Sage's tale",
+  "Days left": "Days left",
+  "Day 7": "Day 7",
+  "He speaks": "He speaks",
+  "Truth": "Truth",
+  "Ki": "Ki",
+  "Shō": "Shō",
+  "Ten": "Ten",
+  "Ketsu": "Ketsu",
+  "New view": "New view",
+  "Hokku": "Hokku",
+  "Verse 2": "Verse 2",
+  "Verse 3": "Verse 3",
+  "Verse 4": "Verse 4",
+  "Verse 5": "Verse 5",
+  "Verse 6": "Verse 6",
+  "Leader": "Leader",
+  "Author 1": "Author 1",
+  "Author 2": "Author 2",
+  "Author 3": "Author 3",
+  "Author 4": "Author 4",
+  "Solution": "Solution",
+  "View 1": "View 1",
+  "View 2": "View 2",
+  "View 3": "View 3",
+  "Session 1": "Session 1",
+  "Session 2": "Session 2",
+  "Session 3": "Session 3",
+  "Novel ends": "Novel ends",
+  "Comment": "Comment",
+  "Makura": "Makura",
+  "Theme 1": "Theme 1",
+  "Theme 2": "Theme 2",
+  "Theme 3": "Theme 3",
+  "Hondai": "Hondai",
+  "All 3 used": "All 3 used",
+  "Ochi": "Ochi",
+  "Poet 1": "Poet 1",
+  "Poet 2": "Poet 2",
+  "Pamphlet": "Pamphlet",
+  "Ch 2-55": "Ch 2-55",
+  "Ch 56": "Ch 56",
+  "Ch 73": "Ch 73",
+  "Jumps": "Jumps",
+  "Ch 58": "Ch 58",
+  "Ch 131": "Ch 131",
+  "Book 1": "Book 1",
+  "Book 2": "Book 2",
+  "Book 3": "Book 3",
+  "Same debate": "Same debate",
+  "Edition A": "Edition A",
+  "Edition B": "Edition B",
+  "Fork": "Fork",
+  "Way 1": "Way 1",
+  "Way 2": "Way 2",
+  "Result": "Result",
+  "Narrator": "Narrator",
+  "Same rogue": "Same rogue"
+ },
+ "patterns": {
+  "linear-sequence": {
+   "caption": "Read left to right: a single forced chain from start to end."
+  },
+  "deadly-gauntlet": {
+   "caption": "The spine runs left to right; every drop below it is a death that prunes the path; one final choice picks the ending.",
+   "tags": [
+    "The story only branches when the player makes a mistake"
+   ]
+  },
+  "friendly-gauntlet": {
+   "caption": "Each little bump above or below the spine is a detour that rejoins at the next spine node."
+  },
+  "string-of-pearls": {
+   "caption": "The bottom line is the fixed plot; each loop above is an optional excursion that comes back to its pearl.",
+   "tags": [
+    "Linear story with optional side content"
+   ]
+  },
+  "predetermined-arc-variations": {
+   "caption": "Fixed stages on the middle line; each stage can be cleared by different methods (above/below); failure loops back to retry."
+  },
+  "scripted-trajectory-gated-problems": {
+   "caption": "Each locked gate must be solved to move right; wrong attempts drop below and return; only the last gate forks.",
+   "tags": [
+    "The usual model for classic text adventures where the player types commands"
+   ]
+  },
+  "expressive-choice-spine": {
+   "caption": "Every pair of options rejoins the next scene at once; what differs is the tone written into the state store below.",
+   "tags": [
+    "Choices change the tone, not the outcome"
+   ]
+  },
+  "vignette-structure": {
+   "caption": "Three chapter boxes in a row; branching stays inside each box; only the state store carries a choice forward."
+  },
+  "cut-scene-alternation": {
+   "caption": "Boxed nodes are cut scenes; between them, play nodes loop on themselves until cleared.",
+   "tags": [
+    "Sometimes jokingly called a 'constipated story', because the plot only moves in the non-playable scenes"
+   ]
+  },
+  "time-cave": {
+   "caption": "A binary tree read left to right; nothing ever merges; each leaf is a separate good or bad ending."
+  },
+  "delta": {
+   "caption": "From one entrance the paths spread like a river delta; every node is an optional place, none is an ending.",
+   "tags": [
+    "Common in location-based stories that the reader walks through in real places"
+   ]
+  },
+  "sieve": {
+   "caption": "Two layers of choices (a DAG: the middle option is reachable from both) sort the reader into one of three sections."
+  },
+  "final-choice-fork": {
+   "caption": "A straight run until the last node, which fans out into all the endings at once."
+  },
+  "branch-and-bottleneck": {
+   "caption": "Branches fan out and pinch back at shared bottlenecks; the state store remembers what the merges forgot and picks the ending."
+  },
+  "split-join": {
+   "caption": "One split, two short parallel runs, one join: the diamond."
+  },
+  "invisible-bottleneck": {
+   "caption": "Two lanes that never touch; the shaded column marks where both meet an analogous choice.",
+   "tags": [
+    "Exquisite-corpse bottleneck: separate branches written to feel alike (named after a drawing game where each person adds a part)"
+   ]
+  },
+  "sorting-hat": {
+   "caption": "A short branch-and-rejoin common section on the left, one sorting node, then three long linear routes."
+  },
+  "vn-early-branching": {
+   "caption": "A very short shared trunk, then two routes that keep branching to their own good and bad ends."
+  },
+  "vn-late-branching": {
+   "caption": "Every choice on the long trunk only adds points to the store; the split at the far right reads them."
+  },
+  "ladder-structure": {
+   "caption": "The top rail is the main plot; each rung down is an optional exit into a character route that never returns."
+  },
+  "act-split-mirrored": {
+   "caption": "One act-level choice, then two parallel campaigns; the Act 3 box is the same city on both, but the routes never merge.",
+   "tags": [
+    "The two halves mirror each other"
+   ]
+  },
+  "quest": {
+   "caption": "Three tight clusters (boxes) linked by single paths; branches re-merge toward one winning end."
+  },
+  "funnel": {
+   "caption": "Four early options collapse in two stages into one ending."
+  },
+  "hourglass": {
+   "caption": "Wide, then one waist node, then wide again. Note: no source in the research notes names this shape."
+  },
+  "overview-and-tour": {
+   "caption": "The top path is the one-node overview; the bottom path is the detailed tour; both reach the same node."
+  },
+  "delayed-branching": {
+   "caption": "Choices merge at once (top line) but each writes stats; the gate at the right reads them to choose the outcome.",
+   "tags": [
+    "Consequences carried by stats (numbers the game keeps) instead of immediate branches"
+   ]
+  },
+  "hub-and-spoke": {
+   "caption": "Radial: the centre hub sends the player out along each spoke and every spoke returns; one gated edge leaves for the end."
+  },
+  "hub-final-exam": {
+   "caption": "Missions around the hub write flags; the gated exit starts the final run, where each checkpoint reads the flags to decide who survives.",
+   "tags": [
+    "Deferred survival matrix: each optional task decides, one character at a time, who comes through the finale",
+    "Point of no return before the finale"
+   ]
+  },
+  "open-acts-one-way-gates": {
+   "caption": "Three act boxes, each a small hub you can roam; the gates between boxes are one-way (Act 1 has two alternative exits).",
+   "tags": [
+    "Points of no return between acts"
+   ]
+  },
+  "anthology-hub": {
+   "caption": "The bottom line walks through the house (the frame); each room opens a different little vignette above it that returns to the house."
+  },
+  "loop-and-grow": {
+   "caption": "The ring is walked again and again; each pass writes the central store, which unlocks the side gate and finally the exit."
+  },
+  "ouroboros": {
+   "caption": "A ring: each node leads to the next and the last leads back to the first."
+  },
+  "cycle": {
+   "caption": "The reader goes round the diamond once; on the return the gated link out of c opens a new path."
+  },
+  "joyces-cycle": {
+   "caption": "Same loop as a plain cycle, but the knowledge picked up on the first lap is what opens the exit on the second."
+  },
+  "douglas-cycle": {
+   "caption": "A path runs into a ring with no way out; endless return is the signal that the work is done."
+  },
+  "web-ring": {
+   "caption": "Each hub is a whole work; one link in and one link out joins them into a big ring."
+  },
+  "contour": {
+   "caption": "Two boxes of intersecting loops; inside a box the reader circles freely; a single link joins the boxes."
+  },
+  "mobius-loop": {
+   "caption": "A figure-eight: the left lobe is the first reading, the right lobe the same events from the other side. No source names this shape."
+  },
+  "carousel": {
+   "caption": "The term runs clockwise while the timer store counts; at the end, either final storylet resets the timer and the carousel turns again."
+  },
+  "knowledge-gated-time-loop": {
+   "caption": "The world is explored until time runs out and resets to start; only the knowledge node survives, and the finale gate needs it.",
+   "tags": [
+    "Knowledge works like an upgrade: learning a fact opens the way, instead of gaining an item"
+   ]
+  },
+  "knowledge-only-loop": {
+   "caption": "Three different failures all loop back to the start; only the knowledge store survives to open the final gate.",
+   "tags": [
+    "Only the hero keeps memories across loops; the world forgets"
+   ]
+  },
+  "timed-schedule-loop": {
+   "caption": "Columns are days, rows are characters on schedules; the clock resets everything to the left except the permanent store.",
+   "tags": [
+    "Like an exploration game where you unlock time instead of places"
+   ]
+  },
+  "collective-rule-loop": {
+   "caption": "Talk your way around the town hub; some acts trigger the rule and reset to start; what you learned opens the deeper endings.",
+   "tags": [
+    "Sin-reset loop: any single broken rule restarts the whole cycle"
+   ]
+  },
+  "space-time-grid-loop": {
+   "caption": "Columns are times of day, rows are districts; each move advances time; one perfect path through the grid ends the loop, otherwise reset."
+  },
+  "roguelite-narrative-loop": {
+   "caption": "Runs go right and death loops back to the hub; the pool picks which hub story plays from the run-state store; a milestone gate eventually leads out."
+  },
+  "re-encounter-loop": {
+   "caption": "Each chapter re-runs the same cabin; endings funnel into the Long Quiet hub, which loops back to chapter 1 until the counter is full."
+  },
+  "reset-to-earlier": {
+   "caption": "Bad ends loop back: one to the previous node, one all the way to the start."
+  },
+  "complete-graph": {
+   "caption": "Six places, every pair directly linked (links go both ways).",
+   "tags": [
+    "A world where every place connects to every other place"
+   ]
+  },
+  "network": {
+   "caption": "A tangle of one-way links with several circuits; there are many ways to reach most nodes and no ending."
+  },
+  "maze": {
+   "caption": "Corridors with dead ends (crosses) and two loops; one route reaches the exit at top right."
+  },
+  "open-map": {
+   "caption": "Places joined by two-way roads; nothing forces an order; one gated exit reads the hidden state."
+  },
+  "action-space": {
+   "caption": "Sites (hubs) on a two-way map; each site has its own small adventure that starts and ends there."
+  },
+  "plain": {
+   "caption": "Everything in the box is available from the start, in any order; nodes do not lead to each other."
+  },
+  "tangle": {
+   "caption": "Links cross everywhere with no visible logic; the reader cannot tell where any link goes.",
+   "tags": [
+    "Robotic tangle: the computer, not the reader, chooses which link to follow"
+   ]
+  },
+  "neighborhood": {
+   "caption": "Three neighbourhoods, each gathered round a landmark; the landmarks link to each other."
+  },
+  "travel-graph-resource-clock": {
+   "caption": "Cities on a map, a route chosen each leg; travel spends the resource clock (store), which decides whether you arrive in time.",
+   "tags": [
+    "Route choices that cost money, health and time",
+    "Defensive writing: each place still makes sense whatever order you arrive in"
+   ]
+  },
+  "lattice-grid": {
+   "caption": "A grid: each step goes one column right, staying in the row or moving to a neighbouring row."
+  },
+  "combinatorial-shuffle": {
+   "caption": "The deck deals fragments at random into the reading line, which is then read in order."
+  },
+  "combinatorial-matrix": {
+   "caption": "Three columns of interchangeable parts, every part linked to every part in the next column."
+  },
+  "metroidbrainia": {
+   "caption": "Gates (locked squares) open only when knowledge learned elsewhere (k nodes) is read; areas link both ways."
+  },
+  "quality-based-narrative": {
+   "caption": "The menu (hub) offers whichever storylets the qualities allow; playing one writes qualities, which unlock the gated storylets (diamonds), including the accusation that ends the arc."
+  },
+  "salience-based": {
+   "caption": "An event queries the facts; every matching rule is a candidate; the most specific (here r3) is spoken and writes new facts."
+  },
+  "waypoint-narrative": {
+   "caption": "Plain arrows are the NPC's route to the goal topic; choice arrows are the player pulling away; every detour heals back toward the goal."
+  },
+  "goal-pathfinding-selection": {
+   "caption": "Select arrows are the path the planner found to the story-spec goal; dotted arrows are alternatives it considered.",
+   "tags": [
+    "Scene selection in the style of the StoryAssembler system"
+   ]
+  },
+  "weighted-deck": {
+   "caption": "State weights the deck; a card is dealt to the table; either answer writes state, reshaping the next deal."
+  },
+  "random-selection-pool": {
+   "caption": "Each step of the run is filled by a random draw from whichever pool units the state currently allows."
+  },
+  "drama-manager-beats": {
+   "caption": "Beats are laid along a tension arc (crisis at the top); the drama manager below picks each from the pool, reading player-action state."
+  },
+  "generative-planner": {
+   "caption": "Top line is the plan; a consistent action (c1) returns harmlessly; an exceptional action (ex) breaks it and the planner repairs a new route."
+  },
+  "emergent-simulation": {
+   "caption": "Characters and objects ring the shared state: each reads it to decide what it can do and writes it back; story is the loop."
+  },
+  "ai-storyteller": {
+   "caption": "The director reads colony state and deals events from the pool; their heights trace the pacing curve (threat, rest, bigger threat)."
+  },
+  "parametrized-storylets": {
+   "caption": "One template queries the database; binding it to different characters yields different instances, which write back."
+  },
+  "database-narrative": {
+   "caption": "The search box (hub) reaches clips only by query; clips never link to each other; the seen-set lets the player declare they are done.",
+   "tags": [
+    "Search by words spoken in transcripts",
+    "Keyword search that shows only one side of each conversation"
+   ]
+  },
+  "deduction-ledger": {
+   "caption": "Scenes open scenes (left); deductions fill the ledger (boxed); the gate confirms them only three at a time.",
+   "tags": [
+    "Answers are checked only in groups of three"
+   ]
+  },
+  "cloze-deduction-board": {
+   "caption": "Explore a scene for words, place them in slot segments (boxes); when every segment locks, the next case opens."
+  },
+  "hidden-story": {
+   "caption": "Top box: the space you roam in any order; bottom box: the fixed past story, uncovered piece by piece."
+  },
+  "narrative-architecture": {
+   "caption": "Places on a two-way map, each holding its own small tale (k nodes) found by looking around."
+  },
+  "jigsaw-reconstruction": {
+   "caption": "Top: the order you read; bottom: the order things happened; the reader draws the mapping.",
+   "tags": [
+    "The story is fixed; links only change the order you read it in"
+   ]
+  },
+  "any-order-collection-gate": {
+   "caption": "Three clues in any order from the hub, each writing the store; the accusation opens only when all three are in."
+  },
+  "unverifiable-judgement": {
+   "caption": "Investigate from the act's hub until time runs out, accuse one suspect; the verdict travels into the next act.",
+   "tags": [
+    "You accuse someone without proof, and the game never confirms the truth"
+   ]
+  },
+  "braided-plot": {
+   "caption": "Three character lanes on one timeline; vertical choice arrows switch viewpoint at the same moment without changing events."
+  },
+  "parallel-strands-cross-links": {
+   "caption": "Two voices read left to right; each passage is paired with its partner below or above."
+  },
+  "time-block-braid": {
+   "caption": "Three protagonists in one hour (left box); a jump from one lane changes another; all must survive to pass the hour gate.",
+   "tags": [
+    "One character's action can rescue or trap another character"
+   ]
+  },
+  "survivor-vector-braid": {
+   "caption": "Chapters zig-zag between three character lanes; deaths are written to the store, which prunes later chapters and sets the ending.",
+   "tags": [
+    "Any main character can leave the story and it continues",
+    "Small choices have large effects later",
+    "A flowchart after each chapter shows the paths you took and missed"
+   ]
+  },
+  "counterpoint": {
+   "caption": "Top voice and bottom voice take turns; each beat answers the previous one."
+  },
+  "mirrorworld": {
+   "caption": "The top line is the main story; dotted links drop into its reflection below, which runs on in another voice."
+  },
+  "rashomon": {
+   "caption": "From the event, choose whose version to hear; all versions rejoin and loop back so you can hear another."
+  },
+  "token-net-sync-barriers": {
+   "caption": "Each player moves in their own lane; the locked squares are joint scenes that wait until both tokens are present, then send them apart again.",
+   "tags": [
+    "A shared scene waits until a minimum number of players are present"
+   ]
+  },
+  "matchmaking-then-braid": {
+   "caption": "A shared start, a sorting gate that assigns each player a role lane, then a joint scene.",
+   "tags": [
+    "Early actions sort players into roles or teams"
+   ]
+  },
+  "parallel-split-cross-effects": {
+   "caption": "Two lanes at once; cross-player arrows are hidden choices in one lane that change what happens in the other.",
+   "tags": [
+    "The other player's choices are hidden from you"
+   ]
+  },
+  "two-player-interleave": {
+   "caption": "Beats bounce between the two lanes; each player answers what the other just did."
+  },
+  "faust-tea-party": {
+   "caption": "A sends an invitation; if B accepts, both players' qualities change; if B refuses, nothing is written."
+  },
+  "faust-ham-and-eggs": {
+   "caption": "Same invitation as the Tea Party, but B's refusal still writes a loss into A's store.",
+   "tags": [
+    "The inviter pays even when the invitation is refused"
+   ]
+  },
+  "coop-to-adversarial-fork": {
+   "caption": "The lanes keep meeting in joint scenes; the final gate is a fight between the players with one ending each.",
+   "tags": [
+    "The story is built for two players from the start"
+   ]
+  },
+  "asymmetric-information": {
+   "caption": "Only A can read the top clue and only B the bottom one; they must talk before the shared gate opens."
+  },
+  "pass-the-pad": {
+   "caption": "One spine of scenes; the controller passes to whichever player owns that scene's character."
+  },
+  "conversation-hub": {
+   "caption": "Topics radiate from the menu and return to it; finishing one topic unlocks another (diamond); one option exits."
+  },
+  "waterfall": {
+   "caption": "Every arrow points right: the talk falls forward through layers, sometimes merging, never returning."
+  },
+  "mass-effect-wheel": {
+   "caption": "Three tone options all lead on to the next line while scoring morality; Investigate is a little hub that returns; the stat-gated option needs the score.",
+   "tags": [
+    "Kind and harsh options always appear in the same place",
+    "Short summaries of what your character will say",
+    "An extra side menu for asking questions",
+    "Persuasion options that need enough kind or harsh points"
+   ]
+  },
+  "nested-hub": {
+   "caption": "The right-hand hub is a topic of the left-hand hub; leaving it returns to the outer menu."
+  },
+  "choice-limited-hub": {
+   "caption": "Five topics but a budget: each pick adds to the counter, and when it is full the gate moves the talk on."
+  },
+  "exhaustible-topic-list": {
+   "caption": "o1-o3 vanish once used, the bottom option is sticky, and the gated fallback fires by itself when the once-only options are gone.",
+   "tags": [
+    "Once-only options that vanish after use",
+    "Sticky options that stay available",
+    "A hidden fallback option that runs when nothing else is left"
+   ]
+  },
+  "ask-tell-topics": {
+   "caption": "The NPC hub answers typed keywords (search arrows); anything unknown falls to the default reply."
+  },
+  "threaded-quips": {
+   "caption": "Dotted arrows are soft 'follows' links; the restrictive question (locked square) allows only its own answers until one is chosen.",
+   "tags": [
+    "Follow-up lines that become available right after a related line",
+    "Questions that must be answered before moving on"
+   ]
+  },
+  "versu-social-practice": {
+   "caption": "The practice (top) suggests moves to every speaker; all write and read the shared conversation context; breaches update listeners' evaluations (k).",
+   "tags": [
+    "Characters notice when someone breaks social rules, such as interrupting"
+   ]
+  },
+  "line-level-storylets": {
+   "caption": "Jumping into the group, one line is selected: gated lines if their conditions hold, otherwise the always-true fallback at the bottom.",
+   "tags": [
+    "The line with the most matching conditions wins (saliency)",
+    "Always has a safe default line"
+   ]
+  },
+  "train-of-thought": {
+   "caption": "As the player moves (top), learning sets the latest thought (k); the pool serves the line that thought triggers.",
+   "tags": [
+    "Lines need certain facts, and other facts can block them"
+   ]
+  },
+  "always-available-companion": {
+   "caption": "Walking the world (top), the player can open the radio at any time; context (store) decides which conversation the channel plays.",
+   "tags": [
+    "The place you are in chooses the conversation"
+   ]
+  },
+  "walk-and-talk-interrupt": {
+   "caption": "The NPC keeps talking along the top; the box marks the window in which a reply cuts in, and the talk resumes afterwards."
+  },
+  "timed-choice": {
+   "caption": "Two spoken options plus a timeout edge (gated) to silence when the timer runs out.",
+   "tags": [
+    "Silence is a real choice"
+   ]
+  },
+  "passive-skill-voices": {
+   "caption": "If the skill store passes the hidden check, a skill voice (diamond) cuts in and offers an extra option; or the player keeps it to themselves.",
+   "tags": [
+    "A hidden skill roll the player never sees"
+   ]
+  },
+  "retryable-and-one-shot-checks": {
+   "caption": "Top: a white check whose failure loops back once the skill store rises; bottom: a red check rolled once, pass or fail.",
+   "tags": [
+    "White check: you can try again later",
+    "Red check: one try only"
+   ]
+  },
+  "prioritised-event-pool": {
+   "caption": "Requirements filter conversations into the unique pool (priority, play once) and the filler pool; characters draw from both.",
+   "tags": [
+    "Important news plays once",
+    "Small talk can repeat"
+   ]
+  },
+  "delayed-consequence-callback": {
+   "caption": "The choice rejoins at once, but the remembered flag (store) later picks which variant line plays.",
+   "tags": [
+    "A remembered choice (callback flag)",
+    "Can feel like a big choice with small changes"
+   ]
+  },
+  "cross-examination": {
+   "caption": "The testimony loops; pressing returns; the right evidence on s3 breaks it; wrong evidence costs health until game over.",
+   "tags": [
+    "Press a statement or present evidence",
+    "Wrong evidence costs you"
+   ]
+  },
+  "persuasion-ladder": {
+   "caption": "Each rung reads the meter to climb; a failed test drops to the fail end. No source names this pattern.",
+   "tags": [
+    "Each step tests a trust or skill number"
+   ]
+  },
+  "emotional-state-machine": {
+   "caption": "Moods are the nodes; choices move the NPC between them; only some moods lead to a deal.",
+   "tags": [
+    "Moods shown and judged (as in Versu)"
+   ]
+  },
+  "frame-reset-narrator": {
+   "caption": "Every ending loops back to the start; the narrator's memory (store) changes what the start says next time.",
+   "tags": [
+    "A narrator who remembers your disobedience"
+   ]
+  },
+  "knowledge-gated-flowchart": {
+   "caption": "A tree you can jump around in; the locked branch (locked square) opens only with knowledge gathered at the ends of other branches.",
+   "tags": [
+    "A map of scenes you can jump to (flowchart navigation)",
+    "Clues carried between branches"
+   ]
+  },
+  "locked-true-route": {
+   "caption": "Ordinary routes write their endings into a store kept outside the save; the true route's gate opens when the set is complete.",
+   "tags": [
+    "Endings seen are kept outside the save"
+   ]
+  },
+  "route-chain": {
+   "caption": "One prologue, three routes; finishing route 1 unlocks route 2, and route 2 unlocks route 3.",
+   "tags": [
+    "Fixed route order",
+    "The shared opening is a required first step"
+   ]
+  },
+  "perspective-shift-ng-plus": {
+   "caption": "Playthrough 1 (top) and 2 (bottom) cover the same events from two sides; run 3 continues; the last ending needs both final choices.",
+   "tags": [
+    "New game plus: replaying with new meaning",
+    "Endings seen carry over"
+   ]
+  },
+  "in-fiction-memory": {
+   "caption": "Two stores: the save (top) is wiped on reset; the hidden store (bottom) survives and the next run reads it.",
+   "tags": [
+    "A full reset that still leaves traces (True Reset)"
+   ]
+  },
+  "meta-restart": {
+   "caption": "Each act ends in a destructive restart (loop arrows); the files on disk (store) carry what happened and gate the good ending.",
+   "tags": [
+    "Memory kept in the game's files, not in the save"
+   ]
+  },
+  "genre-shifting-acts": {
+   "caption": "Three act boxes with different loss rules (loop, free return, checkpoint) inside an outer frame; data from act 1 reaches act 3.",
+   "tags": [
+    "Each part has its own rules for losing",
+    "Things from early parts return later"
+   ]
+  },
+  "world-line-backtracking": {
+   "caption": "Changes push the meter and open heroine endings below; the true end needs walking back up the spine (return arrows) to the right meter value.",
+   "tags": [
+    "Undo your changes to reach the true ending"
+   ]
+  },
+  "island-ending": {
+   "caption": "No choice leads to the boxed ending; it is found only by leafing through the book (search arrow)."
+  },
+  "peripheral-interactivity": {
+   "caption": "The story line below never changes; the interface above can be visited from any point and always returns to where you were.",
+   "tags": [
+    "The story sits inside an interface frame"
+   ]
+  },
+  "navigational-feint": {
+   "caption": "The distant node is shown from the start (gated arrow from a) but is reached only later, from c."
+  },
+  "missing-link": {
+   "caption": "Every top node links down to its partner except a3: the pattern makes the missing link felt."
+  },
+  "montage": {
+   "caption": "Three spaces open together on one screen (box) and run side by side before the next screen."
+  },
+  "holographic": {
+   "caption": "The top line is the surface text; passages open downward into deeper layers that fold back into the same place."
+  },
+  "constructive-hypertext": {
+   "caption": "The reader (hub below) writes new nodes into the existing graph, which others then traverse.",
+   "tags": [
+    "Readers become co-writers"
+   ]
+  },
+  "fractal-nested": {
+   "caption": "One big diamond made of three small diamonds. No source in the notes names this shape."
+  },
+  "reactive-infinite-loop": {
+   "caption": "The text cycles on its own; outside data (centre) rewrites it as it goes.",
+   "tags": [
+    "Text that rewrites itself",
+    "Uses data from the outside world"
+   ]
+  },
+  "weave": {
+   "caption": "Options fan out and gather back immediately; the lower option holds a nested weave of its own.",
+   "tags": [
+    "Always moving forward"
+   ]
+  },
+  "questicle": {
+   "caption": "Each venture storylet raises the progress quality; later ones and the conclusion read it.",
+   "tags": [
+    "One progress counter controls the whole story"
+   ]
+  },
+  "mark-of-cain": {
+   "caption": "Finishing the story writes the mark; every storylet of that story reads it and disappears.",
+   "tags": [
+    "A story you can play only once"
+   ]
+  },
+  "midnight-staircase": {
+   "caption": "Preparation fills the accumulator; the targets climb a staircase of thresholds, and the player picks when to step off.",
+   "tags": [
+    "A counter that fills and unlocks bigger rewards (accumulator)",
+    "Midnight Buffet: a related variant"
+   ]
+  },
+  "grind": {
+   "caption": "Repeat the training storylet to build skill; the gate passes once the skill is high enough, otherwise it loops back."
+  },
+  "menace": {
+   "caption": "Trouble builds in the menace store; past the threshold the gate sends you into the menace wheel, which brings it down and returns you.",
+   "tags": [
+    "Menace wheel: the place where you recover"
+   ]
+  },
+  "wheel": {
+   "caption": "The deck in the middle deals cards around the wheel; each returns to the deck until an exit opens.",
+   "tags": [
+    "Travel wheel: a journey told as a deck of events"
+   ]
+  },
+  "square-set-piece": {
+   "caption": "A short fixed run framed as one block on the pacing chart."
+  },
+  "knobbly-square": {
+   "caption": "Inside one block, actions loop back to the storylet until the player chooses to leave.",
+   "tags": [
+    "Getting ready before you go (gear-up scene)"
+   ]
+  },
+  "rhombus-aftermath": {
+   "caption": "Steps get shorter and climb faster toward the cliffhanger."
+  },
+  "cost-element": {
+   "caption": "Fetch the resource from elsewhere to pass the cost gate; paying high or low writes the odds the later confrontation reads.",
+   "tags": [
+    "Cost-linked choice: pay more now for better odds later",
+    "An errand that slows you down on purpose"
+   ]
+  },
+  "simple-faust": {
+   "caption": "Accepting the offer writes both the price and the prize; declining changes nothing."
+  },
+  "fires-in-the-desert": {
+   "caption": "Isolated fires with no paths between them; only the controlling qualities in the middle tie them together.",
+   "tags": [
+    "The player chooses the order"
+   ]
+  },
+  "phasing": {
+   "caption": "Each chapter box opens all its nodes at once; its trigger (locked square) closes the box and opens the next."
+  },
+  "locking-unlocking": {
+   "caption": "Reading a unlocks c (gated arrow); reading b writes a lock on x."
+  },
+  "gating": {
+   "caption": "Two threads; the gate in thread 1 opens only after the reader has visited the marked scene in thread 2.",
+   "tags": [
+    "Links two parallel threads",
+    "Keeps storylines in step"
+   ]
+  },
+  "concurrent-nodes": {
+   "caption": "All three nodes in the box are open at once; read them in any order before moving on."
+  },
+  "alternative-nodes": {
+   "caption": "Three versions of the same moment (box); the condition shows exactly one of them, then the story continues.",
+   "tags": [
+    "Chosen by context, not by the reader",
+    "Only one version shows"
+   ]
+  },
+  "parallel-threads": {
+   "caption": "Two independent threads, offset in time; the reader interleaves them however they like."
+  },
+  "flashback-uncommon-pattern": {
+   "caption": "Four nodes (after the entry) and four lock relations (gated arrows); the exact wiring is illustrative.",
+   "tags": [
+    "An uncommon pattern: unique to one work",
+    "Used again and again inside that work"
+   ]
+  },
+  "trail": {
+   "caption": "A trail (solid) zig-zags through a larger collection; other items (x) sit beside it, reachable but not on the path."
+  },
+  "conditional-link": {
+   "caption": "The link (diamond) checks what was visited earlier and sends the reader to one target or the other.",
+   "tags": [
+    "If this, then that"
+   ]
+  },
+  "nested-frame-tale": {
+   "caption": "The frame pauses for a tale; the tale pauses for an inner tale. Each one returns to the point where it stopped.",
+   "tags": [
+    "frame",
+    "nesting",
+    "return"
+   ]
+  },
+  "argument-by-story": {
+   "caption": "Pick a story to tell in the dispute. Each story moves the listener's opinion. Tell another, or let the listener decide.",
+   "tags": [
+    "persuasion",
+    "precedent",
+    "dialogue"
+   ]
+  },
+  "story-duel-countdown": {
+   "caption": "Side A and side B answer each other with stories. A counter runs down, and at zero the verdict reads who swayed the judge.",
+   "tags": [
+    "two-player",
+    "contest",
+    "countdown"
+   ]
+  },
+  "present-past-connection": {
+   "caption": "A present event leads into a story from the past. The connection maps past people to present people, so both are read again.",
+   "tags": [
+    "flashback",
+    "reveal",
+    "frame"
+   ]
+  },
+  "link-and-shift-chain": {
+   "caption": "Flow lines: each scene links to the one before. Gate lines: each scene must move away from the one two steps back. The next scene is picked from offers.",
+   "tags": [
+    "sequence",
+    "procedural",
+    "co-writing"
+   ]
+  },
+  "open-question-ending": {
+   "caption": "A fixed story ends in a question. Players debate and choose a verdict. No verdict is marked as correct.",
+   "tags": [
+    "ending",
+    "discussion",
+    "classroom"
+   ]
+  },
+  "responder-line": {
+   "caption": "The teller says a line; the responder answers it; the teller goes on. The responder sets the rhythm, not the plot.",
+   "tags": [
+    "two-player",
+    "rhythm",
+    "call-and-response"
+   ]
+  },
+  "canon-preserving-side-story": {
+   "caption": "The side story leaves the known story, branches freely, and must pass a canon check before it rejoins at the next known event.",
+   "tags": [
+    "expansion",
+    "fan work",
+    "fixed outcome"
+   ]
+  },
+  "sponsor-chosen-episode": {
+   "caption": "Before play, the host picks one episode from the repertoire. It plays to its end. Next session, a new pick.",
+   "tags": [
+    "episodes",
+    "sessions",
+    "selection"
+   ]
+  },
+  "three-prompt-story": {
+   "caption": "The audience sets three prompts. Each part of the story uses one. The ending opens only when all three are used.",
+   "tags": [
+    "improvisation",
+    "prompts",
+    "replay"
+   ]
+  },
+  "paired-editions": {
+   "caption": "Both copies share almost all text. One passage differs. Only by comparing do the readers see the whole.",
+   "tags": [
+    "two-player",
+    "secret",
+    "comparison"
+   ]
+  },
+  "two-reading-orders": {
+   "caption": "Order A runs straight along the top and ends. Order B starts with an extra chapter, weaves between both rows, and ends in a loop.",
+   "tags": [
+    "reading order",
+    "replay",
+    "print"
+   ]
+  },
+  "four-beat-turn": {
+   "caption": "One four-beat unit drawn from a pool. The third beat turns sideways; here the player picks which turn. The unit then returns to the pool.",
+   "tags": [
+    "template",
+    "storylet",
+    "short form"
+   ]
+  },
+  "relay-story": {
+   "caption": "Each writer adds a part and passes on the text so far. Nobody shares a plan.",
+   "tags": [
+    "co-writing",
+    "multiplayer",
+    "no plan"
+   ]
+  }
+ },
+ "works": {
+  "hades": {
+   "caption": "Each run leaves the House. Death sends the hero back, where a conversation is picked from a pool that reads your bonds.",
+   "role:roguelite-narrative-loop": "Death sends the hero back to the House of Hades, and every return brings new talk, so failing a run still moves the story.",
+   "role:prioritised-event-pool": "Each character has a pool of possible conversations; the game picks one whose conditions are met, so players meet scenes in different orders.",
+   "role:loop-and-grow": "The same loop repeats, but growing bonds with characters open new scenes and quests on later passes."
+  },
+  "fallen-london": {
+   "caption": "Storylets write and read qualities. A high menace sends you to a side area. A questicle is a chain gated by one progress quality.",
+   "role:quality-based-narrative": "Storylets unlock when the player's qualities reach certain values, so players build their own chain of events.",
+   "role:questicle": "Longer stories are runs of storylets controlled by one progress quality that moves from beginning to end.",
+   "role:menace": "Failure raises menace qualities such as Wounds or Scandal; if one gets too high, the player is sent to a side area until it falls again.",
+   "role:grind": "Some goals need the player to repeat preparing storylets to build up a quality before the big moment opens."
+  },
+  "80-days": {
+   "caption": "Routes are choices between cities. Every leg spends days and money. Inside each city the text is a small weave.",
+   "role:travel-graph-resource-clock": "Cities are points on a map and routes cost days and money, so the clock decides which paths are possible.",
+   "role:quest": "Many routes split and rejoin across the world but all aim at the same goal: getting back to London.",
+   "role:weave": "Inside each city, the scenes are written in ink, where options split the text and gathers bring it back together."
+  },
+  "her-story": {
+   "caption": "Searches pull clips from a pool. What you learn gives you new words to search, until you decide you know enough.",
+   "role:database-narrative": "There are no links between clips; the player reaches them only by searching words in their transcripts.",
+   "role:jigsaw-reconstruction": "Clips appear out of order, and the player must sort them into a timeline to understand what happened.",
+   "role:hidden-story": "The past events are fixed; the player cannot change them, only uncover them."
+  },
+  "outer-wilds": {
+   "caption": "Every visit ends in the supernova and the loop starts again. Only the ship log keeps what you learned, and it opens the final path.",
+   "role:knowledge-gated-time-loop": "Each loop resets the world, and the way to the ending opens only when the player knows enough to act in a single loop.",
+   "role:metroidbrainia": "Instead of new tools or powers, knowledge is the key that opens new places.",
+   "role:hidden-story": "An old people's story lies in ruins across the planets, and the player reads it in any order."
+  },
+  "disco-elysium": {
+   "caption": "A skill voice joins only if your skill is high enough. White checks can be tried again later; red checks happen once.",
+   "role:passive-skill-voices": "If a skill is high enough, its voice joins the conversation with no action from the player and can add new replies.",
+   "role:retryable-and-one-shot-checks": "White checks can be tried again after the skill improves; red checks give one roll only.",
+   "role:open-map": "The player walks freely around the district and chooses which leads and people to follow."
+  },
+  "428-shibuya-scramble": {
+   "caption": "Three of the five stories shown. A jump from A unblocks B. A wrong choice gives a bad end. The next hour opens only when all are safe.",
+   "role:time-block-braid": "The next hour opens only when all five people reach the end of the current hour.",
+   "role:deadly-gauntlet": "Many choices lead to bad endings that stop a story until the player goes back and chooses differently.",
+   "role:parallel-threads": "Five separate stories run side by side, and the player jumps between them through marked names in the text."
+  },
+  "mass-effect-2": {
+   "caption": "Spokes from the ship can be done in any order. Each writes a flag, and the final mission reads them to decide who lives.",
+   "role:hub-and-spoke": "The ship is the hub, and recruitment and loyalty missions are spokes the player can take in many orders.",
+   "role:hub-final-exam": "The final mission checks ship upgrades, loyalty and the jobs given to each team member, one person at a time.",
+   "role:mass-effect-wheel": "Conversations use a wheel where the position of each reply shows its tone."
+  },
+  "detroit-become-human": {
+   "caption": "Chapters move between three lanes. Each writes who is alive, and later chapters and endings read it.",
+   "role:survivor-vector-braid": "Chapters rotate among three heroes, and the ending depends on who is still alive and what each has done.",
+   "role:branch-and-bottleneck": "Each chapter branches inside, then the story meets again at the next fixed chapter.",
+   "role:reset-to-earlier": "The player can rewind to certain points in a chapter and try another path."
+  },
+  "depression-quest": {
+   "caption": "The depression level locks some options, which stay visible but crossed out. Scenes gather into the next day, and later choices lead to several endings.",
+   "role:gating": "A depression level shown under each scene decides which choices are open and which are crossed out.",
+   "role:branch-and-bottleneck": "Daily scenes branch, then move on to the next shared stage of the character's life, with state carrying the effects toward one of several endings."
+  },
+  "a-way-out": {
+   "caption": "Both players must agree on Leo's way or Vincent's way, and the paths rejoin. The last fight splits the ending by which man survives.",
+   "role:coop-to-adversarial-fork": "The whole game is co-operative, but the final scene sets the two players against each other, and the winner decides the epilogue.",
+   "role:split-join": "At a vote the story splits into Leo's way or Vincent's way, and both ways lead back to the same place."
+  },
+  "rayuela-hopscotch": {
+   "caption": "Top: read chapters 1 to 56 and stop. Second reading: start at 73 and hop in and out of the expendable chapters until 58 and 131 point at each other.",
+   "role:linear-sequence": "The first way to read is a plain chain from chapter 1 to chapter 56.",
+   "role:string-of-pearls": "The second way inserts expendable chapters between the main ones as side visits that add depth but leave the plot the same.",
+   "role:douglas-cycle": "The jumping path ends in a loop between chapters 58 and 131 that never resolves, which works as the book's ending."
+  },
+  "garden-of-forking-paths": {
+   "caption": "Top: the story itself, a single line. Below: the novel it describes, where every event splits into all its futures.",
+   "role:linear-sequence": "The spy's confession moves in one fixed line from his escape to the murder and his arrest.",
+   "role:time-cave": "The imagined novel inside the story does not choose one outcome; each event splits into several futures that never rejoin."
+  },
+  "one-thousand-and-one-nights": {
+   "caption": "The frame loops night after night. From each night a tale opens, and some tales open further tales inside them.",
+   "role:anthology-hub": "Each night returns to the same frame, and from there a new self-contained tale begins and ends.",
+   "role:fractal-nested": "Tales sit inside tales, sometimes several levels deep, each with its own teller."
+  },
+  "the-invisible-guardian": {
+   "caption": "A timed choice can end the story; the player then rewinds to an earlier chapter. Choices change the hero's standing, and the second half ends in four ways.",
+   "role:timed-choice": "Key decisions freeze the scene and give the player about ten seconds to choose.",
+   "role:deadly-gauntlet": "Some choices end the story at once with a game over, which prunes the main line.",
+   "role:reset-to-earlier": "After an early ending, the player returns to an earlier chapter and makes different choices.",
+   "role:final-choice-fork": "The second half, released later, leads to four possible endings."
+  },
+  "coffee-talk": {
+   "caption": "Nights run in a fixed order. Each right drink lets a customer open up, and those threads decide which ending you reach.",
+   "role:vignette-structure": "The game is split into 14 nights, each a short scene, and the order of nights is fixed.",
+   "role:parallel-threads": "Several customers each have their own story, and their visits are mixed together across the nights.",
+   "role:gating": "Serving the drink a customer needs opens more of their story; getting it wrong at key nights closes off their best ending."
+  }
+ },
+ "traditions": {
+  "thousand-and-one-nights": {
+   "caption": "Each night a tale begins and stops at dawn, unfinished. The next night finishes it. Some tales open a further tale and then return."
+  },
+  "panchatantra": {
+   "caption": "A teaching frame holds five books. Inside a book, a character argues by telling a tale, which may hold another tale, and then the argument continues."
+  },
+  "book-of-sindibad": {
+   "caption": "Each day the accuser tells a tale and a sage answers with one. The days count down until the prince can speak."
+  },
+  "kishotenketsu": {
+   "caption": "Four beats in a line. The third beat (ten) turns sideways, and the ending is read in its new light."
+  },
+  "renku": {
+   "caption": "Solid lines: each verse links to the one before. Gate lines: each verse must move away from the one two steps back. A leader picks among offered verses."
+  },
+  "chain-novel": {
+   "caption": "Each author adds a part and passes on the text so far. No one sees a plan for the ending."
+  },
+  "dilemma-tales": {
+   "caption": "One line of story ends in a question. The listeners argue, and each view is a way out. None is the right one."
+  },
+  "pingshu": {
+   "caption": "A long novel told in many sessions. The teller steps aside to comment and then goes on."
+  },
+  "rakugo-sandaibanashi": {
+   "caption": "After the opening, the main story must use all three themes from the audience before the punchline."
+  },
+  "cordel-pelejas": {
+   "caption": "Two poets answer each other verse by verse. The contest is later printed as a pamphlet."
+  },
+  "rayuela": {
+   "caption": "Top: the first reading, chapters 1 to 56. Bottom: the hopscotch reading, which starts at 73, jumps through the book and ends looping between 58 and 131."
+  },
+  "dictionary-of-the-khazars": {
+   "caption": "Three books point to each other and tell the same debate. Two editions differ in one passage."
+  },
+  "garden-of-forking-paths": {
+   "caption": "Every fork is taken at once, so all branches exist together. The lines are flows, not choices."
+  },
+  "maqama": {
+   "caption": "The narrator meets the same rogue in each episode. Every episode is complete."
+  }
+ },
+ "scenes": {
+  "russian-if": {
+   "work:Возвращение квантового кота (Returning the Quantum Cat), P. Kosyh": "An INSTEAD game listed in the IF Archive; no description of its structure was found.",
+   "term:интерактивная литература": "interactive literature; the community's own name, as in the KRIL competition",
+   "term:текстовые игры": "text games",
+   "term:текстовые приключенческие игры": "text adventure games"
+  },
+  "chinese-if": {
+   "work:隐形守护者 (The Invisible Guardian)": "A live-action remake of an Orange Light game. Guides list over a hundred branching storylines, many chapter endings and three main endings.",
+   "work:《完蛋！我被美女包围了！》 (2023)": "A first-person live-action game with six love interests; dialogue choices open different branches and endings.",
+   "work:《清宫计》": "The palace-intrigue hit that turned Orange Light toward a female audience; no structural detail was found.",
+   "term:互动小说": "interactive fiction (Orange Light's own description)",
+   "term:互动影游": "interactive film-game",
+   "term:分支剧情": "branching storylines",
+   "term:结局": "ending",
+   "term:世界线": "world line; used in guides for a route of The Invisible Guardian",
+   "term:真结局 / TE": "true end",
+   "term:好感度": "affection level",
+   "term:存档": "save; Orange Light sells save slots",
+   "term:共通线": "common route (likely, but not confirmed on a sourced page)",
+   "term:个人线": "individual route (likely, but not confirmed on a sourced page)"
+  },
+  "japanese-if": {
+   "work:弟切草 (Otogirisō, 1992)": "Each replay shows new choices. After all 10 endings, the bookmark turns pink.",
+   "work:かまいたちの夜 (Kamaitachi no Yoru, 1994)": "A snowbound mystery with many branches and many bad endings; the player types the culprit's name.",
+   "work:428 〜封鎖された渋谷で〜 (2008)": "Five stories run side by side, joined by a 'JUMP' system between characters.",
+   "work:火吹山の魔法使い (The Warlock of Firetop Mountain, 1982 Japanese edition)": "Began the Fighting Fantasy line at Shakai Shisōsha.",
+   "term:ノベルゲーム": "novel game; the umbrella term",
+   "term:サウンドノベル": "sound novel (Chunsoft's trademark)",
+   "term:ビジュアルノベル": "visual novel",
+   "term:選択肢": "choices",
+   "term:分岐": "branching",
+   "term:共通ルート": "common route, shared before the split",
+   "term:個別ルート": "individual route, after the split",
+   "term:フラグ": "flag; tracks which route opens",
+   "term:周回": "repeat playthrough",
+   "term:ゲームブック": "gamebook",
+   "term:トゥルーエンド": "true end (standard, but not confirmed on a sourced page)",
+   "term:フローチャート": "flowchart (standard, but not confirmed on a sourced page)",
+   "term:ザッピング": "zapping, switching between characters' stories (standard, but not confirmed on a sourced page)"
+  },
+  "korean-if": {
+   "work:수상한 메신저 (Mystic Messenger, Cheritz, 2016)": "Character routes (sources say 6 or 7) told through chatrooms that open at real-world times.",
+   "work:Lovelife: 로맨스 연애 스토리": "A multi-ending visual novel app.",
+   "work:러브 어페어즈 (Love Affairs)": "An otome romance app with weekly new stories.",
+   "term:인터랙티브 스토리": "interactive story",
+   "term:선택형 스토리": "choice-type story",
+   "term:스토리 게임": "story game",
+   "term:멀티엔딩": "multi-ending",
+   "term:비주얼 노블": "visual novel",
+   "term:공통 루트 / 개별 루트": "common route / individual route (not found on a sourced page)"
+  },
+  "spanish-if": {
+   "work:Ofrenda a la Pincoya (Incanus)": "Best story, Premios Hispanos 2008; appears to draw on Chilote (Chilean) folklore. No structural detail found.",
+   "work:Gamer viejo (Strollersoft)": "Won the community vote for best interactive story at the 2024 CAAD awards.",
+   "term:aventura conversacional": "parser text adventure (community term)",
+   "term:ficción interactiva": "interactive fiction",
+   "term:relato interactivo": "interactive story",
+   "term:librojuego": "gamebook (term proposed by Fundéu)",
+   "term:elige tu propia aventura": "choose your own adventure"
+  },
+  "french-if": {
+   "work:Le comte et la communiste (deBeauharnais)": "Winner of the 2025 contest; an Inform 7 parser game. No structural detail found.",
+   "term:fiction interactive": "interactive fiction"
+  },
+  "german-if": {
+   "work:Staub (IkeC)": "Grand Prix winner 2024; parser game.",
+   "work:Gefeuert (Olaf Nowacki)": "Grand Prix winner 2025; parser game.",
+   "term:Textadventure": "text adventure"
+  },
+  "italian-if": {
+   "work:Samurai Kan (Pierdomenico Baccalario, EL, 2025)": "A new librogame from the publisher that named the form.",
+   "term:librogame": "gamebook (originally a series name)",
+   "term:avventura testuale": "text adventure"
+  },
+  "polish-gamebooks": {
+   "work:Kosmolot Podróżnik (Starship Traveller), 1985": "Reprinted in the monthly Fikcje; the breakthrough gamebook in Poland.",
+   "term:gra paragrafowa / paragrafówka": "gamebook (literally 'paragraph game')",
+   "term:gra książkowa": "gamebook (literally 'book game')",
+   "term:fantasolo": "early Polish name for gamebooks",
+   "term:paragraf": "numbered section of a gamebook"
+  },
+  "brazilian-if": {
+   "work:O que fazer?": "A Twine game made for the Game Jam Antifascista.",
+   "term:jogo de texto": "text game (itch.io tag)",
+   "term:ficção interativa": "interactive fiction"
+  },
+  "indonesian-filipino": {
+   "work:Coffee Talk (Toge Productions, Indonesia)": "Mostly reading dialogue, broken up by a drink-making minigame.",
+   "work:Until Then (Polychroma Games, Philippines)": "Draws on its makers' childhood in the Philippines and mixes Tagalog and English.",
+   "work:Memorya": "A small Filipino-language Ren'Py visual novel."
+  },
+  "indian-languages": {
+   "work:Ajana Path": "A short Bengali-language horror game made in Twine.",
+   "work:This is a Story of a Girl (Suditi Sircar)": "Based on the Bengali Shakchunni ghost; in development.",
+   "work:Venba (Visai Games, 2023)": "About a Tamil family in Canada; in English and mostly linear, not branching.",
+   "term:शाखा (shākhā)": "branch (literal translation)",
+   "term:विकल्प (vikalp)": "choice (literal translation)",
+   "term:अंत (ant)": "ending (literal translation)",
+   "term:चक्र (chakra)": "loop or cycle (literal translation)",
+   "term:শাখা (shākhā)": "branch, Bengali (literal translation)",
+   "term:বিকল্প (bikalpa)": "choice, Bengali (literal translation)",
+   "term:পথ (path)": "route, Bengali (literal translation)"
+  },
+  "arabic-if": {
+   "work:لــصّ الــرحيق (Nectar Thief, Arabic edition)": "A short web writing game.",
+   "work:The Dragon and the Djinn (Athar Fikry, Egypt, 2022)": "A 710,000-word Choice of Games story; chapter 2 opens in one of four places, and a central choice has three ways."
+  }
+ }
+}

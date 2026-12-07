@@ -252,7 +252,9 @@
   "docs": "文档",
   "wiki": "维基",
   "article": "文章",
-  "forum": "论坛"
+  "forum": "论坛",
+  "Comes from": "出自",
+  "Community review advised": "建议请相关社群审阅"
  },
  "patterns": {
   "linear-sequence": {

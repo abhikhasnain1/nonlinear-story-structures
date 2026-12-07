@@ -1,0 +1,1587 @@
+{
+ "ui": {
+  "none": "ninguna",
+  "low": "baja",
+  "medium": "media",
+  "high": "alta",
+  "rare": "rara",
+  "periodic": "periódica",
+  "constant": "constante",
+  "light": "ligera",
+  "heavy": "intensa",
+  "core": "esencial",
+  "one-way": "solo de ida",
+  "partial": "parcial",
+  "free": "libre",
+  "yes": "sí",
+  "no": "no",
+  "player-link": "enlace del jugador",
+  "random": "azar",
+  "weighted-random": "azar ponderado",
+  "salience": "relevancia",
+  "pathfinding": "búsqueda de caminos",
+  "drama-manager": "gestor dramático",
+  "simulation": "simulación",
+  "query": "consulta",
+  "timer-or-event": "tiempo o suceso",
+  "flag": "bandera",
+  "quality": "cualidad",
+  "knowledge": "conocimiento",
+  "location": "lugar",
+  "meta": "meta",
+  "player-count": "número de jugadores",
+  "never": "nunca",
+  "sometimes": "a veces",
+  "usually": "casi siempre",
+  "author-chosen": "lo decide el autor",
+  "acyclic": "sin bucles",
+  "cycles": "con ciclos",
+  "closure-cycle": "ciclo de cierre",
+  "reset-loop": "bucle de reinicio",
+  "within-run": "dentro de la partida",
+  "save-flags": "marcadores guardados",
+  "player-knowledge": "lo que sabe el jugador",
+  "in-fiction-memory": "memoria en la ficción",
+  "meta-file": "archivos del juego",
+  "single": "única",
+  "counterpoint": "contrapunto",
+  "mirror": "espejo",
+  "montage": "montaje",
+  "multi-protagonist": "varios protagonistas",
+  "one": "uno",
+  "two": "dos",
+  "many": "muchos",
+  "shared": "compartida",
+  "hidden-choice": "elección oculta",
+  "asymmetric": "asimétrica",
+  "authored": "autoral",
+  "hybrid": "híbrido",
+  "generative": "generativo",
+  "small": "pequeño",
+  "large": "grande",
+  "external-exploratory": "externa exploratoria",
+  "external-ontological": "externa ontológica",
+  "internal-exploratory": "interna exploratoria",
+  "internal-ontological": "interna ontológica",
+  "epic": "épica",
+  "dramatic": "dramática",
+  "epistemic": "epistémica",
+  "mixed": "mixta",
+  "Mark Bernstein": "Mark Bernstein",
+  "Alfieri and Madison (Blooloop)": "Alfieri y Madison (Blooloop)",
+  "Millard, Hargood, Jewell and Weal": "Millard, Hargood, Jewell y Weal",
+  "theme-park design": "diseño de parques temáticos",
+  "Sam Kabo Ashwell": "Sam Kabo Ashwell",
+  "Christian Swinehart": "Christian Swinehart",
+  "Marie-Laure Ryan": "Marie-Laure Ryan",
+  "Bronwin Patrickson; Chris Crawford": "Bronwin Patrickson; Chris Crawford",
+  "Vignette 1": "Viñeta 1",
+  "Vignette 2": "Viñeta 2",
+  "Vignette 3": "Viñeta 3",
+  "cut scene": "cinemática",
+  "Marie-Laure Ryan; Mark Bernstein": "Marie-Laure Ryan; Mark Bernstein",
+  "Emily Short": "Emily Short",
+  "Chris Crawford": "Chris Crawford",
+  "Section A": "Sección A",
+  "Section B": "Sección B",
+  "Section C": "Sección C",
+  "Strayspark": "Strayspark",
+  "Hargood, Hunt, Weal and Millard": "Hargood, Hunt, Weal y Millard",
+  "similar choice": "elección similar",
+  "common route": "ruta común",
+  "Towards the End Sky": "Towards the End Sky",
+  "Act 2": "Acto 2",
+  "Act 3 (same place)": "Acto 3 (mismo lugar)",
+  "cluster": "grupo",
+  "Sam Kabo Ashwell; David E. Millard": "Sam Kabo Ashwell; David E. Millard",
+  "Act 1": "Acto 1",
+  "Act 3": "Acto 3",
+  "frame: the journal": "marco: el diario",
+  "work": "obra",
+  "contour": "contorno",
+  "one loop": "un bucle",
+  "Andrew Plotkin": "Andrew Plotkin",
+  "All The Tropes": "All The Tropes",
+  "Day 1": "Día 1",
+  "Day 2": "Día 2",
+  "Day 3": "Día 3",
+  "morning": "mañana",
+  "noon": "mediodía",
+  "afternoon": "tarde",
+  "evening": "noche",
+  "mathematics": "matemáticas",
+  "hypertext research": "investigación sobre hipertexto",
+  "Janet Murray": "Janet Murray",
+  "plain": "llanura",
+  "neighbourhood": "vecindario",
+  "game players and critics": "jugadores y críticos de videojuegos",
+  "Failbetter Games (Alexis Kennedy)": "Failbetter Games (Alexis Kennedy)",
+  "rules (most specific wins)": "reglas (gana la más específica)",
+  "Elan Ruskin (Valve)": "Elan Ruskin (Valve)",
+  "Yarn Spinner": "Yarn Spinner",
+  "Max Kreminski and Noah Wardrip-Fruin": "Max Kreminski y Noah Wardrip-Fruin",
+  "deck (weighted by state)": "baraja (ponderada por el estado)",
+  "interactive drama research": "investigación sobre drama interactivo",
+  "Riedl, Li, Ai and Ram": "Riedl, Li, Ai y Ram",
+  "RimWorld community": "comunidad de RimWorld",
+  "ledger": "registro",
+  "segment": "segmento",
+  "explored space (atemporal)": "espacio explorado (atemporal)",
+  "buried story (linear)": "historia enterrada (lineal)",
+  "game designers": "diseñadores de juegos",
+  "Act I": "Acto I",
+  "Act II": "Acto II",
+  "hour 10:00": "hora 10:00",
+  "hour 11:00": "hora 11:00",
+  "lane A": "carril A",
+  "lane B": "carril B",
+  "lane C": "carril C",
+  "voice 1": "voz 1",
+  "voice 2": "voz 2",
+  "main thread": "hilo principal",
+  "player A": "jugador A",
+  "player B": "jugador B",
+  "computer science (a Petri net is a map of places and tokens)": "informática (una red de Petri es un mapa de lugares y fichas)",
+  "Bandai Namco": "Bandai Namco",
+  "only A sees": "solo lo ve A",
+  "only B sees": "solo lo ve B",
+  "PC Gamer": "PC Gamer",
+  "Alexander Freed": "Alexander Freed",
+  "Frangie (GDC Game Narrative Review)": "Frangie (GDC Game Narrative Review)",
+  "players of BioWare games": "jugadores de los juegos de BioWare",
+  "parser interactive-fiction community": "comunidad de aventuras conversacionales",
+  "quip pool": "réplicas",
+  "Richard Evans and Emily Short": "Richard Evans y Emily Short",
+  "line group": "grupo de líneas",
+  "Game Developer (inkle)": "Game Developer (inkle)",
+  "Aimee Zhang": "Aimee Zhang",
+  "choice window": "ventana de elección",
+  "GamesRadar / Wikipedia": "GamesRadar / Wikipedia",
+  "game writers": "guionistas de videojuegos",
+  "ZA/UM": "ZA/UM",
+  "Game Developer": "Game Developer",
+  "players and critics": "jugadores y críticos",
+  "GamesBeat": "GamesBeat",
+  "Dan Fabulich": "Dan Fabulich",
+  "puzzle-game players": "jugadores de juegos de rompecabezas",
+  "StrategyWiki": "StrategyWiki",
+  "role-playing game design": "diseño de juegos de rol",
+  "visual-novel players": "jugadores de novelas visuales",
+  "visual-novel fans (Fuwanovel forums)": "aficionados de las novelas visuales (foros de Fuwanovel)",
+  "visual-novel fans": "aficionados de las novelas visuales",
+  "run 1: character A": "partida 1: pers. A",
+  "run 2: character B": "partida 2: pers. B",
+  "Wikipedia": "Wikipedia",
+  "frame: found footage": "marco: metraje hallado",
+  "island": "isla",
+  "gamebook readers": "lectores de librojuegos",
+  "one screen": "una pantalla",
+  "one passage with deeper layers": "un pasaje con capas más profundas",
+  "web and interactive-fiction writers": "escritores web y de ficción interactiva",
+  "inkle": "inkle",
+  "role-playing game players": "jugadores de juegos de rol",
+  "square": "cuadrado",
+  "knobbly square": "cuadrado con salientes",
+  "Chapter 1": "Capítulo 1",
+  "Chapter 2": "Capítulo 2",
+  "StoryPlaces": "StoryPlaces",
+  "David E. Millard": "David E. Millard",
+  "thread 1": "hilo 1",
+  "thread 2": "hilo 2",
+  "Hargood, Millard and colleagues": "Hargood, Millard y colegas",
+  "available at once": "todo disponible",
+  "one version shows": "una versión",
+  "thread A": "hilo A",
+  "thread B": "hilo B",
+  "collection": "colección",
+  "hypertext and programming": "hipertexto y programación",
+  "Frame": "Marco",
+  "Tale": "Relato",
+  "Inner tale": "Relato interior",
+  "Tale resumes": "Sigue el relato",
+  "Frame again": "Vuelve el marco",
+  "Next tale": "Otro relato",
+  "Frame ends": "Fin del marco",
+  "Outer frame": "Marco exterior",
+  "Readers of One Thousand and One Nights": "Lectores de Las mil y una noches",
+  "Scholars of the Panchatantra": "Estudiosos del Panchatantra",
+  "Dispute": "Disputa",
+  "Story 1": "Historia 1",
+  "Story 2": "Historia 2",
+  "Listener": "Oyente",
+  "Opinion": "Opinión",
+  "Agrees": "Acepta",
+  "Refuses": "Se niega",
+  "Readers of the Panchatantra and Hitopadesha": "Lectores del Panchatantra y el Hitopadesha",
+  "Charge": "Acusación",
+  "Tale A1": "Relato A1",
+  "Tale B1": "Relato B1",
+  "Tale A2": "Relato A2",
+  "Tale B2": "Relato B2",
+  "Rounds left": "Rondas",
+  "Verdict": "Veredicto",
+  "Kept": "Se mantiene",
+  "Lost": "Se pierde",
+  "Side A": "Bando A",
+  "Side B": "Bando B",
+  "Book of Sindibad tradition (Persian, Arabic, European versions)": "Tradición del Libro de Sindibad (versiones persas, árabes y europeas)",
+  "Brazilian cordel poets": "poetas de cordel brasileños",
+  "Present": "Presente",
+  "Past begins": "Empieza pasado",
+  "Past turn": "Giro pasado",
+  "Past ends": "Fin del pasado",
+  "Who was who": "Quién era quién",
+  "Both re-read": "Se releen",
+  "Past": "Pasado",
+  "Pali Jataka commentary": "Comentario pali de los Jataka",
+  "Scene 1": "Escena 1",
+  "Scene 2": "Escena 2",
+  "Scene 3": "Escena 3",
+  "Scene 4": "Escena 4",
+  "Scene 5": "Escena 5",
+  "Scene 6": "Escena 6",
+  "Offers": "Propuestas",
+  "Japanese renku poets": "poetas japoneses de renku",
+  "Story": "Historia",
+  "Trouble": "Problema",
+  "Three helps": "Tres ayudas",
+  "Question": "Pregunta",
+  "Debate": "Debate",
+  "Verdict 1": "Veredicto 1",
+  "Verdict 2": "Veredicto 2",
+  "Verdict 3": "Veredicto 3",
+  "Many African storytelling peoples (as gathered by William Bascom)": "Muchos pueblos narradores de África (según la recopilación de William Bascom)",
+  "Line 1": "Línea 1",
+  "Yes!": "¡Sí!",
+  "Line 2": "Línea 2",
+  "Really?": "¿De veras?",
+  "Line 3": "Línea 3",
+  "Go on": "Sigue",
+  "Tale done": "Fin del relato",
+  "Teller": "Narrador",
+  "Responder": "Respondedor",
+  "Mande jeli (jali) performers": "intérpretes jeli (jali) mandingas",
+  "Canon A": "Canon A",
+  "Canon B": "Canon B",
+  "Canon end": "Fin canónico",
+  "New intrigue": "Nueva intriga",
+  "Path 1": "Camino 1",
+  "Path 2": "Camino 2",
+  "Canon check": "¿Respeta canon?",
+  "Javanese and Balinese wayang dalang": "dalang de wayang javaneses y balineses",
+  "Host picks": "Elige anfitrión",
+  "Repertoire": "Repertorio",
+  "Episode 1": "Episodio 1",
+  "Episode 2": "Episodio 2",
+  "Episode 3": "Episodio 3",
+  "Night ends": "Fin de noche",
+  "Yakshagana performers (Karnataka)": "intérpretes de yakshagana (Karnataka)",
+  "Javanese wayang dalang": "dalang de wayang javaneses",
+  "Audience": "Público",
+  "Prompt 1": "Consigna 1",
+  "Prompt 2": "Consigna 2",
+  "Prompt 3": "Consigna 3",
+  "Opening": "Apertura",
+  "Middle": "Desarrollo",
+  "All used?": "¿Todas usadas?",
+  "Punchline": "Remate",
+  "Japanese rakugo performers": "intérpretes japoneses de rakugo",
+  "Shared text": "Texto común",
+  "Copy A": "Ejemplar A",
+  "Copy B": "Ejemplar B",
+  "Passage A": "Pasaje A",
+  "Passage B": "Pasaje B",
+  "Full picture": "Todo el cuadro",
+  "Player A": "Jugador A",
+  "Player B": "Jugador B",
+  "Milorad Pavić, Dictionary of the Khazars": "Milorad Pavić, Diccionario jázaro",
+  "Ch 1": "Cap 1",
+  "Ch 2": "Cap 2",
+  "Ch 3": "Cap 3",
+  "End A": "Final A",
+  "Extra 1": "Extra 1",
+  "Extra 2": "Extra 2",
+  "Extra 3": "Extra 3",
+  "Extra 4": "Extra 4",
+  "Julio Cortázar, Rayuela": "Julio Cortázar, Rayuela",
+  "Pool": "Conjunto",
+  "Introduce": "Presentar",
+  "Develop": "Desarrollar",
+  "Turn A": "Giro A",
+  "Turn B": "Giro B",
+  "Conclude": "Concluir",
+  "One unit": "Una unidad",
+  "Japanese composition teaching": "enseñanza japonesa de la redacción",
+  "Chinese poetics": "poética china",
+  "Writer 1": "Escritor 1",
+  "Writer 2": "Escritor 2",
+  "Writer 3": "Escritor 3",
+  "Writer 4": "Escritor 4",
+  "Ending": "Final",
+  "Text so far": "Texto previo",
+  "Writers and publishers of collective novels": "escritores y editores de novelas colectivas",
+  "House": "Casa",
+  "Room": "Habitación",
+  "Boss": "Jefe",
+  "Surface": "Superficie",
+  "Talk pool": "Charlas",
+  "Bonds": "Vínculos",
+  "One run": "Una partida",
+  "London": "Londres",
+  "Storylet": "Fragmento",
+  "Qualities": "Cualidades",
+  "Menace": "Amenaza",
+  "Side area": "Zona lateral",
+  "Quest 1": "Misión 1",
+  "Quest 2": "Misión 2",
+  "Quest end": "Fin de misión",
+  "Questicle": "Minimisión",
+  "City": "Ciudad",
+  "Days, money": "Días, dinero",
+  "Weave inside": "Tejido dentro",
+  "Search box": "Buscador",
+  "Clip": "Clip",
+  "Your theory": "Tu teoría",
+  "Done?": "¿Terminado?",
+  "Interview clips": "Clips",
+  "Wake up": "Despertar",
+  "Planet": "Planeta",
+  "Supernova": "Supernova",
+  "Ship log": "Diario de nave",
+  "The Eye": "El Ojo",
+  "22 minutes": "22 minutos",
+  "NPC line": "Línea del PNJ",
+  "Skill voice": "Voz de habilidad",
+  "Skill levels": "Habilidades",
+  "Your reply": "Tu respuesta",
+  "White check": "Prueba blanca",
+  "Red check": "Prueba roja",
+  "Retry later": "Reintentar",
+  "One outcome": "Un resultado",
+  "A 10:00": "A 10:00",
+  "B 10:00": "B 10:00",
+  "C 10:00": "C 10:00",
+  "Bad end": "Final malo",
+  "All safe": "Todos a salvo",
+  "A 11:00": "A 11:00",
+  "B 11:00": "B 11:00",
+  "C 11:00": "C 11:00",
+  "Next hour": "Hora siguiente",
+  "10:00 block": "Bloque 10:00",
+  "11:00 block": "Bloque 11:00",
+  "Ship": "Nave",
+  "Recruit": "Reclutar",
+  "Loyalty": "Lealtad",
+  "Upgrades": "Mejoras",
+  "Prepared?": "¿Preparados?",
+  "Final run": "Misión final",
+  "Who lives": "Quién vive",
+  "Talk wheel": "Rueda",
+  "Kara ch.": "Cap. Kara",
+  "Connor ch.": "Cap. Connor",
+  "Markus ch.": "Cap. Markus",
+  "Peace": "Paz",
+  "War": "Guerra",
+  "Kara": "Kara",
+  "Connor": "Connor",
+  "Markus": "Markus",
+  "Scene": "Escena",
+  "Option": "Opción",
+  "Crossed out": "Tachada",
+  "Depression": "Depresión",
+  "Next day": "Día siguiente",
+  "Therapy?": "¿Terapia?",
+  "Leo": "Leo",
+  "Vincent": "Vincent",
+  "Both agree": "Ambos de acuerdo",
+  "Leo's way": "Plan de Leo",
+  "Vince's way": "Plan de Vince",
+  "Same place": "Mismo lugar",
+  "Final fight": "Pelea final",
+  "Leo lives": "Leo vive",
+  "Vince lives": "Vince vive",
+  "Player 1": "Jugador 1",
+  "Player 2": "Jugador 2",
+  "Ch. 1": "Cap. 1",
+  "Ch. 2-55": "Cap. 2-55",
+  "Ch. 56": "Cap. 56",
+  "Ch. 73": "Cap. 73",
+  "Ch. 57-155": "Cap. 57-155",
+  "Ch. 58": "Cap. 58",
+  "Ch. 131": "Cap. 131",
+  "First reading": "Primera lectura",
+  "Expendable": "Prescindibles",
+  "Confession": "Confesión",
+  "Visit": "Visita",
+  "Murder": "Asesinato",
+  "Arrest": "Arresto",
+  "Event": "Suceso",
+  "Future": "Futuro",
+  "The confession": "La confesión",
+  "The imagined novel": "La novela imaginada",
+  "King's vow": "Voto del rey",
+  "Night": "Noche",
+  "Sinbad": "Simbad",
+  "Fisherman": "Pescador",
+  "Wazir tale": "Relato del visir",
+  "Three tales": "Tres relatos",
+  "Dawn pause": "Pausa al alba",
+  "Spared": "Salvada",
+  "Tales inside tales": "Relatos anidados",
+  "Chapter": "Capítulo",
+  "10 seconds": "10 segundos",
+  "Game over": "Fin del juego",
+  "Standing": "Posición",
+  "Second half": "Segunda parte",
+  "Night 1": "Noche 1",
+  "Nights 2-13": "Noches 2-13",
+  "Night 14": "Noche 14",
+  "Right drink?": "¿Buena bebida?",
+  "Opened up": "Se abre",
+  "Thread A": "Hilo A",
+  "Thread B": "Hilo B",
+  "Best end": "Mejor final",
+  "Other end": "Otro final",
+  "Customer threads": "Clientes",
+  "Tale A": "Relato A",
+  "Night 2": "Noche 2",
+  "Tale A ends": "Fin relato A",
+  "Tale in tale": "Relato interno",
+  "More nights": "Más noches",
+  "Frame: the nights": "Marco: noches",
+  "Teacher": "Maestro",
+  "Book frame": "Marco del libro",
+  "Argument": "Argumento",
+  "Cited tale": "Relato citado",
+  "Deeper tale": "Relato interior",
+  "Next book": "Libro siguiente",
+  "Lesson": "Lección",
+  "Accusation": "Acusación",
+  "Her tale": "Relato de ella",
+  "Sage's tale": "Relato del sabio",
+  "Days left": "Días restantes",
+  "Day 7": "Día 7",
+  "He speaks": "Él habla",
+  "Truth": "Verdad",
+  "Ki": "Ki",
+  "Shō": "Shō",
+  "Ten": "Ten",
+  "Ketsu": "Ketsu",
+  "New view": "Nueva mirada",
+  "Hokku": "Hokku",
+  "Verse 2": "Verso 2",
+  "Verse 3": "Verso 3",
+  "Verse 4": "Verso 4",
+  "Verse 5": "Verso 5",
+  "Verse 6": "Verso 6",
+  "Leader": "Guía",
+  "Author 1": "Autor 1",
+  "Author 2": "Autor 2",
+  "Author 3": "Autor 3",
+  "Author 4": "Autor 4",
+  "Solution": "Solución",
+  "View 1": "Opinión 1",
+  "View 2": "Opinión 2",
+  "View 3": "Opinión 3",
+  "Session 1": "Sesión 1",
+  "Session 2": "Sesión 2",
+  "Session 3": "Sesión 3",
+  "Novel ends": "Fin de novela",
+  "Comment": "Comentario",
+  "Makura": "Makura",
+  "Theme 1": "Tema 1",
+  "Theme 2": "Tema 2",
+  "Theme 3": "Tema 3",
+  "Hondai": "Hondai",
+  "All 3 used": "Las 3 usadas",
+  "Ochi": "Ochi",
+  "Poet 1": "Poeta 1",
+  "Poet 2": "Poeta 2",
+  "Pamphlet": "Folleto",
+  "Ch 2-55": "Cap 2-55",
+  "Ch 56": "Cap 56",
+  "Ch 73": "Cap 73",
+  "Jumps": "Saltos",
+  "Ch 58": "Cap 58",
+  "Ch 131": "Cap 131",
+  "Book 1": "Libro 1",
+  "Book 2": "Libro 2",
+  "Book 3": "Libro 3",
+  "Same debate": "Mismo debate",
+  "Edition A": "Edición A",
+  "Edition B": "Edición B",
+  "Fork": "Bifurcación",
+  "Way 1": "Vía 1",
+  "Way 2": "Vía 2",
+  "Result": "Resultado",
+  "Narrator": "Narrador",
+  "Same rogue": "Mismo pícaro"
+ },
+ "patterns": {
+  "linear-sequence": {
+   "caption": "Se lee de izquierda a derecha: una sola cadena obligada del inicio al final."
+  },
+  "deadly-gauntlet": {
+   "caption": "La columna va de izquierda a derecha; cada caída por debajo es una muerte que poda el camino; una última elección decide el final.",
+   "tags": [
+    "La historia solo se ramifica cuando el jugador comete un error"
+   ]
+  },
+  "friendly-gauntlet": {
+   "caption": "Cada pequeño saliente por encima o por debajo de la columna es un desvío que se reúne en el siguiente nodo de la columna."
+  },
+  "string-of-pearls": {
+   "caption": "La línea de abajo es la trama fija; cada bucle de arriba es una excursión opcional que vuelve a su perla.",
+   "tags": [
+    "Historia lineal con contenido lateral opcional"
+   ]
+  },
+  "predetermined-arc-variations": {
+   "caption": "Etapas fijas en la línea del medio; cada etapa se puede superar de maneras distintas (arriba y abajo); el fracaso vuelve atrás para reintentarlo."
+  },
+  "scripted-trajectory-gated-problems": {
+   "caption": "Hay que resolver cada compuerta cerrada para avanzar a la derecha; los intentos fallidos caen abajo y vuelven; solo la última compuerta se bifurca.",
+   "tags": [
+    "El modelo habitual de las aventuras de texto clásicas en las que el jugador escribe órdenes"
+   ]
+  },
+  "expressive-choice-spine": {
+   "caption": "Cada par de opciones se reúne enseguida en la escena siguiente; lo que cambia es el tono que se escribe en el nodo de estado de abajo.",
+   "tags": [
+    "Las elecciones cambian el tono, no el resultado"
+   ]
+  },
+  "vignette-structure": {
+   "caption": "Tres cajas de capítulo en fila; la ramificación queda dentro de cada caja; solo el nodo de estado lleva una elección hacia adelante."
+  },
+  "cut-scene-alternation": {
+   "caption": "Los nodos en caja son escenas cinemáticas; entre ellas, los nodos de juego se repiten sobre sí mismos hasta superarse.",
+   "tags": [
+    "A veces se le llama en broma «historia estreñida», porque la trama solo avanza en las escenas que no se juegan"
+   ]
+  },
+  "time-cave": {
+   "caption": "Un árbol binario que se lee de izquierda a derecha; nada se reúne nunca; cada hoja es un final bueno o malo distinto."
+  },
+  "delta": {
+   "caption": "Desde una sola entrada, los caminos se abren como el delta de un río; cada nodo es un lugar opcional y ninguno es un final.",
+   "tags": [
+    "Común en las historias basadas en la ubicación que el lector recorre a pie por lugares reales"
+   ]
+  },
+  "sieve": {
+   "caption": "Dos capas de elecciones (un grafo acíclico dirigido: a la opción del medio se llega desde ambas) reparten al lector en una de tres secciones."
+  },
+  "final-choice-fork": {
+   "caption": "Un recorrido recto hasta el último nodo, que se abre en todos los finales a la vez."
+  },
+  "branch-and-bottleneck": {
+   "caption": "Las ramas se abren y se estrechan de nuevo en cuellos de botella compartidos; el nodo de estado recuerda lo que las reuniones olvidaron y elige el final."
+  },
+  "split-join": {
+   "caption": "Una división, dos recorridos cortos en paralelo y una unión: el diamante."
+  },
+  "invisible-bottleneck": {
+   "caption": "Dos carriles que nunca se tocan; la columna sombreada marca dónde ambos llegan a una elección análoga.",
+   "tags": [
+    "Cuello de botella de cadáver exquisito: ramas separadas escritas para parecerse (por un juego de dibujo en el que cada persona añade una parte)"
+   ]
+  },
+  "sorting-hat": {
+   "caption": "Una sección común corta de ramas que se reúnen a la izquierda, un nodo que reparte y luego tres rutas lineales largas."
+  },
+  "vn-early-branching": {
+   "caption": "Un tronco compartido muy corto y luego dos rutas que siguen ramificándose hacia sus propios finales buenos y malos."
+  },
+  "vn-late-branching": {
+   "caption": "Cada elección del tronco largo solo suma puntos al nodo de estado; la división del extremo derecho los lee."
+  },
+  "ladder-structure": {
+   "caption": "El riel de arriba es la trama principal; cada peldaño hacia abajo es una salida opcional a la ruta de un personaje que nunca vuelve."
+  },
+  "act-split-mirrored": {
+   "caption": "Una elección a nivel de acto y luego dos campañas paralelas; la caja del Acto 3 es la misma ciudad en ambas, pero las rutas nunca se reúnen.",
+   "tags": [
+    "Las dos mitades se reflejan entre sí"
+   ]
+  },
+  "quest": {
+   "caption": "Tres grupos compactos (cajas) unidos por caminos únicos; las ramas se reúnen hacia un único final victorioso."
+  },
+  "funnel": {
+   "caption": "Cuatro opciones iniciales se reducen en dos etapas a un solo final."
+  },
+  "hourglass": {
+   "caption": "Ancho, luego un nodo cintura y luego ancho otra vez. Nota: ninguna fuente de las notas de investigación nombra esta forma."
+  },
+  "overview-and-tour": {
+   "caption": "El camino de arriba es el resumen de un solo nodo; el de abajo es el recorrido detallado; ambos llegan al mismo nodo."
+  },
+  "delayed-branching": {
+   "caption": "Las elecciones se reúnen enseguida (línea de arriba), pero cada una escribe atributos; la compuerta de la derecha los lee para elegir el resultado.",
+   "tags": [
+    "Consecuencias que llevan los atributos (números que guarda el juego) en lugar de ramas inmediatas"
+   ]
+  },
+  "hub-and-spoke": {
+   "caption": "Radial: el centro envía al jugador por cada radio y todos los radios vuelven; una arista con compuerta sale hacia el final."
+  },
+  "hub-final-exam": {
+   "caption": "Las misiones alrededor del centro escriben banderas; la salida con compuerta inicia la misión final, donde cada punto de control lee las banderas para decidir quién sobrevive.",
+   "tags": [
+    "Matriz de supervivencia diferida: cada tarea opcional decide, personaje por personaje, quién sale vivo del final",
+    "Punto sin retorno antes del final"
+   ]
+  },
+  "open-acts-one-way-gates": {
+   "caption": "Tres cajas de acto, cada una un pequeño centro que puedes recorrer; las compuertas entre cajas son de un solo sentido (el Acto 1 tiene dos salidas alternativas).",
+   "tags": [
+    "Puntos sin retorno entre actos"
+   ]
+  },
+  "anthology-hub": {
+   "caption": "La línea de abajo recorre la casa (el marco); cada habitación abre encima una pequeña viñeta distinta que vuelve a la casa."
+  },
+  "loop-and-grow": {
+   "caption": "El anillo se recorre una y otra vez; cada pasada escribe en el nodo de estado central, que abre la compuerta lateral y al final la salida."
+  },
+  "ouroboros": {
+   "caption": "Un anillo: cada nodo lleva al siguiente y el último vuelve al primero."
+  },
+  "cycle": {
+   "caption": "El lector da una vuelta al diamante; al volver, el enlace con compuerta que sale de c abre un camino nuevo."
+  },
+  "joyces-cycle": {
+   "caption": "El mismo bucle que un ciclo simple, pero lo que se aprende en la primera vuelta es lo que abre la salida en la segunda."
+  },
+  "douglas-cycle": {
+   "caption": "Un camino desemboca en un anillo sin salida; el regreso sin fin es la señal de que la obra ha terminado."
+  },
+  "web-ring": {
+   "caption": "Cada centro es una obra completa; un enlace de entrada y uno de salida las unen en un gran anillo."
+  },
+  "contour": {
+   "caption": "Dos cajas de bucles que se cruzan; dentro de una caja el lector da vueltas libremente; un solo enlace une las cajas."
+  },
+  "mobius-loop": {
+   "caption": "Un ocho: el lóbulo izquierdo es la primera lectura y el derecho, los mismos sucesos vistos desde el otro lado. Ninguna fuente nombra esta forma."
+  },
+  "carousel": {
+   "caption": "El periodo avanza en el sentido de las agujas del reloj mientras el nodo del temporizador cuenta; al final, cualquiera de los dos fragmentos finales reinicia el temporizador y el carrusel vuelve a girar."
+  },
+  "knowledge-gated-time-loop": {
+   "caption": "El mundo se explora hasta que se acaba el tiempo y todo vuelve al inicio; solo sobrevive el nodo de conocimiento, y la compuerta final lo necesita.",
+   "tags": [
+    "El conocimiento funciona como una mejora: aprender un dato abre el camino, en lugar de conseguir un objeto"
+   ]
+  },
+  "knowledge-only-loop": {
+   "caption": "Tres fracasos distintos vuelven al inicio; solo sobrevive el nodo de conocimiento, que abre la compuerta final.",
+   "tags": [
+    "Solo el protagonista conserva los recuerdos entre bucles; el mundo olvida"
+   ]
+  },
+  "timed-schedule-loop": {
+   "caption": "Las columnas son días y las filas, personajes con horarios; el reloj reinicia todo hacia la izquierda excepto el nodo de estado permanente.",
+   "tags": [
+    "Como un juego de exploración en el que desbloqueas tiempo en lugar de lugares"
+   ]
+  },
+  "collective-rule-loop": {
+   "caption": "Recorre el centro del pueblo conversando; algunos actos activan la regla y reinician desde el principio; lo que aprendiste abre los finales más profundos.",
+   "tags": [
+    "Bucle de reinicio por pecado: romper una sola regla reinicia todo el ciclo"
+   ]
+  },
+  "space-time-grid-loop": {
+   "caption": "Las columnas son horas del día y las filas, barrios; cada movimiento hace avanzar el tiempo; un único camino perfecto por la cuadrícula termina el bucle; si no, todo se reinicia."
+  },
+  "roguelite-narrative-loop": {
+   "caption": "Las partidas avanzan a la derecha y la muerte vuelve al centro; el conjunto elige qué historia del centro se juega según el nodo de estado de la partida; una compuerta de hito lleva al final a la salida."
+  },
+  "re-encounter-loop": {
+   "caption": "Cada capítulo repite la misma cabaña; los finales desembocan en el centro de la Larga Quietud, que vuelve al capítulo 1 hasta que el contador se llena."
+  },
+  "reset-to-earlier": {
+   "caption": "Los finales malos vuelven atrás: uno al nodo anterior y otro hasta el inicio."
+  },
+  "complete-graph": {
+   "caption": "Seis lugares, cada par unido directamente (los enlaces van en ambos sentidos).",
+   "tags": [
+    "Un mundo en el que cada lugar conecta con todos los demás"
+   ]
+  },
+  "network": {
+   "caption": "Una maraña de enlaces de un solo sentido con varios circuitos; hay muchas maneras de llegar a la mayoría de los nodos y ningún final."
+  },
+  "maze": {
+   "caption": "Pasillos con callejones sin salida (cruces) y dos bucles; una ruta llega a la salida arriba a la derecha."
+  },
+  "open-map": {
+   "caption": "Lugares unidos por caminos de doble sentido; nada impone un orden; una salida con compuerta lee el estado oculto."
+  },
+  "action-space": {
+   "caption": "Sitios (centros) en un mapa de doble sentido; cada sitio tiene su propia pequeña aventura que empieza y termina allí."
+  },
+  "plain": {
+   "caption": "Todo lo que hay en la caja está disponible desde el principio, en cualquier orden; los nodos no llevan unos a otros."
+  },
+  "tangle": {
+   "caption": "Los enlaces se cruzan por todas partes sin lógica visible; el lector no puede saber adónde lleva ningún enlace.",
+   "tags": [
+    "Maraña robótica: es la computadora, no el lector, quien elige qué enlace seguir"
+   ]
+  },
+  "neighborhood": {
+   "caption": "Tres vecindarios, cada uno reunido en torno a un punto de referencia; los puntos de referencia se enlazan entre sí."
+  },
+  "travel-graph-resource-clock": {
+   "caption": "Ciudades en un mapa y una ruta elegida en cada tramo; viajar gasta el reloj de recursos (nodo de estado), que decide si llegas a tiempo.",
+   "tags": [
+    "Elecciones de ruta que cuestan dinero, salud y tiempo",
+    "Escritura defensiva: cada lugar tiene sentido sea cual sea el orden en que llegues"
+   ]
+  },
+  "lattice-grid": {
+   "caption": "Una cuadrícula: cada paso avanza una columna a la derecha, en la misma fila o pasando a una fila vecina."
+  },
+  "combinatorial-shuffle": {
+   "caption": "La baraja reparte fragmentos al azar en la línea de lectura, que luego se lee en orden."
+  },
+  "combinatorial-matrix": {
+   "caption": "Tres columnas de partes intercambiables; cada parte enlaza con todas las partes de la columna siguiente."
+  },
+  "metroidbrainia": {
+   "caption": "Las compuertas (cuadrados cerrados) solo se abren cuando se lee el conocimiento aprendido en otro lugar (nodos k); las zonas se enlazan en ambos sentidos."
+  },
+  "quality-based-narrative": {
+   "caption": "El menú (centro) ofrece los fragmentos narrativos que permitan las cualidades; jugar uno escribe cualidades, que abren los fragmentos con compuerta (rombos), incluida la acusación que cierra el arco."
+  },
+  "salience-based": {
+   "caption": "Un suceso consulta los hechos; cada regla que coincide es candidata; la más específica (aquí r3) se dice y escribe hechos nuevos."
+  },
+  "waypoint-narrative": {
+   "caption": "Las flechas simples son la ruta del PNJ hacia el tema objetivo; las flechas de elección son el jugador que se aparta; cada desvío se corrige de vuelta hacia el objetivo."
+  },
+  "goal-pathfinding-selection": {
+   "caption": "Las flechas de selección son el camino que el planificador encontró hacia el objetivo de la especificación de historia; las flechas punteadas son alternativas que consideró.",
+   "tags": [
+    "Selección de escenas al estilo del sistema StoryAssembler"
+   ]
+  },
+  "weighted-deck": {
+   "caption": "El estado pondera la baraja; se reparte una carta a la mesa; cualquiera de las dos respuestas escribe estado y cambia el siguiente reparto."
+  },
+  "random-selection-pool": {
+   "caption": "Cada paso de la partida se llena con un sorteo al azar entre las unidades del conjunto que el estado permite en ese momento."
+  },
+  "drama-manager-beats": {
+   "caption": "Los pulsos se colocan a lo largo de un arco de tensión (la crisis arriba); el gestor dramático de abajo elige cada uno del conjunto leyendo el estado de las acciones del jugador."
+  },
+  "generative-planner": {
+   "caption": "La línea de arriba es el plan; una acción coherente (c1) vuelve sin daño; una acción excepcional (ex) lo rompe y el planificador repara una ruta nueva."
+  },
+  "emergent-simulation": {
+   "caption": "Personajes y objetos rodean el estado compartido: cada uno lo lee para decidir qué puede hacer y lo vuelve a escribir; la historia es el bucle."
+  },
+  "ai-storyteller": {
+   "caption": "El director lee el estado de la colonia y reparte sucesos del conjunto; sus alturas trazan la curva de ritmo (amenaza, descanso, amenaza mayor)."
+  },
+  "parametrized-storylets": {
+   "caption": "Una plantilla consulta la base de datos; al asociarla a personajes distintos produce instancias distintas, que vuelven a escribir en ella."
+  },
+  "database-narrative": {
+   "caption": "El buscador (centro) solo llega a los clips mediante consultas; los clips nunca se enlazan entre sí; el conjunto de vistos permite al jugador declarar que ha terminado.",
+   "tags": [
+    "Búsqueda por palabras dichas en las transcripciones",
+    "Búsqueda por palabras clave que muestra solo una parte de cada conversación"
+   ]
+  },
+  "deduction-ledger": {
+   "caption": "Las escenas abren escenas (izquierda); las deducciones llenan el registro (en caja); la compuerta las confirma solo de tres en tres.",
+   "tags": [
+    "Las respuestas solo se comprueban en grupos de tres"
+   ]
+  },
+  "cloze-deduction-board": {
+   "caption": "Explora una escena en busca de palabras y colócalas en segmentos con huecos (cajas); cuando todos los segmentos quedan fijados, se abre el caso siguiente."
+  },
+  "hidden-story": {
+   "caption": "Caja de arriba: el espacio que recorres en cualquier orden; caja de abajo: la historia pasada fija, que se descubre pieza a pieza."
+  },
+  "narrative-architecture": {
+   "caption": "Lugares en un mapa de doble sentido, cada uno con su propio pequeño relato (nodos k) que se descubre mirando alrededor."
+  },
+  "jigsaw-reconstruction": {
+   "caption": "Arriba: el orden en que lees; abajo: el orden en que ocurrieron las cosas; el lector traza la correspondencia.",
+   "tags": [
+    "La historia es fija; los enlaces solo cambian el orden en que la lees"
+   ]
+  },
+  "any-order-collection-gate": {
+   "caption": "Tres pistas en cualquier orden desde el centro, cada una escribe en el nodo de estado; la acusación solo se abre cuando están las tres."
+  },
+  "unverifiable-judgement": {
+   "caption": "Investiga desde el centro del acto hasta que se acabe el tiempo y acusa a un sospechoso; el veredicto pasa al acto siguiente.",
+   "tags": [
+    "Acusas a alguien sin pruebas, y el juego nunca confirma la verdad"
+   ]
+  },
+  "braided-plot": {
+   "caption": "Tres carriles de personajes en una misma línea temporal; las flechas de elección verticales cambian de punto de vista en el mismo momento sin cambiar los sucesos."
+  },
+  "parallel-strands-cross-links": {
+   "caption": "Dos voces se leen de izquierda a derecha; cada pasaje forma pareja con su compañero de abajo o de arriba."
+  },
+  "time-block-braid": {
+   "caption": "Tres protagonistas en una misma hora (caja izquierda); un salto desde un carril cambia otro; todos deben sobrevivir para pasar la compuerta de la hora.",
+   "tags": [
+    "La acción de un personaje puede salvar o atrapar a otro personaje"
+   ]
+  },
+  "survivor-vector-braid": {
+   "caption": "Los capítulos zigzaguean entre tres carriles de personajes; las muertes se escriben en el nodo de estado, que poda capítulos posteriores y fija el final.",
+   "tags": [
+    "Cualquier personaje principal puede salir de la historia y esta continúa",
+    "Las pequeñas elecciones tienen grandes efectos más adelante",
+    "Un diagrama de flujo tras cada capítulo muestra los caminos que tomaste y los que te perdiste"
+   ]
+  },
+  "counterpoint": {
+   "caption": "La voz de arriba y la de abajo se turnan; cada pulso responde al anterior."
+  },
+  "mirrorworld": {
+   "caption": "La línea de arriba es la historia principal; los enlaces punteados bajan a su reflejo, que sigue abajo con otra voz."
+  },
+  "rashomon": {
+   "caption": "Desde el suceso, elige qué versión escuchar; todas las versiones se reúnen y vuelven para que puedas escuchar otra."
+  },
+  "token-net-sync-barriers": {
+   "caption": "Cada jugador avanza por su propio carril; los cuadrados cerrados son escenas conjuntas que esperan a que estén las dos fichas y luego las vuelven a separar.",
+   "tags": [
+    "Una escena compartida espera a que haya un número mínimo de jugadores presentes"
+   ]
+  },
+  "matchmaking-then-braid": {
+   "caption": "Un inicio compartido, una compuerta que asigna a cada jugador un carril de rol y luego una escena conjunta.",
+   "tags": [
+    "Las primeras acciones reparten a los jugadores en roles o equipos"
+   ]
+  },
+  "parallel-split-cross-effects": {
+   "caption": "Dos carriles a la vez; las flechas entre jugadores son elecciones ocultas en un carril que cambian lo que pasa en el otro.",
+   "tags": [
+    "Las elecciones del otro jugador están ocultas para ti"
+   ]
+  },
+  "two-player-interleave": {
+   "caption": "Los pulsos rebotan entre los dos carriles; cada jugador responde a lo que el otro acaba de hacer."
+  },
+  "faust-tea-party": {
+   "caption": "A envía una invitación; si B acepta, cambian las cualidades de ambos jugadores; si B se niega, no se escribe nada."
+  },
+  "faust-ham-and-eggs": {
+   "caption": "La misma invitación que en La merienda, pero la negativa de B aun así escribe una pérdida en el nodo de estado de A.",
+   "tags": [
+    "Quien invita paga incluso cuando la invitación se rechaza"
+   ]
+  },
+  "coop-to-adversarial-fork": {
+   "caption": "Los carriles se encuentran una y otra vez en escenas conjuntas; la compuerta final es una pelea entre los jugadores, con un final para cada uno.",
+   "tags": [
+    "La historia está pensada para dos jugadores desde el principio"
+   ]
+  },
+  "asymmetric-information": {
+   "caption": "Solo A puede leer la pista de arriba y solo B la de abajo; deben hablar antes de que se abra la compuerta compartida."
+  },
+  "pass-the-pad": {
+   "caption": "Una sola columna de escenas; el mando pasa al jugador al que pertenece el personaje de esa escena."
+  },
+  "conversation-hub": {
+   "caption": "Los temas salen del menú en todas direcciones y vuelven a él; terminar un tema abre otro (rombo); una opción sale."
+  },
+  "waterfall": {
+   "caption": "Todas las flechas apuntan a la derecha: la conversación cae hacia adelante por capas, a veces se reúne y nunca vuelve."
+  },
+  "mass-effect-wheel": {
+   "caption": "Las tres opciones de tono llevan a la línea siguiente mientras suman moralidad; Investigar es un pequeño centro que vuelve; la opción con compuerta de atributo necesita la puntuación.",
+   "tags": [
+    "Las opciones amables y duras aparecen siempre en el mismo lugar",
+    "Resúmenes cortos de lo que dirá tu personaje",
+    "Un menú lateral extra para hacer preguntas",
+    "Opciones de persuasión que necesitan suficientes puntos amables o duros"
+   ]
+  },
+  "nested-hub": {
+   "caption": "El centro de la derecha es un tema del centro de la izquierda; al salir de él se vuelve al menú exterior."
+  },
+  "choice-limited-hub": {
+   "caption": "Cinco temas pero un cupo: cada elección suma al contador y, cuando se llena, la compuerta hace avanzar la conversación."
+  },
+  "exhaustible-topic-list": {
+   "caption": "o1-o3 desaparecen una vez usadas, la opción de abajo es fija y la reserva con compuerta se activa sola cuando se acaban las opciones de un solo uso.",
+   "tags": [
+    "Opciones de un solo uso que desaparecen tras usarlas",
+    "Opciones fijas que siguen disponibles",
+    "Una opción de reserva oculta que se usa cuando no queda nada más"
+   ]
+  },
+  "ask-tell-topics": {
+   "caption": "El centro del PNJ responde a palabras clave escritas (flechas de búsqueda); todo lo desconocido cae en la respuesta por defecto."
+  },
+  "threaded-quips": {
+   "caption": "Las flechas punteadas son enlaces suaves de «sigue a»; la pregunta restrictiva (cuadrado cerrado) solo permite sus propias respuestas hasta que se elige una.",
+   "tags": [
+    "Líneas de seguimiento que quedan disponibles justo después de una línea relacionada",
+    "Preguntas que hay que responder antes de seguir"
+   ]
+  },
+  "versu-social-practice": {
+   "caption": "La práctica (arriba) sugiere jugadas a cada hablante; todos escriben y leen el contexto compartido de la conversación; las infracciones actualizan las valoraciones de quienes escuchan (k).",
+   "tags": [
+    "Los personajes notan cuando alguien rompe las normas sociales, por ejemplo al interrumpir"
+   ]
+  },
+  "line-level-storylets": {
+   "caption": "Al saltar al grupo se elige una línea: las líneas con compuerta si se cumplen sus condiciones; si no, la reserva siempre verdadera de abajo.",
+   "tags": [
+    "Gana la línea con más condiciones que coinciden (relevancia)",
+    "Siempre hay una línea segura por defecto"
+   ]
+  },
+  "train-of-thought": {
+   "caption": "Mientras el jugador avanza (arriba), aprender fija el último pensamiento (k); el conjunto ofrece la línea que ese pensamiento desencadena.",
+   "tags": [
+    "Las líneas necesitan ciertos hechos, y otros hechos pueden bloquearlas"
+   ]
+  },
+  "always-available-companion": {
+   "caption": "Mientras recorre el mundo (arriba), el jugador puede abrir la radio en cualquier momento; el contexto (nodo de estado) decide qué conversación reproduce el canal.",
+   "tags": [
+    "El lugar en el que estás elige la conversación"
+   ]
+  },
+  "walk-and-talk-interrupt": {
+   "caption": "El PNJ sigue hablando a lo largo de la línea de arriba; la caja marca la ventana en la que una respuesta interrumpe, y después la conversación se reanuda."
+  },
+  "timed-choice": {
+   "caption": "Dos opciones habladas más una arista de tiempo agotado (con compuerta) hacia el silencio cuando se acaba el temporizador.",
+   "tags": [
+    "El silencio es una elección de verdad"
+   ]
+  },
+  "passive-skill-voices": {
+   "caption": "Si el nodo de habilidades supera la prueba oculta, una voz de habilidad (rombo) interviene y ofrece una opción extra; o el jugador se la guarda para sí.",
+   "tags": [
+    "Una tirada de habilidad oculta que el jugador nunca ve"
+   ]
+  },
+  "retryable-and-one-shot-checks": {
+   "caption": "Arriba: una prueba blanca cuyo fracaso vuelve atrás cuando sube el nodo de habilidades; abajo: una prueba roja que se tira una sola vez, se supere o no.",
+   "tags": [
+    "Prueba blanca: puedes volver a intentarlo más tarde",
+    "Prueba roja: un solo intento"
+   ]
+  },
+  "prioritised-event-pool": {
+   "caption": "Los requisitos filtran las conversaciones hacia el conjunto único (prioridad, se juega una vez) y el conjunto de relleno; los personajes sacan de ambos.",
+   "tags": [
+    "Las noticias importantes se juegan una vez",
+    "La charla trivial puede repetirse"
+   ]
+  },
+  "delayed-consequence-callback": {
+   "caption": "La elección se reúne enseguida, pero la bandera recordada (nodo de estado) elige más tarde qué variante de línea se juega.",
+   "tags": [
+    "Una elección recordada (bandera de recuerdo)",
+    "Puede sentirse como una gran elección con pequeños cambios"
+   ]
+  },
+  "cross-examination": {
+   "caption": "El testimonio se repite; presionar vuelve atrás; la prueba correcta en s3 lo rompe; las pruebas equivocadas cuestan salud hasta el fin del juego.",
+   "tags": [
+    "Presionar una declaración o presentar una prueba",
+    "Las pruebas equivocadas te cuestan caro"
+   ]
+  },
+  "persuasion-ladder": {
+   "caption": "Cada peldaño lee el medidor para subir; una prueba fallida cae al final de fracaso. Ninguna fuente nombra este patrón.",
+   "tags": [
+    "Cada paso pone a prueba un número de confianza o de habilidad"
+   ]
+  },
+  "emotional-state-machine": {
+   "caption": "Los estados de ánimo son los nodos; las elecciones mueven al PNJ entre ellos; solo algunos estados de ánimo llevan a un acuerdo.",
+   "tags": [
+    "Estados de ánimo que se muestran y se valoran (como en Versu)"
+   ]
+  },
+  "frame-reset-narrator": {
+   "caption": "Cada final vuelve al inicio; la memoria del narrador (nodo de estado) cambia lo que dice el inicio la próxima vez.",
+   "tags": [
+    "Un narrador que recuerda tu desobediencia"
+   ]
+  },
+  "knowledge-gated-flowchart": {
+   "caption": "Un árbol por el que puedes saltar; la rama cerrada (cuadrado cerrado) solo se abre con conocimientos reunidos al final de otras ramas.",
+   "tags": [
+    "Un mapa de escenas a las que puedes saltar (navegación por diagrama de flujo)",
+    "Pistas que pasan de una rama a otra"
+   ]
+  },
+  "locked-true-route": {
+   "caption": "Las rutas normales escriben sus finales en un nodo de estado guardado fuera de la partida; la compuerta de la ruta verdadera se abre cuando el conjunto está completo.",
+   "tags": [
+    "Los finales vistos se guardan fuera de la partida guardada"
+   ]
+  },
+  "route-chain": {
+   "caption": "Un prólogo y tres rutas; terminar la ruta 1 abre la ruta 2, y la ruta 2 abre la ruta 3.",
+   "tags": [
+    "Orden de rutas fijo",
+    "La apertura compartida es un primer paso obligatorio"
+   ]
+  },
+  "perspective-shift-ng-plus": {
+   "caption": "La partida 1 (arriba) y la 2 (abajo) cubren los mismos sucesos desde dos lados; la partida 3 continúa; el último final necesita las dos elecciones finales.",
+   "tags": [
+    "Nueva partida+: volver a jugar con un sentido nuevo",
+    "Los finales vistos se conservan"
+   ]
+  },
+  "in-fiction-memory": {
+   "caption": "Dos nodos de estado: la partida guardada (arriba) se borra al reiniciar; el nodo oculto (abajo) sobrevive y la siguiente partida lo lee.",
+   "tags": [
+    "Un reinicio completo que aun así deja huellas (True Reset)"
+   ]
+  },
+  "meta-restart": {
+   "caption": "Cada acto termina en un reinicio destructivo (flechas de bucle); los archivos en disco (nodo de estado) guardan lo ocurrido y abren el final bueno.",
+   "tags": [
+    "Memoria guardada en los archivos del juego, no en la partida guardada"
+   ]
+  },
+  "genre-shifting-acts": {
+   "caption": "Tres cajas de acto con reglas de derrota distintas (bucle, regreso libre, punto de control) dentro de un marco exterior; datos del acto 1 llegan al acto 3.",
+   "tags": [
+    "Cada parte tiene sus propias reglas para perder",
+    "Cosas de las primeras partes vuelven más tarde"
+   ]
+  },
+  "world-line-backtracking": {
+   "caption": "Los cambios mueven el medidor y abren abajo los finales de las heroínas; el final verdadero exige volver por la columna (flechas de retorno) hasta el valor correcto del medidor.",
+   "tags": [
+    "Deshacer tus cambios para llegar al final verdadero"
+   ]
+  },
+  "island-ending": {
+   "caption": "Ninguna elección lleva al final en caja; solo se encuentra hojeando el libro (flecha de búsqueda)."
+  },
+  "peripheral-interactivity": {
+   "caption": "La línea de la historia de abajo nunca cambia; la interfaz de arriba se puede visitar desde cualquier punto y siempre vuelve a donde estabas.",
+   "tags": [
+    "La historia está dentro del marco de una interfaz"
+   ]
+  },
+  "navigational-feint": {
+   "caption": "El nodo lejano se muestra desde el principio (flecha con compuerta desde a), pero solo se llega a él más tarde, desde c."
+  },
+  "missing-link": {
+   "caption": "Cada nodo de arriba enlaza hacia abajo con su pareja, excepto a3: el patrón hace sentir el enlace ausente."
+  },
+  "montage": {
+   "caption": "Tres espacios se abren juntos en una sola pantalla (caja) y avanzan uno junto a otro antes de la pantalla siguiente."
+  },
+  "holographic": {
+   "caption": "La línea de arriba es el texto de superficie; los pasajes se abren hacia abajo en capas más profundas que vuelven al mismo lugar."
+  },
+  "constructive-hypertext": {
+   "caption": "El lector (centro de abajo) escribe nodos nuevos en el grafo existente, que luego recorren otros.",
+   "tags": [
+    "Los lectores se convierten en coautores"
+   ]
+  },
+  "fractal-nested": {
+   "caption": "Un diamante grande hecho de tres diamantes pequeños. Ninguna fuente de las notas nombra esta forma."
+  },
+  "reactive-infinite-loop": {
+   "caption": "El texto gira por sí solo; datos externos (centro) lo reescriben sobre la marcha.",
+   "tags": [
+    "Un texto que se reescribe a sí mismo",
+    "Usa datos del mundo exterior"
+   ]
+  },
+  "weave": {
+   "caption": "Las opciones se abren y se reúnen de inmediato; la opción de abajo contiene su propio tejido anidado.",
+   "tags": [
+    "Siempre avanza"
+   ]
+  },
+  "questicle": {
+   "caption": "Cada fragmento de aventura sube la cualidad de progreso; los siguientes y la conclusión la leen.",
+   "tags": [
+    "Un solo contador de progreso controla toda la historia"
+   ]
+  },
+  "mark-of-cain": {
+   "caption": "Terminar la historia escribe la marca; cada fragmento de esa historia la lee y desaparece.",
+   "tags": [
+    "Una historia que solo se puede jugar una vez"
+   ]
+  },
+  "midnight-staircase": {
+   "caption": "La preparación llena el acumulador; los objetivos suben por una escalera de umbrales, y el jugador elige cuándo bajarse.",
+   "tags": [
+    "Un contador que se llena y abre recompensas mayores (acumulador)",
+    "Midnight Buffet: una variante relacionada"
+   ]
+  },
+  "grind": {
+   "caption": "Repite el fragmento de entrenamiento para subir la habilidad; la compuerta deja pasar cuando la habilidad es suficiente; si no, vuelve atrás."
+  },
+  "menace": {
+   "caption": "Los problemas se acumulan en el nodo de amenaza; al pasar el umbral, la compuerta te envía a la rueda de amenaza, que la reduce y te devuelve.",
+   "tags": [
+    "Rueda de amenaza: el lugar donde te recuperas"
+   ]
+  },
+  "wheel": {
+   "caption": "La baraja del centro reparte cartas alrededor de la rueda; cada una vuelve a la baraja hasta que se abre una salida.",
+   "tags": [
+    "Rueda de viaje: un viaje contado como una baraja de sucesos"
+   ]
+  },
+  "square-set-piece": {
+   "caption": "Un recorrido fijo corto enmarcado como un solo bloque en el gráfico de ritmo."
+  },
+  "knobbly-square": {
+   "caption": "Dentro de un bloque, las acciones vuelven al fragmento hasta que el jugador decide irse.",
+   "tags": [
+    "Prepararse antes de salir (escena de equipamiento)"
+   ]
+  },
+  "rhombus-aftermath": {
+   "caption": "Los pasos se acortan y suben más rápido hacia el momento de suspenso."
+  },
+  "cost-element": {
+   "caption": "Consigue el recurso en otro lugar para pasar la compuerta de costo; pagar mucho o poco escribe las probabilidades que lee el enfrentamiento posterior.",
+   "tags": [
+    "Elección ligada al costo: paga más ahora para tener mejores probabilidades después",
+    "Un encargo que te frena a propósito"
+   ]
+  },
+  "simple-faust": {
+   "caption": "Aceptar la oferta escribe tanto el precio como el premio; rechazarla no cambia nada."
+  },
+  "fires-in-the-desert": {
+   "caption": "Fuegos aislados sin caminos entre ellos; solo las cualidades de control del centro los unen.",
+   "tags": [
+    "El jugador elige el orden"
+   ]
+  },
+  "phasing": {
+   "caption": "Cada caja de capítulo abre todos sus nodos a la vez; su desencadenante (cuadrado cerrado) cierra la caja y abre la siguiente."
+  },
+  "locking-unlocking": {
+   "caption": "Leer a abre c (flecha con compuerta); leer b escribe un cierre sobre x."
+  },
+  "gating": {
+   "caption": "Dos hilos; la compuerta del hilo 1 solo se abre cuando el lector ha visitado la escena marcada del hilo 2.",
+   "tags": [
+    "Une dos hilos paralelos",
+    "Mantiene las tramas al mismo paso"
+   ]
+  },
+  "concurrent-nodes": {
+   "caption": "Los tres nodos de la caja están abiertos a la vez; léelos en cualquier orden antes de seguir."
+  },
+  "alternative-nodes": {
+   "caption": "Tres versiones del mismo momento (caja); la condición muestra exactamente una de ellas y luego la historia sigue.",
+   "tags": [
+    "Lo elige el contexto, no el lector",
+    "Solo se ve una versión"
+   ]
+  },
+  "parallel-threads": {
+   "caption": "Dos hilos independientes, desfasados en el tiempo; el lector los intercala como quiera."
+  },
+  "flashback-uncommon-pattern": {
+   "caption": "Cuatro nodos (tras la entrada) y cuatro relaciones de cierre (flechas con compuerta); las conexiones exactas son ilustrativas.",
+   "tags": [
+    "Un patrón poco común: propio de una sola obra",
+    "Se usa una y otra vez dentro de esa obra"
+   ]
+  },
+  "trail": {
+   "caption": "Un sendero (línea continua) zigzaguea por una colección más grande; otros elementos (x) quedan a su lado, accesibles pero fuera del camino."
+  },
+  "conditional-link": {
+   "caption": "El enlace (rombo) comprueba lo que se visitó antes y envía al lector a un destino o al otro.",
+   "tags": [
+    "Si pasa esto, entonces aquello"
+   ]
+  },
+  "nested-frame-tale": {
+   "caption": "El marco se detiene para un relato; el relato se detiene para un relato interior. Cada uno vuelve al punto donde se detuvo.",
+   "tags": [
+    "marco",
+    "anidamiento",
+    "regreso"
+   ]
+  },
+  "argument-by-story": {
+   "caption": "Elige una historia para contar en la disputa. Cada historia mueve la opinión del oyente. Cuenta otra o deja que el oyente decida.",
+   "tags": [
+    "persuasión",
+    "precedente",
+    "diálogo"
+   ]
+  },
+  "story-duel-countdown": {
+   "caption": "El bando A y el bando B se responden con historias. Un contador baja y, al llegar a cero, el veredicto lee quién convenció al juez.",
+   "tags": [
+    "dos jugadores",
+    "competencia",
+    "cuenta atrás"
+   ]
+  },
+  "present-past-connection": {
+   "caption": "Un suceso presente lleva a una historia del pasado. La conexión hace corresponder personas del pasado con personas del presente, así que ambas se releen.",
+   "tags": [
+    "recuerdo",
+    "revelación",
+    "marco"
+   ]
+  },
+  "link-and-shift-chain": {
+   "caption": "Líneas de flujo: cada escena se enlaza con la anterior. Líneas de compuerta: cada escena debe alejarse de la de dos pasos atrás. La siguiente escena se elige entre propuestas.",
+   "tags": [
+    "secuencia",
+    "procedimental",
+    "escritura colectiva"
+   ]
+  },
+  "open-question-ending": {
+   "caption": "Una historia fija termina en una pregunta. Los jugadores debaten y eligen un veredicto. Ningún veredicto se marca como correcto.",
+   "tags": [
+    "final",
+    "discusión",
+    "aula"
+   ]
+  },
+  "responder-line": {
+   "caption": "El narrador dice una línea; el respondedor le contesta; el narrador sigue. El respondedor marca el ritmo, no la trama.",
+   "tags": [
+    "dos jugadores",
+    "ritmo",
+    "llamada y respuesta"
+   ]
+  },
+  "canon-preserving-side-story": {
+   "caption": "La historia lateral sale de la historia conocida, se ramifica libremente y debe pasar una comprobación del canon antes de reunirse en el siguiente suceso conocido.",
+   "tags": [
+    "ampliación",
+    "obra de fans",
+    "resultado fijo"
+   ]
+  },
+  "sponsor-chosen-episode": {
+   "caption": "Antes de jugar, el anfitrión elige un episodio del repertorio. Se juega hasta el final. En la siguiente sesión, otra elección.",
+   "tags": [
+    "episodios",
+    "sesiones",
+    "selección"
+   ]
+  },
+  "three-prompt-story": {
+   "caption": "El público propone tres consignas. Cada parte de la historia usa una. El final solo se abre cuando se han usado las tres.",
+   "tags": [
+    "improvisación",
+    "consignas",
+    "volver a jugar"
+   ]
+  },
+  "paired-editions": {
+   "caption": "Los dos ejemplares comparten casi todo el texto. Un pasaje es distinto. Solo comparando ven los lectores el conjunto.",
+   "tags": [
+    "dos jugadores",
+    "secreto",
+    "comparación"
+   ]
+  },
+  "two-reading-orders": {
+   "caption": "El orden A va recto por arriba y termina. El orden B empieza con un capítulo extra, va y viene entre las dos filas y termina en un bucle.",
+   "tags": [
+    "orden de lectura",
+    "volver a jugar",
+    "impreso"
+   ]
+  },
+  "four-beat-turn": {
+   "caption": "Una unidad de cuatro tiempos sacada de un conjunto. El tercer tiempo gira hacia un lado; aquí el jugador elige qué giro. Luego la unidad vuelve al conjunto.",
+   "tags": [
+    "plantilla",
+    "fragmento narrativo",
+    "forma breve"
+   ]
+  },
+  "relay-story": {
+   "caption": "Cada escritor añade una parte y pasa el texto escrito hasta entonces. Nadie comparte un plan.",
+   "tags": [
+    "escritura colectiva",
+    "multijugador",
+    "sin plan"
+   ]
+  }
+ },
+ "works": {
+  "hades": {
+   "caption": "Cada partida sale de la Casa. La muerte devuelve al protagonista, y allí se elige una conversación de un conjunto que lee tus vínculos.",
+   "role:roguelite-narrative-loop": "La muerte devuelve al protagonista a la Casa de Hades, y cada regreso trae conversaciones nuevas, así que fracasar en una partida también hace avanzar la historia.",
+   "role:prioritised-event-pool": "Cada personaje tiene un conjunto de conversaciones posibles; el juego elige una cuyas condiciones se cumplen, así que los jugadores encuentran las escenas en órdenes distintos.",
+   "role:loop-and-grow": "El mismo bucle se repite, pero los vínculos que crecen con los personajes abren escenas y misiones nuevas en pasadas posteriores."
+  },
+  "fallen-london": {
+   "caption": "Los fragmentos narrativos escriben y leen cualidades. Una amenaza alta te envía a una zona lateral. Una minimisión es una cadena bloqueada por una sola cualidad de progreso.",
+   "role:quality-based-narrative": "Los fragmentos narrativos se abren cuando las cualidades del jugador alcanzan ciertos valores, así que cada jugador construye su propia cadena de sucesos.",
+   "role:questicle": "Las historias más largas son series de fragmentos narrativos controladas por una sola cualidad de progreso que avanza del principio al final.",
+   "role:menace": "El fracaso sube cualidades de amenaza como Heridas o Escándalo; si una sube demasiado, el jugador va a una zona lateral hasta que vuelva a bajar.",
+   "role:grind": "Algunas metas obligan al jugador a repetir fragmentos de preparación para acumular una cualidad antes de que se abra el gran momento."
+  },
+  "80-days": {
+   "caption": "Las rutas son elecciones entre ciudades. Cada tramo gasta días y dinero. Dentro de cada ciudad, el texto es un pequeño tejido.",
+   "role:travel-graph-resource-clock": "Las ciudades son puntos en un mapa y las rutas cuestan días y dinero, así que el reloj decide qué caminos son posibles.",
+   "role:quest": "Muchas rutas se dividen y se reúnen por todo el mundo, pero todas apuntan a la misma meta: volver a Londres.",
+   "role:weave": "Dentro de cada ciudad, las escenas están escritas en ink, donde las opciones dividen el texto y las reuniones lo vuelven a juntar."
+  },
+  "her-story": {
+   "caption": "Las búsquedas sacan clips de un conjunto. Lo que aprendes te da palabras nuevas que buscar, hasta que decides que ya sabes bastante.",
+   "role:database-narrative": "No hay enlaces entre los clips; el jugador solo llega a ellos buscando palabras en sus transcripciones.",
+   "role:jigsaw-reconstruction": "Los clips aparecen desordenados, y el jugador debe ordenarlos en una línea temporal para entender lo que pasó.",
+   "role:hidden-story": "Los sucesos pasados son fijos; el jugador no puede cambiarlos, solo descubrirlos."
+  },
+  "outer-wilds": {
+   "caption": "Cada visita termina en la supernova y el bucle vuelve a empezar. Solo el diario de la nave conserva lo que aprendiste, y abre el camino final.",
+   "role:knowledge-gated-time-loop": "Cada bucle reinicia el mundo, y el camino al final solo se abre cuando el jugador sabe lo suficiente para actuar en un solo bucle.",
+   "role:metroidbrainia": "En lugar de herramientas o poderes nuevos, el conocimiento es la llave que abre lugares nuevos.",
+   "role:hidden-story": "La historia de un pueblo antiguo yace en ruinas por los planetas, y el jugador la lee en cualquier orden."
+  },
+  "disco-elysium": {
+   "caption": "Una voz de habilidad interviene solo si tu habilidad es lo bastante alta. Las pruebas blancas se pueden reintentar más tarde; las rojas ocurren una vez.",
+   "role:passive-skill-voices": "Si una habilidad es lo bastante alta, su voz se une a la conversación sin que el jugador haga nada y puede añadir respuestas nuevas.",
+   "role:retryable-and-one-shot-checks": "Las pruebas blancas se pueden reintentar cuando mejora la habilidad; las rojas solo dan una tirada.",
+   "role:open-map": "El jugador camina libremente por el distrito y elige qué pistas y qué personas seguir."
+  },
+  "428-shibuya-scramble": {
+   "caption": "Se muestran tres de las cinco historias. Un salto desde A desbloquea a B. Una elección equivocada lleva a un final malo. La hora siguiente solo se abre cuando todos están a salvo.",
+   "role:time-block-braid": "La hora siguiente solo se abre cuando las cinco personas llegan al final de la hora actual.",
+   "role:deadly-gauntlet": "Muchas elecciones llevan a finales malos que detienen una historia hasta que el jugador vuelve atrás y elige otra cosa.",
+   "role:parallel-threads": "Cinco historias separadas avanzan una junto a otra, y el jugador salta entre ellas mediante nombres marcados en el texto."
+  },
+  "mass-effect-2": {
+   "caption": "Los radios que salen de la nave se pueden hacer en cualquier orden. Cada uno escribe una bandera, y la misión final las lee para decidir quién vive.",
+   "role:hub-and-spoke": "La nave es el centro, y las misiones de reclutamiento y de lealtad son radios que el jugador puede hacer en muchos órdenes.",
+   "role:hub-final-exam": "La misión final comprueba las mejoras de la nave, la lealtad y las tareas asignadas a cada miembro del equipo, persona por persona.",
+   "role:mass-effect-wheel": "Las conversaciones usan una rueda en la que la posición de cada respuesta indica su tono."
+  },
+  "detroit-become-human": {
+   "caption": "Los capítulos pasan de un carril a otro entre tres. Cada uno escribe quién sigue vivo, y los capítulos posteriores y los finales lo leen.",
+   "role:survivor-vector-braid": "Los capítulos rotan entre tres protagonistas, y el final depende de quién sigue vivo y de lo que ha hecho cada uno.",
+   "role:branch-and-bottleneck": "Cada capítulo se ramifica por dentro y luego la historia se reúne de nuevo en el siguiente capítulo fijo.",
+   "role:reset-to-earlier": "El jugador puede rebobinar a ciertos puntos de un capítulo y probar otro camino."
+  },
+  "depression-quest": {
+   "caption": "El nivel de depresión bloquea algunas opciones, que siguen visibles pero tachadas. Las escenas se reúnen en el día siguiente, y las elecciones posteriores llevan a varios finales.",
+   "role:gating": "Un nivel de depresión que se muestra bajo cada escena decide qué elecciones están abiertas y cuáles aparecen tachadas.",
+   "role:branch-and-bottleneck": "Las escenas diarias se ramifican y luego pasan a la siguiente etapa compartida de la vida del personaje, mientras el estado lleva los efectos hacia uno de varios finales."
+  },
+  "a-way-out": {
+   "caption": "Los dos jugadores deben ponerse de acuerdo en el plan de Leo o el de Vincent, y los caminos se reúnen. La pelea final divide el final según cuál de los dos sobrevive.",
+   "role:coop-to-adversarial-fork": "Todo el juego es cooperativo, pero la escena final enfrenta a los dos jugadores, y el ganador decide el epílogo.",
+   "role:split-join": "En una votación, la historia se divide entre el plan de Leo y el de Vincent, y ambos planes llevan de vuelta al mismo lugar."
+  },
+  "rayuela-hopscotch": {
+   "caption": "Arriba: lee los capítulos 1 a 56 y detente. Segunda lectura: empieza en el 73 y entra y sale de los capítulos prescindibles hasta que el 58 y el 131 se señalan mutuamente.",
+   "role:linear-sequence": "La primera manera de leer es una cadena simple del capítulo 1 al capítulo 56.",
+   "role:string-of-pearls": "La segunda manera inserta capítulos prescindibles entre los principales como visitas laterales que añaden profundidad pero dejan la trama igual.",
+   "role:douglas-cycle": "El camino a saltos termina en un bucle entre los capítulos 58 y 131 que nunca se resuelve, y que funciona como final del libro."
+  },
+  "garden-of-forking-paths": {
+   "caption": "Arriba: el cuento mismo, una sola línea. Abajo: la novela que describe, donde cada suceso se divide en todos sus futuros.",
+   "role:linear-sequence": "La confesión del espía avanza en una sola línea fija, desde su huida hasta el asesinato y su arresto.",
+   "role:time-cave": "La novela imaginada dentro del cuento no elige un solo resultado; cada suceso se divide en varios futuros que nunca se reúnen."
+  },
+  "one-thousand-and-one-nights": {
+   "caption": "El marco se repite noche tras noche. Cada noche se abre un relato, y algunos relatos abren otros relatos dentro de ellos.",
+   "role:anthology-hub": "Cada noche vuelve al mismo marco, y desde allí empieza y termina un relato nuevo y completo.",
+   "role:fractal-nested": "Hay relatos dentro de relatos, a veces con varios niveles de profundidad, cada uno con su propio narrador."
+  },
+  "the-invisible-guardian": {
+   "caption": "Una elección con tiempo límite puede terminar la historia; entonces el jugador rebobina a un capítulo anterior. Las elecciones cambian la posición del protagonista, y la segunda parte termina de cuatro maneras.",
+   "role:timed-choice": "Las decisiones clave congelan la escena y dan al jugador unos diez segundos para elegir.",
+   "role:deadly-gauntlet": "Algunas elecciones terminan la historia de inmediato con un fin del juego, lo que poda la línea principal.",
+   "role:reset-to-earlier": "Tras un final temprano, el jugador vuelve a un capítulo anterior y toma otras decisiones.",
+   "role:final-choice-fork": "La segunda parte, publicada más tarde, lleva a cuatro finales posibles."
+  },
+  "coffee-talk": {
+   "caption": "Las noches siguen un orden fijo. Cada bebida acertada hace que un cliente se abra, y esos hilos deciden a qué final llegas.",
+   "role:vignette-structure": "El juego se divide en 14 noches, cada una una escena corta, y el orden de las noches es fijo.",
+   "role:parallel-threads": "Varios clientes tienen cada uno su propia historia, y sus visitas se mezclan a lo largo de las noches.",
+   "role:gating": "Servir la bebida que necesita un cliente abre más de su historia; equivocarse en noches clave cierra su mejor final."
+  }
+ },
+ "traditions": {
+  "thousand-and-one-nights": {
+   "caption": "Cada noche empieza un relato que se detiene al amanecer, sin terminar. La noche siguiente lo termina. Algunos relatos abren otro relato y luego vuelven."
+  },
+  "panchatantra": {
+   "caption": "Un marco de enseñanza contiene cinco libros. Dentro de un libro, un personaje argumenta contando un relato, que puede contener otro relato, y luego el argumento sigue."
+  },
+  "book-of-sindibad": {
+   "caption": "Cada día la acusadora cuenta un relato y un sabio responde con otro. Los días se agotan hasta que el príncipe puede hablar."
+  },
+  "kishotenketsu": {
+   "caption": "Cuatro tiempos en línea. El tercer tiempo (ten) gira hacia un lado, y el final se lee a su nueva luz."
+  },
+  "renku": {
+   "caption": "Líneas continuas: cada verso se enlaza con el anterior. Líneas de compuerta: cada verso debe alejarse del de dos pasos atrás. Un guía elige entre los versos propuestos."
+  },
+  "chain-novel": {
+   "caption": "Cada autor añade una parte y pasa el texto escrito hasta entonces. Nadie ve un plan para el final."
+  },
+  "dilemma-tales": {
+   "caption": "Una sola línea de historia termina en una pregunta. Los oyentes discuten, y cada opinión es una salida. Ninguna es la correcta."
+  },
+  "pingshu": {
+   "caption": "Una novela larga contada en muchas sesiones. El narrador se aparta para comentar y luego sigue."
+  },
+  "rakugo-sandaibanashi": {
+   "caption": "Tras la apertura, la historia principal debe usar los tres temas del público antes del remate."
+  },
+  "cordel-pelejas": {
+   "caption": "Dos poetas se responden verso a verso. El duelo se imprime después como folleto."
+  },
+  "rayuela": {
+   "caption": "Arriba: la primera lectura, capítulos 1 a 56. Abajo: la lectura a saltos, que empieza en el 73, salta por el libro y termina en un bucle entre el 58 y el 131."
+  },
+  "dictionary-of-the-khazars": {
+   "caption": "Tres libros se remiten entre sí y cuentan el mismo debate. Dos ediciones difieren en un pasaje."
+  },
+  "garden-of-forking-paths": {
+   "caption": "Se toman todas las bifurcaciones a la vez, así que todas las ramas existen juntas. Las líneas son flujos, no elecciones."
+  },
+  "maqama": {
+   "caption": "El narrador se encuentra con el mismo pícaro en cada episodio. Cada episodio es completo."
+  }
+ },
+ "scenes": {
+  "russian-if": {
+   "work:Возвращение квантового кота (Returning the Quantum Cat), P. Kosyh": "Un juego de INSTEAD que figura en el IF Archive; no se encontró ninguna descripción de su estructura.",
+   "term:интерактивная литература": "literatura interactiva; el nombre propio de la comunidad, como en el concurso KRIL",
+   "term:текстовые игры": "juegos de texto",
+   "term:текстовые приключенческие игры": "aventuras de texto"
+  },
+  "chinese-if": {
+   "work:隐形守护者 (The Invisible Guardian)": "Una nueva versión con actores reales de un juego de Orange Light. Las guías mencionan más de cien líneas argumentales ramificadas, muchos finales de capítulo y tres finales principales.",
+   "work:《完蛋！我被美女包围了！》 (2023)": "Un juego en primera persona con actores reales y seis intereses amorosos; las elecciones de diálogo abren distintas ramas y finales.",
+   "work:《清宫计》": "El éxito de intriga palaciega que orientó a Orange Light hacia un público femenino; no se encontraron detalles de su estructura.",
+   "term:互动小说": "ficción interactiva (la descripción que usa Orange Light)",
+   "term:互动影游": "película-juego interactiva",
+   "term:分支剧情": "líneas argumentales ramificadas",
+   "term:结局": "final",
+   "term:世界线": "línea de mundo; se usa en las guías para una ruta de The Invisible Guardian",
+   "term:真结局 / TE": "final verdadero",
+   "term:好感度": "nivel de afecto",
+   "term:存档": "partida guardada; Orange Light vende ranuras de guardado",
+   "term:共通线": "ruta común (probable, pero no confirmado en una página con fuentes)",
+   "term:个人线": "ruta individual (probable, pero no confirmado en una página con fuentes)"
+  },
+  "japanese-if": {
+   "work:弟切草 (Otogirisō, 1992)": "Cada vez que se vuelve a jugar aparecen elecciones nuevas. Tras los 10 finales, el marcapáginas se vuelve rosa.",
+   "work:かまいたちの夜 (Kamaitachi no Yoru, 1994)": "Un misterio en un lugar aislado por la nieve, con muchas ramas y muchos finales malos; el jugador escribe el nombre del culpable.",
+   "work:428 〜封鎖された渋谷で〜 (2008)": "Cinco historias avanzan una junto a otra, unidas por un sistema de «JUMP» entre personajes.",
+   "work:火吹山の魔法使い (The Warlock of Firetop Mountain, 1982 Japanese edition)": "Inició la serie Fighting Fantasy en Shakai Shisōsha.",
+   "term:ノベルゲーム": "juego de novela; el término general",
+   "term:サウンドノベル": "novela sonora (marca registrada de Chunsoft)",
+   "term:ビジュアルノベル": "novela visual",
+   "term:選択肢": "elecciones",
+   "term:分岐": "ramificación",
+   "term:共通ルート": "ruta común, compartida antes de la división",
+   "term:個別ルート": "ruta individual, después de la división",
+   "term:フラグ": "bandera; registra qué ruta se abre",
+   "term:周回": "volver a jugar una partida",
+   "term:ゲームブック": "librojuego",
+   "term:トゥルーエンド": "final verdadero (habitual, pero no confirmado en una página con fuentes)",
+   "term:フローチャート": "diagrama de flujo (habitual, pero no confirmado en una página con fuentes)",
+   "term:ザッピング": "zapping, cambiar entre las historias de los personajes (habitual, pero no confirmado en una página con fuentes)"
+  },
+  "korean-if": {
+   "work:수상한 메신저 (Mystic Messenger, Cheritz, 2016)": "Rutas de personajes (las fuentes dicen 6 o 7) contadas mediante salas de chat que se abren a horas del mundo real.",
+   "work:Lovelife: 로맨스 연애 스토리": "Una aplicación de novela visual con varios finales.",
+   "work:러브 어페어즈 (Love Affairs)": "Una aplicación de romance otome con historias nuevas cada semana.",
+   "term:인터랙티브 스토리": "historia interactiva",
+   "term:선택형 스토리": "historia de elecciones",
+   "term:스토리 게임": "juego de historia",
+   "term:멀티엔딩": "varios finales",
+   "term:비주얼 노블": "novela visual",
+   "term:공통 루트 / 개별 루트": "ruta común / ruta individual (no se encontró en una página con fuentes)"
+  },
+  "spanish-if": {
+   "work:Ofrenda a la Pincoya (Incanus)": "Mejor historia en los Premios Hispanos 2008; parece inspirarse en el folclore chilote (de Chile). No se encontraron detalles de su estructura.",
+   "work:Gamer viejo (Strollersoft)": "Ganó la votación de la comunidad a la mejor historia interactiva en los premios CAAD de 2024.",
+   "term:aventura conversacional": "aventura de texto con analizador (término de la comunidad)",
+   "term:ficción interactiva": "ficción interactiva",
+   "term:relato interactivo": "historia interactiva",
+   "term:librojuego": "gamebook en inglés (término propuesto por la Fundéu)",
+   "term:elige tu propia aventura": "choose your own adventure en inglés"
+  },
+  "french-if": {
+   "work:Le comte et la communiste (deBeauharnais)": "Ganador del concurso de 2025; un juego con analizador hecho en Inform 7. No se encontraron detalles de su estructura.",
+   "term:fiction interactive": "ficción interactiva"
+  },
+  "german-if": {
+   "work:Staub (IkeC)": "Ganador del Grand Prix 2024; juego con analizador.",
+   "work:Gefeuert (Olaf Nowacki)": "Ganador del Grand Prix 2025; juego con analizador.",
+   "term:Textadventure": "aventura de texto"
+  },
+  "italian-if": {
+   "work:Samurai Kan (Pierdomenico Baccalario, EL, 2025)": "Un librogame nuevo de la editorial que dio nombre a la forma.",
+   "term:librogame": "librojuego (originalmente el nombre de una colección)",
+   "term:avventura testuale": "aventura de texto"
+  },
+  "polish-gamebooks": {
+   "work:Kosmolot Podróżnik (Starship Traveller), 1985": "Reeditado en la revista mensual Fikcje; el librojuego que abrió el camino en Polonia.",
+   "term:gra paragrafowa / paragrafówka": "librojuego (literalmente, «juego de párrafos»)",
+   "term:gra książkowa": "librojuego (literalmente, «juego de libro»)",
+   "term:fantasolo": "nombre polaco temprano de los librojuegos",
+   "term:paragraf": "sección numerada de un librojuego"
+  },
+  "brazilian-if": {
+   "work:O que fazer?": "Un juego de Twine hecho para la Game Jam Antifascista.",
+   "term:jogo de texto": "juego de texto (etiqueta de itch.io)",
+   "term:ficção interativa": "ficción interactiva"
+  },
+  "indonesian-filipino": {
+   "work:Coffee Talk (Toge Productions, Indonesia)": "Consiste sobre todo en leer diálogos, interrumpidos por un minijuego de preparar bebidas.",
+   "work:Until Then (Polychroma Games, Philippines)": "Se inspira en la infancia de sus creadores en Filipinas y mezcla tagalo e inglés.",
+   "work:Memorya": "Una pequeña novela visual en filipino hecha con Ren'Py."
+  },
+  "indian-languages": {
+   "work:Ajana Path": "Un juego de terror corto en bengalí hecho en Twine.",
+   "work:This is a Story of a Girl (Suditi Sircar)": "Basado en la Shakchunni, un fantasma bengalí; en desarrollo.",
+   "work:Venba (Visai Games, 2023)": "Sobre una familia tamil en Canadá; en inglés y casi todo lineal, sin ramificaciones.",
+   "term:शाखा (shākhā)": "rama (traducción literal)",
+   "term:विकल्प (vikalp)": "elección (traducción literal)",
+   "term:अंत (ant)": "final (traducción literal)",
+   "term:चक्र (chakra)": "bucle o ciclo (traducción literal)",
+   "term:শাখা (shākhā)": "rama, en bengalí (traducción literal)",
+   "term:বিকল্প (bikalpa)": "elección, en bengalí (traducción literal)",
+   "term:পথ (path)": "ruta, en bengalí (traducción literal)"
+  },
+  "arabic-if": {
+   "work:لــصّ الــرحيق (Nectar Thief, Arabic edition)": "Un breve juego de escritura para la web.",
+   "work:The Dragon and the Djinn (Athar Fikry, Egypt, 2022)": "Una historia de Choice of Games de 710.000 palabras; el capítulo 2 empieza en uno de cuatro lugares, y una elección central tiene tres caminos."
+  }
+ }
+}
