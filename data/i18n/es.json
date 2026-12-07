@@ -1508,11 +1508,6 @@
    "short": "Un trozo de historia que el jugador encuentra en un momento dado, como una escena, un pasaje, una línea de diálogo o una carta.",
    "long": "La unidad es la primera de las cinco partes. Puede ser una página de un librojuego, un pasaje en Twine, una línea de diálogo o un fragmento narrativo. Piensa en una unidad como una ficha dentro de una caja de fichas. Las otras cuatro partes deciden cómo se conectan las fichas y cuándo aparece cada una."
   },
-  "scene": {
-   "term": "Escena",
-   "short": "Una unidad de historia situada en un lugar y un momento, que a menudo se usa como unidad en juegos y novelas visuales.",
-   "long": "Muchos autores planifican su obra escena por escena. Una escena puede contener muchas líneas y pequeñas elecciones, pero en un diagrama suele ser una sola caja. Por ejemplo, «la familia cena y discute» puede ser una escena."
-  },
   "passage": {
    "term": "Pasaje",
    "short": "Un bloque de texto que se muestra de una vez; el nombre habitual de una unidad en Twine y otras herramientas de hipertexto.",
@@ -1533,25 +1528,10 @@
    "short": "Una línea o flecha entre dos nodos de un mapa de la historia; el dibujo de un enlace.",
    "long": "Arista es la palabra que se usa al dibujar grafos para referirse a un enlace. Una flecha del nodo A al nodo B significa que la historia puede pasar de A a B. En este sitio, las aristas son de distintos tipos, como elección, flujo y retorno, y cada tipo se dibuja de otra manera."
   },
-  "choice": {
-   "term": "Elección",
-   "short": "Un momento en el que el jugador elige una de varias opciones, y esa elección decide o matiza lo que viene después.",
-   "long": "La elección es el tipo de enlace más común en la ficción interactiva. Algunas elecciones cambian qué unidad viene después. Otras solo cambian cómo habla un personaje o lo que se recuerda. Por ejemplo, «Abrir la puerta» y «Alejarse» llevan a escenas distintas, pero «Sonreír» y «Fruncir el ceño» pueden llevar a la misma escena."
-  },
   "gate": {
    "term": "Compuerta",
    "short": "Una regla que mantiene cerrado un enlace o una unidad hasta que algo se cumple; la tercera de las cinco partes.",
    "long": "Una compuerta comprueba una condición antes de dejar pasar al jugador. La condición puede ser una bandera, un número, un lugar o algo que el jugador ha aprendido. Piensa en una puerta que solo se abre si llevas la llave correcta. Con las compuertas, muchas formas controlan el orden sin enlaces fijos."
-  },
-  "lock": {
-   "term": "Cerradura",
-   "short": "Una compuerta que mantiene cerrada una unidad hasta que el jugador ha leído o hecho antes otra unidad; leer también puede cerrar otras unidades.",
-   "long": "En la investigación sobre hipertexto, «bloquear» significa que una unidad solo se abre después de leer otra. Una cerradura también puede funcionar al revés: leer una unidad puede cerrar otras para siempre. Por ejemplo, después de leer la carta, se abre la escena «preguntar por la carta» y se cierra «encontrar la carta»."
-  },
-  "condition": {
-   "term": "Condición (precondición)",
-   "short": "La prueba que hace una compuerta, como «el jugador tiene la llave» o «la confianza es mayor que 3».",
-   "long": "Una condición es una pregunta de sí o no sobre el estado actual. Cuando la respuesta es sí, la compuerta se abre. En los sistemas de fragmentos narrativos, cada fragmento indica sus precondiciones, y solo se pueden elegir los fragmentos cuyas condiciones se cumplen. Por ejemplo: «mostrar esta escena solo si es de noche y la tienda está cerrada»."
   },
   "state": {
    "term": "Estado",
@@ -1583,150 +1563,20 @@
    "short": "Quién o qué decide qué unidad viene después: el jugador, el azar, una regla o un sistema; la quinta de las cinco partes.",
    "long": "En un árbol simple, el selector es el jugador: hace clic en un enlace. En un juego de fragmentos narrativos, el sistema puede elegir por él: al azar, por el mejor encaje o según un plan. Cambiar el selector cambia por completo la sensación de una historia. El eje «Quién decide el siguiente nodo» enumera los tipos de selector."
   },
-  "effect": {
-   "term": "Efecto",
-   "short": "Lo que una unidad cambia en el estado cuando se juega, como añadir un objeto o subir un número.",
-   "long": "Las unidades no solo muestran texto. También escriben en el estado. Un fragmento narrativo podría decir: al jugarlo, suma 1 a Sospecha y quita la carta. Con los efectos, una unidad deja una marca que una compuerta posterior puede leer."
-  },
   "trigger": {
    "term": "Desencadenante",
    "short": "Un suceso que hace que el sistema busque contenido nuevo, como entrar en una habitación, que termine un temporizador o que acabe una línea.",
    "long": "Algunos sistemas no esperan un clic. Algo pasa en el mundo, y ese suceso inicia la búsqueda de la unidad adecuada que jugar. Por ejemplo, cuando el jugador toma una foto, el acompañante hace un comentario sobre ella."
-  },
-  "player-character": {
-   "term": "Protagonista (personaje jugador)",
-   "short": "El personaje principal cuyas acciones controla o elige el jugador.",
-   "long": "En la mayor parte de la ficción interactiva, el jugador dirige a un protagonista. Algunas formas dan al jugador varios protagonistas entre los que cambiar. El protagonista no siempre es igual al jugador: un personaje puede olvidar cosas que el jugador recuerda."
   },
   "npc": {
    "term": "PNJ (personaje no jugador)",
    "short": "Cualquier personaje de la historia que el jugador no controla.",
    "long": "PNJ significa personaje no jugador (en inglés, NPC). Los tenderos, los amigos y los enemigos suelen ser PNJ. Muchas formas de diálogo describen cómo habla el jugador con los PNJ y cómo eligen los PNJ qué decir."
   },
-  "shape": {
-   "term": "Forma (patrón)",
-   "short": "Una manera con nombre de organizar las partes de una historia; cada ficha de este sitio describe una forma.",
-   "long": "Una forma es un patrón que escritores o investigadores han observado y nombrado. La guía recoge 170. Algunas son estructuras de juego completas y otras son piezas pequeñas que se usan dentro de otras más grandes. Muchas formas tienen varios nombres, porque distintas comunidades las descubrieron por separado."
-  },
-  "card": {
-   "term": "Ficha",
-   "short": "La caja de este sitio que describe una forma: su diagrama, una frase sencilla, el costo, una historia de ejemplo, otros nombres y la evidencia.",
-   "long": "Cada forma tiene una ficha. La ficha empieza con un pequeño diagrama y una frase sencilla. Debajo encuentras lo que cuesta la forma, una historia de ejemplo corta, otros nombres y una insignia de evidencia. La página «Empieza aquí» explica paso a paso cómo leer una ficha."
-  },
-  "card-diagram": {
-   "term": "Diagrama de la ficha",
-   "short": "El pequeño dibujo de cada ficha que muestra la forma como nodos unidos por aristas.",
-   "long": "Cada diagrama se dibuja sobre la misma cuadrícula pequeña, para que puedas comparar formas una junto a otra. Empieza en el nodo de inicio y sigue las flechas. Cada tipo de nodo y de arista tiene su propio aspecto, y este glosario los nombra todos. Las cajas de color detrás de algunos nodos marcan grupos, como un acto, un conjunto o el carril de un jugador."
-  },
-  "group-box": {
-   "term": "Caja de grupo",
-   "short": "Una caja sombreada detrás de algunos nodos de un diagrama que los marca como un solo grupo: un acto, un bucle, un conjunto o el carril de un jugador.",
-   "long": "Algunos diagramas ponen una caja alrededor de varios nodos. La caja muestra que esos nodos van juntos. Una caja de «acto» es una parte del juego. Una caja de «bucle» es la parte que se repite, una caja de «conjunto» contiene cartas entre las que elige un selector, y las cajas del jugador A y del jugador B muestran el carril propio de cada jugador."
-  },
-  "plain-sentence": {
-   "term": "Frase sencilla",
-   "short": "El resumen de una frase en la parte superior de cada ficha que dice qué es la forma con palabras de todos los días.",
-   "long": "Si lees solo una línea de una ficha, lee esta. Te dice lo que encuentra el jugador, sin palabras técnicas. Por ejemplo, la frase sencilla de Secuencia lineal dice que las escenas llegan una tras otra sin que se pueda elegir el recorrido."
-  },
-  "cost": {
-   "term": "Costo",
-   "short": "La parte de una ficha que dice qué le pide la forma al autor y al jugador, como texto extra o contenido que se pierde.",
-   "long": "Cada forma tiene un precio. Un árbol necesita mucho texto que la mayoría de los jugadores nunca ve. Un sistema de fragmentos narrativos necesita llevar con cuidado las cuentas del estado. La línea de costo te ayuda a elegir una forma que se ajuste a tu tiempo, a tu equipo y a tu historia."
-  },
-  "sample-story": {
-   "term": "Historia de ejemplo",
-   "short": "Una historia de ejemplo muy breve en una ficha que muestra la forma en acción.",
-   "long": "Los diagramas pueden parecer abstractos. La historia de ejemplo te da algo concreto que imaginar: unas pocas escenas, una o dos elecciones y lo que pasa. Úsala como punto de partida y sustitúyela por tu propio mundo y tus propios personajes."
-  },
-  "also-called": {
-   "term": "También llamado",
-   "short": "Otros nombres de la misma forma, usados por otros escritores, investigadores o comunidades.",
-   "long": "La misma forma suele tener muchos nombres. Por ejemplo, «branch and bottleneck», «split/join», «foldback» y «weave and gather» describen ideas muy parecidas. La línea «También llamado» enumera esos otros nombres, para que puedas buscarlos en otros sitios."
-  },
-  "tags": {
-   "term": "Etiquetas",
-   "short": "Rótulos cortos en una ficha, como su familia, su escala o sus valores de eje, que te ayudan a encontrar formas parecidas.",
-   "long": "Las etiquetas te permiten ordenar y filtrar la guía. Una etiqueta como «state: heavy» o «players: two» te dice un dato sobre la forma. Las formas que comparten varias etiquetas suelen funcionar de manera parecida."
-  },
-  "related-shapes": {
-   "term": "Formas relacionadas",
-   "short": "Otras formas del sitio cercanas a esta: una variante, una versión más grande o una compañera habitual.",
-   "long": "Las formas casi nunca están solas. Una ficha puede señalar una pieza básica más pequeña que usa, o una forma más grande de la que forma parte. Seguir estas indicaciones es una buena manera de aprender cómo se combinan las formas."
-  },
-  "two-player-notes": {
-   "term": "Notas para dos jugadores",
-   "short": "Notas en algunas fichas sobre cómo podría funcionar para dos jugadores una forma pensada para uno.",
-   "long": "Muchas formas se crearon para un solo jugador. Algunas fichas añaden una nota corta sobre cómo podría cambiar la forma cuando juegan dos personas juntas. Por ejemplo, un cuello de botella puede convertirse en un punto de encuentro al que ambos jugadores deben llegar antes de que la historia siga."
-  },
   "family": {
    "term": "Familia",
    "short": "Un grupo de formas que tienen su estructura en el mismo lugar, como en los enlaces, los bucles, un centro o un selector.",
    "long": "La guía ordena sus 170 formas en 13 familias. Las formas de una familia comparten una idea principal. Por ejemplo, todos los centros tienen un punto central del que el jugador sale y al que vuelve, y todos los árboles se dividen una y otra vez. Una forma pertenece a una familia, pero puede tomar ideas de otras."
-  },
-  "family-linear-spines": {
-   "term": "Columnas lineales",
-   "short": "Formas con una línea principal de sucesos que recorren todos los jugadores; las elecciones adornan la línea o se apartan de ella un momento.",
-   "long": "En una columna lineal, todos los jugadores ven la misma historia principal. Las elecciones pueden matar al jugador, enviarlo a una excursión lateral corta o cambiar una línea de texto, pero la historia vuelve pronto a su línea. Una visita guiada a un museo con pequeñas salas laterales es una buena imagen."
-  },
-  "family-trees": {
-   "term": "Árboles",
-   "short": "Formas que se dividen una y otra vez y casi nunca vuelven a unirse, así que cada camino es una historia aparte con su propio final.",
-   "long": "Un árbol empieza en un punto y se divide una y otra vez, como las ramas de un árbol de verdad. Cada camino es una historia distinta. Los árboles ofrecen elecciones fuertes, pero el texto crece muy rápido, y cada jugador ve solo una parte pequeña."
-  },
-  "family-reconverging": {
-   "term": "Ramas que vuelven a unirse",
-   "short": "Formas que se dividen y luego se juntan otra vez en sucesos compartidos, como las rutas de las novelas visuales y las divisiones por actos.",
-   "long": "Estas formas dividen la historia durante un tiempo y luego vuelven a juntar los caminos. Los sucesos compartidos mantienen el texto bajo control, mientras el estado recuerda lo que eligió el jugador. Imagina a unos amigos que toman caminos distintos hacia la misma boda y llegan con historias distintas."
-  },
-  "family-hubs": {
-   "term": "Centros",
-   "short": "Formas con un lugar o un menú central del que el jugador sale y al que vuelve; los radios son misiones, habitaciones o actos.",
-   "long": "Un centro funciona como una base. El jugador sale por un radio, lo termina y vuelve para elegir el siguiente. Una estación de tren con líneas hacia muchos pueblos, a la que siempre vuelves, es una buena imagen."
-  },
-  "family-loops-and-cycles": {
-   "term": "Bucles y ciclos",
-   "short": "Formas en las que el jugador vuelve a pasar por el mismo punto, como los bucles temporales, las partidas roguelite y los reinicios, con algo que se conserva entre pasadas.",
-   "long": "En estas formas el jugador vuelve a un lugar en el que ya estuvo. Lo que importa es lo que cambia la segunda vez: opciones nuevas, conocimientos nuevos o personajes que recuerdan. Un niño que escucha cada noche el mismo cuento pero nota detalles nuevos es una buena imagen."
-  },
-  "family-networks-and-open": {
-   "term": "Redes y espacios abiertos",
-   "short": "Mapas muy enlazados, laberintos y espacios abiertos donde el jugador elige el recorrido y el orden.",
-   "long": "Aquí las unidades están unidas en muchas direcciones, y el jugador vaga. A menudo no hay un único orden correcto. Una ciudad que exploras a pie, eligiendo las calles sobre la marcha, es una buena imagen."
-  },
-  "family-state-driven": {
-   "term": "Selección guiada por el estado",
-   "short": "Formas sin enlaces fijos: un conjunto de unidades y una regla deciden qué viene después.",
-   "long": "En lugar de dibujar flechas, el autor escribe muchas unidades y da condiciones a cada una. Un selector (el jugador, el azar, el mejor encaje, un plan o una simulación) elige entre las unidades que encajan con el estado actual. Una baraja en la que solo algunas cartas se pueden jugar en este momento es una buena imagen."
-  },
-  "family-investigation": {
-   "term": "Investigación y base de datos",
-   "short": "Formas en las que la historia es un conjunto fijo de hechos o fragmentos, y el jugador arma la trama buscando o deduciendo.",
-   "long": "El pasado ya está escrito y no cambia. El jugador encuentra las piezas en cualquier orden, explorando, buscando o razonando. La verdadera trama se construye en la cabeza del jugador. Un detective que lee cartas antiguas para saber qué pasó es una buena imagen."
-  },
-  "family-multi-protagonist": {
-   "term": "Varios protagonistas y perspectivas",
-   "short": "Formas en las que varios personajes, voces o versiones avanzan en paralelo, y el jugador los sigue, cambia de uno a otro o los compara.",
-   "long": "La historia tiene más de un punto de vista. El jugador puede cambiar de personaje en un mismo momento, o leer dos voces que se responden. Una película que muestra una misma noche a través de los ojos de tres vecinos es una buena imagen."
-  },
-  "family-multiplayer": {
-   "term": "Dos jugadores y multijugador",
-   "short": "Formas para más de un jugador: carriles paralelos, puntos de encuentro, efectos cruzados, invitaciones e información oculta.",
-   "long": "Cuando juegan dos o más personas, la estructura debe decir cuándo están juntas, cuándo están separadas y qué puede ver cada una. La elección de un jugador puede cambiar la historia del otro. Dos personas que resuelven un acertijo por teléfono, cada una con la mitad de las pistas, son una buena imagen."
-  },
-  "family-dialogue": {
-   "term": "Diálogo y conversación",
-   "short": "Formas que se usan dentro de una conversación o de un sistema de conversación: centros, cascadas, ruedas, listas de temas, pruebas e interrogatorios.",
-   "long": "Las conversaciones tienen sus propias estructuras pequeñas. Algunas te dejan hacer todas las preguntas en cualquier orden; otras solo avanzan; otras ponen a prueba una habilidad. Estas formas son más pequeñas que las de juego completo y a menudo se colocan dentro de ellas."
-  },
-  "family-meta-and-frame": {
-   "term": "Meta, marco y presentación",
-   "short": "Formas que actúan sobre la propia partida: marcos, reinicios que recuerdan, rutas verdaderas bloqueadas y cambios en los propios archivos del juego.",
-   "long": "Estas formas tratan el acto mismo de jugar como material. El juego puede recordar tus partidas anteriores, bloquear una ruta hasta que termines otras o mostrar la historia mediante una interfaz poco común. Un libro que habla de su propio lector es una buena imagen."
-  },
-  "family-building-blocks": {
-   "term": "Piezas básicas (micro y meso)",
-   "short": "Estructuras pequeñas y reutilizables con las que se construyen formas más grandes: cerraduras, fases, compuertas y patrones de fragmentos narrativos.",
-   "long": "Las formas grandes están hechas de formas pequeñas. Esta familia reúne las piezas pequeñas: una compuerta, una fase, una cadena corta de fragmentos narrativos, un costo que pagar. Aprende unas pocas y las verás dentro de muchas formas más grandes."
   },
   "classification-axis": {
    "term": "Eje de clasificación",
@@ -1838,20 +1688,10 @@
    "short": "Una pieza básica muy pequeña, a menudo casi invisible para el jugador, como un enlace condicional o un sendero.",
    "long": "Las formas micro son las piezas más pequeñas: una compuerta, un enlace que cambia de destino, un camino registrado. Los jugadores casi nunca las notan, pero hacen que funcionen las formas más grandes."
   },
-  "uncommon-pattern": {
-   "term": "Patrón poco común",
-   "short": "Una estructura que aparece en una sola obra pero se repite dentro de ella; la nombraron Millard y sus colegas.",
-   "long": "No toda forma útil la comparten muchas obras. Algunos escritores inventan una estructura pequeña y la usan muchas veces en una misma historia. Millard los llama patrones poco comunes. Ponerle nombre a tu propio patrón poco común puede facilitar la planificación de un proyecto grande."
-  },
   "evidence-level": {
    "term": "Nivel de evidencia",
    "short": "Qué tan respaldados por fuentes publicadas están el nombre y la definición de una forma: con fuentes, con fuentes parciales o sin verificar.",
    "long": "Cada ficha muestra un nivel de evidencia. Te dice si la guía encontró un escritor o investigador publicado que nombre y describa esta forma. Se refiere al nombre y a la descripción, no a si la forma es buena o existe en los juegos."
-  },
-  "evidence-badge": {
-   "term": "Insignia de evidencia",
-   "short": "La pequeña etiqueta de cada ficha que muestra el nivel de evidencia de la forma.",
-   "long": "La insignia es una señal rápida. «Con fuentes» significa que puedes seguir las fuentes y leer la descripción original. «Con fuentes parciales» y «sin verificar» significan que debes leer las notas de la ficha con más cuidado antes de citar el nombre."
   },
   "sourced": {
    "term": "Con fuentes",
@@ -1867,11 +1707,6 @@
    "term": "Sin verificar",
    "short": "La guía no encontró ninguna fuente publicada que nombre y defina esta forma; eso no significa que la forma sea falsa.",
    "long": "Las formas sin verificar son nombres que los escritores usan en conversaciones, blogs o tutoriales, como «reloj de arena», pero que ninguna fuente publicada define como estructura. La forma puede ser real y útil. La guía la conserva, la dibuja y señala las formas con fuentes más cercanas."
-  },
-  "source": {
-   "term": "Fuente (nombrada por)",
-   "short": "El artículo, libro, charla o documentación que nombra por primera vez, o mejor, una forma, junto con su autor.",
-   "long": "Cada ficha indica quién nombró la forma y dónde. La guía usa fuentes de muchas comunidades: investigación sobre hipertexto, crítica de ficción interactiva, escritura para videojuegos, investigación en IA y crítica de novelas visuales. Las distintas fuentes suelen usar nombres distintos para la misma idea."
   },
   "kind-start": {
    "term": "Nodo de inicio",
@@ -1993,25 +1828,10 @@
    "short": "Un suceso compartido por el que deben pasar todas las ramas, donde los caminos divididos vuelven a juntarse.",
    "long": "Un cuello de botella es como un puente que todos los caminos deben cruzar. Todos los jugadores llegan a él, elijan lo que elijan antes. Los cuellos de botella mantienen una historia ramificada en un tamaño que puedes escribir, mientras el estado recuerda lo que pasó antes."
   },
-  "rejoin": {
-   "term": "Reunión (fusión)",
-   "short": "Cuando dos o más caminos divididos llevan de nuevo a la misma unidad.",
-   "long": "Después de una división, los caminos pueden reunirse en una escena compartida. Los jugadores que eligieron distinto ven ahora la misma escena, quizá con pequeños cambios según el estado. Reunir caminos es la herramienta principal para mantener la ramificación bajo control."
-  },
   "spine": {
    "term": "Columna (hilo conductor)",
    "short": "La línea principal de sucesos por la que pasan todos los jugadores.",
    "long": "La columna es la espina dorsal de una historia. Las elecciones pueden añadir, quitar o adornar cosas a su alrededor, pero la columna se mantiene. El eje «Tronco central» indica si una forma la tiene."
-  },
-  "ending": {
-   "term": "Final",
-   "short": "Una unidad final en la que termina una partida de la historia.",
-   "long": "Algunas obras tienen un solo final y otras tienen decenas. Muchos finales pueden hacer que los jugadores quieran volver a jugar, pero cada final requiere escritura. Algunos juegos clasifican sus finales: bueno, malo, normal y verdadero."
-  },
-  "bad-ending": {
-   "term": "Final malo (fin del juego)",
-   "short": "Un final que detiene la historia antes de tiempo, normalmente porque el jugador fracasó, murió o eligió mal.",
-   "long": "Los librojuegos a menudo terminan con «Caes al pozo. Fin». Son finales malos. Algunas formas los usan para castigar las elecciones equivocadas; otras envían al jugador de vuelta para intentarlo otra vez."
   },
   "true-ending": {
    "term": "Final verdadero",
@@ -2033,25 +1853,10 @@
    "short": "Una ruta final que concluye toda la obra, normalmente bloqueada hasta que se terminan las demás rutas.",
    "long": "En muchas novelas visuales, la ruta verdadera solo se abre después de ver ciertos finales. Responde a las grandes preguntas que dejaron abiertas las otras rutas. El bloqueo suele estar en un registro de finales vistos que no depende de la partida guardada."
   },
-  "playthrough": {
-   "term": "Partida (pasada)",
-   "short": "Un recorrido completo por un juego o una historia, desde el principio hasta un final.",
-   "long": "Cada vez que juegas desde el principio hasta un final, es una partida. En los roguelites, una partida corta que termina en muerte se llama en inglés run. Muchas formas están diseñadas para entenderse solo a lo largo de varias partidas."
-  },
-  "replay": {
-   "term": "Volver a jugar",
-   "short": "Jugar una historia otra vez desde el principio, normalmente para tomar otras decisiones o ver otro final.",
-   "long": "Las historias ramificadas suelen esperar que se vuelvan a jugar. Algunas formas lo premian con contenido nuevo, una ruta bloqueada o personajes que recuerdan la vez anterior. Otras están hechas para que una sola partida se sienta completa."
-  },
   "new-game-plus": {
    "term": "Nueva partida+ (New Game+)",
    "short": "Un modo para volver a jugar después de terminar, en el que se conserva parte del progreso o del conocimiento.",
    "long": "En Nueva partida+ empiezas la historia otra vez, pero conservas algunas cosas: objetos, niveles o el conocimiento de los finales. Algunos juegos la usan para contar los mismos sucesos desde el lado de otro personaje."
-  },
-  "save-reload": {
-   "term": "Guardar y cargar",
-   "short": "Guardar el estado actual de un juego y volver a él más tarde, por ejemplo para probar otra elección.",
-   "long": "Guardar permite al jugador volver atrás. Algunas formas lo dan por hecho, otras intentan que no sirva de nada, y algunos juegos guardan un segundo registro fuera de la partida guardada para que cargar no pueda borrarlo todo."
   },
   "delayed-consequence": {
    "term": "Consecuencia diferida",
@@ -2062,21 +1867,6 @@
    "term": "Punto sin retorno",
    "short": "Un paso de un solo sentido después del cual el jugador no puede volver a zonas o elecciones anteriores.",
    "long": "Los juegos suelen avisar al jugador antes de un punto sin retorno. El contenido que queda atrás se pierde en esta partida. En los juegos abiertos, los actos suelen estar separados por puntos así."
-  },
-  "act": {
-   "term": "Acto",
-   "short": "Una parte grande de una historia, como la primera mitad o el último tercio.",
-   "long": "Muchos juegos y obras de teatro dividen su historia en actos. Algunas formas se dividen a nivel de acto, así que el segundo acto cambia mucho según la elección. Los diagramas de este sitio a veces ponen un acto dentro de una caja."
-  },
-  "chapter": {
-   "term": "Capítulo",
-   "short": "Una sección de una historia que se planifica, y a menudo se escribe y se prueba, como un solo bloque.",
-   "long": "Los capítulos ayudan a los escritores a controlar la ramificación. Si cada capítulo empieza en el mismo lugar, las ramas de un capítulo no pueden crecer sin control. Las variables pueden seguir llevando cambios de un capítulo a otro."
-  },
-  "vignette": {
-   "term": "Viñeta",
-   "short": "Un trozo de historia corto e independiente, a menudo uno de muchos dentro de un marco o de una estructura por capítulos.",
-   "long": "Una viñeta cuenta una historia pequeña, como una escena corta en una película hecha de muchas escenas cortas. Algunos juegos se construyen como un conjunto de viñetas unidas por un lugar que sirve de marco, como las habitaciones de una casa."
   },
   "spoke": {
    "term": "Radio",
@@ -2092,11 +1882,6 @@
    "term": "Pulso dramático",
    "short": "Una unidad muy pequeña de acción dramática, más pequeña que una escena, como un intercambio de frases.",
    "long": "Los escritores usan «pulso» (en inglés, beat) para el paso más pequeño en el que algo cambia entre los personajes. En el drama interactivo Façade, un gestor dramático elegía el siguiente pulso de un conjunto para mantener la tensión en aumento."
-  },
-  "expressive-choice": {
-   "term": "Elección expresiva",
-   "short": "Una elección que cambia cómo se siente o habla un personaje, no qué escena viene después.",
-   "long": "No toda elección tiene que ramificarse. Elegir una respuesta amable o una fría puede importarle al jugador aunque la trama siga igual. Las elecciones expresivas son baratas de escribir y ayudan a los jugadores a dar forma a su personaje."
   },
   "agency": {
    "term": "Agencia",
@@ -2123,11 +1908,6 @@
    "short": "Contenido que el sistema usa cuando no encaja nada más específico, como una línea general o una salida automática.",
    "long": "Una reserva evita que la historia se atasque. Si ninguna línea especial coincide, el personaje dice una línea general. Si se han usado todas las opciones, una elección de reserva oculta hace avanzar la historia."
   },
-  "topic": {
-   "term": "Tema",
-   "short": "Un asunto que el jugador puede sacar en una conversación, como «el anillo perdido» o «tu hermano».",
-   "long": "Los sistemas de temas permiten al jugador elegir de qué hablar en lugar de elegir líneas exactas. El personaje responde según el tema y según lo que ha pasado. Los temas pueden abrirse y cerrarse a medida que avanza la historia."
-  },
   "dialogue-tree": {
    "term": "Árbol de diálogo",
    "short": "Una conversación construida con líneas y respuestas que se ramifican, donde cada respuesta lleva a opciones nuevas.",
@@ -2137,36 +1917,6 @@
    "term": "Prueba de habilidad",
    "short": "Una prueba de la habilidad de un personaje, a menudo con una tirada de dados, que decide si una acción funciona.",
    "long": "El juego compara un número de habilidad, más la suerte, con una dificultad. En Disco Elysium, las pruebas blancas se pueden repetir después de mejorar, mientras que las rojas solo se pueden intentar una vez. Las pruebas convierten los atributos en ramas."
-  },
-  "meter": {
-   "term": "Medidor",
-   "short": "Un número visible u oculto que sube y baja durante una escena, como la confianza, la sospecha o la paciencia.",
-   "long": "Los medidores convierten muchas elecciones pequeñas en un solo número. Cuando el medidor cruza un límite, algo pasa: se abre una puerta, termina una discusión, un guardia pide ayuda."
-  },
-  "inventory": {
-   "term": "Inventario",
-   "short": "El conjunto de objetos que lleva el jugador, que a menudo sirven de llave para las compuertas.",
-   "long": "Las aventuras gráficas clásicas cierran las puertas hasta que llevas el objeto correcto. Muchas formas narrativas usan los objetos de la misma manera, como un tipo de estado fácil de ver para el jugador."
-  },
-  "time-loop": {
-   "term": "Bucle temporal",
-   "short": "Una historia en la que el mismo tramo de tiempo se repite, y el protagonista lo vive otra vez.",
-   "long": "El mundo se reinicia, a menudo a la misma hora, pero algo se conserva: el conocimiento del jugador, algunos desbloqueos o la memoria de un personaje. La película Groundhog Day dio a la idea un nombre popular: el Día de la Marmota."
-  },
-  "reset": {
-   "term": "Reinicio",
-   "short": "La vuelta de la historia o del mundo a un estado anterior, como el inicio de un bucle o una partida nueva.",
-   "long": "Un reinicio borra parte del estado. La pregunta de diseño interesante es qué no borra. Algunos juegos hacen que los reinicios formen parte de la ficción, para que los personajes los noten."
-  },
-  "hub-world": {
-   "term": "Mundo central",
-   "short": "Una zona del juego que funciona como centro: el jugador vuelve allí entre misiones, partidas o niveles.",
-   "long": "Un mundo central es un lugar, no solo un menú. Allí viven personajes, y la historia suele avanzar mediante conversaciones en ese lugar. Los roguelites suelen usar un mundo central entre partidas."
-  },
-  "open-world": {
-   "term": "Mundo abierto",
-   "short": "Un gran espacio de juego que el jugador puede explorar libremente, eligiendo el orden de los lugares y de las historias.",
-   "long": "Los mundos abiertos dan libertad de movimiento, lo que hace difícil controlar el orden de la historia. Los escritores suelen usar fragmentos narrativos, compuertas o historias locales independientes para que la historia siga siendo clara."
   },
   "flowchart": {
    "term": "Diagrama de flujo (mapa de rutas)",
@@ -2178,11 +1928,6 @@
    "short": "Una compuerta que se abre porque el jugador, la persona, sabe algo, no porque el juego haya guardado una bandera.",
    "long": "En algunos juegos la única llave es entender. Si conoces el código, puedes escribirlo, incluso el primer día. Esto permite que una historia sobreviva a un reinicio completo."
   },
-  "braid": {
-   "term": "Trenza",
-   "short": "Varias líneas de historia que avanzan en paralelo y se cruzan en momentos compartidos, como los mechones de una trenza.",
-   "long": "En una trenza, cada mechón sigue a un personaje o a un grupo. El jugador puede cambiar de mechón. Donde los mechones se cruzan, los sucesos de uno cambian otro."
-  },
   "frame": {
    "term": "Relato marco",
    "short": "Una historia exterior que contiene historias interiores, como un narrador que cuenta cuentos o una casa con habitaciones.",
@@ -2192,11 +1937,6 @@
    "term": "Metaficción (cuarta pared)",
    "short": "Ficción que muestra que sabe que es ficción, por ejemplo un personaje que habla de la partida guardada.",
    "long": "La «cuarta pared» es la pared invisible entre la historia y el público. Las formas meta la rompen a propósito, usando la partida, los archivos o al jugador como material de la historia."
-  },
-  "fragment": {
-   "term": "Fragmento",
-   "short": "Un trozo de una historia que se encuentra fuera de orden, como una carta, un fragmento de video o una página.",
-   "long": "Las formas de investigación dan al jugador fragmentos en lugar de escenas en orden. El jugador los ordena en su cabeza para construir la trama. Una caja de fotografías antiguas es una buena imagen."
   },
   "affinity": {
    "term": "Puntos de afinidad",
@@ -2232,21 +1972,6 @@
    "term": "Gestor dramático",
    "short": "Un programa que observa el juego y elige la siguiente unidad de historia para mantener el drama en el camino previsto.",
    "long": "Un gestor dramático es como un director de cine que cambia la escena siguiente mientras los actores siguen actuando. Lee lo que ha hecho el jugador y elige una unidad que encaje con la curva de tensión planificada. El drama interactivo Façade es el ejemplo más conocido."
-  },
-  "ai-director": {
-   "term": "Narrador de IA (director)",
-   "short": "Un sistema que lee una simulación en marcha y elige sucesos para seguir una curva de ritmo.",
-   "long": "El director no escribe líneas. Decide cuándo enviar problemas o calma, por ejemplo un asalto después de un periodo tranquilo. La historia sale de la simulación, moldeada por las decisiones del director."
-  },
-  "planner": {
-   "term": "Planificador",
-   "short": "Un programa que construye una trama como una serie de pasos hacia unos objetivos, y vuelve a planificar cuando el jugador la rompe.",
-   "long": "Los investigadores de IA han construido planificadores de historias. El autor da los objetivos y las acciones posibles; el planificador encuentra una secuencia. Si el jugador bloquea un paso, el planificador busca una secuencia nueva."
-  },
-  "simulation": {
-   "term": "Simulación",
-   "short": "Un conjunto de reglas para personajes y objetos que funciona por sí solo, de modo que los sucesos ocurren sin guion.",
-   "long": "En una simulación, los personajes tienen necesidades, estados de ánimo y relaciones. Actúan según reglas, y la historia es lo que pasa. El autor escribe las reglas, no la trama."
   },
   "emergent-narrative": {
    "term": "Narrativa emergente",
@@ -2357,16 +2082,6 @@
    "term": "Inform 7",
    "short": "Un sistema de diseño para aventuras conversacionales que se escribe con frases que se leen como inglés.",
    "long": "Inform 7 lo creó Graham Nelson. Las extensiones añaden funciones como la conversación por hilos, en la que unas réplicas abren otras."
-  },
-  "failbetter": {
-   "term": "Failbetter Games",
-   "short": "Un estudio británico que hace juegos narrativos basados en fragmentos narrativos y que nombró varios patrones de fragmentos.",
-   "long": "Los escritores de Failbetter publicaron artículos que nombran estructuras como la minimisión (questicle), la amenaza (menace), la rutina repetitiva (grind) y el carrusel (carousel). Sus juegos usan cualidades para abrir y cerrar fragmentos narrativos."
-  },
-  "fallen-london": {
-   "term": "Fallen London",
-   "short": "El juego narrativo de navegador de Failbetter Games, publicado desde hace muchos años y llamado primero Echo Bazaar, construido con fragmentos narrativos y cualidades.",
-   "long": "Fallen London es el ejemplo clásico de narrativa basada en cualidades. Muchos de los patrones con nombre de Failbetter vienen de su escritura."
   },
   "versu": {
    "term": "Versu",

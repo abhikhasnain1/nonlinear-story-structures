@@ -38,27 +38,9 @@
     ],
     "seeTerms": [
       "five-parts",
-      "scene",
       "passage",
       "node",
       "storylet"
-    ]
-  },
-  {
-    "id": "scene",
-    "term": "Scene",
-    "match": [],
-    "group": "basics",
-    "short": "A unit of story set in one place and time, often used as the unit in games and visual novels.",
-    "long": "Many authors plan their work scene by scene. A scene can hold many lines and small choices inside it, but on a diagram it is often one box. For example, 'the family eats dinner and argues' can be one scene.",
-    "seePatterns": [
-      "vignette-structure",
-      "time-block-braid"
-    ],
-    "seeTerms": [
-      "unit",
-      "node",
-      "beat"
     ]
   },
   {
@@ -99,8 +81,7 @@
     "seeTerms": [
       "unit",
       "edge",
-      "kind-node",
-      "card-diagram"
+      "kind-node"
     ]
   },
   {
@@ -117,7 +98,6 @@
     "seeTerms": [
       "five-parts",
       "edge",
-      "choice",
       "gate"
     ]
   },
@@ -143,25 +123,6 @@
     ]
   },
   {
-    "id": "choice",
-    "term": "Choice",
-    "match": [],
-    "group": "basics",
-    "short": "A moment where the player picks one of several options, and the pick decides or colours what comes next.",
-    "long": "A choice is the most common kind of link in interactive fiction. Some choices change which unit comes next. Others only change how a character speaks or what is remembered. For example, 'Open the door' and 'Walk away' lead to different scenes, but 'Smile' and 'Frown' may lead to the same scene.",
-    "seePatterns": [
-      "time-cave",
-      "expressive-choice-spine",
-      "delayed-branching"
-    ],
-    "seeTerms": [
-      "link",
-      "branch",
-      "edge-choice",
-      "expressive-choice"
-    ]
-  },
-  {
     "id": "gate",
     "term": "Gate",
     "match": [
@@ -179,49 +140,8 @@
     ],
     "seeTerms": [
       "five-parts",
-      "condition",
-      "lock",
       "axis-gate",
       "kind-gate"
-    ]
-  },
-  {
-    "id": "lock",
-    "term": "Lock",
-    "match": [],
-    "group": "basics",
-    "short": "A gate that keeps a unit closed until the player has read or done another unit first; reading can also close other units.",
-    "long": "In hypertext research, 'locking' means one unit opens only after another one is read. A lock can also work the other way: reading one unit can close others for good. For example, after you read the letter, the scene 'ask about the letter' opens and 'find the letter' closes.",
-    "seePatterns": [
-      "locking-unlocking",
-      "alternative-nodes",
-      "phasing"
-    ],
-    "seeTerms": [
-      "gate",
-      "condition",
-      "sculptural-hypertext"
-    ]
-  },
-  {
-    "id": "condition",
-    "term": "Condition (precondition)",
-    "match": [
-      "precondition",
-      "preconditions"
-    ],
-    "group": "basics",
-    "short": "The test a gate makes, such as 'the player has the key' or 'trust is above 3'.",
-    "long": "A condition is a yes-or-no question about the current state. When the answer is yes, the gate opens. In storylet systems, each storylet lists its preconditions, and only storylets whose conditions are met can be chosen. For example: 'only show this scene if it is night and the shop is closed'.",
-    "seePatterns": [
-      "quality-based-narrative",
-      "random-selection-pool",
-      "conditional-link"
-    ],
-    "seeTerms": [
-      "gate",
-      "state",
-      "storylet"
     ]
   },
   {
@@ -307,8 +227,7 @@
       "variable",
       "stat",
       "storylet",
-      "qbn",
-      "failbetter"
+      "qbn"
     ]
   },
   {
@@ -355,23 +274,6 @@
     ]
   },
   {
-    "id": "effect",
-    "term": "Effect",
-    "match": [],
-    "group": "basics",
-    "short": "What a unit changes in the state when it is played, such as adding an item or raising a number.",
-    "long": "Units do not only show text. They also write to the state. A storylet might say: when played, add 1 to Suspicion and remove the letter. Effects are how one unit leaves a mark that a later gate can read.",
-    "seePatterns": [
-      "quality-based-narrative",
-      "questicle"
-    ],
-    "seeTerms": [
-      "state",
-      "condition",
-      "edge-state-write"
-    ]
-  },
-  {
     "id": "trigger",
     "term": "Trigger",
     "match": [
@@ -392,27 +294,6 @@
     ]
   },
   {
-    "id": "player-character",
-    "term": "Protagonist (player character)",
-    "match": [
-      "protagonist",
-      "protagonists",
-      "player character"
-    ],
-    "group": "basics",
-    "short": "The main character whose actions the player controls or chooses.",
-    "long": "In most interactive fiction the player steers one protagonist. Some shapes give the player several protagonists to switch between. The protagonist is not always the same as the player: a character can forget things the player remembers.",
-    "seePatterns": [
-      "braided-plot",
-      "survivor-vector-braid",
-      "knowledge-only-loop"
-    ],
-    "seeTerms": [
-      "npc",
-      "family-multi-protagonist"
-    ]
-  },
-  {
     "id": "npc",
     "term": "NPC (non-player character)",
     "match": [
@@ -428,195 +309,7 @@
       "ask-tell-topics",
       "waypoint-narrative"
     ],
-    "seeTerms": [
-      "player-character",
-      "family-dialogue"
-    ]
-  },
-  {
-    "id": "shape",
-    "term": "Shape (pattern)",
-    "match": [],
-    "group": "site",
-    "short": "One named way of arranging story parts; each card on this site describes one shape.",
-    "long": "A shape is a pattern that writers or researchers have noticed and named. The guide lists 170 of them. Some are whole-game structures, and some are small pieces used inside larger ones. Many shapes have several names, because different communities found them separately.",
-    "seePatterns": [
-      "branch-and-bottleneck",
-      "hub-and-spoke"
-    ],
-    "seeTerms": [
-      "card",
-      "family",
-      "scale",
-      "also-called"
-    ]
-  },
-  {
-    "id": "card",
-    "term": "Card",
-    "match": [],
-    "group": "site",
-    "short": "The box on this site that describes one shape: its diagram, a plain sentence, cost, sample story, other names and evidence.",
-    "long": "Each shape has one card. The card starts with a small diagram and one plain sentence. Below that you find what the shape costs, a short sample story, other names and an evidence badge. The 'Start here' page explains how to read a card step by step.",
-    "seePatterns": [
-      "linear-sequence"
-    ],
-    "seeTerms": [
-      "card-diagram",
-      "plain-sentence",
-      "cost",
-      "sample-story",
-      "also-called",
-      "evidence-badge"
-    ]
-  },
-  {
-    "id": "card-diagram",
-    "term": "Card diagram",
-    "match": [],
-    "group": "site",
-    "short": "The small drawing on each card that shows the shape as nodes joined by edges.",
-    "long": "Each diagram is drawn on the same small grid, so you can compare shapes side by side. Start at the start node and follow the arrows. Each node kind and edge kind has its own look, and this glossary names them all. Coloured boxes behind some nodes mark groups, such as an act, a pool or one player's lane.",
-    "seePatterns": [
-      "linear-sequence",
-      "branch-and-bottleneck"
-    ],
-    "seeTerms": [
-      "node",
-      "edge",
-      "kind-start",
-      "group-box"
-    ]
-  },
-  {
-    "id": "group-box",
-    "term": "Group box",
-    "match": [],
-    "group": "site",
-    "short": "A shaded box behind some nodes in a diagram that marks them as one group: an act, a loop, a pool or one player's lane.",
-    "long": "Some diagrams put a box around several nodes. The box shows that these nodes belong together. An 'act' box is one part of the game. A 'loop' box is the part that repeats, a 'pool' box holds cards that a selector picks from, and player A and player B boxes show each player's own lane.",
-    "seePatterns": [
-      "roguelite-narrative-loop",
-      "parallel-split-cross-effects",
-      "act-split-mirrored"
-    ],
-    "seeTerms": [
-      "card-diagram",
-      "kind-pool",
-      "kind-player-a"
-    ]
-  },
-  {
-    "id": "plain-sentence",
-    "term": "Plain sentence",
-    "match": [],
-    "group": "site",
-    "short": "The one-sentence summary at the top of each card that says what the shape is, in everyday words.",
-    "long": "If you read only one line of a card, read this one. It tells you what the player meets, without technical words. For example, the plain sentence for Linear sequence says that scenes come one after another with no choice of route.",
-    "seePatterns": [
-      "linear-sequence",
-      "hub-and-spoke"
-    ],
-    "seeTerms": [
-      "card"
-    ]
-  },
-  {
-    "id": "cost",
-    "term": "Cost",
-    "match": [],
-    "group": "site",
-    "short": "The part of a card that says what the shape asks of the author and the player, such as extra writing or lost content.",
-    "long": "Every shape has a price. A tree needs a lot of writing that most players never see. A storylet system needs careful bookkeeping of state. The cost line helps you pick a shape that fits your time, team and story.",
-    "seePatterns": [
-      "time-cave",
-      "vignette-structure"
-    ],
-    "seeTerms": [
-      "card",
-      "combinatorial-explosion",
-      "axis-size"
-    ]
-  },
-  {
-    "id": "sample-story",
-    "term": "Sample story",
-    "match": [],
-    "group": "site",
-    "short": "A tiny example story on a card that shows the shape in action.",
-    "long": "Diagrams can feel abstract. The sample story gives you something concrete to imagine: a few scenes, a choice or two, and what happens. Use it as a starting point and replace it with your own world and characters.",
-    "seePatterns": [
-      "sorting-hat"
-    ],
-    "seeTerms": [
-      "card",
-      "plain-sentence"
-    ]
-  },
-  {
-    "id": "also-called",
-    "term": "Also called",
-    "match": [],
-    "group": "site",
-    "short": "Other names for the same shape, used by other writers, researchers or communities.",
-    "long": "The same shape often has many names. For example, 'branch and bottleneck', 'split/join', 'foldback' and 'weave and gather' describe very similar ideas. The 'also called' line lists these other names, so you can search for them elsewhere.",
-    "seePatterns": [
-      "branch-and-bottleneck",
-      "hub-and-spoke",
-      "split-join"
-    ],
-    "seeTerms": [
-      "card",
-      "shape",
-      "source"
-    ]
-  },
-  {
-    "id": "tags",
-    "term": "Tags",
-    "match": [],
-    "group": "site",
-    "short": "Short labels on a card, such as its family, scale or axis values, that help you find similar shapes.",
-    "long": "Tags let you sort and filter the guide. A tag such as 'state: heavy' or 'players: two' tells you one fact about the shape. Shapes that share several tags often work in similar ways.",
-    "seePatterns": [],
-    "seeTerms": [
-      "family",
-      "classification-axis",
-      "scale"
-    ]
-  },
-  {
-    "id": "related-shapes",
-    "term": "Related shapes",
-    "match": [],
-    "group": "site",
-    "short": "Other shapes on the site that are close to this one: a variant, a larger version, or a common partner.",
-    "long": "Shapes rarely stand alone. A card may point to a smaller building block it uses, or to a bigger shape it is part of. Following these pointers is a good way to learn how shapes combine.",
-    "seePatterns": [
-      "branch-and-bottleneck",
-      "split-join",
-      "weave"
-    ],
-    "seeTerms": [
-      "shape",
-      "card"
-    ]
-  },
-  {
-    "id": "two-player-notes",
-    "term": "Two-player notes",
-    "match": [],
-    "group": "site",
-    "short": "Notes on some cards about how a single-player shape could work for two players.",
-    "long": "Many shapes were made for one player. Some cards add a short note on how the shape could change when two people play together. For example, a bottleneck can become a meeting point where both players must arrive before the story goes on.",
-    "seePatterns": [
-      "token-net-sync-barriers",
-      "sorting-hat"
-    ],
-    "seeTerms": [
-      "family-multiplayer",
-      "axis-players"
-    ]
+    "seeTerms": []
   },
   {
     "id": "family",
@@ -630,228 +323,8 @@
     "long": "The guide sorts its 170 shapes into 13 families. Shapes in one family share a main idea. For example, all hubs have a centre that the player leaves and returns to, and all trees keep splitting. A shape belongs to one family, but it can borrow ideas from others.",
     "seePatterns": [],
     "seeTerms": [
-      "shape",
       "five-parts",
       "classification-axis"
-    ]
-  },
-  {
-    "id": "family-linear-spines",
-    "term": "Linear spines",
-    "match": [
-      "linear spine",
-      "linear spines"
-    ],
-    "group": "families",
-    "short": "Shapes with one main line of events that every player walks; choices decorate or briefly leave the line.",
-    "long": "In a linear spine, all players see the same main story. Choices may kill the player, send them on a short side trip, or change a line of text, but the story soon returns to its line. A guided museum tour with small side rooms is a good picture.",
-    "seePatterns": [
-      "linear-sequence",
-      "string-of-pearls",
-      "friendly-gauntlet"
-    ],
-    "seeTerms": [
-      "family"
-    ]
-  },
-  {
-    "id": "family-trees",
-    "term": "Trees",
-    "match": [],
-    "group": "families",
-    "short": "Shapes that keep splitting and rarely or never rejoin, so each path is a separate story with its own ending.",
-    "long": "A tree starts at one point and splits again and again, like the branches of a real tree. Each path is a different story. Trees give strong choices, but the writing grows very fast, and each player sees only a small part of it.",
-    "seePatterns": [
-      "time-cave",
-      "delta",
-      "final-choice-fork"
-    ],
-    "seeTerms": [
-      "family"
-    ]
-  },
-  {
-    "id": "family-reconverging",
-    "term": "Reconverging branches",
-    "match": [
-      "reconverging"
-    ],
-    "group": "families",
-    "short": "Shapes that split and then come back together at shared events, including visual-novel routes and act splits.",
-    "long": "These shapes split the story for a while and then bring the paths back together. The shared events keep the writing under control, while state remembers what the player chose. Imagine friends who take different roads to the same wedding and arrive with different stories.",
-    "seePatterns": [
-      "branch-and-bottleneck",
-      "sorting-hat",
-      "delayed-branching"
-    ],
-    "seeTerms": [
-      "family"
-    ]
-  },
-  {
-    "id": "family-hubs",
-    "term": "Hubs",
-    "match": [],
-    "group": "families",
-    "short": "Shapes with a central place or menu that the player leaves and returns to; the spokes are missions, rooms or acts.",
-    "long": "A hub works like a home base. The player goes out on a spoke, finishes it, and comes back to choose the next one. A train station with lines to many towns, where you always return to the station, is a good picture.",
-    "seePatterns": [
-      "hub-and-spoke",
-      "anthology-hub",
-      "hub-final-exam"
-    ],
-    "seeTerms": [
-      "family"
-    ]
-  },
-  {
-    "id": "family-loops-and-cycles",
-    "term": "Loops and cycles",
-    "match": [],
-    "group": "families",
-    "short": "Shapes where the player passes the same point again, such as time loops, roguelite runs and resets, with something kept between passes.",
-    "long": "In these shapes the player comes back to a place they have been before. What matters is what is different the second time: new options, new knowledge, or characters who remember. A child who hears the same bedtime story each night but notices new details is a good picture.",
-    "seePatterns": [
-      "loop-and-grow",
-      "knowledge-gated-time-loop",
-      "roguelite-narrative-loop"
-    ],
-    "seeTerms": [
-      "family"
-    ]
-  },
-  {
-    "id": "family-networks-and-open",
-    "term": "Networks and open spaces",
-    "match": [],
-    "group": "families",
-    "short": "Densely linked maps, mazes and open spaces where the player chooses the route and the order.",
-    "long": "Here the units are joined in many directions, and the player wanders. There is often no single right order. A city you explore on foot, choosing streets as you go, is a good picture.",
-    "seePatterns": [
-      "network",
-      "open-map",
-      "maze",
-      "metroidbrainia"
-    ],
-    "seeTerms": [
-      "family"
-    ]
-  },
-  {
-    "id": "family-state-driven",
-    "term": "State-driven selection",
-    "match": [],
-    "group": "families",
-    "short": "Shapes with no fixed links: a pool of units plus a rule decides what comes next.",
-    "long": "Instead of drawing arrows, the author writes many units and gives each one conditions. A selector (the player, chance, best fit, a plan or a simulation) picks from the units that fit the current state. A deck of cards where only some cards can be played right now is a good picture.",
-    "seePatterns": [
-      "quality-based-narrative",
-      "salience-based",
-      "weighted-deck",
-      "drama-manager-beats"
-    ],
-    "seeTerms": [
-      "family"
-    ]
-  },
-  {
-    "id": "family-investigation",
-    "term": "Investigation and database",
-    "match": [],
-    "group": "families",
-    "short": "Shapes where the story is a fixed set of facts or fragments, and the player puts the plot together by searching or deducing.",
-    "long": "The past is already written and does not change. The player finds pieces in any order, by exploring, searching or reasoning. The real plot is built in the player's head. A detective reading old letters to learn what happened is a good picture.",
-    "seePatterns": [
-      "database-narrative",
-      "deduction-ledger",
-      "hidden-story"
-    ],
-    "seeTerms": [
-      "family"
-    ]
-  },
-  {
-    "id": "family-multi-protagonist",
-    "term": "Multi-protagonist and perspective",
-    "match": [],
-    "group": "families",
-    "short": "Shapes where several characters, voices or versions run side by side, and the player follows, switches or compares them.",
-    "long": "The story has more than one point of view. The player may switch between characters at the same moment in time, or read two voices that answer each other. A film that shows one evening from the eyes of three neighbours is a good picture.",
-    "seePatterns": [
-      "braided-plot",
-      "rashomon",
-      "counterpoint"
-    ],
-    "seeTerms": [
-      "family"
-    ]
-  },
-  {
-    "id": "family-multiplayer",
-    "term": "Two-player and multiplayer",
-    "match": [],
-    "group": "families",
-    "short": "Shapes for more than one player: parallel lanes, meeting points, cross-effects, invitations and hidden information.",
-    "long": "When two or more people play, the structure must say when they are together, when they are apart, and what each one can see. One player's choice may change the other player's story. Two people solving a puzzle by phone, each seeing half the clues, is a good picture.",
-    "seePatterns": [
-      "token-net-sync-barriers",
-      "parallel-split-cross-effects",
-      "asymmetric-information"
-    ],
-    "seeTerms": [
-      "family"
-    ]
-  },
-  {
-    "id": "family-dialogue",
-    "term": "Dialogue and conversation",
-    "match": [],
-    "group": "families",
-    "short": "Shapes used inside one conversation or a conversation system: hubs, waterfalls, wheels, topic lists, checks and interrogations.",
-    "long": "Conversations have their own small structures. Some let you ask every question in any order; some move only forward; some test a skill. These shapes are smaller than whole-game shapes and are often placed inside them.",
-    "seePatterns": [
-      "conversation-hub",
-      "waterfall",
-      "ask-tell-topics"
-    ],
-    "seeTerms": [
-      "family"
-    ]
-  },
-  {
-    "id": "family-meta-and-frame",
-    "term": "Meta, frame and presentation",
-    "match": [],
-    "group": "families",
-    "short": "Shapes that act on the playthrough itself: frames, resets that remember, locked true routes and changes to the game's own files.",
-    "long": "These shapes treat the whole act of playing as material. The game may remember your earlier playthroughs, lock a route until you finish others, or show the story through an unusual interface. A book that talks about its own reader is a good picture.",
-    "seePatterns": [
-      "frame-reset-narrator",
-      "locked-true-route",
-      "in-fiction-memory"
-    ],
-    "seeTerms": [
-      "family"
-    ]
-  },
-  {
-    "id": "family-building-blocks",
-    "term": "Building blocks (micro and meso)",
-    "match": [
-      "building block",
-      "building blocks"
-    ],
-    "group": "families",
-    "short": "Small reusable structures that larger shapes are built from: locks, phases, gates and storylet patterns.",
-    "long": "Big shapes are made of small ones. This family holds the small pieces: a gate, a phase, a short chain of storylets, a cost to pay. Learn a few of these and you will see them inside many larger shapes.",
-    "seePatterns": [
-      "weave",
-      "gating",
-      "questicle",
-      "phasing"
-    ],
-    "seeTerms": [
-      "family"
     ]
   },
   {
@@ -866,8 +339,7 @@
     "long": "The guide describes every shape on 17 axes. Each axis is one question, and each shape gets one answer (a value) for it. Axes let you compare shapes from different families. Some shapes leave out an axis that does not apply to them.",
     "seePatterns": [],
     "seeTerms": [
-      "family",
-      "tags"
+      "family"
     ]
   },
   {
@@ -1223,26 +695,7 @@
     ],
     "seeTerms": [
       "scale",
-      "meso",
-      "family-building-blocks"
-    ]
-  },
-  {
-    "id": "uncommon-pattern",
-    "term": "Uncommon pattern",
-    "match": [
-      "uncommon pattern",
-      "uncommon patterns"
-    ],
-    "group": "scale",
-    "short": "A structure found in only one work but repeated inside it, named by Millard and colleagues.",
-    "long": "Not every useful shape is shared by many works. Some writers invent a small structure and use it many times in one story. Millard calls these uncommon patterns. Naming your own uncommon pattern can make a large project easier to plan.",
-    "seePatterns": [
-      "flashback-uncommon-pattern"
-    ],
-    "seeTerms": [
-      "scale",
-      "micro"
+      "meso"
     ]
   },
   {
@@ -1258,22 +711,7 @@
     "seeTerms": [
       "sourced",
       "partly-sourced",
-      "unverified",
-      "evidence-badge",
-      "source"
-    ]
-  },
-  {
-    "id": "evidence-badge",
-    "term": "Evidence badge",
-    "match": [],
-    "group": "evidence",
-    "short": "The small label on each card that shows the shape's evidence level.",
-    "long": "The badge is a quick signal. 'Sourced' means you can follow the sources and read the original description. 'Partly sourced' and 'unverified' mean you should read the card's notes more carefully before you quote the name.",
-    "seePatterns": [],
-    "seeTerms": [
-      "evidence-level",
-      "card"
+      "unverified"
     ]
   },
   {
@@ -1291,8 +729,7 @@
       "quality-based-narrative"
     ],
     "seeTerms": [
-      "evidence-level",
-      "source"
+      "evidence-level"
     ]
   },
   {
@@ -1336,24 +773,6 @@
     ]
   },
   {
-    "id": "source",
-    "term": "Source (named by)",
-    "match": [
-      "named by"
-    ],
-    "group": "evidence",
-    "short": "The article, book, talk or documentation that first or best names a shape, with its author.",
-    "long": "Each card lists who named the shape and where. The guide uses sources from many communities: hypertext research, interactive-fiction criticism, game writing, AI research and visual-novel criticism. Different sources often use different names for the same idea.",
-    "seePatterns": [
-      "branch-and-bottleneck",
-      "split-join"
-    ],
-    "seeTerms": [
-      "evidence-level",
-      "also-called"
-    ]
-  },
-  {
     "id": "kind-start",
     "term": "Start node",
     "match": [],
@@ -1365,7 +784,6 @@
       "time-cave"
     ],
     "seeTerms": [
-      "card-diagram",
       "node"
     ]
   },
@@ -1381,7 +799,6 @@
       "time-cave"
     ],
     "seeTerms": [
-      "card-diagram",
       "node"
     ]
   },
@@ -1397,7 +814,6 @@
       "reset-to-earlier"
     ],
     "seeTerms": [
-      "card-diagram",
       "node"
     ]
   },
@@ -1413,7 +829,6 @@
       "network"
     ],
     "seeTerms": [
-      "card-diagram",
       "node"
     ]
   },
@@ -1429,7 +844,6 @@
       "conversation-hub"
     ],
     "seeTerms": [
-      "card-diagram",
       "node"
     ]
   },
@@ -1445,7 +859,6 @@
       "hub-final-exam"
     ],
     "seeTerms": [
-      "card-diagram",
       "node"
     ]
   },
@@ -1461,7 +874,6 @@
       "weighted-deck"
     ],
     "seeTerms": [
-      "card-diagram",
       "node"
     ]
   },
@@ -1477,7 +889,6 @@
       "delayed-consequence-callback"
     ],
     "seeTerms": [
-      "card-diagram",
       "node"
     ]
   },
@@ -1493,7 +904,6 @@
       "two-player-interleave"
     ],
     "seeTerms": [
-      "card-diagram",
       "node"
     ]
   },
@@ -1509,7 +919,6 @@
       "faust-tea-party"
     ],
     "seeTerms": [
-      "card-diagram",
       "node"
     ]
   },
@@ -1525,7 +934,6 @@
       "metroidbrainia"
     ],
     "seeTerms": [
-      "card-diagram",
       "node"
     ]
   },
@@ -1541,7 +949,6 @@
       "branch-and-bottleneck"
     ],
     "seeTerms": [
-      "card-diagram",
       "edge"
     ]
   },
@@ -1557,7 +964,6 @@
       "cut-scene-alternation"
     ],
     "seeTerms": [
-      "card-diagram",
       "edge"
     ]
   },
@@ -1573,7 +979,6 @@
       "string-of-pearls"
     ],
     "seeTerms": [
-      "card-diagram",
       "edge"
     ]
   },
@@ -1589,7 +994,6 @@
       "ouroboros"
     ],
     "seeTerms": [
-      "card-diagram",
       "edge"
     ]
   },
@@ -1605,7 +1009,6 @@
       "delta"
     ],
     "seeTerms": [
-      "card-diagram",
       "edge"
     ]
   },
@@ -1621,7 +1024,6 @@
       "locked-true-route"
     ],
     "seeTerms": [
-      "card-diagram",
       "edge"
     ]
   },
@@ -1637,7 +1039,6 @@
       "delayed-branching"
     ],
     "seeTerms": [
-      "card-diagram",
       "edge"
     ]
   },
@@ -1653,7 +1054,6 @@
       "hub-final-exam"
     ],
     "seeTerms": [
-      "card-diagram",
       "edge"
     ]
   },
@@ -1669,7 +1069,6 @@
       "faust-tea-party"
     ],
     "seeTerms": [
-      "card-diagram",
       "edge"
     ]
   },
@@ -1685,7 +1084,6 @@
       "salience-based"
     ],
     "seeTerms": [
-      "card-diagram",
       "edge"
     ]
   },
@@ -1701,7 +1099,6 @@
       "ask-tell-topics"
     ],
     "seeTerms": [
-      "card-diagram",
       "edge"
     ]
   },
@@ -1721,8 +1118,6 @@
       "branch-and-bottleneck"
     ],
     "seeTerms": [
-      "choice",
-      "rejoin",
       "axis-branching",
       "combinatorial-explosion"
     ]
@@ -1743,35 +1138,7 @@
       "invisible-bottleneck"
     ],
     "seeTerms": [
-      "rejoin",
-      "branch",
-      "family-reconverging"
-    ]
-  },
-  {
-    "id": "rejoin",
-    "term": "Rejoin (merge)",
-    "match": [
-      "rejoin",
-      "rejoins",
-      "merge",
-      "merges",
-      "reconverge",
-      "reconverges",
-      "converge"
-    ],
-    "group": "craft",
-    "short": "When two or more split paths lead back to the same unit.",
-    "long": "After a split, paths can rejoin at a shared scene. Players who chose differently now see the same scene, perhaps with small changes based on state. Rejoining is the main tool for keeping branching under control.",
-    "seePatterns": [
-      "split-join",
-      "weave",
-      "friendly-gauntlet"
-    ],
-    "seeTerms": [
-      "bottleneck",
-      "weave-gather",
-      "axis-remerging"
+      "branch"
     ]
   },
   {
@@ -1791,51 +1158,7 @@
       "expressive-choice-spine"
     ],
     "seeTerms": [
-      "family-linear-spines",
       "axis-trunk"
-    ]
-  },
-  {
-    "id": "ending",
-    "term": "Ending",
-    "match": [
-      "ending",
-      "endings"
-    ],
-    "group": "craft",
-    "short": "A final unit where one playthrough of the story finishes.",
-    "long": "Some works have one ending, others have dozens. Many endings can make players want to replay, but each ending needs writing. Some games rank their endings: good, bad, normal and true.",
-    "seePatterns": [
-      "final-choice-fork",
-      "time-cave",
-      "funnel"
-    ],
-    "seeTerms": [
-      "kind-end",
-      "bad-ending",
-      "true-ending"
-    ]
-  },
-  {
-    "id": "bad-ending",
-    "term": "Bad ending (game over)",
-    "match": [
-      "bad ending",
-      "bad endings",
-      "bad end",
-      "bad ends",
-      "game over"
-    ],
-    "group": "craft",
-    "short": "An ending that stops the story early, usually because the player failed, died or chose badly.",
-    "long": "Gamebooks often end with 'You fall into the pit. The end.' These are bad endings. Some shapes use them to punish wrong choices; others send the player back to try again.",
-    "seePatterns": [
-      "deadly-gauntlet",
-      "reset-to-earlier"
-    ],
-    "seeTerms": [
-      "ending",
-      "kind-bad-end"
     ]
   },
   {
@@ -1854,7 +1177,6 @@
       "perspective-shift-ng-plus"
     ],
     "seeTerms": [
-      "ending",
       "true-route",
       "route"
     ]
@@ -1923,47 +1245,6 @@
     ]
   },
   {
-    "id": "playthrough",
-    "term": "Playthrough (run)",
-    "match": [
-      "playthrough",
-      "playthroughs"
-    ],
-    "group": "craft",
-    "short": "One complete pass through a game or story, from start to an ending.",
-    "long": "Each time you play from the beginning to an ending, that is one playthrough. In roguelites a short playthrough that ends in death is called a run. Many shapes are designed to be understood only over several playthroughs.",
-    "seePatterns": [
-      "roguelite-narrative-loop",
-      "perspective-shift-ng-plus"
-    ],
-    "seeTerms": [
-      "replay",
-      "new-game-plus"
-    ]
-  },
-  {
-    "id": "replay",
-    "term": "Replay",
-    "match": [
-      "replay",
-      "replays",
-      "replaying",
-      "replayed"
-    ],
-    "group": "craft",
-    "short": "Playing a story again from the start, usually to make different choices or see a different ending.",
-    "long": "Branching stories often expect replay. Some shapes reward it with new content, a locked route or characters who remember the last time. Others are built so one playthrough feels complete.",
-    "seePatterns": [
-      "time-cave",
-      "locked-true-route",
-      "in-fiction-memory"
-    ],
-    "seeTerms": [
-      "playthrough",
-      "new-game-plus"
-    ]
-  },
-  {
     "id": "new-game-plus",
     "term": "New Game+",
     "match": [
@@ -1978,32 +1259,7 @@
       "perspective-shift-ng-plus"
     ],
     "seeTerms": [
-      "replay",
-      "playthrough",
       "axis-persistence"
-    ]
-  },
-  {
-    "id": "save-reload",
-    "term": "Save and reload",
-    "match": [
-      "reload",
-      "reloading",
-      "save file",
-      "save files",
-      "save and reload"
-    ],
-    "group": "craft",
-    "short": "Storing the current state of a game and returning to it later, for example to try a different choice.",
-    "long": "Saving lets the player go back. Some shapes expect it, others try to make it pointless, and some games keep a second record outside the save so that reloading cannot erase everything.",
-    "seePatterns": [
-      "in-fiction-memory",
-      "meta-restart"
-    ],
-    "seeTerms": [
-      "state",
-      "axis-persistence",
-      "replay"
     ]
   },
   {
@@ -2042,62 +1298,7 @@
       "open-acts-one-way-gates"
     ],
     "seeTerms": [
-      "axis-reversibility",
-      "act"
-    ]
-  },
-  {
-    "id": "act",
-    "term": "Act",
-    "match": [],
-    "group": "craft",
-    "short": "A large part of a story, such as the first half or the final third.",
-    "long": "Many games and plays divide their story into acts. Some shapes split at the act level, so the second act differs a lot by choice. Diagrams on this site sometimes put an act inside a box.",
-    "seePatterns": [
-      "act-split-mirrored",
-      "open-acts-one-way-gates",
-      "genre-shifting-acts"
-    ],
-    "seeTerms": [
-      "chapter",
-      "group-box"
-    ]
-  },
-  {
-    "id": "chapter",
-    "term": "Chapter",
-    "match": [
-      "chapter",
-      "chapters"
-    ],
-    "group": "craft",
-    "short": "A section of a story that is planned, and often written and tested, as one block.",
-    "long": "Chapters help writers control branching. If each chapter begins at the same place, branches inside one chapter cannot grow out of control. Variables can still carry changes from chapter to chapter.",
-    "seePatterns": [
-      "vignette-structure"
-    ],
-    "seeTerms": [
-      "act",
-      "vignette"
-    ]
-  },
-  {
-    "id": "vignette",
-    "term": "Vignette",
-    "match": [
-      "vignette",
-      "vignettes"
-    ],
-    "group": "craft",
-    "short": "A short, self-contained story piece, often one of many in a frame or a chapter structure.",
-    "long": "A vignette tells one small story, like a short scene in a film made of many short scenes. Some games are built as a set of vignettes linked by a frame place, such as rooms in a house.",
-    "seePatterns": [
-      "vignette-structure",
-      "anthology-hub"
-    ],
-    "seeTerms": [
-      "chapter",
-      "frame"
+      "axis-reversibility"
     ]
   },
   {
@@ -2135,8 +1336,7 @@
     ],
     "seeTerms": [
       "spoke",
-      "kind-hub",
-      "family-hubs"
+      "kind-hub"
     ]
   },
   {
@@ -2155,28 +1355,8 @@
       "counterpoint"
     ],
     "seeTerms": [
-      "scene",
       "drama-manager",
       "facade"
-    ]
-  },
-  {
-    "id": "expressive-choice",
-    "term": "Expressive choice",
-    "match": [
-      "expressive choice",
-      "expressive choices"
-    ],
-    "group": "craft",
-    "short": "A choice that changes how a character feels or speaks, not which scene comes next.",
-    "long": "Not every choice must branch. Picking a kind or a cold answer can matter to the player even if the plot stays the same. Expressive choices are cheap to write and help players shape their character.",
-    "seePatterns": [
-      "expressive-choice-spine",
-      "mass-effect-wheel"
-    ],
-    "seeTerms": [
-      "choice",
-      "spine"
     ]
   },
   {
@@ -2192,9 +1372,7 @@
       "delayed-consequence-callback",
       "expressive-choice-spine"
     ],
-    "seeTerms": [
-      "choice"
-    ]
+    "seeTerms": []
   },
   {
     "id": "combinatorial-explosion",
@@ -2212,9 +1390,7 @@
       "vignette-structure"
     ],
     "seeTerms": [
-      "branch",
-      "cost",
-      "rejoin"
+      "branch"
     ]
   },
   {
@@ -2277,25 +1453,6 @@
     ]
   },
   {
-    "id": "topic",
-    "term": "Topic",
-    "match": [
-      "topic",
-      "topics"
-    ],
-    "group": "craft",
-    "short": "A subject the player can bring up in conversation, such as 'the missing ring' or 'your brother'.",
-    "long": "Topic systems let the player choose what to talk about instead of choosing exact lines. The character then answers based on the topic and on what has happened. Topics can open and close as the story moves.",
-    "seePatterns": [
-      "ask-tell-topics",
-      "conversation-hub",
-      "waypoint-narrative"
-    ],
-    "seeTerms": [
-      "family-dialogue"
-    ]
-  },
-  {
     "id": "dialogue-tree",
     "term": "Dialogue tree",
     "match": [
@@ -2312,7 +1469,6 @@
       "nested-hub"
     ],
     "seeTerms": [
-      "family-dialogue",
       "hub"
     ]
   },
@@ -2336,126 +1492,6 @@
     "seeTerms": [
       "stat",
       "gate"
-    ]
-  },
-  {
-    "id": "meter",
-    "term": "Meter",
-    "match": [
-      "meter",
-      "meters"
-    ],
-    "group": "craft",
-    "short": "A number shown or hidden that rises and falls during a scene, such as trust, suspicion or patience.",
-    "long": "Meters turn many small choices into one number. When the meter crosses a line, something happens: a door opens, an argument ends, a guard calls for help.",
-    "seePatterns": [
-      "persuasion-ladder",
-      "menace",
-      "midnight-staircase"
-    ],
-    "seeTerms": [
-      "stat",
-      "quality"
-    ]
-  },
-  {
-    "id": "inventory",
-    "term": "Inventory",
-    "match": [
-      "inventory"
-    ],
-    "group": "craft",
-    "short": "The set of objects the player carries, often used as keys for gates.",
-    "long": "Classic adventure games lock doors until you carry the right item. Many story shapes use items the same way, as a kind of state that is easy for the player to see.",
-    "seePatterns": [
-      "scripted-trajectory-gated-problems",
-      "any-order-collection-gate"
-    ],
-    "seeTerms": [
-      "gate",
-      "state"
-    ]
-  },
-  {
-    "id": "time-loop",
-    "term": "Time loop",
-    "match": [
-      "time loop",
-      "time loops",
-      "groundhog day"
-    ],
-    "group": "craft",
-    "short": "A story where the same stretch of time repeats, and the protagonist lives it again.",
-    "long": "The world resets, often at the same hour, but something survives: the player's knowledge, a few unlocks or a character's memory. The film Groundhog Day gave the idea a popular name.",
-    "seePatterns": [
-      "knowledge-gated-time-loop",
-      "knowledge-only-loop",
-      "timed-schedule-loop"
-    ],
-    "seeTerms": [
-      "family-loops-and-cycles",
-      "reset",
-      "axis-persistence"
-    ]
-  },
-  {
-    "id": "reset",
-    "term": "Reset",
-    "match": [
-      "reset",
-      "resets"
-    ],
-    "group": "craft",
-    "short": "A return of the story or world to an earlier state, such as the start of a loop or a new playthrough.",
-    "long": "A reset wipes some state. The interesting design question is what it does not wipe. Some games make resets part of the fiction, so characters notice them.",
-    "seePatterns": [
-      "reset-to-earlier",
-      "meta-restart",
-      "frame-reset-narrator"
-    ],
-    "seeTerms": [
-      "time-loop",
-      "axis-persistence"
-    ]
-  },
-  {
-    "id": "hub-world",
-    "term": "Hub world",
-    "match": [
-      "hub world",
-      "hub worlds"
-    ],
-    "group": "craft",
-    "short": "A game area that works as a hub: the player returns there between missions, runs or levels.",
-    "long": "A hub world is a place, not just a menu. Characters live there, and the story often moves forward through conversations there. Roguelites often use a hub world between runs.",
-    "seePatterns": [
-      "roguelite-narrative-loop",
-      "hub-and-spoke"
-    ],
-    "seeTerms": [
-      "hub",
-      "roguelite"
-    ]
-  },
-  {
-    "id": "open-world",
-    "term": "Open world",
-    "match": [
-      "open world",
-      "open worlds",
-      "sandbox"
-    ],
-    "group": "craft",
-    "short": "A large game space the player can explore freely, choosing the order of places and stories.",
-    "long": "Open worlds give freedom of movement, which makes story order hard to control. Writers often use storylets, gates or self-contained local stories to keep the story clear.",
-    "seePatterns": [
-      "open-map",
-      "action-space",
-      "fires-in-the-desert"
-    ],
-    "seeTerms": [
-      "family-networks-and-open",
-      "storylet"
     ]
   },
   {
@@ -2501,27 +1537,6 @@
     ]
   },
   {
-    "id": "braid",
-    "term": "Braid",
-    "match": [
-      "braid",
-      "braided",
-      "braids"
-    ],
-    "group": "craft",
-    "short": "Several story lines that run side by side and cross at shared moments, like strands of a plait.",
-    "long": "In a braid, each strand follows a character or group. The player may switch strands. Where strands cross, events in one change another.",
-    "seePatterns": [
-      "braided-plot",
-      "time-block-braid",
-      "survivor-vector-braid",
-      "parallel-threads"
-    ],
-    "seeTerms": [
-      "family-multi-protagonist"
-    ]
-  },
-  {
     "id": "frame",
     "term": "Frame story",
     "match": [
@@ -2536,10 +1551,7 @@
       "frame-reset-narrator",
       "genre-shifting-acts"
     ],
-    "seeTerms": [
-      "vignette",
-      "family-meta-and-frame"
-    ]
+    "seeTerms": []
   },
   {
     "id": "metafiction",
@@ -2557,28 +1569,7 @@
       "in-fiction-memory",
       "frame-reset-narrator"
     ],
-    "seeTerms": [
-      "family-meta-and-frame"
-    ]
-  },
-  {
-    "id": "fragment",
-    "term": "Fragment",
-    "match": [
-      "fragment",
-      "fragments"
-    ],
-    "group": "craft",
-    "short": "A piece of a story found out of order, such as a letter, a clip or a page.",
-    "long": "Investigation shapes give the player fragments instead of scenes in order. The player sorts them in their head to build the plot. A box of old photographs is a good picture.",
-    "seePatterns": [
-      "database-narrative",
-      "jigsaw-reconstruction",
-      "hidden-story"
-    ],
-    "seeTerms": [
-      "family-investigation"
-    ]
+    "seeTerms": []
   },
   {
     "id": "affinity",
@@ -2619,8 +1610,6 @@
     "seeTerms": [
       "qbn",
       "pool",
-      "condition",
-      "effect",
       "selector"
     ]
   },
@@ -2642,9 +1631,7 @@
     ],
     "seeTerms": [
       "storylet",
-      "quality",
-      "failbetter",
-      "fallen-london"
+      "quality"
     ]
   },
   {
@@ -2684,7 +1671,6 @@
       "waypoint-narrative"
     ],
     "seeTerms": [
-      "topic",
       "selector",
       "pathfinding"
     ]
@@ -2705,8 +1691,7 @@
       "generative-planner"
     ],
     "seeTerms": [
-      "selector",
-      "planner"
+      "selector"
     ]
   },
   {
@@ -2726,70 +1711,7 @@
     ],
     "seeTerms": [
       "beat",
-      "facade",
-      "ai-director"
-    ]
-  },
-  {
-    "id": "ai-director",
-    "term": "AI storyteller (director)",
-    "match": [
-      "ai storyteller",
-      "director",
-      "storyteller"
-    ],
-    "group": "systems",
-    "short": "A system that reads a running simulation and chooses events to follow a pacing curve.",
-    "long": "The director does not write lines. It decides when to send trouble or calm, for example a raid after a quiet period. The story comes from the simulation, shaped by the director's choices.",
-    "seePatterns": [
-      "ai-storyteller",
-      "emergent-simulation"
-    ],
-    "seeTerms": [
-      "drama-manager",
-      "simulation",
-      "emergent-narrative"
-    ]
-  },
-  {
-    "id": "planner",
-    "term": "Planner",
-    "match": [
-      "planner",
-      "planners",
-      "re-planning"
-    ],
-    "group": "systems",
-    "short": "A program that builds a plot as a series of steps toward goals, and re-plans when the player breaks it.",
-    "long": "AI researchers have built story planners. The author gives goals and possible actions; the planner finds a sequence. If the player blocks a step, the planner searches for a new sequence.",
-    "seePatterns": [
-      "generative-planner",
-      "goal-pathfinding-selection"
-    ],
-    "seeTerms": [
-      "pathfinding",
-      "drama-manager"
-    ]
-  },
-  {
-    "id": "simulation",
-    "term": "Simulation",
-    "match": [
-      "simulation",
-      "simulations",
-      "simulationist"
-    ],
-    "group": "systems",
-    "short": "A set of rules for characters and objects that runs on its own, so events happen without a script.",
-    "long": "In a simulation, characters have needs, moods and relationships. They act by rules, and the story is what happens. The author writes the rules, not the plot.",
-    "seePatterns": [
-      "emergent-simulation",
-      "versu-social-practice",
-      "ai-storyteller"
-    ],
-    "seeTerms": [
-      "emergent-narrative",
-      "versu"
+      "facade"
     ]
   },
   {
@@ -2807,7 +1729,6 @@
       "ai-storyteller"
     ],
     "seeTerms": [
-      "simulation",
       "procedural-narrative",
       "axis-control"
     ]
@@ -2953,7 +1874,6 @@
     ],
     "seeTerms": [
       "ink",
-      "rejoin",
       "bottleneck"
     ]
   },
@@ -2972,8 +1892,7 @@
       "matchmaking-then-braid"
     ],
     "seeTerms": [
-      "muse",
-      "family-multiplayer"
+      "muse"
     ]
   },
   {
@@ -2990,8 +1909,7 @@
       "matchmaking-then-braid"
     ],
     "seeTerms": [
-      "petri-net",
-      "family-multiplayer"
+      "petri-net"
     ]
   },
   {
@@ -3095,8 +2013,7 @@
       "island-ending"
     ],
     "seeTerms": [
-      "cyoa",
-      "bad-ending"
+      "cyoa"
     ]
   },
   {
@@ -3227,47 +2144,6 @@
     ]
   },
   {
-    "id": "failbetter",
-    "term": "Failbetter Games",
-    "match": [
-      "failbetter"
-    ],
-    "group": "tools-and-genres",
-    "short": "A British studio that makes storylet-based narrative games and named several storylet patterns.",
-    "long": "Failbetter's writers published articles naming structures such as the questicle, the menace, the grind and the carousel. Their games use qualities to open and close storylets.",
-    "seePatterns": [
-      "questicle",
-      "menace",
-      "carousel",
-      "midnight-staircase"
-    ],
-    "seeTerms": [
-      "qbn",
-      "quality",
-      "fallen-london"
-    ]
-  },
-  {
-    "id": "fallen-london",
-    "term": "Fallen London",
-    "match": [
-      "fallen london",
-      "echo bazaar"
-    ],
-    "group": "tools-and-genres",
-    "short": "Failbetter Games' long-running browser story game, first called Echo Bazaar, built from storylets and qualities.",
-    "long": "Fallen London is the classic example of quality-based narrative. Many of Failbetter's named patterns come from writing it.",
-    "seePatterns": [
-      "quality-based-narrative",
-      "questicle",
-      "menace"
-    ],
-    "seeTerms": [
-      "failbetter",
-      "qbn"
-    ]
-  },
-  {
     "id": "versu",
     "term": "Versu",
     "match": [
@@ -3280,9 +2156,7 @@
       "versu-social-practice",
       "emotional-state-machine"
     ],
-    "seeTerms": [
-      "simulation"
-    ]
+    "seeTerms": []
   },
   {
     "id": "facade",
@@ -3318,11 +2192,7 @@
       "roguelite-narrative-loop",
       "grind"
     ],
-    "seeTerms": [
-      "playthrough",
-      "hub-world",
-      "family-loops-and-cycles"
-    ]
+    "seeTerms": []
   },
   {
     "id": "metroidvania",
@@ -3340,8 +2210,7 @@
     ],
     "seeTerms": [
       "metroidbrainia",
-      "gate",
-      "inventory"
+      "gate"
     ]
   },
   {

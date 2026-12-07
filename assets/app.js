@@ -469,12 +469,31 @@
     const article = x => `<article id="g-${esc(x.id)}"><h3>${esc(termOf(x))}</h3><div class="body"><p><b>${esc(tc("glossary", x.id, "short", x.short))}</b></p><p>${esc(tc("glossary", x.id, "long", x.long))}</p>
           ${(x.seePatterns || []).length ? `<div class="pills">${x.seePatterns.map(p => pById(p) ? pill("#/pattern/" + p, patName(pById(p))) : "").join("")}</div>` : ""}
           ${(x.seeTerms || []).length ? `<p class="muted">${t("See also:")} ${x.seeTerms.map(s => gById(s) ? `<a href="#/glossary/${esc(s)}">${esc(termOf(gById(s)))}</a>` : "").join(", ")}</p>` : ""}</div></article>`;
+    // Search ranks results: exact name, then names starting with the query, then names containing it,
+    // then other names for the term, then the short and long definitions.
+    const rank = (x, q) => {
+      const names = [termOf(x), x.term].map(s => s.toLowerCase());
+      const other = (x.match || []).map(s => s.toLowerCase());
+      if (names.some(n => n === q) || other.some(n => n === q)) return 0;
+      if (names.some(n => n.startsWith(q))) return 1;
+      if (names.some(n => n.split(/[\s(),/-]+/).some(w => w.startsWith(q)))) return 2;
+      if (names.some(n => n.includes(q))) return 3;
+      if (other.some(n => n.includes(q))) return 4;
+      if ((tc("glossary", x.id, "short", x.short) + " " + x.short).toLowerCase().includes(q)) return 5;
+      if ((tc("glossary", x.id, "long", x.long) + " " + x.long).toLowerCase().includes(q)) return 6;
+      return -1;
+    };
     const draw = q => {
-      q = (q || "").toLowerCase();
-      const hit = x => !q || (x.term + " " + x.short + " " + termOf(x) + " " + (x.match || []).join(" ")).toLowerCase().includes(q);
+      q = (q || "").trim().toLowerCase();
+      const hit = x => !q || rank(x, q) >= 0;
       $$("#gmode button").forEach(b => b.setAttribute("aria-selected", b.dataset.mode === mode));
       let html = "", letters = [];
-      if (mode === "topic") {
+      if (q) {
+        const items = S.glossary.map(x => ({ x, r: rank(x, q) })).filter(o => o.r >= 0)
+          .sort((a, b) => a.r - b.r || termOf(a.x).length - termOf(b.x).length || collator.compare(termOf(a.x), termOf(b.x)))
+          .map(o => o.x);
+        html = items.length ? `<section class="section-gap"><p class="muted">${t("{n} results", { n: items.length })}</p><div class="gloss">${items.map(article).join("")}</div></section>` : "";
+      } else if (mode === "topic") {
         html = GROUPS.map(([g, title]) => {
           const items = S.glossary.filter(x => x.group === g && hit(x));
           return items.length ? `<section class="section-gap"><h2>${t(title)}</h2><div class="gloss">${items.map(article).join("")}</div></section>` : "";

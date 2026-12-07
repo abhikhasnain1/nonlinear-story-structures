@@ -139,6 +139,7 @@
   "By topic": "By topic",
   "Jump to letter": "Jump to letter",
   "See also:": "See also:",
+  "{n} results": "{n} results",
   "No term matches.": "No term matches.",
   "Free to read": "Free to read",
   "Paywalled": "Paywalled",
@@ -1291,11 +1292,6 @@
    "short": "One piece of story that the player meets at one time, such as a scene, a passage, a line of dialogue or a card.",
    "long": "The unit is the first of the five parts. It can be one page of a gamebook, one passage in Twine, one line of dialogue or one storylet. Think of a unit as one index card in a box of cards. The other four parts decide how the cards connect and when each card appears."
   },
-  "scene": {
-   "term": "Scene",
-   "short": "A unit of story set in one place and time, often used as the unit in games and visual novels.",
-   "long": "Many authors plan their work scene by scene. A scene can hold many lines and small choices inside it, but on a diagram it is often one box. For example, 'the family eats dinner and argues' can be one scene."
-  },
   "passage": {
    "term": "Passage",
    "short": "A block of text shown at one time; the usual name for a unit in Twine and other hypertext tools.",
@@ -1316,25 +1312,10 @@
    "short": "A line or arrow between two nodes on a story map; the drawing of a link.",
    "long": "Edge is the word from graph drawing for a link. An arrow from node A to node B means the story can move from A to B. On this site, edges have different kinds, such as choice, flow and return, and each kind is drawn differently."
   },
-  "choice": {
-   "term": "Choice",
-   "short": "A moment where the player picks one of several options, and the pick decides or colours what comes next.",
-   "long": "A choice is the most common kind of link in interactive fiction. Some choices change which unit comes next. Others only change how a character speaks or what is remembered. For example, 'Open the door' and 'Walk away' lead to different scenes, but 'Smile' and 'Frown' may lead to the same scene."
-  },
   "gate": {
    "term": "Gate",
    "short": "A rule that keeps a link or unit closed until something is true; the third of the five parts.",
    "long": "A gate checks a condition before it lets the player through. The condition can be a flag, a number, a place, or something the player has learned. Think of a door that only opens if you carry the right key. Gates are how many shapes control order without fixed links."
-  },
-  "lock": {
-   "term": "Lock",
-   "short": "A gate that keeps a unit closed until the player has read or done another unit first; reading can also close other units.",
-   "long": "In hypertext research, 'locking' means one unit opens only after another one is read. A lock can also work the other way: reading one unit can close others for good. For example, after you read the letter, the scene 'ask about the letter' opens and 'find the letter' closes."
-  },
-  "condition": {
-   "term": "Condition (precondition)",
-   "short": "The test a gate makes, such as 'the player has the key' or 'trust is above 3'.",
-   "long": "A condition is a yes-or-no question about the current state. When the answer is yes, the gate opens. In storylet systems, each storylet lists its preconditions, and only storylets whose conditions are met can be chosen. For example: 'only show this scene if it is night and the shop is closed'."
   },
   "state": {
    "term": "State",
@@ -1366,150 +1347,20 @@
    "short": "Who or what decides which unit comes next: the player, chance, a rule, or a system; the fifth of the five parts.",
    "long": "In a simple tree, the player is the selector: they click a link. In a storylet game, the system may pick for them: by chance, by best fit, or by a plan. Changing the selector changes the whole feel of a story. The 'Next-node decider' axis lists the kinds of selector."
   },
-  "effect": {
-   "term": "Effect",
-   "short": "What a unit changes in the state when it is played, such as adding an item or raising a number.",
-   "long": "Units do not only show text. They also write to the state. A storylet might say: when played, add 1 to Suspicion and remove the letter. Effects are how one unit leaves a mark that a later gate can read."
-  },
   "trigger": {
    "term": "Trigger",
    "short": "An event that makes the system look for new content, such as entering a room, a timer ending or a line finishing.",
    "long": "Some systems do not wait for a click. Something happens in the world, and that event starts a search for the right unit to play. For example, when the player picks up a photo, the companion comments on it."
-  },
-  "player-character": {
-   "term": "Protagonist (player character)",
-   "short": "The main character whose actions the player controls or chooses.",
-   "long": "In most interactive fiction the player steers one protagonist. Some shapes give the player several protagonists to switch between. The protagonist is not always the same as the player: a character can forget things the player remembers."
   },
   "npc": {
    "term": "NPC (non-player character)",
    "short": "Any character in the story that the player does not control.",
    "long": "NPC means non-player character. Shopkeepers, friends and enemies are usually NPCs. Many dialogue shapes describe how the player talks with NPCs and how NPCs choose what to say."
   },
-  "shape": {
-   "term": "Shape (pattern)",
-   "short": "One named way of arranging story parts; each card on this site describes one shape.",
-   "long": "A shape is a pattern that writers or researchers have noticed and named. The guide lists 170 of them. Some are whole-game structures, and some are small pieces used inside larger ones. Many shapes have several names, because different communities found them separately."
-  },
-  "card": {
-   "term": "Card",
-   "short": "The box on this site that describes one shape: its diagram, a plain sentence, cost, sample story, other names and evidence.",
-   "long": "Each shape has one card. The card starts with a small diagram and one plain sentence. Below that you find what the shape costs, a short sample story, other names and an evidence badge. The 'Start here' page explains how to read a card step by step."
-  },
-  "card-diagram": {
-   "term": "Card diagram",
-   "short": "The small drawing on each card that shows the shape as nodes joined by edges.",
-   "long": "Each diagram is drawn on the same small grid, so you can compare shapes side by side. Start at the start node and follow the arrows. Each node kind and edge kind has its own look, and this glossary names them all. Coloured boxes behind some nodes mark groups, such as an act, a pool or one player's lane."
-  },
-  "group-box": {
-   "term": "Group box",
-   "short": "A shaded box behind some nodes in a diagram that marks them as one group: an act, a loop, a pool or one player's lane.",
-   "long": "Some diagrams put a box around several nodes. The box shows that these nodes belong together. An 'act' box is one part of the game. A 'loop' box is the part that repeats, a 'pool' box holds cards that a selector picks from, and player A and player B boxes show each player's own lane."
-  },
-  "plain-sentence": {
-   "term": "Plain sentence",
-   "short": "The one-sentence summary at the top of each card that says what the shape is, in everyday words.",
-   "long": "If you read only one line of a card, read this one. It tells you what the player meets, without technical words. For example, the plain sentence for Linear sequence says that scenes come one after another with no choice of route."
-  },
-  "cost": {
-   "term": "Cost",
-   "short": "The part of a card that says what the shape asks of the author and the player, such as extra writing or lost content.",
-   "long": "Every shape has a price. A tree needs a lot of writing that most players never see. A storylet system needs careful bookkeeping of state. The cost line helps you pick a shape that fits your time, team and story."
-  },
-  "sample-story": {
-   "term": "Sample story",
-   "short": "A tiny example story on a card that shows the shape in action.",
-   "long": "Diagrams can feel abstract. The sample story gives you something concrete to imagine: a few scenes, a choice or two, and what happens. Use it as a starting point and replace it with your own world and characters."
-  },
-  "also-called": {
-   "term": "Also called",
-   "short": "Other names for the same shape, used by other writers, researchers or communities.",
-   "long": "The same shape often has many names. For example, 'branch and bottleneck', 'split/join', 'foldback' and 'weave and gather' describe very similar ideas. The 'also called' line lists these other names, so you can search for them elsewhere."
-  },
-  "tags": {
-   "term": "Tags",
-   "short": "Short labels on a card, such as its family, scale or axis values, that help you find similar shapes.",
-   "long": "Tags let you sort and filter the guide. A tag such as 'state: heavy' or 'players: two' tells you one fact about the shape. Shapes that share several tags often work in similar ways."
-  },
-  "related-shapes": {
-   "term": "Related shapes",
-   "short": "Other shapes on the site that are close to this one: a variant, a larger version, or a common partner.",
-   "long": "Shapes rarely stand alone. A card may point to a smaller building block it uses, or to a bigger shape it is part of. Following these pointers is a good way to learn how shapes combine."
-  },
-  "two-player-notes": {
-   "term": "Two-player notes",
-   "short": "Notes on some cards about how a single-player shape could work for two players.",
-   "long": "Many shapes were made for one player. Some cards add a short note on how the shape could change when two people play together. For example, a bottleneck can become a meeting point where both players must arrive before the story goes on."
-  },
   "family": {
    "term": "Family",
    "short": "A group of shapes that put their structure in the same place, such as in links, loops, a hub or a selector.",
    "long": "The guide sorts its 170 shapes into 13 families. Shapes in one family share a main idea. For example, all hubs have a centre that the player leaves and returns to, and all trees keep splitting. A shape belongs to one family, but it can borrow ideas from others."
-  },
-  "family-linear-spines": {
-   "term": "Linear spines",
-   "short": "Shapes with one main line of events that every player walks; choices decorate or briefly leave the line.",
-   "long": "In a linear spine, all players see the same main story. Choices may kill the player, send them on a short side trip, or change a line of text, but the story soon returns to its line. A guided museum tour with small side rooms is a good picture."
-  },
-  "family-trees": {
-   "term": "Trees",
-   "short": "Shapes that keep splitting and rarely or never rejoin, so each path is a separate story with its own ending.",
-   "long": "A tree starts at one point and splits again and again, like the branches of a real tree. Each path is a different story. Trees give strong choices, but the writing grows very fast, and each player sees only a small part of it."
-  },
-  "family-reconverging": {
-   "term": "Reconverging branches",
-   "short": "Shapes that split and then come back together at shared events, including visual-novel routes and act splits.",
-   "long": "These shapes split the story for a while and then bring the paths back together. The shared events keep the writing under control, while state remembers what the player chose. Imagine friends who take different roads to the same wedding and arrive with different stories."
-  },
-  "family-hubs": {
-   "term": "Hubs",
-   "short": "Shapes with a central place or menu that the player leaves and returns to; the spokes are missions, rooms or acts.",
-   "long": "A hub works like a home base. The player goes out on a spoke, finishes it, and comes back to choose the next one. A train station with lines to many towns, where you always return to the station, is a good picture."
-  },
-  "family-loops-and-cycles": {
-   "term": "Loops and cycles",
-   "short": "Shapes where the player passes the same point again, such as time loops, roguelite runs and resets, with something kept between passes.",
-   "long": "In these shapes the player comes back to a place they have been before. What matters is what is different the second time: new options, new knowledge, or characters who remember. A child who hears the same bedtime story each night but notices new details is a good picture."
-  },
-  "family-networks-and-open": {
-   "term": "Networks and open spaces",
-   "short": "Densely linked maps, mazes and open spaces where the player chooses the route and the order.",
-   "long": "Here the units are joined in many directions, and the player wanders. There is often no single right order. A city you explore on foot, choosing streets as you go, is a good picture."
-  },
-  "family-state-driven": {
-   "term": "State-driven selection",
-   "short": "Shapes with no fixed links: a pool of units plus a rule decides what comes next.",
-   "long": "Instead of drawing arrows, the author writes many units and gives each one conditions. A selector (the player, chance, best fit, a plan or a simulation) picks from the units that fit the current state. A deck of cards where only some cards can be played right now is a good picture."
-  },
-  "family-investigation": {
-   "term": "Investigation and database",
-   "short": "Shapes where the story is a fixed set of facts or fragments, and the player puts the plot together by searching or deducing.",
-   "long": "The past is already written and does not change. The player finds pieces in any order, by exploring, searching or reasoning. The real plot is built in the player's head. A detective reading old letters to learn what happened is a good picture."
-  },
-  "family-multi-protagonist": {
-   "term": "Multi-protagonist and perspective",
-   "short": "Shapes where several characters, voices or versions run side by side, and the player follows, switches or compares them.",
-   "long": "The story has more than one point of view. The player may switch between characters at the same moment in time, or read two voices that answer each other. A film that shows one evening from the eyes of three neighbours is a good picture."
-  },
-  "family-multiplayer": {
-   "term": "Two-player and multiplayer",
-   "short": "Shapes for more than one player: parallel lanes, meeting points, cross-effects, invitations and hidden information.",
-   "long": "When two or more people play, the structure must say when they are together, when they are apart, and what each one can see. One player's choice may change the other player's story. Two people solving a puzzle by phone, each seeing half the clues, is a good picture."
-  },
-  "family-dialogue": {
-   "term": "Dialogue and conversation",
-   "short": "Shapes used inside one conversation or a conversation system: hubs, waterfalls, wheels, topic lists, checks and interrogations.",
-   "long": "Conversations have their own small structures. Some let you ask every question in any order; some move only forward; some test a skill. These shapes are smaller than whole-game shapes and are often placed inside them."
-  },
-  "family-meta-and-frame": {
-   "term": "Meta, frame and presentation",
-   "short": "Shapes that act on the playthrough itself: frames, resets that remember, locked true routes and changes to the game's own files.",
-   "long": "These shapes treat the whole act of playing as material. The game may remember your earlier playthroughs, lock a route until you finish others, or show the story through an unusual interface. A book that talks about its own reader is a good picture."
-  },
-  "family-building-blocks": {
-   "term": "Building blocks (micro and meso)",
-   "short": "Small reusable structures that larger shapes are built from: locks, phases, gates and storylet patterns.",
-   "long": "Big shapes are made of small ones. This family holds the small pieces: a gate, a phase, a short chain of storylets, a cost to pay. Learn a few of these and you will see them inside many larger shapes."
   },
   "classification-axis": {
    "term": "Classification axis",
@@ -1621,20 +1472,10 @@
    "short": "A very small building block, often almost invisible to the player, such as a conditional link or a trail.",
    "long": "Micro shapes are the smallest pieces: one gate, one link that changes target, one recorded path. Players rarely notice them, but they make the bigger shapes work."
   },
-  "uncommon-pattern": {
-   "term": "Uncommon pattern",
-   "short": "A structure found in only one work but repeated inside it, named by Millard and colleagues.",
-   "long": "Not every useful shape is shared by many works. Some writers invent a small structure and use it many times in one story. Millard calls these uncommon patterns. Naming your own uncommon pattern can make a large project easier to plan."
-  },
   "evidence-level": {
    "term": "Evidence level",
    "short": "How well a shape's name and definition are backed by published sources: sourced, partly sourced or unverified.",
    "long": "Every card shows an evidence level. It tells you whether the guide found a published writer or researcher who names and describes this shape. It is about the name and the description, not about whether the shape is good or real in games."
-  },
-  "evidence-badge": {
-   "term": "Evidence badge",
-   "short": "The small label on each card that shows the shape's evidence level.",
-   "long": "The badge is a quick signal. 'Sourced' means you can follow the sources and read the original description. 'Partly sourced' and 'unverified' mean you should read the card's notes more carefully before you quote the name."
   },
   "sourced": {
    "term": "Sourced",
@@ -1650,11 +1491,6 @@
    "term": "Unverified",
    "short": "The guide found no published source that names and defines this shape; it does not mean the shape is false.",
    "long": "Unverified shapes are names that writers use in talk, blogs or tutorials, such as 'hourglass', but that no published source defines as a structure. The shape can still be real and useful. The guide keeps it, draws it, and points to the sourced shapes that are closest to it."
-  },
-  "source": {
-   "term": "Source (named by)",
-   "short": "The article, book, talk or documentation that first or best names a shape, with its author.",
-   "long": "Each card lists who named the shape and where. The guide uses sources from many communities: hypertext research, interactive-fiction criticism, game writing, AI research and visual-novel criticism. Different sources often use different names for the same idea."
   },
   "kind-start": {
    "term": "Start node",
@@ -1776,25 +1612,10 @@
    "short": "A shared event that all branches must pass through, where split paths come back together.",
    "long": "A bottleneck is like a bridge that every road must cross. All players reach it, whatever they chose before. Bottlenecks keep a branching story at a size you can write, while state remembers what came before."
   },
-  "rejoin": {
-   "term": "Rejoin (merge)",
-   "short": "When two or more split paths lead back to the same unit.",
-   "long": "After a split, paths can rejoin at a shared scene. Players who chose differently now see the same scene, perhaps with small changes based on state. Rejoining is the main tool for keeping branching under control."
-  },
   "spine": {
    "term": "Spine (through-line)",
    "short": "The main line of events that every player passes through.",
    "long": "A spine is the backbone of a story. Choices may add, remove or decorate things around it, but the spine stays. The 'Central trunk' axis says whether a shape has one."
-  },
-  "ending": {
-   "term": "Ending",
-   "short": "A final unit where one playthrough of the story finishes.",
-   "long": "Some works have one ending, others have dozens. Many endings can make players want to replay, but each ending needs writing. Some games rank their endings: good, bad, normal and true."
-  },
-  "bad-ending": {
-   "term": "Bad ending (game over)",
-   "short": "An ending that stops the story early, usually because the player failed, died or chose badly.",
-   "long": "Gamebooks often end with 'You fall into the pit. The end.' These are bad endings. Some shapes use them to punish wrong choices; others send the player back to try again."
   },
   "true-ending": {
    "term": "True ending",
@@ -1816,25 +1637,10 @@
    "short": "A final route that concludes the whole work, usually locked until other routes are finished.",
    "long": "In many visual novels the true route opens only after you have seen certain endings. It answers the big questions left open by the other routes. The lock usually lives in a save-independent record of endings seen."
   },
-  "playthrough": {
-   "term": "Playthrough (run)",
-   "short": "One complete pass through a game or story, from start to an ending.",
-   "long": "Each time you play from the beginning to an ending, that is one playthrough. In roguelites a short playthrough that ends in death is called a run. Many shapes are designed to be understood only over several playthroughs."
-  },
-  "replay": {
-   "term": "Replay",
-   "short": "Playing a story again from the start, usually to make different choices or see a different ending.",
-   "long": "Branching stories often expect replay. Some shapes reward it with new content, a locked route or characters who remember the last time. Others are built so one playthrough feels complete."
-  },
   "new-game-plus": {
    "term": "New Game+",
    "short": "A mode for playing again after finishing, where some progress or knowledge is kept.",
    "long": "In New Game+ you start the story again but keep some things: items, levels or knowledge of endings. Some games use it to tell the same events from another character's side."
-  },
-  "save-reload": {
-   "term": "Save and reload",
-   "short": "Storing the current state of a game and returning to it later, for example to try a different choice.",
-   "long": "Saving lets the player go back. Some shapes expect it, others try to make it pointless, and some games keep a second record outside the save so that reloading cannot erase everything."
   },
   "delayed-consequence": {
    "term": "Delayed consequence",
@@ -1845,21 +1651,6 @@
    "term": "Point of no return",
    "short": "A one-way step after which the player cannot go back to earlier areas or choices.",
    "long": "Games often warn the player before a point of no return. Content left behind is lost for this playthrough. Acts in open games are often separated by such points."
-  },
-  "act": {
-   "term": "Act",
-   "short": "A large part of a story, such as the first half or the final third.",
-   "long": "Many games and plays divide their story into acts. Some shapes split at the act level, so the second act differs a lot by choice. Diagrams on this site sometimes put an act inside a box."
-  },
-  "chapter": {
-   "term": "Chapter",
-   "short": "A section of a story that is planned, and often written and tested, as one block.",
-   "long": "Chapters help writers control branching. If each chapter begins at the same place, branches inside one chapter cannot grow out of control. Variables can still carry changes from chapter to chapter."
-  },
-  "vignette": {
-   "term": "Vignette",
-   "short": "A short, self-contained story piece, often one of many in a frame or a chapter structure.",
-   "long": "A vignette tells one small story, like a short scene in a film made of many short scenes. Some games are built as a set of vignettes linked by a frame place, such as rooms in a house."
   },
   "spoke": {
    "term": "Spoke",
@@ -1875,11 +1666,6 @@
    "term": "Beat",
    "short": "A very small unit of dramatic action, smaller than a scene, such as one exchange of lines.",
    "long": "Writers use 'beat' for the smallest step in which something changes between characters. In the interactive drama Façade, a drama manager chose the next beat from a pool to keep tension rising."
-  },
-  "expressive-choice": {
-   "term": "Expressive choice",
-   "short": "A choice that changes how a character feels or speaks, not which scene comes next.",
-   "long": "Not every choice must branch. Picking a kind or a cold answer can matter to the player even if the plot stays the same. Expressive choices are cheap to write and help players shape their character."
   },
   "agency": {
    "term": "Agency",
@@ -1906,11 +1692,6 @@
    "short": "Content the system uses when nothing more specific fits, such as a generic line or an automatic exit.",
    "long": "A fallback keeps the story from getting stuck. If no special line matches, the character says a general line. If every option is used up, a hidden fallback choice moves the story on."
   },
-  "topic": {
-   "term": "Topic",
-   "short": "A subject the player can bring up in conversation, such as 'the missing ring' or 'your brother'.",
-   "long": "Topic systems let the player choose what to talk about instead of choosing exact lines. The character then answers based on the topic and on what has happened. Topics can open and close as the story moves."
-  },
   "dialogue-tree": {
    "term": "Dialogue tree",
    "short": "A conversation built as branching lines and replies, where each reply leads to new options.",
@@ -1920,36 +1701,6 @@
    "term": "Skill check",
    "short": "A test of a character's skill, often with a dice roll, that decides whether an action works.",
    "long": "The game compares a skill number, plus luck, against a difficulty. In Disco Elysium, white checks can be tried again after you improve, while red checks can be tried only once. Checks turn stats into branches."
-  },
-  "meter": {
-   "term": "Meter",
-   "short": "A number shown or hidden that rises and falls during a scene, such as trust, suspicion or patience.",
-   "long": "Meters turn many small choices into one number. When the meter crosses a line, something happens: a door opens, an argument ends, a guard calls for help."
-  },
-  "inventory": {
-   "term": "Inventory",
-   "short": "The set of objects the player carries, often used as keys for gates.",
-   "long": "Classic adventure games lock doors until you carry the right item. Many story shapes use items the same way, as a kind of state that is easy for the player to see."
-  },
-  "time-loop": {
-   "term": "Time loop",
-   "short": "A story where the same stretch of time repeats, and the protagonist lives it again.",
-   "long": "The world resets, often at the same hour, but something survives: the player's knowledge, a few unlocks or a character's memory. The film Groundhog Day gave the idea a popular name."
-  },
-  "reset": {
-   "term": "Reset",
-   "short": "A return of the story or world to an earlier state, such as the start of a loop or a new playthrough.",
-   "long": "A reset wipes some state. The interesting design question is what it does not wipe. Some games make resets part of the fiction, so characters notice them."
-  },
-  "hub-world": {
-   "term": "Hub world",
-   "short": "A game area that works as a hub: the player returns there between missions, runs or levels.",
-   "long": "A hub world is a place, not just a menu. Characters live there, and the story often moves forward through conversations there. Roguelites often use a hub world between runs."
-  },
-  "open-world": {
-   "term": "Open world",
-   "short": "A large game space the player can explore freely, choosing the order of places and stories.",
-   "long": "Open worlds give freedom of movement, which makes story order hard to control. Writers often use storylets, gates or self-contained local stories to keep the story clear."
   },
   "flowchart": {
    "term": "Flowchart (route map)",
@@ -1961,11 +1712,6 @@
    "short": "A gate that opens because the player, the person, knows something, not because the game stored a flag.",
    "long": "In some games the only key is understanding. If you know the code, you can type it, even on the first day. This lets a story survive a full reset."
   },
-  "braid": {
-   "term": "Braid",
-   "short": "Several story lines that run side by side and cross at shared moments, like strands of a plait.",
-   "long": "In a braid, each strand follows a character or group. The player may switch strands. Where strands cross, events in one change another."
-  },
   "frame": {
    "term": "Frame story",
    "short": "An outer story that holds inner stories, such as a narrator telling tales or a house with rooms.",
@@ -1975,11 +1721,6 @@
    "term": "Metafiction (fourth wall)",
    "short": "Fiction that shows it knows it is fiction, for example a character who talks about the save file.",
    "long": "The 'fourth wall' is the invisible wall between the story and the audience. Meta shapes break it on purpose, by using the playthrough, the files or the player as story material."
-  },
-  "fragment": {
-   "term": "Fragment",
-   "short": "A piece of a story found out of order, such as a letter, a clip or a page.",
-   "long": "Investigation shapes give the player fragments instead of scenes in order. The player sorts them in their head to build the plot. A box of old photographs is a good picture."
   },
   "affinity": {
    "term": "Affinity points",
@@ -2015,21 +1756,6 @@
    "term": "Drama manager",
    "short": "A program that watches play and chooses the next story unit to keep the drama on an intended path.",
    "long": "A drama manager is like a film director who changes the next scene while the actors are still playing. It reads what the player has done and picks a unit that fits the planned shape of tension. The interactive drama Façade is the best-known example."
-  },
-  "ai-director": {
-   "term": "AI storyteller (director)",
-   "short": "A system that reads a running simulation and chooses events to follow a pacing curve.",
-   "long": "The director does not write lines. It decides when to send trouble or calm, for example a raid after a quiet period. The story comes from the simulation, shaped by the director's choices."
-  },
-  "planner": {
-   "term": "Planner",
-   "short": "A program that builds a plot as a series of steps toward goals, and re-plans when the player breaks it.",
-   "long": "AI researchers have built story planners. The author gives goals and possible actions; the planner finds a sequence. If the player blocks a step, the planner searches for a new sequence."
-  },
-  "simulation": {
-   "term": "Simulation",
-   "short": "A set of rules for characters and objects that runs on its own, so events happen without a script.",
-   "long": "In a simulation, characters have needs, moods and relationships. They act by rules, and the story is what happens. The author writes the rules, not the plot."
   },
   "emergent-narrative": {
    "term": "Emergent narrative",
@@ -2140,16 +1866,6 @@
    "term": "Inform 7",
    "short": "A design system for parser interactive fiction, written in sentences that read like English.",
    "long": "Inform 7 was created by Graham Nelson. Extensions add features such as threaded conversation, where quips open other quips."
-  },
-  "failbetter": {
-   "term": "Failbetter Games",
-   "short": "A British studio that makes storylet-based narrative games and named several storylet patterns.",
-   "long": "Failbetter's writers published articles naming structures such as the questicle, the menace, the grind and the carousel. Their games use qualities to open and close storylets."
-  },
-  "fallen-london": {
-   "term": "Fallen London",
-   "short": "Failbetter Games' long-running browser story game, first called Echo Bazaar, built from storylets and qualities.",
-   "long": "Fallen London is the classic example of quality-based narrative. Many of Failbetter's named patterns come from writing it."
   },
   "versu": {
    "term": "Versu",
