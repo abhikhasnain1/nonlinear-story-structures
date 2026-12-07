@@ -118,6 +118,8 @@ def extract():
         stories["samples"][p["id"]] = e
     for w in works:
         stories["works"][w["id"]] = {"plain": w["plain"], "lesson": w.get("lesson", "")}
+        if w.get("lessons"):
+            stories["works"][w["id"]]["lessons"] = w["lessons"]
     if trad:
         stories["traditions"]["page"] = {"intro": trad.get("intro", "")}
         for it in trad.get("items", []):

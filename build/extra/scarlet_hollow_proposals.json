@@ -1,0 +1,356 @@
+{
+ "patterns": [
+  {
+   "name": "Build-keyed dilemma escape (developer term: trait save)",
+   "isNew": true,
+   "closestExisting": [
+    "conditional-link",
+    "mass-effect-wheel",
+    "simple-faust",
+    "passive-skill-voices",
+    "retryable-and-one-shot-checks"
+   ],
+   "why": "Existing patterns cover a single option that a stat opens (conditional-link, the stat-gated options in mass-effect-wheel) and a single cost-for-benefit trade (simple-faust). None covers the work-wide plan: a fixed series of forced two-bad-option dilemmas, one per episode, and a fixed set of permanent build keys, each paired with exactly one dilemma. The build size, not play skill, decides how many dilemmas a run may escape. The structure is in the pairing and the count, not in any one gate.",
+   "description": "Units: one major dilemma at the end of each episode, each offering two costly outcomes (for example save the man or save the dog). State: a set of traits chosen once at character creation (two of seven in Scarlet Hollow) that never changes. Gate: each trait is assigned to exactly one dilemma across the whole work; if the player holds that trait, a third option appears there that avoids the sacrifice. Count: with two traits a run can escape about two dilemmas and must suffer the others. Variant: a harder mode gives more traits but disables every escape. Later episodes read which outcome happened, including the escape, as world state. What the player sees: an extra option in the crisis menu; the designers moved one escape option lower in the menu and removed its (Explore) tag so players would not end the scene by accident.",
+   "evidence": [
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, 2021): Thinking about game balance as part of narrative design",
+     "url": "https://blacktabbygames.medium.com/why-you-should-care-about-balance-in-your-narrative-game-dcb7cbaa36fb"
+    },
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, May 2026): On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+     "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
+    },
+    {
+     "title": "Steam announcement (Apr 2023): Hardcore Mode is Here!",
+     "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/6385581887750196165"
+    },
+    {
+     "title": "MobileSyrup (Oct 2021): interview with Black Tabby Games on Scarlet Hollow",
+     "url": "https://mobilesyrup.com/2021/10/27/scarlet-hollow-horror-game-black-tabby-interview/"
+    }
+   ],
+   "namedBy": "Black Tabby Games call the option a 'trait save' and also a 'get-out-of-jail-free card'; the structure as a whole has no published name."
+  },
+  {
+   "name": "Locked choices shown with their requirement visible",
+   "isNew": false,
+   "closestExisting": [
+    "retryable-and-one-shot-checks",
+    "mass-effect-wheel",
+    "conditional-link"
+   ],
+   "why": "Not confirmed for Scarlet Hollow: no developer source or review I could read says whether options for traits the player lacks are shown greyed out or hidden. Developer notes only show that menu options carry tags in brackets, such as (Explore), and refer to options like the '(Hot) trait save'. As a general idea, showing a locked option with its condition is a presentation choice on top of a gated link, and the guide already covers visible checks in retryable-and-one-shot-checks and stat-gated options in mass-effect-wheel.",
+   "description": "A choice whose gate is false is still listed, marked with the condition it needs, so the player learns that other builds or states lead elsewhere. Structure is a conditional link; only the display differs.",
+   "evidence": [
+    {
+     "title": "Steam announcement (Feb 2026): Episode 5 Post Release Update and Roadmap",
+     "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/526494450238621701"
+    },
+    {
+     "title": "Steam announcement (Jul 2026): Rumors Update OUT NOW",
+     "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/692016318956700216"
+    }
+   ],
+   "namedBy": "no published name"
+  },
+  {
+   "name": "Trait chosen at the start as a lens on the whole run",
+   "isNew": false,
+   "closestExisting": [
+    "conditional-link",
+    "passive-skill-voices",
+    "alternative-nodes"
+   ],
+   "why": "Structurally this is state written once at the start and read by many gates and scene versions later. Gated options are conditional-link; passive changes to narration and to how characters treat you are alternative-nodes keyed on that state; inner-voice style options are close to passive-skill-voices. The new part is a term (a fixed character build), not a shape.",
+   "description": "At character creation the player picks two of seven traits (21 builds). Traits add dialogue options and actions, some options need a pair of traits, and some traits act passively (Hot raises every relationship behind the scenes). Traits also gate exploration: in Episode 5 some rooms need certain traits or a younger character. Traits never change during a run.",
+   "evidence": [
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, 2021): Thinking about game balance as part of narrative design",
+     "url": "https://blacktabbygames.medium.com/why-you-should-care-about-balance-in-your-narrative-game-dcb7cbaa36fb"
+    },
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, May 2026): On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+     "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
+    },
+    {
+     "title": "Steam store page: Scarlet Hollow (Black Tabby Games)",
+     "url": "https://store.steampowered.com/app/1609230/Scarlet_Hollow/"
+    },
+    {
+     "title": "Gayming Magazine (Jan 2023): Scarlet Hollow's trait system takes it from a visual novel to a roleplay engine",
+     "url": "https://gaymingmag.com/2023/01/scarlet-hollow-trait-system-takes-it-from-a-visual-novel-to-a-roleplay-engine/"
+    }
+   ],
+   "namedBy": "Black Tabby Games: 'traits' (the build is compared to a character class)"
+  },
+  {
+   "name": "Character death that removes a character's storylines in later episodes",
+   "isNew": false,
+   "closestExisting": [
+    "survivor-vector-braid",
+    "delayed-branching",
+    "alternative-nodes",
+    "delayed-consequence-callback"
+   ],
+   "why": "The mechanism is a persistent alive-or-dead flag that later scenes read, so they play a version without that character or route the player elsewhere. survivor-vector-braid already covers a cast that can be lost while the story continues, though it is described for protagonists; delayed-branching covers the late effect; alternative-nodes covers the scene versions. Suggest widening survivor-vector-braid's text to include non-player characters, and citing Scarlet Hollow there.",
+   "description": "Examples from developer sources: Duke or Gretchen can die in Episode 1 with long-term effects not seen until later; whether Duke lived changes whether a deputy is shot in Episode 5; if Doctor Kelly is dead and Rosalina lost her leg, Oscar flees town in Episode 5 and some content is locked; Reese can be dead in some world states.",
+   "evidence": [
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, May 2026): On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+     "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
+    },
+    {
+     "title": "Wikipedia: Scarlet Hollow",
+     "url": "https://en.wikipedia.org/wiki/Scarlet_Hollow"
+    }
+   ],
+   "namedBy": "no published name (developers speak of 'worldstates' where a character is dead)"
+  },
+  {
+   "name": "Per-character relationship tracks on several axes",
+   "isNew": false,
+   "closestExisting": [
+    "emotional-state-machine",
+    "delayed-branching",
+    "persuasion-ladder"
+   ],
+   "why": "This is a state model, not a story shape. Its effects reach the story through checks (delayed-branching, conditional-link) and scene versions. The guide's glossary term 'affinity points' describes a single liking score; Scarlet Hollow's multi-axis model is better added as a term.",
+   "description": "For each character the game stores ten hidden whole numbers: five pairs of opposite qualities (agreeable or adversarial, open or closed, bold or passive, reliable or unreliable, insightful or dull), each end counted separately. A dialogue choice usually adds one point to one or more of them; a major decision can add several. Checks usually combine several values, so the same compliment can please or annoy a character depending on the rest of the relationship. The values are hidden on purpose, and the game gives soft cues instead. A later rebalance gave major decisions more weight than dialogue.",
+   "evidence": [
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias): Creating a dynamic relationship system in Scarlet Hollow",
+     "url": "https://blacktabbygames.medium.com/creating-a-dynamic-relationship-system-in-scarlet-hollow-eb175aa899a8"
+    },
+    {
+     "title": "MobileSyrup (Oct 2021): interview with Black Tabby Games on Scarlet Hollow",
+     "url": "https://mobilesyrup.com/2021/10/27/scarlet-hollow-horror-game-black-tabby-interview/"
+    },
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, 2021): Thinking about game balance as part of narrative design",
+     "url": "https://blacktabbygames.medium.com/why-you-should-care-about-balance-in-your-narrative-game-dcb7cbaa36fb"
+    }
+   ],
+   "namedBy": "Black Tabby Games: 'relationship system'; the guide has no matching term yet"
+  },
+  {
+   "name": "Episodic release with choices carried forward",
+   "isNew": false,
+   "closestExisting": [
+    "vignette-structure",
+    "branch-and-bottleneck",
+    "phasing",
+    "delayed-branching"
+   ],
+   "why": "Releasing in parts is a production schedule, not a structure. The structure is chapters that end at shared points while saved state crosses the boundary, which branch-and-bottleneck and vignette-structure already cover. Scarlet Hollow differs from vignette-structure because it carries a lot of state, not only a few variables. Suggest a glossary term for importing a save into a new episode.",
+   "description": "Seven episodes are planned, each covering one day. Players keep their save and continue it when the next episode is released; major decisions are flagged as soon as they are made so they carry over safely. Between releases the developers patch earlier episodes, but some balance changes apply only to new saves. Episode 5 begins with a recap that changes with the save.",
+   "evidence": [
+    {
+     "title": "Steam announcement (Mar 2022): Episode 3 Player Choices Survey and Week in Review",
+     "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/3131696199135853954"
+    },
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, May 2026): On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+     "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
+    },
+    {
+     "title": "Steam store page: Scarlet Hollow (Black Tabby Games)",
+     "url": "https://store.steampowered.com/app/1609230/Scarlet_Hollow/"
+    }
+   ],
+   "namedBy": "no published name"
+  },
+  {
+   "name": "Suspicion-limited panic hub",
+   "isNew": false,
+   "closestExisting": [
+    "choice-limited-hub",
+    "delayed-branching",
+    "menace"
+   ],
+   "why": "A hub with a cap on picks is choice-limited-hub; the cap here is computed from earlier flags, which is delayed-branching feeding the hub. No new structure, but a strong example for choice-limited-hub.",
+   "description": "After the Estate in Episode 5 the player picks people or places from a long menu. A hidden police timer limits how many picks are allowed before arrest. The timer is set by 'major' flags (for example a death reported to police) and capped 'minor' flags (for example being rude to the deputy). If no major flag is set, minor flags do not start the timer.",
+   "evidence": [
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, May 2026): On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+     "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
+    },
+    {
+     "title": "Steam announcement (Feb 2026): Episode 5 Post Release Update and Roadmap",
+     "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/526494450238621701"
+    }
+   ],
+   "namedBy": "Black Tabby Games: 'police-suspicion meter', 'major' and 'minor' flags"
+  }
+ ],
+ "terms": [
+  {
+   "term": "Trait save",
+   "isNew": true,
+   "closestExisting": [
+    "skill-check",
+    "gate"
+   ],
+   "definition": "An extra option in a major dilemma that only appears if the player chose a certain trait at the start; it avoids the sacrifice the other options demand. Scarlet Hollow's developers use this name.",
+   "evidence": [
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, May 2026): On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+     "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
+    },
+    {
+     "title": "Steam announcement (Apr 2023): Hardcore Mode is Here!",
+     "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/6385581887750196165"
+    },
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, 2021): Thinking about game balance as part of narrative design",
+     "url": "https://blacktabbygames.medium.com/why-you-should-care-about-balance-in-your-narrative-game-dcb7cbaa36fb"
+    }
+   ]
+  },
+  {
+   "term": "Trait (character build)",
+   "isNew": true,
+   "closestExisting": [
+    "stat",
+    "skill-check",
+    "quality"
+   ],
+   "definition": "A fixed quality chosen when the player character is created and never changed, which opens options and changes scenes for the whole game. Unlike a stat, it is not a number and does not grow.",
+   "evidence": [
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, 2021): Thinking about game balance as part of narrative design",
+     "url": "https://blacktabbygames.medium.com/why-you-should-care-about-balance-in-your-narrative-game-dcb7cbaa36fb"
+    },
+    {
+     "title": "Steam store page: Scarlet Hollow (Black Tabby Games)",
+     "url": "https://store.steampowered.com/app/1609230/Scarlet_Hollow/"
+    },
+    {
+     "title": "Gayming Magazine (Jan 2023): Scarlet Hollow's trait system takes it from a visual novel to a roleplay engine",
+     "url": "https://gaymingmag.com/2023/01/scarlet-hollow-trait-system-takes-it-from-a-visual-novel-to-a-roleplay-engine/"
+    }
+   ]
+  },
+  {
+   "term": "Worldstate",
+   "isNew": false,
+   "closestExisting": [
+    "state"
+   ],
+   "definition": "The whole combination of saved facts in one playthrough, such as who is alive and who trusts you. Scarlet Hollow's developers use the word, and speak of 'discrete' worldstates that each need their own version of a scene. Suggest adding it as another name for state.",
+   "evidence": [
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, May 2026): On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+     "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
+    },
+    {
+     "title": "Steam announcement (Feb 2026): Episode 5 Post Release Update and Roadmap",
+     "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/526494450238621701"
+    }
+   ]
+  },
+  {
+   "term": "Explore option ((Explore) tag)",
+   "isNew": true,
+   "closestExisting": [
+    "sticky-option",
+    "once-only-option",
+    "spoke"
+   ],
+   "definition": "A menu option labelled to tell the player that it gives more information but does not move the story forward. Options that end a scene get no such label, and some get a confirmation step instead.",
+   "evidence": [
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, May 2026): On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+     "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
+    },
+    {
+     "title": "Steam announcement (Feb 2026): Episode 5 Post Release Update and Roadmap",
+     "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/526494450238621701"
+    }
+   ]
+  },
+  {
+   "term": "Catch-up scene",
+   "isNew": true,
+   "closestExisting": [
+    "fallback",
+    "bottleneck"
+   ],
+   "definition": "A short scene that plays only for players who skipped an earlier optional meeting, so that a later shared event makes sense on every path. Scarlet Hollow added one so every player meets Avery before Episode 5.",
+   "evidence": [
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, May 2026): On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+     "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
+    },
+    {
+     "title": "Steam announcement (Jul 2026): Rumors Update OUT NOW",
+     "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/692016318956700216"
+    }
+   ]
+  },
+  {
+   "term": "Multi-axis relationship",
+   "isNew": true,
+   "closestExisting": [
+    "affinity",
+    "stat"
+   ],
+   "definition": "A way to track how one character sees the player with several hidden scores at once (for example open, bold, reliable), instead of one liking score. Checks read a mix of scores.",
+   "evidence": [
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias): Creating a dynamic relationship system in Scarlet Hollow",
+     "url": "https://blacktabbygames.medium.com/creating-a-dynamic-relationship-system-in-scarlet-hollow-eb175aa899a8"
+    }
+   ]
+  },
+  {
+   "term": "Save carry-over",
+   "isNew": true,
+   "closestExisting": [
+    "delayed-consequence",
+    "new-game-plus"
+   ],
+   "definition": "In an episodic game, continuing the same save into a newly released episode, so choices from earlier episodes shape the new one.",
+   "evidence": [
+    {
+     "title": "Steam announcement (Mar 2022): Episode 3 Player Choices Survey and Week in Review",
+     "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/3131696199135853954"
+    },
+    {
+     "title": "Steam store page: Scarlet Hollow (Black Tabby Games)",
+     "url": "https://store.steampowered.com/app/1609230/Scarlet_Hollow/"
+    }
+   ]
+  },
+  {
+   "term": "Major dilemma",
+   "isNew": true,
+   "closestExisting": [
+    "branch",
+    "point-of-no-return"
+   ],
+   "definition": "A planned decision between two bad outcomes with no clear right answer, placed at a fixed point (in Scarlet Hollow, at least one per episode). Its outcome is saved and shapes later parts.",
+   "evidence": [
+    {
+     "title": "Black Tabby Games devlog (Tony Howard-Arias, 2021): Thinking about game balance as part of narrative design",
+     "url": "https://blacktabbygames.medium.com/why-you-should-care-about-balance-in-your-narrative-game-dcb7cbaa36fb"
+    },
+    {
+     "title": "MobileSyrup (Oct 2021): interview with Black Tabby Games on Scarlet Hollow",
+     "url": "https://mobilesyrup.com/2021/10/27/scarlet-hollow-horror-game-black-tabby-interview/"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  "Give each big dilemma two outcomes that both cost something; Black Tabby argue that a free 'good' option turns choices into a puzzle with a right answer (2021 balance devlog).",
+  "Check that real players take each branch: the developers aim for at least about 20 percent on the less popular side of a two-way choice, and they rewrote the Episode 1 dilemma when far fewer players saved Duke than the dog (2021 and 2026 devlogs).",
+  "Keep relationship numbers hidden and show soft cues instead, so players act as their character and do not chase points (relationship devlog).",
+  "If a later scene needs the player to know someone, add a short catch-up scene for players who skipped the first meeting (2026 devlog; Rumors Update notes).",
+  "Make a sequence compulsory when skipping it would split the world state too far; Black Tabby made the Episode 5 Estate exploration unavoidable for this reason (2026 devlog).",
+  "Label options that only add information, and add a confirmation step before options that end a section (2026 devlog; Episode 5 roadmap post).",
+  "Mark a major decision as saved right after the player makes it, so later bugs in the same episode do not change what carries forward (Episode 3 week-in-review post).",
+  "Expect most of the writing to stay unseen in one run: the developers estimate a player sees 10,000 to 15,000 of the 50,000 to 60,000 words in the first section of Episode 6 (November 2026 update).",
+  "Decide which permutations you will support; Black Tabby stopped supporting edited saves with impossible world states because each new episode must account for every real one (2026 devlog)."
+ ]
+}

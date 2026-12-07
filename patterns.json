@@ -1207,6 +1207,34 @@
       "title": "Transverse Gallery: concepts",
       "year": null,
       "url": "https://jeremydouglass.github.io/transverse-gallery/concepts.html"
+    },
+    {
+      "id": "blacktabby2021",
+      "author": "Tony Howard-Arias (Black Tabby Games)",
+      "title": "Thinking about game balance as part of narrative design",
+      "year": 2021,
+      "url": "https://blacktabbygames.medium.com/why-you-should-care-about-balance-in-your-narrative-game-dcb7cbaa36fb"
+    },
+    {
+      "id": "blacktabby2026",
+      "author": "Tony Howard-Arias (Black Tabby Games)",
+      "title": "On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+      "year": 2026,
+      "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
+    },
+    {
+      "id": "blacktabby-hardcore",
+      "author": "Black Tabby Games",
+      "title": "Hardcore Mode is Here! (Scarlet Hollow Steam announcement)",
+      "year": 2023,
+      "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/6385581887750196165"
+    },
+    {
+      "id": "blacktabby-relationships",
+      "author": "Tony Howard-Arias (Black Tabby Games)",
+      "title": "Creating a dynamic relationship system in Scarlet Hollow",
+      "year": null,
+      "url": "https://blacktabbygames.medium.com/creating-a-dynamic-relationship-system-in-scarlet-hollow-eb175aa899a8"
     }
   ],
   "patterns": [
@@ -40022,6 +40050,456 @@
       "origin": {
         "tradition": "chain-novel",
         "region": "Many countries"
+      }
+    },
+    {
+      "id": "trait-save",
+      "name": "Trait save",
+      "aliases": [],
+      "family": "building-blocks",
+      "scale": "meso",
+      "summary": "Traits picked at the start each open a way out of exactly one hard dilemma later in the game, so the build decides which sacrifices a run can avoid.",
+      "structure": "A fixed series of major dilemmas, each with two costly outcomes. A set of traits is chosen once, when the player character is created, and never changes. Each trait is paired with exactly one dilemma somewhere in the work; holding that trait adds a third option there that avoids the sacrifice. With two traits out of seven, a run escapes only the dilemmas its traits are paired with and must face the rest, so the size of the build, not skill, limits the escapes. Later scenes read the outcome, including the escape, as saved state. Scarlet Hollow's Hardcore Mode gives three traits but turns every trait save off.",
+      "stateUse": "Traits (set once, never changed) gate one escape option per dilemma; every outcome is stored and read later.",
+      "experience": "Your character's nature sometimes offers a way out, but never often enough to escape the game's hard choices.",
+      "strengths": [
+        "Makes the starting build matter for the whole game",
+        "Gives replays with other builds something new",
+        "Most players still face most dilemmas"
+      ],
+      "weaknesses": [
+        "Each escape is one more outcome that later scenes must allow for",
+        "A build whose save comes late can feel useless early on"
+      ],
+      "examples": [
+        {
+          "title": "Scarlet Hollow",
+          "note": "two of seven traits; each trait has one save in a major dilemma; Hardcore Mode gives three traits and disables all saves"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "blacktabby2026",
+          "term": "trait save"
+        },
+        {
+          "source": "blacktabby-hardcore",
+          "term": "trait saves"
+        }
+      ],
+      "relatedIds": [
+        "lose-lose-dilemma",
+        "conditional-link",
+        "mass-effect-wheel",
+        "simple-faust",
+        "delayed-consequence-callback"
+      ],
+      "axes": {
+        "branching": "medium",
+        "remerging": "periodic",
+        "state": "heavy",
+        "reversibility": "one-way",
+        "trunk": "yes",
+        "selector": "player-pick-gated",
+        "gate": "flag",
+        "repeatability": "never",
+        "cycles": "acyclic",
+        "persistence": "save-flags",
+        "perspective": "single",
+        "players": "one",
+        "control": "authored",
+        "size": "large"
+      },
+      "confidence": "sourced",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "s",
+            "x": 12,
+            "y": 55,
+            "kind": "start"
+          },
+          {
+            "id": "t",
+            "x": 15,
+            "y": 100,
+            "kind": "state",
+            "label": "Traits"
+          },
+          {
+            "id": "d1",
+            "x": 50,
+            "y": 55,
+            "kind": "node",
+            "label": "Crisis 1"
+          },
+          {
+            "id": "a1",
+            "x": 88,
+            "y": 22,
+            "kind": "node",
+            "label": "Loss"
+          },
+          {
+            "id": "b1",
+            "x": 88,
+            "y": 55,
+            "kind": "node",
+            "label": "Loss"
+          },
+          {
+            "id": "x1",
+            "x": 88,
+            "y": 95,
+            "kind": "gate",
+            "label": "Trait save"
+          },
+          {
+            "id": "j1",
+            "x": 125,
+            "y": 55,
+            "kind": "node"
+          },
+          {
+            "id": "d2",
+            "x": 150,
+            "y": 55,
+            "kind": "node",
+            "label": "Crisis 2"
+          },
+          {
+            "id": "a2",
+            "x": 182,
+            "y": 28,
+            "kind": "end",
+            "label": "Loss"
+          },
+          {
+            "id": "b2",
+            "x": 182,
+            "y": 85,
+            "kind": "end",
+            "label": "Loss"
+          }
+        ],
+        "edges": [
+          {
+            "from": "s",
+            "to": "d1",
+            "kind": "flow"
+          },
+          {
+            "from": "d1",
+            "to": "a1",
+            "kind": "choice"
+          },
+          {
+            "from": "d1",
+            "to": "b1",
+            "kind": "choice"
+          },
+          {
+            "from": "d1",
+            "to": "x1",
+            "kind": "gate"
+          },
+          {
+            "from": "t",
+            "to": "x1",
+            "kind": "state-read"
+          },
+          {
+            "from": "a1",
+            "to": "j1",
+            "kind": "flow"
+          },
+          {
+            "from": "b1",
+            "to": "j1",
+            "kind": "flow"
+          },
+          {
+            "from": "x1",
+            "to": "j1",
+            "kind": "flow"
+          },
+          {
+            "from": "j1",
+            "to": "d2",
+            "kind": "flow"
+          },
+          {
+            "from": "d2",
+            "to": "a2",
+            "kind": "choice"
+          },
+          {
+            "from": "d2",
+            "to": "b2",
+            "kind": "choice"
+          }
+        ],
+        "caption": "Your traits open an escape (locked square) in the one crisis they are paired with; the other crisis offers only losses."
+      },
+      "plain": "You pick a few traits when the story begins. Each one quietly gives you a way out of one hard choice later on, but only one, so most hard choices still have to be faced.",
+      "alsoCalled": [],
+      "tags": [
+        "Chosen once, at the start",
+        "One escape per trait"
+      ],
+      "cost": {
+        "level": "medium",
+        "growth": "linear",
+        "note": "Each escape is one more outcome that later scenes must allow for. Pairing each trait with only one dilemma keeps the number of extra outcomes small."
+      },
+      "keepSmall": "Pair each trait with only one dilemma, and let the escape lead to the same next scene as the losses.",
+      "sample": {
+        "title": "Storm at the Market",
+        "setting": "A hillside market town in Peru, during the rainy season",
+        "nodes": {
+          "s": "You are Rosa. Before the story began you chose two traits: Quick hands and Good with animals.",
+          "t": "Your traits: Quick hands, Good with animals. They never change.",
+          "d1": "Crisis 1: the storm tears the market roof. One tarp can cover the bread stall or the flower stall.",
+          "a1": "You save the bread. The flowers are ruined, and Luz the florist goes quiet.",
+          "b1": "You save the flowers. The bread is soaked, and the baker's family loses a day of sales.",
+          "x1": "Trait save (Quick hands): you tie the tarp across both stalls just in time.",
+          "j1": "Next morning the market opens again. People remember what you did.",
+          "d2": "Crisis 2: the last bus is leaving. You can take Grandma home or stay to help pack up. None of your traits helps here.",
+          "a2": "You take Grandma home. The stalls are packed without you, and a crate of fruit is lost.",
+          "b2": "You stay and help. Grandma waits at the cold bus stop and is cross with you all week."
+        },
+        "edges": {
+          "s>d1": "The storm comes",
+          "d1>a1": "Cover the bread",
+          "d1>b1": "Cover the flowers",
+          "d1>x1": "Tie it across both (Quick hands)",
+          "t>x1": "Quick hands opens this",
+          "a1>j1": "Morning",
+          "b1>j1": "Morning",
+          "x1>j1": "Morning",
+          "j1>d2": "Evening",
+          "d2>a2": "Take Grandma home",
+          "d2>b2": "Stay and help"
+        },
+        "path": [
+          "s",
+          "d1",
+          "x1",
+          "j1",
+          "d2",
+          "b2"
+        ]
+      },
+      "origin": {
+        "work": "scarlet-hollow"
+      }
+    },
+    {
+      "id": "lose-lose-dilemma",
+      "name": "Lose-lose dilemma",
+      "aliases": [],
+      "family": "reconverging",
+      "scale": "meso",
+      "summary": "At a planned point the player must choose between two outcomes that both cost something, with no clearly right answer; the result is saved and shapes later scenes.",
+      "structure": "A split/join whose branches are both losses, for example saving one character or another. It sits at a fixed point, often the end of a chapter or episode. Both branches rejoin the shared story, but each writes a different fact to the saved state, which later scenes read. Scarlet Hollow places at least one at the end of every episode and checks player surveys, aiming for at least about 20 percent of players on the less popular side; when far fewer players chose one side of the Episode 1 dilemma, the developers rewrote it.",
+      "stateUse": "The chosen loss is stored and read later: who lived, who was hurt, who remembers.",
+      "experience": "A heavy moment where every option hurts, and the story remembers which hurt you chose.",
+      "strengths": [
+        "Makes a choice feel weighty without a correct answer",
+        "Cheap to branch: both sides rejoin straight away"
+      ],
+      "weaknesses": [
+        "If one option is clearly better, players treat it as a puzzle",
+        "Every outcome must be honoured in later scenes"
+      ],
+      "examples": [
+        {
+          "title": "Scarlet Hollow",
+          "note": "at least one major dilemma at the end of each episode; balanced with player surveys"
+        }
+      ],
+      "namedBy": [
+        {
+          "source": "blacktabby2021",
+          "term": "major dilemma"
+        }
+      ],
+      "relatedIds": [
+        "split-join",
+        "delayed-consequence-callback",
+        "trait-save",
+        "final-choice-fork",
+        "unverifiable-judgement"
+      ],
+      "axes": {
+        "branching": "low",
+        "remerging": "periodic",
+        "state": "medium",
+        "reversibility": "one-way",
+        "trunk": "yes",
+        "selector": "player-link",
+        "gate": "none",
+        "repeatability": "never",
+        "cycles": "acyclic",
+        "persistence": "save-flags",
+        "perspective": "single",
+        "players": "one",
+        "control": "authored",
+        "size": "small"
+      },
+      "confidence": "sourced",
+      "diagram": {
+        "width": 200,
+        "height": 120,
+        "nodes": [
+          {
+            "id": "s",
+            "x": 20,
+            "y": 60,
+            "kind": "start"
+          },
+          {
+            "id": "c",
+            "x": 60,
+            "y": 60,
+            "kind": "node",
+            "label": "Dilemma"
+          },
+          {
+            "id": "a",
+            "x": 100,
+            "y": 28,
+            "kind": "node",
+            "label": "Lose one"
+          },
+          {
+            "id": "b",
+            "x": 100,
+            "y": 92,
+            "kind": "node",
+            "label": "Lose other"
+          },
+          {
+            "id": "j",
+            "x": 140,
+            "y": 60,
+            "kind": "node"
+          },
+          {
+            "id": "v",
+            "x": 150,
+            "y": 102,
+            "kind": "state",
+            "label": "Saved"
+          },
+          {
+            "id": "e",
+            "x": 182,
+            "y": 60,
+            "kind": "end"
+          }
+        ],
+        "edges": [
+          {
+            "from": "s",
+            "to": "c",
+            "kind": "flow"
+          },
+          {
+            "from": "c",
+            "to": "a",
+            "kind": "choice"
+          },
+          {
+            "from": "c",
+            "to": "b",
+            "kind": "choice"
+          },
+          {
+            "from": "a",
+            "to": "j",
+            "kind": "flow"
+          },
+          {
+            "from": "b",
+            "to": "j",
+            "kind": "flow"
+          },
+          {
+            "from": "a",
+            "to": "v",
+            "kind": "state-write"
+          },
+          {
+            "from": "b",
+            "to": "v",
+            "kind": "state-write"
+          },
+          {
+            "from": "j",
+            "to": "e",
+            "kind": "flow"
+          },
+          {
+            "from": "v",
+            "to": "e",
+            "kind": "state-read"
+          }
+        ],
+        "caption": "Both choices cost something and rejoin at once, but the story saves which loss you chose and reads it later."
+      },
+      "plain": "At an important moment you must pick between two outcomes that both hurt. There is no right answer, and the story remembers which loss you chose.",
+      "alsoCalled": [
+        {
+          "name": "Major dilemma",
+          "by": "Black Tabby Games"
+        }
+      ],
+      "tags": [
+        "No right answer",
+        "The outcome is remembered"
+      ],
+      "cost": {
+        "level": "low",
+        "growth": "linear",
+        "note": "Both outcomes rejoin straight away, so you only write the different aftermath lines later on."
+      },
+      "keepSmall": "Rejoin right after the choice and track the outcome with one flag.",
+      "sample": {
+        "title": "Two Invitations",
+        "setting": "Nairobi and Mombasa, Kenya, on one Saturday",
+        "nodes": {
+          "s": "Two invitations arrive for the same Saturday.",
+          "c": "Your best friend Amina is getting married in Mombasa. Your grandfather turns eighty in Nairobi. You can only reach one.",
+          "a": "You go to the wedding. You dance all night, but you miss Grandpa's speech about you.",
+          "b": "You go to the birthday. Grandpa beams, but Amina's mother asks where you were.",
+          "j": "On Monday you are back at work, and your phone keeps buzzing.",
+          "v": "Saved: which celebration you missed.",
+          "e": "A year later, the person you missed brings it up, kindly or not."
+        },
+        "edges": {
+          "s>c": "Read them",
+          "c>a": "Go to the wedding",
+          "c>b": "Go to the birthday",
+          "a>j": "Sunday ends",
+          "b>j": "Sunday ends",
+          "a>v": "Remembered",
+          "b>v": "Remembered",
+          "j>e": "Time passes",
+          "v>e": "The story reads it"
+        },
+        "path": [
+          "s",
+          "c",
+          "b",
+          "j",
+          "e"
+        ]
+      },
+      "origin": {
+        "work": "scarlet-hollow"
       }
     }
   ]

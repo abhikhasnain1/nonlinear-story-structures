@@ -1,25 +1,5 @@
 {
  "samples": {
-  "rashomon": {
-   "title": "The Broken Telescope",
-   "setting": "A hill school in Paro, Bhutan",
-   "node:s": "Monday morning. The school's new telescope lies on the floor with a cracked lens.",
-   "node:sp": "The headteacher asks three people what happened on Sunday night.",
-   "node:v1": "Pema the student: I only looked at the moon. The wind knocked it over.",
-   "node:v2": "Mr. Dorji the caretaker: I heard laughing. Children were playing near it.",
-   "node:v3": "Sonam the cook: a dog ran through the yard chasing a cat.",
-   "node:j": "The headteacher listens and writes everything down. The stories do not fit together.",
-   "node:e": "She decides: no one is punished. Everyone will help pay for a new lens.",
-   "edge:s>sp": "Ask what happened",
-   "edge:sp>v1": "Hear Pema",
-   "edge:sp>v2": "Hear Mr. Dorji",
-   "edge:sp>v3": "Hear Sonam",
-   "edge:v1>j": "Think it over",
-   "edge:v2>j": "Think it over",
-   "edge:v3>j": "Think it over",
-   "edge:j>sp": "Hear another version",
-   "edge:j>e": "Make a decision (after hearing enough)"
-  },
   "token-net-sync-barriers": {
    "title": "Two Routes Up",
    "setting": "Mount Kilimanjaro, Tanzania, two climbers on different paths",
@@ -1691,6 +1671,51 @@
    "edge:w1>t": "Write a paragraph",
    "edge:w2>t": "Write a paragraph",
    "edge:t>w3": "Read everything so far"
+  },
+  "trait-save": {
+   "title": "Storm at the Market",
+   "setting": "A hillside market town in Peru, during the rainy season",
+   "node:s": "You are Rosa. Before the story began you chose two traits: Quick hands and Good with animals.",
+   "node:t": "Your traits: Quick hands, Good with animals. They never change.",
+   "node:d1": "Crisis 1: the storm tears the market roof. One tarp can cover the bread stall or the flower stall.",
+   "node:a1": "You save the bread. The flowers are ruined, and Luz the florist goes quiet.",
+   "node:b1": "You save the flowers. The bread is soaked, and the baker's family loses a day of sales.",
+   "node:x1": "Trait save (Quick hands): you tie the tarp across both stalls just in time.",
+   "node:j1": "Next morning the market opens again. People remember what you did.",
+   "node:d2": "Crisis 2: the last bus is leaving. You can take Grandma home or stay to help pack up. None of your traits helps here.",
+   "node:a2": "You take Grandma home. The stalls are packed without you, and a crate of fruit is lost.",
+   "node:b2": "You stay and help. Grandma waits at the cold bus stop and is cross with you all week.",
+   "edge:s>d1": "The storm comes",
+   "edge:d1>a1": "Cover the bread",
+   "edge:d1>b1": "Cover the flowers",
+   "edge:d1>x1": "Tie it across both (Quick hands)",
+   "edge:t>x1": "Quick hands opens this",
+   "edge:a1>j1": "Morning",
+   "edge:b1>j1": "Morning",
+   "edge:x1>j1": "Morning",
+   "edge:j1>d2": "Evening",
+   "edge:d2>a2": "Take Grandma home",
+   "edge:d2>b2": "Stay and help"
+  },
+  "lose-lose-dilemma": {
+   "title": "Two Invitations",
+   "setting": "Nairobi and Mombasa, Kenya, on one Saturday",
+   "node:s": "Two invitations arrive for the same Saturday.",
+   "node:c": "Your best friend Amina is getting married in Mombasa. Your grandfather turns eighty in Nairobi. You can only reach one.",
+   "node:a": "You go to the wedding. You dance all night, but you miss Grandpa's speech about you.",
+   "node:b": "You go to the birthday. Grandpa beams, but Amina's mother asks where you were.",
+   "node:j": "On Monday you are back at work, and your phone keeps buzzing.",
+   "node:v": "Saved: which celebration you missed.",
+   "node:e": "A year later, the person you missed brings it up, kindly or not.",
+   "edge:s>c": "Read them",
+   "edge:c>a": "Go to the wedding",
+   "edge:c>b": "Go to the birthday",
+   "edge:a>j": "Sunday ends",
+   "edge:b>j": "Sunday ends",
+   "edge:a>v": "Remembered",
+   "edge:b>v": "Remembered",
+   "edge:j>e": "Time passes",
+   "edge:v>e": "The story reads it"
   }
  },
  "works": {
@@ -1793,6 +1818,21 @@
   "saltsea-chronicles": {
    "plain": "Saltsea Chronicles is an adventure game set in a flooded world, where the player guides a whole ship's crew searching for their missing captain. The story is told in chapters. In each chapter the player chooses which island to visit and which crew member goes with the lead character, then returns to the boat. All players share the central mystery, but each crew takes its own route through it.",
    "lesson": "Let the player choose the route and the companions while keeping one shared mystery, and give every character a home base where they can still grow."
+  },
+  "scarlet-hollow": {
+   "plain": "Scarlet Hollow is an episodic horror visual novel about one week in a small mountain town. At the start you pick two of seven traits, such as Keen Eye or Powerful Build, and they open extra options for the whole game. Each episode is one day of exploring and talking, and it ends in a crisis where you must choose between two bad outcomes. The game saves who lived, who died and how people see you, and later episodes are written around those facts.",
+   "lesson": "Make each big dilemma cost something, and let a choice made at the start offer a way out of only one or two of them, so every player still faces hard choices.",
+   "lessons": [
+    "Give each big dilemma two outcomes that both cost something; Black Tabby argue that a free 'good' option turns choices into a puzzle with a right answer.",
+    "Check that real players take each branch: the developers aim for at least about 20 percent on the less popular side of a two-way choice, and they rewrote the Episode 1 dilemma when far fewer players saved Duke than the dog.",
+    "Keep relationship numbers hidden and show soft cues instead, so players act as their character and do not chase points.",
+    "If a later scene needs the player to know someone, add a short catch-up scene for players who skipped the first meeting.",
+    "Make a sequence compulsory when skipping it would split the world state too far; Black Tabby made the Episode 5 Estate exploration unavoidable for this reason.",
+    "Label options that only add information, and add a confirmation step before options that end a section.",
+    "Mark a major decision as saved right after the player makes it, so later bugs in the same episode do not change what carries forward.",
+    "Expect most of the writing to stay unseen in one run: the developers estimate a player sees 10,000 to 15,000 of the 50,000 to 60,000 words in the first section of Episode 6.",
+    "Decide which permutations you will support; Black Tabby stopped supporting edited saves with impossible world states because each new episode must account for every real one."
+   ]
   }
  },
  "traditions": {

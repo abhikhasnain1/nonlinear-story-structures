@@ -596,7 +596,26 @@
   "Issues": "矛盾",
   "Island": "岛屿",
   "Murl's Log": "默尔日志",
-  "Each chapter": "每一章"
+  "Each chapter": "每一章",
+  "Traits": "特质",
+  "Crisis 1": "危机 1",
+  "Loss": "损失",
+  "Trait save": "特质解围",
+  "Crisis 2": "危机 2",
+  "Dilemma": "两难",
+  "Lose one": "失去一方",
+  "Lose other": "失去另一方",
+  "Saved": "已保存",
+  "Black Tabby Games": "Black Tabby Games",
+  "Create PC": "创建角色",
+  "2 traits": "2 个特质",
+  "Day hub": "当日枢纽",
+  "Explore": "探索",
+  "Crisis": "危机",
+  "Finale": "终局",
+  "Relations": "关系",
+  "Worldstate": "世界状态",
+  "One episode": "一集"
  },
  "patterns": {
   "linear-sequence": {
@@ -1414,6 +1433,20 @@
     "多人",
     "没有计划"
    ]
+  },
+  "trait-save": {
+   "caption": "你的特质会在与之配对的那一场危机里打开一条出路（上锁的方块）；另一场危机只有损失可选。",
+   "tags": [
+    "开局时选一次",
+    "每个特质一条出路"
+   ]
+  },
+  "lose-lose-dilemma": {
+   "caption": "两个选择都有代价，并且立刻汇合，但故事会保存你选择了哪一种损失，并在之后读取它。",
+   "tags": [
+    "没有正确答案",
+    "结果会被记住"
+   ]
   }
  },
  "works": {
@@ -1583,6 +1616,15 @@
    "role:vignette-structure": "每一章就是一座岛，有自己的社群和故事，在那里做出的选择会以少量被记录下来的状态延续下去。",
    "role:parallel-threads": "船员之间的矛盾是一些小小的关系线，随着航程推进，可以化解，也可以一直悬而未决。",
    "role:funnel": "穿过群岛的不同路线都通向同一个共同的谜团和结局，不过最后走到终点的人可能不同。"
+  },
+  "scarlet-hollow": {
+   "caption": "每一集是一天：从当天的枢纽出发探索，然后面对一场有两种损失的危机。开局时选的特质可能打开第三条出路。结果会被保存，并影响第二天。",
+   "role:lose-lose-dilemma": "每一集都至少以一场危机结束，两种结果都很糟，也没有明显正确的答案。",
+   "role:trait-save": "七个特质中的每一个都只能为恰好一场危机提供出路，所以两个特质的构筑只能躲过少数几场，其余的都必须面对。",
+   "role:branch-and-bottleneck": "每条路线都通向同一个第二天，但保存下来的世界状态决定谁还活着、谁和你在一起、你能进入哪些场景。",
+   "role:delayed-branching": "早期的一次损失，比如第 1 集里的杜克或狗狗格蕾琴，其影响要到好几集之后才显现，例如在第 5 集里谁会中枪。",
+   "role:alternative-nodes": "很多场景针对不同的世界状态写了好几个版本；某个角色在第 5 集的一场戏有五个不同版本。",
+   "role:choice-limited-hub": "在第 5 集里，你从一长串地点中选择去哪儿，但一个警方计时器会限制你能去几个地方，它的长短取决于你之前的行为有多可疑。"
   }
  },
  "traditions": {

@@ -85,6 +85,10 @@
     {
       "date": "2026-12-07",
       "text": "Added a home page that explains the project and why it is needed; the catalogue moved to its own Patterns page. Light mode is now the default, with a switch for light, dark or matching your device. Diagram captions, tags, labels and axis values are now translated."
+    },
+    {
+      "date": "2026-12-07",
+      "text": "Added Scarlet Hollow to Real works, with lessons from its developers; two new patterns drawn from it (Trait save, Lose-lose dilemma); four glossary terms (Build, Catch-up scene, Relationship axes, Save carry-over)."
     }
   ]
 }

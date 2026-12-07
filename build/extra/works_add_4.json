@@ -1,0 +1,272 @@
+[
+  {
+    "id": "scarlet-hollow",
+    "title": "Scarlet Hollow",
+    "creator": "Black Tabby Games (Abby Howard and Tony Howard-Arias)",
+    "year": 2020,
+    "origin": "Canada",
+    "medium": "video game (visual novel)",
+    "plain": "Scarlet Hollow is an episodic horror visual novel about one week in a small mountain town. At the start you pick two of seven traits, such as Keen Eye or Powerful Build, and they open extra options for the whole game. Each episode is one day of exploring and talking, and it ends in a crisis where you must choose between two bad outcomes. The game saves who lived, who died and how people see you, and later episodes are written around those facts.",
+    "shapes": [
+      {
+        "pattern": "lose-lose-dilemma",
+        "role": "Each episode ends in at least one crisis with two bad outcomes and no clearly right answer."
+      },
+      {
+        "pattern": "trait-save",
+        "role": "Each of the seven traits offers a way out of exactly one crisis, so a two-trait build escapes only a few and must face the rest."
+      },
+      {
+        "pattern": "branch-and-bottleneck",
+        "role": "Every path reaches the same next day, but the saved world state decides who is alive, who is with you and which scenes you can reach."
+      },
+      {
+        "pattern": "delayed-branching",
+        "role": "An early loss, such as Duke or the dog Gretchen in Episode 1, has effects that only show up episodes later, for example in who gets shot in Episode 5."
+      },
+      {
+        "pattern": "alternative-nodes",
+        "role": "Many scenes are written in several versions for different world states; one character's Episode 5 scene has five separate versions."
+      },
+      {
+        "pattern": "choice-limited-hub",
+        "role": "In Episode 5 you choose where to go from a long list, but a police timer, set by how suspicious your earlier actions were, limits how many stops you get."
+      }
+    ],
+    "lesson": "Make each big dilemma cost something, and let a choice made at the start offer a way out of only one or two of them, so every player still faces hard choices.",
+    "diagram": {
+      "width": 200,
+      "height": 120,
+      "nodes": [
+        {
+          "id": "pc",
+          "x": 14,
+          "y": 45,
+          "kind": "start",
+          "label": "Create PC"
+        },
+        {
+          "id": "traits",
+          "x": 14,
+          "y": 98,
+          "kind": "state",
+          "label": "2 traits"
+        },
+        {
+          "id": "day",
+          "x": 50,
+          "y": 45,
+          "kind": "hub",
+          "label": "Day hub"
+        },
+        {
+          "id": "explore",
+          "x": 62,
+          "y": 20,
+          "kind": "node",
+          "label": "Explore"
+        },
+        {
+          "id": "crisis",
+          "x": 82,
+          "y": 45,
+          "kind": "gate",
+          "label": "Crisis"
+        },
+        {
+          "id": "lossa",
+          "x": 114,
+          "y": 22,
+          "kind": "node",
+          "label": "Lose one"
+        },
+        {
+          "id": "lossb",
+          "x": 114,
+          "y": 45,
+          "kind": "node",
+          "label": "Lose other"
+        },
+        {
+          "id": "save",
+          "x": 114,
+          "y": 68,
+          "kind": "node",
+          "label": "Trait save"
+        },
+        {
+          "id": "next",
+          "x": 152,
+          "y": 45,
+          "kind": "hub",
+          "label": "Next day"
+        },
+        {
+          "id": "fin",
+          "x": 184,
+          "y": 45,
+          "kind": "end",
+          "label": "Finale"
+        },
+        {
+          "id": "rel",
+          "x": 50,
+          "y": 100,
+          "kind": "state",
+          "label": "Relations"
+        },
+        {
+          "id": "world",
+          "x": 96,
+          "y": 102,
+          "kind": "state",
+          "label": "Worldstate"
+        }
+      ],
+      "edges": [
+        {
+          "from": "pc",
+          "to": "day",
+          "kind": "flow"
+        },
+        {
+          "from": "pc",
+          "to": "traits",
+          "kind": "state-write"
+        },
+        {
+          "from": "day",
+          "to": "explore",
+          "kind": "optional"
+        },
+        {
+          "from": "explore",
+          "to": "day",
+          "kind": "return"
+        },
+        {
+          "from": "day",
+          "to": "rel",
+          "kind": "state-write"
+        },
+        {
+          "from": "day",
+          "to": "crisis",
+          "kind": "flow"
+        },
+        {
+          "from": "crisis",
+          "to": "lossa",
+          "kind": "choice"
+        },
+        {
+          "from": "crisis",
+          "to": "lossb",
+          "kind": "choice"
+        },
+        {
+          "from": "crisis",
+          "to": "save",
+          "kind": "gate"
+        },
+        {
+          "from": "traits",
+          "to": "save",
+          "kind": "state-read"
+        },
+        {
+          "from": "lossa",
+          "to": "next",
+          "kind": "flow"
+        },
+        {
+          "from": "lossb",
+          "to": "next",
+          "kind": "flow"
+        },
+        {
+          "from": "save",
+          "to": "next",
+          "kind": "flow"
+        },
+        {
+          "from": "world",
+          "to": "next",
+          "kind": "state-read"
+        },
+        {
+          "from": "rel",
+          "to": "next",
+          "kind": "state-read"
+        },
+        {
+          "from": "next",
+          "to": "fin",
+          "kind": "flow"
+        },
+        {
+          "from": "crisis",
+          "to": "world",
+          "kind": "state-write"
+        }
+      ],
+      "groups": [
+        {
+          "label": "One episode",
+          "x": 32,
+          "y": 6,
+          "w": 100,
+          "h": 74,
+          "kind": "act"
+        }
+      ],
+      "caption": "Each episode is one day: explore from the day's hub, then face a crisis with two losses. A trait you chose at the start can open a third way out. The outcome is saved and shapes the next day."
+    },
+    "sources": [
+      {
+        "title": "Steam store page: Scarlet Hollow (Black Tabby Games)",
+        "url": "https://store.steampowered.com/app/1609230/Scarlet_Hollow/"
+      },
+      {
+        "title": "Black Tabby Games devlog (Tony Howard-Arias, May 2026): On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+        "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
+      },
+      {
+        "title": "Black Tabby Games devlog (Tony Howard-Arias, 2021): Thinking about game balance as part of narrative design",
+        "url": "https://blacktabbygames.medium.com/why-you-should-care-about-balance-in-your-narrative-game-dcb7cbaa36fb"
+      },
+      {
+        "title": "Black Tabby Games devlog (Tony Howard-Arias): Creating a dynamic relationship system in Scarlet Hollow",
+        "url": "https://blacktabbygames.medium.com/creating-a-dynamic-relationship-system-in-scarlet-hollow-eb175aa899a8"
+      },
+      {
+        "title": "Steam announcement (Apr 2023): Hardcore Mode is Here!",
+        "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/6385581887750196165"
+      },
+      {
+        "title": "Steam announcement (Feb 2026): Episode 5 of Scarlet Hollow is OUT NOW!",
+        "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/526494450238620800"
+      },
+      {
+        "title": "MobileSyrup (Oct 2021): interview with Black Tabby Games on Scarlet Hollow",
+        "url": "https://mobilesyrup.com/2021/10/27/scarlet-hollow-horror-game-black-tabby-interview/"
+      },
+      {
+        "title": "Wikipedia: Scarlet Hollow",
+        "url": "https://en.wikipedia.org/wiki/Scarlet_Hollow"
+      }
+    ],
+    "confidence": "sourced",
+    "lessons": [
+      "Give each big dilemma two outcomes that both cost something; Black Tabby argue that a free 'good' option turns choices into a puzzle with a right answer.",
+      "Check that real players take each branch: the developers aim for at least about 20 percent on the less popular side of a two-way choice, and they rewrote the Episode 1 dilemma when far fewer players saved Duke than the dog.",
+      "Keep relationship numbers hidden and show soft cues instead, so players act as their character and do not chase points.",
+      "If a later scene needs the player to know someone, add a short catch-up scene for players who skipped the first meeting.",
+      "Make a sequence compulsory when skipping it would split the world state too far; Black Tabby made the Episode 5 Estate exploration unavoidable for this reason.",
+      "Label options that only add information, and add a confirmation step before options that end a section.",
+      "Mark a major decision as saved right after the player makes it, so later bugs in the same episode do not change what carries forward.",
+      "Expect most of the writing to stay unseen in one run: the developers estimate a player sees 10,000 to 15,000 of the 50,000 to 60,000 words in the first section of Episode 6.",
+      "Decide which permutations you will support; Black Tabby stopped supporting edited saves with impossible world states because each new episode must account for every real one."
+    ]
+  }
+]

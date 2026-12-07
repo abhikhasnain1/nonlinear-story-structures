@@ -147,7 +147,10 @@
  {
   "id": "state",
   "term": "State",
-  "match": [],
+  "match": [
+   "world state",
+   "worldstate"
+  ],
   "group": "basics",
   "short": "Everything the game remembers about what has happened so far; the fourth of the five parts.",
   "long": "State is the memory of a story. It is made of variables: flags, numbers, items and places visited. Gates read state, and choices write it. For example, the game remembers that you lied to your sister, and a later scene changes because of it.",
@@ -2250,6 +2253,84 @@
   "seeTerms": [
    "sculptural-hypertext",
    "axis-gate"
+  ]
+ },
+ {
+  "id": "build",
+  "term": "Build",
+  "match": [
+   "build",
+   "builds"
+  ],
+  "group": "craft",
+  "short": "The set of traits or abilities a player picks for their character, usually at the start, which opens some options and closes others.",
+  "long": "Many story games ask you to build your character before play: for example, choose two of seven traits. The build then decides which options appear and how some scenes go, often for the whole game. Different builds make replays feel different.",
+  "seePatterns": [
+   "trait-save",
+   "conditional-link"
+  ],
+  "seeTerms": [
+   "stat",
+   "flag"
+  ]
+ },
+ {
+  "id": "catch-up-scene",
+  "term": "Catch-up scene",
+  "match": [
+   "catch-up scene",
+   "catch-up scenes"
+  ],
+  "group": "craft",
+  "short": "A short scene that plays only for players who missed an earlier optional scene, so that a later shared event still makes sense.",
+  "long": "If a later scene assumes the player has met a character, players who skipped that meeting need a quick introduction first. A catch-up scene gives it to them, and players who already met the character never see it. Scarlet Hollow added one so that every player meets a character before Episode 5.",
+  "seePatterns": [
+   "branch-and-bottleneck",
+   "alternative-nodes"
+  ],
+  "seeTerms": [
+   "bottleneck",
+   "delayed-consequence"
+  ]
+ },
+ {
+  "id": "relationship-axes",
+  "term": "Relationship axes",
+  "match": [
+   "relationship axes",
+   "relationship axis"
+  ],
+  "group": "craft",
+  "short": "Tracking how a character sees the player with several hidden scores at once, such as trust, boldness and openness, instead of one liking score.",
+  "long": "A single affection number can only say how much someone likes you. Several axes can say how they see you: as reliable or not, bold or careful, open or closed. Checks can read a mix of them. Scarlet Hollow tracks five pairs of opposite scores for each character and keeps them hidden, so players act as their character rather than chase points.",
+  "seePatterns": [
+   "mass-effect-wheel",
+   "quality-based-narrative"
+  ],
+  "seeTerms": [
+   "affinity",
+   "quality",
+   "stat"
+  ]
+ },
+ {
+  "id": "save-carry-over",
+  "term": "Save carry-over",
+  "match": [
+   "save carry-over",
+   "save import",
+   "carried-over save"
+  ],
+  "group": "craft",
+  "short": "Continuing the same save into a new episode or sequel, so earlier choices shape the next part.",
+  "long": "Episodic games and series often let you continue with your old save when a new part comes out. Who lived, who trusts you and what you decided all carry forward, and the new part is written to allow for every combination players can bring. The more combinations, the more versions of later scenes are needed.",
+  "seePatterns": [
+   "delayed-consequence-callback",
+   "in-fiction-memory"
+  ],
+  "seeTerms": [
+   "delayed-consequence",
+   "axis-persistence"
   ]
  }
 ]

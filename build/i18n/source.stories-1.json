@@ -2074,6 +2074,26 @@
    "edge:r1>r2": "Next diary entry",
    "edge:r2>r3": "Next diary entry",
    "edge:r3>m5": "Back to Grace"
+  },
+  "rashomon": {
+   "title": "The Broken Telescope",
+   "setting": "A hill school in Paro, Bhutan",
+   "node:s": "Monday morning. The school's new telescope lies on the floor with a cracked lens.",
+   "node:sp": "The headteacher asks three people what happened on Sunday night.",
+   "node:v1": "Pema the student: I only looked at the moon. The wind knocked it over.",
+   "node:v2": "Mr. Dorji the caretaker: I heard laughing. Children were playing near it.",
+   "node:v3": "Sonam the cook: a dog ran through the yard chasing a cat.",
+   "node:j": "The headteacher listens and writes everything down. The stories do not fit together.",
+   "node:e": "She decides: no one is punished. Everyone will help pay for a new lens.",
+   "edge:s>sp": "Ask what happened",
+   "edge:sp>v1": "Hear Pema",
+   "edge:sp>v2": "Hear Mr. Dorji",
+   "edge:sp>v3": "Hear Sonam",
+   "edge:v1>j": "Think it over",
+   "edge:v2>j": "Think it over",
+   "edge:v3>j": "Think it over",
+   "edge:j>sp": "Hear another version",
+   "edge:j>e": "Make a decision (after hearing enough)"
   }
  }
 }

@@ -596,7 +596,26 @@
   "Issues": "Conflictos",
   "Island": "Isla",
   "Murl's Log": "Diario Murl",
-  "Each chapter": "Cada capítulo"
+  "Each chapter": "Cada capítulo",
+  "Traits": "Rasgos",
+  "Crisis 1": "Crisis 1",
+  "Loss": "Pérdida",
+  "Trait save": "Salvación",
+  "Crisis 2": "Crisis 2",
+  "Dilemma": "Dilema",
+  "Lose one": "Pierdes uno",
+  "Lose other": "Pierdes otro",
+  "Saved": "Guardado",
+  "Black Tabby Games": "Black Tabby Games",
+  "Create PC": "Crear PJ",
+  "2 traits": "2 rasgos",
+  "Day hub": "Centro diario",
+  "Explore": "Explorar",
+  "Crisis": "Crisis",
+  "Finale": "Desenlace",
+  "Relations": "Relaciones",
+  "Worldstate": "Estado global",
+  "One episode": "Un episodio"
  },
  "patterns": {
   "linear-sequence": {
@@ -1414,6 +1433,20 @@
     "multijugador",
     "sin plan"
    ]
+  },
+  "trait-save": {
+   "caption": "Tus rasgos abren una salida (cuadrado cerrado) en la única crisis con la que están emparejados; la otra crisis solo ofrece pérdidas.",
+   "tags": [
+    "Se elige una vez, al principio",
+    "Una salida por rasgo"
+   ]
+  },
+  "lose-lose-dilemma": {
+   "caption": "Las dos opciones cuestan algo y se vuelven a unir enseguida, pero la historia guarda qué pérdida elegiste y la consulta más tarde.",
+   "tags": [
+    "No hay respuesta correcta",
+    "El resultado se recuerda"
+   ]
   }
  },
  "works": {
@@ -1583,6 +1616,15 @@
    "role:vignette-structure": "Cada capítulo es una isla con su propia comunidad e historia, y las decisiones que se toman allí siguen adelante en un pequeño conjunto de estados registrados.",
    "role:parallel-threads": "Los conflictos entre los miembros de la tripulación son pequeños hilos de relación que pueden resolverse o quedar sin resolver a medida que avanza el viaje.",
    "role:funnel": "Distintas rutas por las islas llevan a un mismo misterio compartido y a un final, aunque quién llega al final puede variar."
+  },
+  "scarlet-hollow": {
+   "caption": "Cada episodio es un día: exploras desde el centro del día y luego afrontas una crisis con dos pérdidas. Un rasgo elegido al principio puede abrir una tercera salida. El resultado se guarda y da forma al día siguiente.",
+   "role:lose-lose-dilemma": "Cada episodio termina en al menos una crisis con dos resultados malos y ninguna respuesta claramente correcta.",
+   "role:trait-save": "Cada uno de los siete rasgos ofrece una salida de exactamente una crisis, así que una configuración de dos rasgos solo escapa de unas pocas y tiene que afrontar el resto.",
+   "role:branch-and-bottleneck": "Todos los caminos llegan al mismo día siguiente, pero el estado del mundo guardado decide quién está vivo, quién está contigo y a qué escenas puedes llegar.",
+   "role:delayed-branching": "Una pérdida temprana, como Duke o la perra Gretchen en el Episodio 1, tiene efectos que solo aparecen episodios después, por ejemplo en quién recibe un disparo en el Episodio 5.",
+   "role:alternative-nodes": "Muchas escenas están escritas en varias versiones para distintos estados del mundo; la escena de un personaje en el Episodio 5 tiene cinco versiones distintas.",
+   "role:choice-limited-hub": "En el Episodio 5 eliges adónde ir de una lista larga, pero un temporizador policial, fijado según lo sospechosas que fueron tus acciones anteriores, limita cuántas paradas puedes hacer."
   }
  },
  "traditions": {

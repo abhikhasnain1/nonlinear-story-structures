@@ -2074,6 +2074,26 @@
    "edge:r1>r2": "Siguiente entrada del diario",
    "edge:r2>r3": "Siguiente entrada del diario",
    "edge:r3>m5": "Volver con Grace"
+  },
+  "rashomon": {
+   "title": "El telescopio roto",
+   "setting": "Una escuela en las colinas de Paro, Bután",
+   "node:s": "Lunes por la mañana. El telescopio nuevo de la escuela está en el suelo con la lente rajada.",
+   "node:sp": "La directora pregunta a tres personas qué pasó el domingo por la noche.",
+   "node:v1": "Pema, estudiante: Yo solo miré la luna. El viento lo tiró.",
+   "node:v2": "El señor Dorji, el conserje: Oí risas. Había niños jugando cerca.",
+   "node:v3": "Sonam, el cocinero: un perro cruzó el patio corriendo detrás de un gato.",
+   "node:j": "La directora escucha y lo anota todo. Las historias no encajan.",
+   "node:e": "Decide: nadie será castigado. Todos ayudarán a pagar una lente nueva.",
+   "edge:s>sp": "Preguntar qué pasó",
+   "edge:sp>v1": "Escuchar a Pema",
+   "edge:sp>v2": "Escuchar al señor Dorji",
+   "edge:sp>v3": "Escuchar a Sonam",
+   "edge:v1>j": "Pensarlo",
+   "edge:v2>j": "Pensarlo",
+   "edge:v3>j": "Pensarlo",
+   "edge:j>sp": "Escuchar otra versión",
+   "edge:j>e": "Tomar una decisión (tras escuchar lo suficiente)"
   }
  }
 }

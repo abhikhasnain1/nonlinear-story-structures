@@ -257,7 +257,8 @@
   "A to Z": "De la A a la Z",
   "By topic": "Por tema",
   "Jump to letter": "Ir a la letra",
-  "{n} results": "{n} resultados"
+  "{n} results": "{n} resultados",
+  "What to learn from it": "Qué aprender de esta obra"
  },
  "patterns": {
   "linear-sequence": {
@@ -1279,6 +1280,18 @@
    "plain": "Un grupo escribe una historia en común, una parte cada persona. Solo ves lo que los demás han escrito hasta ese momento, y nunca sabes adónde la llevarán después.",
    "costNote": "Cada participante escribe una parte. Quien organiza solo fija la longitud y las reglas.",
    "keepSmall": "Cuatro jugadores, un párrafo cada uno, y una regla: el cuarto párrafo debe terminar la historia."
+  },
+  "trait-save": {
+   "name": "Salvación por rasgo (Trait save)",
+   "plain": "Eliges unos cuantos rasgos al empezar la historia. Cada uno te da en silencio una salida para una decisión difícil más adelante, pero solo para una, así que la mayoría de las decisiones difíciles hay que afrontarlas igualmente.",
+   "costNote": "Cada salida es un resultado más que las escenas posteriores deben tener en cuenta. Emparejar cada rasgo con un solo dilema mantiene bajo el número de resultados extra.",
+   "keepSmall": "Empareja cada rasgo con un solo dilema, y haz que la salida lleve a la misma escena siguiente que las pérdidas."
+  },
+  "lose-lose-dilemma": {
+   "name": "Dilema de doble pérdida",
+   "plain": "En un momento importante debes elegir entre dos resultados que duelen los dos. No hay respuesta correcta, y la historia recuerda qué pérdida elegiste.",
+   "costNote": "Los dos resultados se vuelven a unir enseguida, así que más adelante solo escribes las líneas de consecuencia que cambian.",
+   "keepSmall": "Vuelve a unir los caminos justo después de la elección y registra el resultado con una bandera."
   }
  },
  "glossary": {
@@ -1896,6 +1909,26 @@
    "term": "Historia basada en la ubicación",
    "short": "Una historia que se lee en un teléfono mientras se camina, y cuyas unidades se abren en lugares reales.",
    "long": "Algunos investigadores estudiaron historias que se desbloquean a medida que el lector camina por un pueblo o una isla. Sus nombres para las formas, como cañones, deltas y llanuras, vienen de ese trabajo."
+  },
+  "build": {
+   "term": "Configuración del personaje (build)",
+   "short": "El conjunto de rasgos o habilidades que un jugador elige para su personaje, normalmente al principio, y que abre unas opciones y cierra otras.",
+   "long": "Muchos juegos narrativos te piden crear tu personaje antes de jugar: por ejemplo, elegir dos rasgos de siete. Esa configuración decide después qué opciones aparecen y cómo transcurren algunas escenas, a menudo durante todo el juego. Configuraciones distintas hacen que cada nueva partida se sienta diferente."
+  },
+  "catch-up-scene": {
+   "term": "Escena de puesta al día",
+   "short": "Una escena corta que solo ven los jugadores que se perdieron una escena opcional anterior, para que un suceso compartido posterior siga teniendo sentido.",
+   "long": "Si una escena posterior da por hecho que el jugador ya conoce a un personaje, quienes se saltaron ese encuentro necesitan antes una presentación rápida. Una escena de puesta al día se la da, y quienes ya conocieron al personaje nunca la ven. Scarlet Hollow añadió una para que todos los jugadores conozcan a un personaje antes del Episodio 5."
+  },
+  "relationship-axes": {
+   "term": "Ejes de relación",
+   "short": "Registrar cómo ve un personaje al jugador con varias puntuaciones ocultas a la vez, como confianza, audacia y apertura, en lugar de una sola puntuación de aprecio.",
+   "long": "Un único número de afecto solo puede decir cuánto le gustas a alguien. Varios ejes pueden decir cómo te ve: como alguien fiable o no, audaz o prudente, abierto o cerrado. Las comprobaciones pueden leer una mezcla de ellos. Scarlet Hollow registra cinco pares de puntuaciones opuestas para cada personaje y las mantiene ocultas, para que los jugadores actúen como su personaje en vez de perseguir puntos."
+  },
+  "save-carry-over": {
+   "term": "Continuidad de la partida guardada",
+   "short": "Seguir con la misma partida guardada en un nuevo episodio o una secuela, para que las decisiones anteriores den forma a la parte siguiente.",
+   "long": "Los juegos por episodios y las sagas suelen dejarte continuar con tu partida guardada cuando sale una parte nueva. Quién vivió, quién confía en ti y lo que decidiste pasan a la parte siguiente, y esta se escribe teniendo en cuenta cada combinación que los jugadores pueden traer. Cuantas más combinaciones, más versiones de las escenas posteriores hacen falta."
   }
  },
  "primer": {

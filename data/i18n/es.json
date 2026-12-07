@@ -1495,6 +1495,28 @@
     "multijugador",
     "sin plan"
    ]
+  },
+  "trait-save": {
+   "name": "Salvación por rasgo (Trait save)",
+   "plain": "Eliges unos cuantos rasgos al empezar la historia. Cada uno te da en silencio una salida para una decisión difícil más adelante, pero solo para una, así que la mayoría de las decisiones difíciles hay que afrontarlas igualmente.",
+   "costNote": "Cada salida es un resultado más que las escenas posteriores deben tener en cuenta. Emparejar cada rasgo con un solo dilema mantiene bajo el número de resultados extra.",
+   "keepSmall": "Empareja cada rasgo con un solo dilema, y haz que la salida lleve a la misma escena siguiente que las pérdidas.",
+   "caption": "Tus rasgos abren una salida (cuadrado cerrado) en la única crisis con la que están emparejados; la otra crisis solo ofrece pérdidas.",
+   "tags": [
+    "Se elige una vez, al principio",
+    "Una salida por rasgo"
+   ]
+  },
+  "lose-lose-dilemma": {
+   "name": "Dilema de doble pérdida",
+   "plain": "En un momento importante debes elegir entre dos resultados que duelen los dos. No hay respuesta correcta, y la historia recuerda qué pérdida elegiste.",
+   "costNote": "Los dos resultados se vuelven a unir enseguida, así que más adelante solo escribes las líneas de consecuencia que cambian.",
+   "keepSmall": "Vuelve a unir los caminos justo después de la elección y registra el resultado con una bandera.",
+   "caption": "Las dos opciones cuestan algo y se vuelven a unir enseguida, pero la historia guarda qué pérdida elegiste y la consulta más tarde.",
+   "tags": [
+    "No hay respuesta correcta",
+    "El resultado se recuerda"
+   ]
   }
  },
  "glossary": {
@@ -2112,6 +2134,26 @@
    "term": "Historia basada en la ubicación",
    "short": "Una historia que se lee en un teléfono mientras se camina, y cuyas unidades se abren en lugares reales.",
    "long": "Algunos investigadores estudiaron historias que se desbloquean a medida que el lector camina por un pueblo o una isla. Sus nombres para las formas, como cañones, deltas y llanuras, vienen de ese trabajo."
+  },
+  "build": {
+   "term": "Configuración del personaje (build)",
+   "short": "El conjunto de rasgos o habilidades que un jugador elige para su personaje, normalmente al principio, y que abre unas opciones y cierra otras.",
+   "long": "Muchos juegos narrativos te piden crear tu personaje antes de jugar: por ejemplo, elegir dos rasgos de siete. Esa configuración decide después qué opciones aparecen y cómo transcurren algunas escenas, a menudo durante todo el juego. Configuraciones distintas hacen que cada nueva partida se sienta diferente."
+  },
+  "catch-up-scene": {
+   "term": "Escena de puesta al día",
+   "short": "Una escena corta que solo ven los jugadores que se perdieron una escena opcional anterior, para que un suceso compartido posterior siga teniendo sentido.",
+   "long": "Si una escena posterior da por hecho que el jugador ya conoce a un personaje, quienes se saltaron ese encuentro necesitan antes una presentación rápida. Una escena de puesta al día se la da, y quienes ya conocieron al personaje nunca la ven. Scarlet Hollow añadió una para que todos los jugadores conozcan a un personaje antes del Episodio 5."
+  },
+  "relationship-axes": {
+   "term": "Ejes de relación",
+   "short": "Registrar cómo ve un personaje al jugador con varias puntuaciones ocultas a la vez, como confianza, audacia y apertura, en lugar de una sola puntuación de aprecio.",
+   "long": "Un único número de afecto solo puede decir cuánto le gustas a alguien. Varios ejes pueden decir cómo te ve: como alguien fiable o no, audaz o prudente, abierto o cerrado. Las comprobaciones pueden leer una mezcla de ellos. Scarlet Hollow registra cinco pares de puntuaciones opuestas para cada personaje y las mantiene ocultas, para que los jugadores actúen como su personaje en vez de perseguir puntos."
+  },
+  "save-carry-over": {
+   "term": "Continuidad de la partida guardada",
+   "short": "Seguir con la misma partida guardada en un nuevo episodio o una secuela, para que las decisiones anteriores den forma a la parte siguiente.",
+   "long": "Los juegos por episodios y las sagas suelen dejarte continuar con tu partida guardada cuando sale una parte nueva. Quién vivió, quién confía en ti y lo que decidiste pasan a la parte siguiente, y esta se escribe teniendo en cuenta cada combinación que los jugadores pueden traer. Cuantas más combinaciones, más versiones de las escenas posteriores hacen falta."
   }
  },
  "primer": {
@@ -4444,22 +4486,22 @@
   "rashomon": {
    "title": "El telescopio roto",
    "setting": "Una escuela en las colinas de Paro, Bután",
-   "node:s": "Lunes por la mañana. El telescopio nuevo de la escuela está en el suelo, con la lente rajada.",
+   "node:s": "Lunes por la mañana. El telescopio nuevo de la escuela está en el suelo con la lente rajada.",
    "node:sp": "La directora pregunta a tres personas qué pasó el domingo por la noche.",
-   "node:v1": "Pema, la estudiante: Yo solo miré la luna. El viento lo tiró.",
+   "node:v1": "Pema, estudiante: Yo solo miré la luna. El viento lo tiró.",
    "node:v2": "El señor Dorji, el conserje: Oí risas. Había niños jugando cerca.",
-   "node:v3": "Sonam, la cocinera: un perro cruzó el patio corriendo detrás de un gato.",
+   "node:v3": "Sonam, el cocinero: un perro cruzó el patio corriendo detrás de un gato.",
    "node:j": "La directora escucha y lo anota todo. Las historias no encajan.",
-   "node:e": "Ella decide: nadie recibe un castigo. Todos ayudarán a pagar una lente nueva.",
+   "node:e": "Decide: nadie será castigado. Todos ayudarán a pagar una lente nueva.",
    "edge:s>sp": "Preguntar qué pasó",
    "edge:sp>v1": "Escuchar a Pema",
    "edge:sp>v2": "Escuchar al señor Dorji",
    "edge:sp>v3": "Escuchar a Sonam",
-   "edge:v1>j": "Pensarlo bien",
-   "edge:v2>j": "Pensarlo bien",
-   "edge:v3>j": "Pensarlo bien",
+   "edge:v1>j": "Pensarlo",
+   "edge:v2>j": "Pensarlo",
+   "edge:v3>j": "Pensarlo",
    "edge:j>sp": "Escuchar otra versión",
-   "edge:j>e": "Tomar una decisión (después de escuchar lo suficiente)"
+   "edge:j>e": "Tomar una decisión (tras escuchar lo suficiente)"
   },
   "token-net-sync-barriers": {
    "title": "Dos rutas hacia la cima",
@@ -6132,6 +6174,51 @@
    "edge:w1>t": "Escribir un párrafo",
    "edge:w2>t": "Escribir un párrafo",
    "edge:t>w3": "Leer todo lo escrito hasta ahora"
+  },
+  "trait-save": {
+   "title": "Tormenta en el mercado",
+   "setting": "Un pueblo con mercado en la ladera de una montaña de Perú, en la temporada de lluvias",
+   "node:s": "Eres Rosa. Antes de que empezara la historia elegiste dos rasgos: Manos rápidas y Buena con los animales.",
+   "node:t": "Tus rasgos: Manos rápidas, Buena con los animales. Nunca cambian.",
+   "node:d1": "Crisis 1: la tormenta rasga el techo del mercado. Una lona puede cubrir el puesto de pan o el puesto de flores.",
+   "node:a1": "Salvas el pan. Las flores se estropean, y Luz, la florista, se queda callada.",
+   "node:b1": "Salvas las flores. El pan se empapa, y la familia del panadero pierde un día de ventas.",
+   "node:x1": "Salvación por rasgo (Manos rápidas): atas la lona sobre los dos puestos justo a tiempo.",
+   "node:j1": "A la mañana siguiente el mercado vuelve a abrir. La gente recuerda lo que hiciste.",
+   "node:d2": "Crisis 2: sale el último autobús. Puedes llevar a la abuela a casa o quedarte a ayudar a recoger. Ninguno de tus rasgos sirve aquí.",
+   "node:a2": "Llevas a la abuela a casa. Recogen los puestos sin ti, y se pierde un cajón de fruta.",
+   "node:b2": "Te quedas a ayudar. La abuela espera en la parada fría y está enfadada contigo toda la semana.",
+   "edge:s>d1": "Llega la tormenta",
+   "edge:d1>a1": "Cubrir el pan",
+   "edge:d1>b1": "Cubrir las flores",
+   "edge:d1>x1": "Atarla sobre los dos (Manos rápidas)",
+   "edge:t>x1": "Manos rápidas abre esto",
+   "edge:a1>j1": "Por la mañana",
+   "edge:b1>j1": "Por la mañana",
+   "edge:x1>j1": "Por la mañana",
+   "edge:j1>d2": "Al anochecer",
+   "edge:d2>a2": "Llevar a la abuela a casa",
+   "edge:d2>b2": "Quedarse a ayudar"
+  },
+  "lose-lose-dilemma": {
+   "title": "Dos invitaciones",
+   "setting": "Nairobi y Mombasa, Kenia, un mismo sábado",
+   "node:s": "Llegan dos invitaciones para el mismo sábado.",
+   "node:c": "Tu mejor amiga, Amina, se casa en Mombasa. Tu abuelo cumple ochenta años en Nairobi. Solo puedes llegar a uno de los dos.",
+   "node:a": "Vas a la boda. Bailas toda la noche, pero te pierdes el discurso del abuelo sobre ti.",
+   "node:b": "Vas al cumpleaños. El abuelo está radiante, pero la madre de Amina pregunta dónde estabas.",
+   "node:j": "El lunes vuelves al trabajo, y el teléfono no para de vibrar.",
+   "node:v": "Guardado: qué celebración te perdiste.",
+   "node:e": "Un año después, la persona cuya celebración te perdiste lo menciona, con cariño o sin él.",
+   "edge:s>c": "Leerlas",
+   "edge:c>a": "Ir a la boda",
+   "edge:c>b": "Ir al cumpleaños",
+   "edge:a>j": "Termina el domingo",
+   "edge:b>j": "Termina el domingo",
+   "edge:a>v": "Se recuerda",
+   "edge:b>v": "Se recuerda",
+   "edge:j>e": "Pasa el tiempo",
+   "edge:v>e": "La historia lo consulta"
   }
  },
  "works": {
@@ -6351,6 +6438,28 @@
    "role:vignette-structure": "Cada capítulo es una isla con su propia comunidad e historia, y las decisiones que se toman allí siguen adelante en un pequeño conjunto de estados registrados.",
    "role:parallel-threads": "Los conflictos entre los miembros de la tripulación son pequeños hilos de relación que pueden resolverse o quedar sin resolver a medida que avanza el viaje.",
    "role:funnel": "Distintas rutas por las islas llevan a un mismo misterio compartido y a un final, aunque quién llega al final puede variar."
+  },
+  "scarlet-hollow": {
+   "plain": "Scarlet Hollow es una novela visual de terror por episodios sobre una semana en un pequeño pueblo de montaña. Al principio eliges dos de siete rasgos, como Ojo agudo (Keen Eye) o Complexión fuerte (Powerful Build), y abren opciones extra durante todo el juego. Cada episodio es un día de explorar y hablar, y termina en una crisis en la que debes elegir entre dos resultados malos. El juego guarda quién vivió, quién murió y cómo te ve la gente, y los episodios siguientes se escriben en torno a esos hechos.",
+   "lesson": "Haz que cada gran dilema cueste algo, y deja que una elección hecha al principio ofrezca una salida de solo uno o dos de ellos, para que todos los jugadores sigan enfrentándose a decisiones difíciles.",
+   "lessons": [
+    "Da a cada gran dilema dos resultados que cuesten algo los dos; Black Tabby sostiene que una opción «buena» gratuita convierte las decisiones en un acertijo con una respuesta correcta.",
+    "Comprueba que jugadores reales tomen cada rama: los desarrolladores buscan que al menos un 20 por ciento aproximadamente elija el lado menos popular de una elección doble, y reescribieron el dilema del Episodio 1 cuando muchos menos jugadores salvaron a Duke que a la perra.",
+    "Mantén ocultos los números de relación y muestra en su lugar señales sutiles, para que los jugadores actúen como su personaje y no persigan puntos.",
+    "Si una escena posterior necesita que el jugador conozca a alguien, añade una escena corta de puesta al día para quienes se saltaron el primer encuentro.",
+    "Haz obligatoria una secuencia cuando saltársela dividiría demasiado el estado del mundo; Black Tabby hizo inevitable por este motivo la exploración de la Finca (Estate) en el Episodio 5.",
+    "Etiqueta las opciones que solo añaden información, y añade un paso de confirmación antes de las opciones que cierran una sección.",
+    "Marca una decisión importante como guardada justo después de que el jugador la tome, para que los errores posteriores del mismo episodio no cambien lo que pasa a la parte siguiente.",
+    "Ten en cuenta que la mayor parte del texto quedará sin ver en una sola partida: los desarrolladores calculan que un jugador ve entre 10.000 y 15.000 de las 50.000 a 60.000 palabras de la primera sección del Episodio 6.",
+    "Decide qué combinaciones vas a admitir; Black Tabby dejó de admitir partidas guardadas editadas con estados del mundo imposibles, porque cada nuevo episodio tiene que tener en cuenta todos los reales."
+   ],
+   "caption": "Cada episodio es un día: exploras desde el centro del día y luego afrontas una crisis con dos pérdidas. Un rasgo elegido al principio puede abrir una tercera salida. El resultado se guarda y da forma al día siguiente.",
+   "role:lose-lose-dilemma": "Cada episodio termina en al menos una crisis con dos resultados malos y ninguna respuesta claramente correcta.",
+   "role:trait-save": "Cada uno de los siete rasgos ofrece una salida de exactamente una crisis, así que una configuración de dos rasgos solo escapa de unas pocas y tiene que afrontar el resto.",
+   "role:branch-and-bottleneck": "Todos los caminos llegan al mismo día siguiente, pero el estado del mundo guardado decide quién está vivo, quién está contigo y a qué escenas puedes llegar.",
+   "role:delayed-branching": "Una pérdida temprana, como Duke o la perra Gretchen en el Episodio 1, tiene efectos que solo aparecen episodios después, por ejemplo en quién recibe un disparo en el Episodio 5.",
+   "role:alternative-nodes": "Muchas escenas están escritas en varias versiones para distintos estados del mundo; la escena de un personaje en el Episodio 5 tiene cinco versiones distintas.",
+   "role:choice-limited-hub": "En el Episodio 5 eliges adónde ir de una lista larga, pero un temporizador policial, fijado según lo sospechosas que fueron tus acciones anteriores, limita cuántas paradas puedes hacer."
   }
  },
  "traditions": {

@@ -1,25 +1,5 @@
 {
  "samples": {
-  "rashomon": {
-   "title": "El telescopio roto",
-   "setting": "Una escuela en las colinas de Paro, Bután",
-   "node:s": "Lunes por la mañana. El telescopio nuevo de la escuela está en el suelo, con la lente rajada.",
-   "node:sp": "La directora pregunta a tres personas qué pasó el domingo por la noche.",
-   "node:v1": "Pema, la estudiante: Yo solo miré la luna. El viento lo tiró.",
-   "node:v2": "El señor Dorji, el conserje: Oí risas. Había niños jugando cerca.",
-   "node:v3": "Sonam, la cocinera: un perro cruzó el patio corriendo detrás de un gato.",
-   "node:j": "La directora escucha y lo anota todo. Las historias no encajan.",
-   "node:e": "Ella decide: nadie recibe un castigo. Todos ayudarán a pagar una lente nueva.",
-   "edge:s>sp": "Preguntar qué pasó",
-   "edge:sp>v1": "Escuchar a Pema",
-   "edge:sp>v2": "Escuchar al señor Dorji",
-   "edge:sp>v3": "Escuchar a Sonam",
-   "edge:v1>j": "Pensarlo bien",
-   "edge:v2>j": "Pensarlo bien",
-   "edge:v3>j": "Pensarlo bien",
-   "edge:j>sp": "Escuchar otra versión",
-   "edge:j>e": "Tomar una decisión (después de escuchar lo suficiente)"
-  },
   "token-net-sync-barriers": {
    "title": "Dos rutas hacia la cima",
    "setting": "Monte Kilimanjaro, Tanzania; dos escaladores por caminos distintos",
@@ -1691,6 +1671,51 @@
    "edge:w1>t": "Escribir un párrafo",
    "edge:w2>t": "Escribir un párrafo",
    "edge:t>w3": "Leer todo lo escrito hasta ahora"
+  },
+  "trait-save": {
+   "title": "Tormenta en el mercado",
+   "setting": "Un pueblo con mercado en la ladera de una montaña de Perú, en la temporada de lluvias",
+   "node:s": "Eres Rosa. Antes de que empezara la historia elegiste dos rasgos: Manos rápidas y Buena con los animales.",
+   "node:t": "Tus rasgos: Manos rápidas, Buena con los animales. Nunca cambian.",
+   "node:d1": "Crisis 1: la tormenta rasga el techo del mercado. Una lona puede cubrir el puesto de pan o el puesto de flores.",
+   "node:a1": "Salvas el pan. Las flores se estropean, y Luz, la florista, se queda callada.",
+   "node:b1": "Salvas las flores. El pan se empapa, y la familia del panadero pierde un día de ventas.",
+   "node:x1": "Salvación por rasgo (Manos rápidas): atas la lona sobre los dos puestos justo a tiempo.",
+   "node:j1": "A la mañana siguiente el mercado vuelve a abrir. La gente recuerda lo que hiciste.",
+   "node:d2": "Crisis 2: sale el último autobús. Puedes llevar a la abuela a casa o quedarte a ayudar a recoger. Ninguno de tus rasgos sirve aquí.",
+   "node:a2": "Llevas a la abuela a casa. Recogen los puestos sin ti, y se pierde un cajón de fruta.",
+   "node:b2": "Te quedas a ayudar. La abuela espera en la parada fría y está enfadada contigo toda la semana.",
+   "edge:s>d1": "Llega la tormenta",
+   "edge:d1>a1": "Cubrir el pan",
+   "edge:d1>b1": "Cubrir las flores",
+   "edge:d1>x1": "Atarla sobre los dos (Manos rápidas)",
+   "edge:t>x1": "Manos rápidas abre esto",
+   "edge:a1>j1": "Por la mañana",
+   "edge:b1>j1": "Por la mañana",
+   "edge:x1>j1": "Por la mañana",
+   "edge:j1>d2": "Al anochecer",
+   "edge:d2>a2": "Llevar a la abuela a casa",
+   "edge:d2>b2": "Quedarse a ayudar"
+  },
+  "lose-lose-dilemma": {
+   "title": "Dos invitaciones",
+   "setting": "Nairobi y Mombasa, Kenia, un mismo sábado",
+   "node:s": "Llegan dos invitaciones para el mismo sábado.",
+   "node:c": "Tu mejor amiga, Amina, se casa en Mombasa. Tu abuelo cumple ochenta años en Nairobi. Solo puedes llegar a uno de los dos.",
+   "node:a": "Vas a la boda. Bailas toda la noche, pero te pierdes el discurso del abuelo sobre ti.",
+   "node:b": "Vas al cumpleaños. El abuelo está radiante, pero la madre de Amina pregunta dónde estabas.",
+   "node:j": "El lunes vuelves al trabajo, y el teléfono no para de vibrar.",
+   "node:v": "Guardado: qué celebración te perdiste.",
+   "node:e": "Un año después, la persona cuya celebración te perdiste lo menciona, con cariño o sin él.",
+   "edge:s>c": "Leerlas",
+   "edge:c>a": "Ir a la boda",
+   "edge:c>b": "Ir al cumpleaños",
+   "edge:a>j": "Termina el domingo",
+   "edge:b>j": "Termina el domingo",
+   "edge:a>v": "Se recuerda",
+   "edge:b>v": "Se recuerda",
+   "edge:j>e": "Pasa el tiempo",
+   "edge:v>e": "La historia lo consulta"
   }
  },
  "works": {
@@ -1793,6 +1818,21 @@
   "saltsea-chronicles": {
    "plain": "Saltsea Chronicles es un juego de aventuras ambientado en un mundo inundado, donde el jugador guía a toda la tripulación de un barco que busca a su capitana desaparecida. La historia se cuenta en capítulos. En cada capítulo el jugador elige qué isla visitar y qué miembro de la tripulación acompaña al personaje principal, y luego vuelve al barco. Todos los jugadores comparten el misterio central, pero cada tripulación recorre su propio camino a través de él.",
    "lesson": "Deja que el jugador elija la ruta y los acompañantes manteniendo un único misterio compartido, y dale a cada personaje una base donde todavía pueda crecer."
+  },
+  "scarlet-hollow": {
+   "plain": "Scarlet Hollow es una novela visual de terror por episodios sobre una semana en un pequeño pueblo de montaña. Al principio eliges dos de siete rasgos, como Ojo agudo (Keen Eye) o Complexión fuerte (Powerful Build), y abren opciones extra durante todo el juego. Cada episodio es un día de explorar y hablar, y termina en una crisis en la que debes elegir entre dos resultados malos. El juego guarda quién vivió, quién murió y cómo te ve la gente, y los episodios siguientes se escriben en torno a esos hechos.",
+   "lesson": "Haz que cada gran dilema cueste algo, y deja que una elección hecha al principio ofrezca una salida de solo uno o dos de ellos, para que todos los jugadores sigan enfrentándose a decisiones difíciles.",
+   "lessons": [
+    "Da a cada gran dilema dos resultados que cuesten algo los dos; Black Tabby sostiene que una opción «buena» gratuita convierte las decisiones en un acertijo con una respuesta correcta.",
+    "Comprueba que jugadores reales tomen cada rama: los desarrolladores buscan que al menos un 20 por ciento aproximadamente elija el lado menos popular de una elección doble, y reescribieron el dilema del Episodio 1 cuando muchos menos jugadores salvaron a Duke que a la perra.",
+    "Mantén ocultos los números de relación y muestra en su lugar señales sutiles, para que los jugadores actúen como su personaje y no persigan puntos.",
+    "Si una escena posterior necesita que el jugador conozca a alguien, añade una escena corta de puesta al día para quienes se saltaron el primer encuentro.",
+    "Haz obligatoria una secuencia cuando saltársela dividiría demasiado el estado del mundo; Black Tabby hizo inevitable por este motivo la exploración de la Finca (Estate) en el Episodio 5.",
+    "Etiqueta las opciones que solo añaden información, y añade un paso de confirmación antes de las opciones que cierran una sección.",
+    "Marca una decisión importante como guardada justo después de que el jugador la tome, para que los errores posteriores del mismo episodio no cambien lo que pasa a la parte siguiente.",
+    "Ten en cuenta que la mayor parte del texto quedará sin ver en una sola partida: los desarrolladores calculan que un jugador ve entre 10.000 y 15.000 de las 50.000 a 60.000 palabras de la primera sección del Episodio 6.",
+    "Decide qué combinaciones vas a admitir; Black Tabby dejó de admitir partidas guardadas editadas con estados del mundo imposibles, porque cada nuevo episodio tiene que tener en cuenta todos los reales."
+   ]
   }
  },
  "traditions": {
