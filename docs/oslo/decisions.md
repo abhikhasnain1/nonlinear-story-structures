@@ -99,3 +99,15 @@ delete or weaken an entry; if a later ruling changes an earlier one, add the new
     America. Read each source in full before marking it `read`; a source that cannot be opened stays `exists` and goes
     on the agenda with the reason. Keep a running count in the agenda of how many sources are read, by area and region,
     so progress toward the whole list is visible. Every session updates the map from what it read. (2026-12-08)
+
+## Rulings on Oslo's third session (questions in pull request 3)
+
+31. **Oslo reads for itself.** A source counts as `read` only if Oslo read it in full itself. Helper agents may search
+    for, find and fetch sources, extract text from files and check links, but they may not read sources for Oslo or
+    write its reading notes. The field map rests on Oslo's own reading; a summary of someone else's reading is not
+    understanding. (2026-12-08)
+32. **Sources that cannot be read in full are `surveyed`.** Tools, databases, forums and whole blogs count as `surveyed`
+    once Oslo has read their documentation or about pages and a fair sample, and written notes. Keep `surveyed` separate
+    from `read` in the running count. A surveyed source can support an idea on the map. (2026-12-08)
+33. **Reading stays the main work of each session,** with owed smaller tasks done first. Next session starts with the
+    pattern-card notes owed under rulings 25 and 26. (2026-12-08)
