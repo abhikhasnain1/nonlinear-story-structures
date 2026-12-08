@@ -5,42 +5,107 @@
    "name": "Twine 2 with Harlowe 3",
    "url": "https://twinery.org",
    "free": true,
-   "note": "Twine's default story format: draw passages on a map and link them, good for a first branching story in the browser."
+   "note": "Twine's default story format: draw passages on a map and link them, good for a first branching story in the browser.",
+   "docs": [
+    {
+     "label": "Harlowe manual",
+     "url": "https://twine2.neocities.org/"
+    },
+    {
+     "label": "Twine reference",
+     "url": "https://twinery.org/reference/en/"
+    }
+   ]
   },
   {
    "id": "sugarcube",
    "name": "Twine 2 with SugarCube 2",
    "url": "https://www.motoslave.net/sugarcube/2/",
    "free": true,
-   "note": "A Twine story format with saves, macros and JavaScript access, good when a Twine story needs more state and logic."
+   "note": "A Twine story format with saves, macros and JavaScript access, good when a Twine story needs more state and logic.",
+   "docs": [
+    {
+     "label": "SugarCube documentation",
+     "url": "https://www.motoslave.net/sugarcube/2/docs/"
+    },
+    {
+     "label": "Twine reference",
+     "url": "https://twinery.org/reference/en/"
+    }
+   ]
   },
   {
    "id": "ink",
    "name": "ink (inkle)",
    "url": "https://www.inklestudios.com/ink/",
    "free": true,
-   "note": "A writing-first scripting language with the Inky editor, good for dense branching text that you can also drop into Unity, Godot or the web."
+   "note": "A writing-first scripting language with the Inky editor, good for dense branching text that you can also drop into Unity, Godot or the web.",
+   "docs": [
+    {
+     "label": "Writing with ink",
+     "url": "https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md"
+    }
+   ]
   },
   {
    "id": "choicescript",
    "name": "ChoiceScript",
    "url": "https://www.choiceofgames.com/make-your-own-games/choicescript-intro/",
    "free": true,
-   "note": "A plain-text language for stat-driven multiple-choice novels; free for non-commercial use, selling a game needs an agreement with Choice of Games."
+   "note": "A plain-text language for stat-driven multiple-choice novels; free for non-commercial use, selling a game needs an agreement with Choice of Games.",
+   "docs": [
+    {
+     "label": "ChoiceScript introduction",
+     "url": "https://www.choiceofgames.com/make-your-own-games/choicescript-intro/"
+    },
+    {
+     "label": "Advanced ChoiceScript",
+     "url": "https://www.choiceofgames.com/make-your-own-games/choicescript-advanced/"
+    }
+   ]
   },
   {
    "id": "renpy",
    "name": "Ren'Py",
    "url": "https://www.renpy.org",
    "free": true,
-   "note": "A visual novel engine with Python underneath, good for illustrated stories with menus and full games for desktop, mobile and web."
+   "note": "A visual novel engine with Python underneath, good for illustrated stories with menus and full games for desktop, mobile and web.",
+   "docs": [
+    {
+     "label": "Ren'Py documentation",
+     "url": "https://www.renpy.org/doc/html/"
+    }
+   ]
   },
   {
    "id": "yarn",
    "name": "Yarn Spinner",
    "url": "https://www.yarnspinner.dev",
    "free": true,
-   "note": "A dialogue language for games in Unity, Godot and Unreal, with built-in saliency for picking the best line or scene (version 3)."
+   "note": "A dialogue language for games in Unity, Godot and Unreal, with built-in saliency for picking the best line or scene (version 3).",
+   "docs": [
+    {
+     "label": "Yarn Spinner documentation",
+     "url": "https://docs.yarnspinner.dev/"
+    }
+   ]
+  },
+  {
+   "id": "inform7",
+   "name": "Inform 7",
+   "url": "https://ganelson.github.io/inform-website/",
+   "free": true,
+   "note": "A system for parser interactive fiction, written in English sentences: the reader types commands such as GO NORTH or ASK CLERK ABOUT FIRE, and you write rules about rooms, things and actions. In these recipes, a choice is a command the reader types.",
+   "docs": [
+    {
+     "label": "Writing with Inform",
+     "url": "https://ganelson.github.io/inform-website/book/WI_1_1.html"
+    },
+    {
+     "label": "The Inform Recipe Book",
+     "url": "https://ganelson.github.io/inform-website/book/RB_1_1.html"
+    }
+   ]
   }
  ],
  "recipes": [
@@ -54,7 +119,8 @@
     "ink": "You wake before dawn. The house is silent.\n-> kitchen\n\n=== kitchen ===\nThe kettle is still warm. Someone was here.\n-> garden\n\n=== garden ===\nThe gate is open.\n-> END\n",
     "choicescript": "You wake before dawn. The house is silent.\n*page_break Go downstairs\nThe kettle is still warm. Someone was here.\n*page_break Step outside\nThe gate is open.\n*finish\n",
     "renpy": "label start:\n    \"You wake before dawn. The house is silent.\"\n    jump kitchen\n\nlabel kitchen:\n    \"The kettle is still warm. Someone was here.\"\n    jump garden\n\nlabel garden:\n    \"The gate is open.\"\n    return\n",
-    "yarn": "title: Start\n---\nYou wake before dawn. The house is silent.\n<<jump Kitchen>>\n===\ntitle: Kitchen\n---\nThe kettle is still warm. Someone was here.\n<<jump Garden>>\n===\ntitle: Garden\n---\nThe gate is open.\n===\n"
+    "yarn": "title: Start\n---\nYou wake before dawn. The house is silent.\n<<jump Kitchen>>\n===\ntitle: Kitchen\n---\nThe kettle is still warm. Someone was here.\n<<jump Garden>>\n===\ntitle: Garden\n---\nThe gate is open.\n===\n",
+    "inform7": "\"Linear Passages\"\n\nThe Bedroom is a room. \"You wake before dawn. The house is silent. Stairs lead down.\"\nThe Kitchen is below the Bedroom. \"The kettle is still warm. Someone was here. The back door leads north.\"\nThe Garden is north of the Kitchen. \"The gate is open.\"\n\nEvery turn when the player is in the Garden:\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -62,11 +128,13 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "ink": "ink text simply flows on; add a single + [Continue] choice where you want the reader to click.",
-    "renpy": "Each line waits for a click, so a linear Ren'Py scene needs no extra code."
+    "renpy": "Each line waits for a click, so a linear Ren'Py scene needs no extra code.",
+    "inform7": "In a parser game the reader types commands. Here each scene is a room, and the reader moves on by typing a direction (DOWN, then NORTH)."
    }
   },
   {
@@ -79,7 +147,8 @@
     "ink": "A stranger offers you a ride.\n* [Accept] -> car\n* [Walk on] -> road\n\n=== car ===\nYou ride into the city.\n-> END\n\n=== road ===\nYou walk into the storm.\n-> END\n",
     "choicescript": "A stranger offers you a ride.\n*choice\n  #Accept.\n    You ride into the city.\n    *finish\n  #Walk on.\n    You walk into the storm.\n    *finish\n",
     "renpy": "label start:\n    \"A stranger offers you a ride.\"\n    menu:\n        \"Accept\":\n            jump car\n        \"Walk on\":\n            jump road\n\nlabel car:\n    \"You ride into the city.\"\n    return\n\nlabel road:\n    \"You walk into the storm.\"\n    return\n",
-    "yarn": "title: Start\n---\nA stranger offers you a ride.\n-> Accept\n    <<jump Car>>\n-> Walk on\n    <<jump Road>>\n===\ntitle: Car\n---\nYou ride into the city.\n===\ntitle: Road\n---\nYou walk into the storm.\n===\n"
+    "yarn": "title: Start\n---\nA stranger offers you a ride.\n-> Accept\n    <<jump Car>>\n-> Walk on\n    <<jump Road>>\n===\ntitle: Car\n---\nYou ride into the city.\n===\ntitle: Road\n---\nYou walk into the storm.\n===\n",
+    "inform7": "\"A Choice That Branches\"\n\nThe Roadside is a room. \"A stranger offers you a ride. (Type ACCEPT or REFUSE.)\"\n\nAccepting is an action applying to nothing. Understand \"accept\" as accepting.\nRefusing is an action applying to nothing. Understand \"refuse\" as refusing.\n\nCarry out accepting:\n\tsay \"You ride into the city.\";\n\tend the story saying \"The end\".\n\nCarry out refusing:\n\tsay \"You walk into the storm.\";\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -87,9 +156,12 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
-   "notes": {}
+   "notes": {
+    "inform7": "Each option is a new action: a word the reader types. Tell the reader the words, or they will not know them."
+   }
   },
   {
    "id": "branch-and-rejoin",
@@ -101,7 +173,8 @@
     "ink": "VAR wet = false\n\nThe bridge is out.\n* [Swim across]\n    ~ wet = true\n    The river is cold. You crawl up the far bank.\n* [Find the ferry]\n    The ferryman takes your last coin.\n- Every path ends up in the village.\n{wet: You drip on the inn's floor.|You arrive dry, but poor.}\n-> END\n",
     "choicescript": "*create wet false\nThe bridge is out.\n*choice\n  #Swim across.\n    *set wet true\n    The river is cold. You crawl up the far bank.\n    *goto village\n  #Find the ferry.\n    The ferryman takes your last coin.\n    *goto village\n*label village\nEvery path ends up in the village.\n@{wet You drip on the inn's floor.|You arrive dry, but poor.}\n*finish\n",
     "renpy": "default wet = False\n\nlabel start:\n    \"The bridge is out.\"\n    menu:\n        \"Swim across\":\n            $ wet = True\n            \"The river is cold. You crawl up the far bank.\"\n        \"Find the ferry\":\n            \"The ferryman takes your last coin.\"\n    \"Every path ends up in the village.\"\n    if wet:\n        \"You drip on the inn's floor.\"\n    else:\n        \"You arrive dry, but poor.\"\n    return\n",
-    "yarn": "title: Start\n---\n<<declare $wet = false>>\nThe bridge is out.\n-> Swim across\n    <<set $wet to true>>\n    The river is cold. You crawl up the far bank.\n-> Find the ferry\n    The ferryman takes your last coin.\nEvery path ends up in the village.\n<<if $wet>>\n    You drip on the inn's floor.\n<<else>>\n    You arrive dry, but poor.\n<<endif>>\n===\n"
+    "yarn": "title: Start\n---\n<<declare $wet = false>>\nThe bridge is out.\n-> Swim across\n    <<set $wet to true>>\n    The river is cold. You crawl up the far bank.\n-> Find the ferry\n    The ferryman takes your last coin.\nEvery path ends up in the village.\n<<if $wet>>\n    You drip on the inn's floor.\n<<else>>\n    You arrive dry, but poor.\n<<endif>>\n===\n",
+    "inform7": "\"Branches That Rejoin\"\n\nThe Riverbank is a room. \"The bridge is out. (Type SWIM or FERRY.)\"\nThe Village is a room. \"Every path ends up in the village.\"\n\nArrived wet is a truth state that varies.\n\nSwimming across is an action applying to nothing. Understand \"swim\" as swimming across.\nUsing the ferry is an action applying to nothing. Understand \"ferry\" as using the ferry.\n\nCarry out swimming across:\n\tnow arrived wet is true;\n\tsay \"The river is cold. You crawl up the far bank.\";\n\tmove the player to the Village.\n\nCarry out using the ferry:\n\tsay \"The ferryman takes your last coin.\";\n\tmove the player to the Village.\n\nEvery turn when the player is in the Village:\n\tsay \"[if arrived wet is true]You drip on the inn's floor.[otherwise]You arrive dry, but poor.[end if]\";\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -109,13 +182,15 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "ink": "The - line is a gather: every choice above it flows into it. ink calls this pattern a weave.",
     "choicescript": "@{wet first|second} prints the first text when wet is true. ChoiceScript does not allow an *if block to fall through into *else, so short variations use @{} and longer ones use *goto.",
     "renpy": "After a menu choice's block ends, Ren'Py carries on with the line after the menu, so the rejoin is automatic.",
-    "yarn": "After an option's indented lines run, the dialogue continues below the option group."
+    "yarn": "After an option's indented lines run, the dialogue continues below the option group.",
+    "inform7": "Both actions move the reader to the same room (the bottleneck); a truth state remembers which way they came."
    }
   },
   {
@@ -128,7 +203,8 @@
     "ink": "-> square\n\n=== square ===\nThe town square. Where now?\n+ [The well] -> well\n+ [The chapel] -> chapel\n+ {well and chapel} [Leave town] -> road\n\n=== well ===\nA coin glints in the water.\n-> square\n\n=== chapel ===\nThe bell rope has been cut.\n-> square\n\n=== road ===\nYou leave town with two mysteries.\n-> END\n",
     "choicescript": "*create saw_well false\n*create saw_chapel false\n*label square\nThe town square. Where now?\n*choice\n  #The well.\n    A coin glints in the water.\n    *set saw_well true\n    *goto square\n  #The chapel.\n    The bell rope has been cut.\n    *set saw_chapel true\n    *goto square\n  *if (saw_well and saw_chapel) #Leave town.\n    You leave town with two mysteries.\n    *finish\n",
     "renpy": "default saw_well = False\ndefault saw_chapel = False\n\nlabel start:\n    jump square\n\nlabel square:\n    menu:\n        \"The town square. Where now?\"\n        \"The well\":\n            $ saw_well = True\n            \"A coin glints in the water.\"\n            jump square\n        \"The chapel\":\n            $ saw_chapel = True\n            \"The bell rope has been cut.\"\n            jump square\n        \"Leave town\" if saw_well and saw_chapel:\n            \"You leave town with two mysteries.\"\n            return\n",
-    "yarn": "title: Square\n---\nThe town square. Where now?\n-> The well\n    <<jump Well>>\n-> The chapel\n    <<jump Chapel>>\n-> Leave town <<if visited(\"Well\") and visited(\"Chapel\")>>\n    You leave town with two mysteries.\n===\ntitle: Well\n---\nA coin glints in the water.\n<<jump Square>>\n===\ntitle: Chapel\n---\nThe bell rope has been cut.\n<<jump Square>>\n===\n"
+    "yarn": "title: Square\n---\nThe town square. Where now?\n-> The well\n    <<jump Well>>\n-> The chapel\n    <<jump Chapel>>\n-> Leave town <<if visited(\"Well\") and visited(\"Chapel\")>>\n    You leave town with two mysteries.\n===\ntitle: Well\n---\nA coin glints in the water.\n<<jump Square>>\n===\ntitle: Chapel\n---\nThe bell rope has been cut.\n<<jump Square>>\n===\n",
+    "inform7": "\"A Hub You Return To\"\n\nThe Town Square is a room. \"The town square. The well is north and the chapel is east[if the Well is visited and the Chapel is visited]. The road out of town lies south[end if].\"\nThe Well is north of the Town Square. \"A coin glints in the water. The square is south.\"\nThe Chapel is east of the Town Square. \"The bell rope has been cut. The square is west.\"\nThe Road is south of the Town Square. \"You leave town with two mysteries.\"\n\nInstead of going south from the Town Square when the Well is unvisited or the Chapel is unvisited:\n\tsay \"Not yet. Something in this town still nags at you.\"\n\nEvery turn when the player is in the Road:\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -136,12 +212,14 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "harlowe": "(visited:) needs Harlowe 3.3 or later, which ships with current Twine 2. On older versions use (history:) contains \"Well\".",
     "sugarcube": "visited() with several names returns the lowest count, so it is 0 until every listed passage has been seen.",
-    "ink": "In ink a knot's name is also its visit count, so {well and chapel} is true once both were read."
+    "ink": "In ink a knot's name is also its visit count, so {well and chapel} is true once both were read.",
+    "inform7": "A hub is natural in a parser game: a room with exits that lead back to it. Inform remembers which rooms are visited, so the exit opens by itself."
    }
   },
   {
@@ -154,7 +232,8 @@
     "ink": "-> ask\n\n=== ask ===\n\"Anything else?\" asks the clerk.\n* (fire) [Ask about the fire] \"It started in the cellar.\"\n    -> ask\n* (owner) [Ask about the owner] \"He has gone abroad.\"\n    -> ask\n+ {not (fire and owner)} [Look at the clock] It is late.\n    -> ask\n* ->\n    \"That's all I know,\" she says.\n    -> END\n",
     "choicescript": "*create asked 0\n*label ask\n\"Anything else?\" asks the clerk.\n*if asked = 2\n  \"That's all I know,\" she says.\n  *finish\n*choice\n  *hide_reuse #Ask about the fire.\n    \"It started in the cellar.\"\n    *set asked +1\n    *goto ask\n  *hide_reuse #Ask about the owner.\n    \"He has gone abroad.\"\n    *set asked +1\n    *goto ask\n  #Look at the clock.\n    It is late.\n    *goto ask\n",
     "renpy": "default asked = set()\n\nlabel start:\n    jump ask\n\nlabel ask:\n    menu:\n        set asked\n        \"\\\"Anything else?\\\" asks the clerk.\"\n        \"Ask about the fire\":\n            \"\\\"It started in the cellar.\\\"\"\n            jump ask\n        \"Ask about the owner\":\n            \"\\\"He has gone abroad.\\\"\"\n            jump ask\n        \"Look at the clock\" if len(asked) < 2:\n            $ asked.discard(\"Look at the clock\")\n            \"It is late.\"\n            jump ask\n    \"\\\"That's all I know,\\\" she says.\"\n    return\n",
-    "yarn": "title: Ask\n---\n<<declare $asked = 0>>\n\"Anything else?\" asks the clerk.\n<<if $asked >= 2>>\n    \"That's all I know,\" she says.\n    <<stop>>\n<<endif>>\n-> Ask about the fire <<once>>\n    \"It started in the cellar.\"\n    <<set $asked to $asked + 1>>\n-> Ask about the owner <<once>>\n    \"He has gone abroad.\"\n    <<set $asked to $asked + 1>>\n-> Look at the clock\n    It is late.\n<<jump Ask>>\n===\n"
+    "yarn": "title: Ask\n---\n<<declare $asked = 0>>\n\"Anything else?\" asks the clerk.\n<<if $asked >= 2>>\n    \"That's all I know,\" she says.\n    <<stop>>\n<<endif>>\n-> Ask about the fire <<once>>\n    \"It started in the cellar.\"\n    <<set $asked to $asked + 1>>\n-> Ask about the owner <<once>>\n    \"He has gone abroad.\"\n    <<set $asked to $asked + 1>>\n-> Look at the clock\n    It is late.\n<<jump Ask>>\n===\n",
+    "inform7": "\"Options That Run Out\"\n\nThe Office is a room. \"A clerk sits behind the desk. You can ASK CLERK ABOUT the FIRE or the OWNER, or EXAMINE the CLOCK.\"\nThe clerk is a woman in the Office.\nThe clock is scenery in the Office. The description is \"It is late.\"\n\nFire told is a truth state that varies.\nOwner told is a truth state that varies.\n\nUnderstand \"fire\" or \"the fire\" as \"[fire]\".\nUnderstand \"owner\" or \"the owner\" as \"[owner]\".\n\nInstead of asking the clerk about \"[fire]\":\n\tif fire told is true:\n\t\tsay \"'I told you already.'\";\n\totherwise:\n\t\tnow fire told is true;\n\t\tsay \"'It started in the cellar.'\"\n\nInstead of asking the clerk about \"[owner]\":\n\tif owner told is true:\n\t\tsay \"'I told you already.'\";\n\totherwise:\n\t\tnow owner told is true;\n\t\tsay \"'He has gone abroad.'\"\n\nEvery turn when fire told is true and owner told is true:\n\tsay \"'That's all I know,' she says.\";\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -162,13 +241,15 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "ink": "* choices are once-only, + choices are sticky, and a choice with no text (* ->) is a fallback that ink takes by itself when nothing else is left.",
     "choicescript": "*hide_reuse hides an option after it is used; *disable_reuse greys it out instead. ChoiceScript has no automatic fallback, so a counter triggers it.",
     "renpy": "With a menu set, picked captions are hidden, and when no choice is left the menu is skipped, so the line after the menu acts as the fallback. The sticky option removes itself from the set.",
-    "yarn": "<<once>> on an option needs Yarn Spinner 3. In version 2, use a variable per option: -> Ask about the fire <<if not $asked_fire>>."
+    "yarn": "<<once>> on an option needs Yarn Spinner 3. In version 2, use a variable per option: -> Ask about the fire <<if not $asked_fire>>.",
+    "inform7": "A parser game cannot hide a topic, so a once-only topic gives a short reply when asked again. The clock is sticky: it can always be examined. The fallback is an every-turn rule that ends the scene once both topics are used."
    }
   },
   {
@@ -181,7 +262,8 @@
     "ink": "VAR has_key = false\n-> hall\n\n=== hall ===\n{not has_key: A brass key hangs by the stairs.}\n* [Take the key]\n    ~ has_key = true\n    You pocket it.\n    -> hall\n+ [Go to the cellar door] -> door\n\n=== door ===\n{has_key: The key turns.|The door is locked.}\n+ {has_key} [Go down] -> cellar\n+ [Back] -> hall\n\n=== cellar ===\nDarkness, and something breathing.\n-> END\n",
     "choicescript": "*create has_key false\n*label hall\n*if not(has_key)\n  A brass key hangs by the stairs.\n*choice\n  *if (not(has_key)) #Take the key.\n    You pocket it.\n    *set has_key true\n    *goto hall\n  #Go to the cellar door.\n    *goto door\n*label door\n*choice\n  *selectable_if (has_key) #Unlock the door and go down.\n    Darkness, and something breathing.\n    *finish\n  #Go back.\n    *goto hall\n",
     "renpy": "default has_key = False\n\nlabel start:\n    jump hall\n\nlabel hall:\n    menu:\n        \"A dim hall.\"\n        \"Take the brass key\" if not has_key:\n            $ has_key = True\n            \"You pocket it.\"\n            jump hall\n        \"Go to the cellar door\":\n            jump door\n\nlabel door:\n    if not has_key:\n        \"The door is locked.\"\n        jump hall\n    \"The key turns. Darkness, and something breathing.\"\n    return\n",
-    "yarn": "title: Hall\n---\n<<declare $has_key = false>>\n<<if not $has_key>>\n    A brass key hangs by the stairs.\n<<endif>>\n-> Take the key <<if not $has_key>>\n    <<set $has_key to true>>\n    You pocket it.\n    <<jump Hall>>\n-> Go to the cellar door\n    <<jump Door>>\n===\ntitle: Door\n---\n<<if $has_key>>\n    The key turns. Darkness, and something breathing.\n<<else>>\n    The door is locked.\n    <<jump Hall>>\n<<endif>>\n===\n"
+    "yarn": "title: Hall\n---\n<<declare $has_key = false>>\n<<if not $has_key>>\n    A brass key hangs by the stairs.\n<<endif>>\n-> Take the key <<if not $has_key>>\n    <<set $has_key to true>>\n    You pocket it.\n    <<jump Hall>>\n-> Go to the cellar door\n    <<jump Door>>\n===\ntitle: Door\n---\n<<if $has_key>>\n    The key turns. Darkness, and something breathing.\n<<else>>\n    The door is locked.\n    <<jump Hall>>\n<<endif>>\n===\n",
+    "inform7": "\"Set a Flag, Check It Later\"\n\nThe Hall is a room. \"Stairs lead up. A heavy door leads down.\"\nThe Cellar is a room. \"Darkness, and something breathing.\"\nThe brass key is in the Hall. \"A brass key hangs by the stairs.\"\nThe heavy door is a door. It is below the Hall and above the Cellar. The heavy door is scenery. The heavy door is lockable and locked. The brass key unlocks the heavy door.\n\nEvery turn when the player is in the Cellar:\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -189,11 +271,13 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "choicescript": "*selectable_if shows a locked option greyed out; *if hides it completely.",
-    "sugarcube": "[[Text|Passage][$var to value]] is a setter link: it sets the variable as the reader follows the link."
+    "sugarcube": "[[Text|Passage][$var to value]] is a setter link: it sets the variable as the reader follows the link.",
+    "inform7": "Inform has keys and locked doors built in: the reader types TAKE KEY, UNLOCK DOOR WITH KEY, OPEN DOOR and DOWN. For a gate that is not a door, use a truth state, as in the branch-and-rejoin recipe."
    }
   },
   {
@@ -206,7 +290,8 @@
     "ink": "VAR trust = 0\n-> talk\n\n=== talk ===\nThe informant watches you. Trust is {trust}.\n+ [Share a secret]\n    ~ trust += 2\n+ [Threaten her]\n    ~ trust -= 1\n+ {trust >= 3} [Ask for the name] -> name\n- -> talk\n\n=== name ===\n\"Mara Voss,\" she whispers.\n-> END\n",
     "choicescript": "*create trust 0\n*label talk\nThe informant watches you. Trust is ${trust}.\n*choice\n  #Share a secret.\n    *set trust +2\n    *goto talk\n  #Threaten her.\n    *set trust -1\n    *goto talk\n  *if (trust >= 3) #Ask for the name.\n    \"Mara Voss,\" she whispers.\n    *finish\n",
     "renpy": "default trust = 0\n\nlabel start:\n    jump talk\n\nlabel talk:\n    menu:\n        \"The informant watches you. Trust is [trust].\"\n        \"Share a secret\":\n            $ trust += 2\n            jump talk\n        \"Threaten her\":\n            $ trust -= 1\n            jump talk\n        \"Ask for the name\" if trust >= 3:\n            \"\\\"Mara Voss,\\\" she whispers.\"\n            return\n",
-    "yarn": "title: Talk\n---\n<<declare $trust = 0>>\nThe informant watches you. Trust is {$trust}.\n-> Share a secret\n    <<set $trust to $trust + 2>>\n    <<jump Talk>>\n-> Threaten her\n    <<set $trust to $trust - 1>>\n    <<jump Talk>>\n-> Ask for the name <<if $trust >= 3>>\n    \"Mara Voss,\" she whispers.\n===\n"
+    "yarn": "title: Talk\n---\n<<declare $trust = 0>>\nThe informant watches you. Trust is {$trust}.\n-> Share a secret\n    <<set $trust to $trust + 2>>\n    <<jump Talk>>\n-> Threaten her\n    <<set $trust to $trust - 1>>\n    <<jump Talk>>\n-> Ask for the name <<if $trust >= 3>>\n    \"Mara Voss,\" she whispers.\n===\n",
+    "inform7": "\"A Number That Rises and Falls\"\n\nThe Back Room is a room. \"The informant watches you. (Type SHARE, THREATEN or NAME.)\"\n\nTrust is a number that varies. Trust is 0.\n\nSharing is an action applying to nothing. Understand \"share\" as sharing.\nThreatening is an action applying to nothing. Understand \"threaten\" as threatening.\nNaming is an action applying to nothing. Understand \"name\" as naming.\n\nCarry out sharing:\n\tincrease trust by 2;\n\tsay \"You share a secret. She nods slowly. Trust is now [trust].\"\n\nCarry out threatening:\n\tdecrease trust by 1;\n\tsay \"Her eyes harden. Trust is now [trust].\"\n\nCheck naming:\n\tif trust is less than 3, say \"'Earn it first,' she says.\" instead.\n\nCarry out naming:\n\tsay \"'Mara Voss,' she whispers.\";\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -214,11 +299,13 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "choicescript": "For 0-100 percentage stats ChoiceScript also has fairmath: *set trust %+20 moves the stat a fair share toward 100.",
-    "renpy": "Square brackets in Ren'Py text print a variable: [trust]."
+    "renpy": "Square brackets in Ren'Py text print a variable: [trust].",
+    "inform7": "A check rule blocks the action until the number is high enough; the reader still sees the option, but it is refused with a reason."
    }
   },
   {
@@ -231,7 +318,8 @@
     "ink": "VAR spared_thief = false\n\nA thief is pinned under a cart.\n* [Free him]\n    ~ spared_thief = true\n    He runs off without a word. (He will remember that.)\n* [Walk away]\n- -> years_later\n\n=== years_later ===\nYears later, a stranger blocks your path.\n{spared_thief:\n    \"You freed me once,\" he says, and steps aside.\n- else:\n    He draws a knife.\n}\n-> END\n",
     "choicescript": "*create spared_thief false\nA thief is pinned under a cart.\n*choice\n  #Free him.\n    *set spared_thief true\n    He runs off without a word. [i]He will remember that.[/i]\n    *goto years_later\n  #Walk away.\n    *goto years_later\n*label years_later\n*page_break\nYears later, a stranger blocks your path.\n@{spared_thief \"You freed me once,\" he says, and steps aside.|He draws a knife.}\n*finish\n",
     "renpy": "default spared_thief = False\n\nlabel start:\n    \"A thief is pinned under a cart.\"\n    menu:\n        \"Free him\":\n            $ spared_thief = True\n            \"He runs off without a word. {i}He will remember that.{/i}\"\n        \"Walk away\":\n            pass\n    jump years_later\n\nlabel years_later:\n    \"Years later, a stranger blocks your path.\"\n    if spared_thief:\n        \"\\\"You freed me once,\\\" he says, and steps aside.\"\n    else:\n        \"He draws a knife.\"\n    return\n",
-    "yarn": "title: Alley\n---\n<<declare $spared_thief = false>>\nA thief is pinned under a cart.\n-> Free him\n    <<set $spared_thief to true>>\n    He runs off without a word. (He will remember that.)\n-> Walk away\n<<jump YearsLater>>\n===\ntitle: YearsLater\n---\nYears later, a stranger blocks your path.\n<<if $spared_thief>>\n    \"You freed me once,\" he says, and steps aside.\n<<else>>\n    He draws a knife.\n<<endif>>\n===\n"
+    "yarn": "title: Alley\n---\n<<declare $spared_thief = false>>\nA thief is pinned under a cart.\n-> Free him\n    <<set $spared_thief to true>>\n    He runs off without a word. (He will remember that.)\n-> Walk away\n<<jump YearsLater>>\n===\ntitle: YearsLater\n---\nYears later, a stranger blocks your path.\n<<if $spared_thief>>\n    \"You freed me once,\" he says, and steps aside.\n<<else>>\n    He draws a knife.\n<<endif>>\n===\n",
+    "inform7": "\"A Choice Remembered Later\"\n\nThe Market Street is a room. \"A thief is pinned under a cart. (Type FREE or IGNORE.)\"\nThe Mountain Pass is a room. \"Years later, a stranger blocks your path.\"\n\nSpared the thief is a truth state that varies.\n\nFreeing is an action applying to nothing. Understand \"free\" as freeing.\nIgnoring is an action applying to nothing. Understand \"ignore\" as ignoring.\n\nCarry out freeing:\n\tnow spared the thief is true;\n\tsay \"He runs off without a word. (He will remember that.)\";\n\tmove the player to the Mountain Pass.\n\nCarry out ignoring:\n\tsay \"You walk away.\";\n\tmove the player to the Mountain Pass.\n\nEvery turn when the player is in the Mountain Pass:\n\tsay \"[if spared the thief is true]'You freed me once,' he says, and steps aside.[otherwise]He draws a knife.[end if]\";\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -239,7 +327,8 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {}
   },
@@ -253,7 +342,8 @@
     "ink": "-> fountain\n\n=== fountain ===\n{The fountain sings.|The fountain is quieter now.|The fountain has run dry.}\n+ [Wait] -> fountain\n+ [Leave] -> away\n\n=== away ===\nYou walk on.\n-> END\n",
     "choicescript": "*create fountain_visits 0\n*label fountain\n*if fountain_visits < 3\n  *set fountain_visits +1\n@{fountain_visits The fountain sings.|The fountain is quieter now.|The fountain has run dry.}\n*choice\n  #Wait.\n    *goto fountain\n  #Leave.\n    You walk on.\n    *finish\n",
     "renpy": "default fountain_visits = 0\n\nlabel start:\n    jump fountain\n\nlabel fountain:\n    $ fountain_visits += 1\n    if fountain_visits == 1:\n        \"The fountain sings.\"\n    elif fountain_visits == 2:\n        \"The fountain is quieter now.\"\n    else:\n        \"The fountain has run dry.\"\n    menu:\n        \"Wait\":\n            jump fountain\n        \"Leave\":\n            \"You walk on.\"\n            return\n",
-    "yarn": "title: Fountain\n---\n<<if visited_count(\"Fountain\") == 0>>\n    The fountain sings.\n<<elseif visited_count(\"Fountain\") == 1>>\n    The fountain is quieter now.\n<<else>>\n    The fountain has run dry.\n<<endif>>\n-> Wait\n    <<jump Fountain>>\n-> Leave\n    You walk on.\n===\n"
+    "yarn": "title: Fountain\n---\n<<if visited_count(\"Fountain\") == 0>>\n    The fountain sings.\n<<elseif visited_count(\"Fountain\") == 1>>\n    The fountain is quieter now.\n<<else>>\n    The fountain has run dry.\n<<endif>>\n-> Wait\n    <<jump Fountain>>\n-> Leave\n    You walk on.\n===\n",
+    "inform7": "\"Text That Changes on Each Visit\"\n\nThe Fountain Court is a room. \"[one of]The fountain sings.[or]The fountain is quieter now.[or]The fountain has run dry.[stopping] You can WAIT here, or go south.\"\nThe Lane is south of the Fountain Court. \"You walk on.\"\n\nInstead of waiting in the Fountain Court:\n\ttry looking.\n\nEvery turn when the player is in the Lane:\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -261,13 +351,15 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "ink": "{a|b|c} is a stopping sequence: it shows the next item on each visit and stays on the last. {&a|b} cycles and {~a|b} shuffles.",
     "harlowe": "visits counts the current visit too, so it is 1 on the first visit.",
     "yarn": "visited_count() counts finished visits, so it is 0 on the first visit.",
-    "choicescript": "@{n a|b|c} prints the nth text, so the counter stops at 3."
+    "choicescript": "@{n a|b|c} prints the nth text, so the counter stops at 3.",
+    "inform7": "[one of]...[or]...[stopping] shows the next text each time and stays on the last. [cycling] starts again from the first, and [at random] picks one."
    }
   },
   {
@@ -280,7 +372,8 @@
     "ink": "VAR loop = 1\nVAR knows_code = false\nVAR coins = 0\n-> dawn\n\n=== dawn ===\n~ coins = 0\nDay {loop}. The bells ring at dawn, as always.\n+ [Read the old ledger]\n    ~ knows_code = true\n    The vault code is 4-1-7. You will not forget it.\n    -> midnight\n+ {knows_code} [Open the vault: 4-1-7] -> escape\n\n=== midnight ===\nAt midnight the world folds back to dawn.\n~ loop++\n-> dawn\n\n=== escape ===\nThe vault opens. The loop is broken.\n-> END\n",
     "choicescript": "*create loop 1\n*create knows_code false\n*create coins 0\n*label dawn\n*set coins 0\nDay ${loop}. The bells ring at dawn, as always.\n*choice\n  #Read the old ledger.\n    *set knows_code true\n    The vault code is 4-1-7. You will not forget it.\n    *goto midnight\n  *if (knows_code) #Open the vault: 4-1-7.\n    The vault opens. The loop is broken.\n    *finish\n*label midnight\nAt midnight the world folds back to dawn.\n*set loop +1\n*page_break Wake\n*goto dawn\n",
     "renpy": "default loop = 1\ndefault knows_code = False\ndefault coins = 0\n\nlabel start:\n    jump dawn\n\nlabel dawn:\n    $ coins = 0\n    menu:\n        \"Day [loop]. The bells ring at dawn, as always.\"\n        \"Read the old ledger\":\n            $ knows_code = True\n            \"The vault code is 4-1-7. You will not forget it.\"\n            jump midnight\n        \"Open the vault: 4-1-7\" if knows_code:\n            \"The vault opens. The loop is broken.\"\n            return\n\nlabel midnight:\n    \"At midnight the world folds back to dawn.\"\n    $ loop += 1\n    jump dawn\n",
-    "yarn": "title: Dawn\n---\n<<declare $loop = 1>>\n<<declare $knows_code = false>>\n<<declare $coins = 0>>\n<<set $coins to 0>>\nDay {$loop}. The bells ring at dawn, as always.\n-> Read the old ledger\n    <<set $knows_code to true>>\n    The vault code is 4-1-7. You will not forget it.\n    <<jump Midnight>>\n-> Open the vault: 4-1-7 <<if $knows_code>>\n    The vault opens. The loop is broken.\n===\ntitle: Midnight\n---\nAt midnight the world folds back to dawn.\n<<set $loop to $loop + 1>>\n<<jump Dawn>>\n===\n"
+    "yarn": "title: Dawn\n---\n<<declare $loop = 1>>\n<<declare $knows_code = false>>\n<<declare $coins = 0>>\n<<set $coins to 0>>\nDay {$loop}. The bells ring at dawn, as always.\n-> Read the old ledger\n    <<set $knows_code to true>>\n    The vault code is 4-1-7. You will not forget it.\n    <<jump Midnight>>\n-> Open the vault: 4-1-7 <<if $knows_code>>\n    The vault opens. The loop is broken.\n===\ntitle: Midnight\n---\nAt midnight the world folds back to dawn.\n<<set $loop to $loop + 1>>\n<<jump Dawn>>\n===\n",
+    "inform7": "\"A Loop That Keeps Some Memory\"\n\nThe Clock Tower is a room. \"Day [loop]. The bells ring at dawn, as always. An old ledger lies open on the desk, beside the vault door.\"\nThe old ledger is scenery in the Clock Tower.\nThe vault door is scenery in the Clock Tower.\n\nLoop is a number that varies. Loop is 1.\nCoins is a number that varies.\nKnows the code is a truth state that varies.\n\nInstead of examining the old ledger:\n\tnow knows the code is true;\n\tsay \"The vault code is 4-1-7. You will not forget it.[paragraph break]At midnight the world folds back to dawn.\";\n\t[Most things reset at dawn; what the hero knows does not.]\n\tnow coins is 0;\n\tincrease loop by 1;\n\ttry looking.\n\nInstead of opening the vault door:\n\tif knows the code is false, say \"It needs a code you do not know.\" instead;\n\tsay \"4-1-7. The vault opens. The loop is broken.\";\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -288,10 +381,12 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
-    "harlowe": "Variables you reset at the top of the loop passage (here $coins) are forgotten; the ones you never reset are the memory."
+    "harlowe": "Variables you reset at the top of the loop passage (here $coins) are forgotten; the ones you never reset are the memory.",
+    "inform7": "The loop resets the variables you choose (coins here) and keeps the ones that stand for knowledge."
    }
   },
   {
@@ -304,7 +399,8 @@
     "ink": "The road bends into the hills.\n+ [Walk on]\n    {~ -> rain|-> fog|-> wind}\n\n=== rain ===\nRain hammers the path.\n-> END\n\n=== fog ===\nFog swallows the road.\n-> END\n\n=== wind ===\nThe wind carries a voice.\n-> END\n",
     "choicescript": "*create roll 0\nThe road bends into the hills.\n*page_break Walk on\n*rand roll 1 3\n*if roll = 1\n  Rain hammers the path.\n  *finish\n*if roll = 2\n  Fog swallows the road.\n  *finish\nThe wind carries a voice.\n*finish\n",
     "renpy": "label start:\n    \"The road bends into the hills.\"\n    $ pick = renpy.random.choice([\"rain\", \"fog\", \"wind\"])\n    jump expression pick\n\nlabel rain:\n    \"Rain hammers the path.\"\n    return\n\nlabel fog:\n    \"Fog swallows the road.\"\n    return\n\nlabel wind:\n    \"The wind carries a voice.\"\n    return\n",
-    "yarn": "title: Road\n---\nThe road bends into the hills.\n<<declare $roll = 0>>\n<<set $roll to dice(3)>>\n<<if $roll == 1>>\n    Rain hammers the path.\n<<elseif $roll == 2>>\n    Fog swallows the road.\n<<else>>\n    The wind carries a voice.\n<<endif>>\n===\n"
+    "yarn": "title: Road\n---\nThe road bends into the hills.\n<<declare $roll = 0>>\n<<set $roll to dice(3)>>\n<<if $roll == 1>>\n    Rain hammers the path.\n<<elseif $roll == 2>>\n    Fog swallows the road.\n<<else>>\n    The wind carries a voice.\n<<endif>>\n===\n",
+    "inform7": "\"Random Pick From Several Scenes\"\n\nThe Hill Road is a room. \"The road bends into the hills. (Type CONTINUE.)\"\n\nA weather-room is a kind of room.\nThe Rainy Path is a weather-room. \"Rain hammers the path.\"\nThe Foggy Road is a weather-room. \"Fog swallows the road.\"\nThe Windy Ridge is a weather-room. \"The wind carries a voice.\"\n\nContinuing is an action applying to nothing. Understand \"continue\" as continuing.\n\nCarry out continuing:\n\tmove the player to a random weather-room.\n\nEvery turn when the player is in a weather-room:\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -312,12 +408,14 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "ink": "{~a|b|c} is a shuffle: each time it picks one item at random, and an item can be a divert.",
     "renpy": "jump expression jumps to the label whose name a Python expression returns.",
-    "yarn": "In Yarn Spinner 3 you can also make several nodes with the same title and when: always; the default saliency strategy then picks among them at random, avoiding repeats."
+    "yarn": "In Yarn Spinner 3 you can also make several nodes with the same title and when: always; the default saliency strategy then picks among them at random, avoiding repeats.",
+    "inform7": "Grouping the scenes as a kind of room lets one line pick from all of them. For random text inside one scene, use [one of]...[or]...[at random]."
    }
   },
   {
@@ -330,7 +428,8 @@
     "ink": "VAR gold = 3\nVAR fame = 0\n-> town\n\n=== town ===\nWhat will you do today?\n<- market_card\n<- arena_card\n<- rumours_card\n+ [Go home] -> home\n\n=== market_card ===\n+ {gold > 2} [Visit the market] -> market\n-> DONE\n\n=== arena_card ===\n+ {fame >= 1} [Enter the arena] -> arena\n-> DONE\n\n=== rumours_card ===\n* [Listen for rumours] -> rumours\n-> DONE\n\n=== market ===\nYou buy a map.\n~ gold -= 3\n-> town\n\n=== arena ===\nThe crowd cheers. You win 3 gold.\n~ gold += 3\n-> town\n\n=== rumours ===\nSomeone mentions a buried bell. You feel bolder.\n~ fame += 1\n-> town\n\n=== home ===\nYou sleep well.\n-> END\n",
     "choicescript": "*create gold 3\n*create fame 0\n*create heard false\n*label town\nWhat will you do today?\n*choice\n  *if (gold > 2) #Visit the market.\n    You buy a map.\n    *set gold -3\n    *goto town\n  *if (fame >= 1) #Enter the arena.\n    The crowd cheers. You win 3 gold.\n    *set gold +3\n    *goto town\n  *if (not(heard)) #Listen for rumours.\n    Someone mentions a buried bell. You feel bolder.\n    *set heard true\n    *set fame +1\n    *goto town\n  #Go home.\n    You sleep well.\n    *finish\n",
     "renpy": "default gold = 3\ndefault fame = 0\ndefault heard = False\n\ninit python:\n    # Each storylet: (menu text, label, condition)\n    storylets = [\n        (\"Visit the market\", \"market\", lambda: gold > 2),\n        (\"Enter the arena\", \"arena\", lambda: fame >= 1),\n        (\"Listen for rumours\", \"rumours\", lambda: not heard),\n    ]\n\nlabel start:\n    jump town\n\nlabel town:\n    $ narrator(\"What will you do today?\", interact=False)\n    $ open_cards = [(text, target) for (text, target, ok) in storylets if ok()]\n    $ target = renpy.display_menu(open_cards + [(\"Go home\", \"home\")])\n    jump expression target\n\nlabel market:\n    $ gold -= 3\n    \"You buy a map.\"\n    jump town\n\nlabel arena:\n    $ gold += 3\n    \"The crowd cheers. You win 3 gold.\"\n    jump town\n\nlabel rumours:\n    $ heard = True\n    $ fame += 1\n    \"Someone mentions a buried bell. You feel bolder.\"\n    jump town\n\nlabel home:\n    \"You sleep well.\"\n    return\n",
-    "yarn": "title: Town\n---\n<<declare $gold = 3>>\n<<declare $fame = 0>>\nWhat will you do today?\n-> Visit the market <<if $gold > 2>>\n    You buy a map.\n    <<set $gold to $gold - 3>>\n    <<jump Town>>\n-> Enter the arena <<if $fame >= 1>>\n    The crowd cheers. You win 3 gold.\n    <<set $gold to $gold + 3>>\n    <<jump Town>>\n-> Listen for rumours <<once>>\n    Someone mentions a buried bell. You feel bolder.\n    <<set $fame to $fame + 1>>\n    <<jump Town>>\n-> Go home\n    You sleep well.\n===\n"
+    "yarn": "title: Town\n---\n<<declare $gold = 3>>\n<<declare $fame = 0>>\nWhat will you do today?\n-> Visit the market <<if $gold > 2>>\n    You buy a map.\n    <<set $gold to $gold - 3>>\n    <<jump Town>>\n-> Enter the arena <<if $fame >= 1>>\n    The crowd cheers. You win 3 gold.\n    <<set $gold to $gold + 3>>\n    <<jump Town>>\n-> Listen for rumours <<once>>\n    Someone mentions a buried bell. You feel bolder.\n    <<set $fame to $fame + 1>>\n    <<jump Town>>\n-> Go home\n    You sleep well.\n===\n",
+    "inform7": "\"Storylet Pool\"\n\nThe Town is a room. \"What will you do today?[if gold is greater than 2] You could visit the MARKET.[end if][if fame is at least 1] You could fight in the ARENA.[end if][if rumours heard is false] You could listen for RUMOURS.[end if] Or go HOME.\"\n\nGold is a number that varies. Gold is 3.\nFame is a number that varies.\nRumours heard is a truth state that varies.\n\nVisiting the market is an action applying to nothing. Understand \"market\" as visiting the market.\nFighting in the arena is an action applying to nothing. Understand \"arena\" as fighting in the arena.\nGathering rumours is an action applying to nothing. Understand \"rumours\" or \"rumors\" as gathering rumours.\nHeading home is an action applying to nothing. Understand \"home\" as heading home.\n\nCheck visiting the market:\n\tif gold is less than 3, say \"You cannot afford the market today.\" instead.\nCarry out visiting the market:\n\tdecrease gold by 3;\n\tsay \"You buy a map.\";\n\ttry looking.\n\nCheck fighting in the arena:\n\tif fame is less than 1, say \"Nobody here knows your name yet.\" instead.\nCarry out fighting in the arena:\n\tincrease gold by 3;\n\tsay \"The crowd cheers. You win 3 gold.\";\n\ttry looking.\n\nCheck gathering rumours:\n\tif rumours heard is true, say \"Nothing new today.\" instead.\nCarry out gathering rumours:\n\tnow rumours heard is true;\n\tincrease fame by 1;\n\tsay \"Someone mentions a buried bell. You feel bolder.\";\n\ttry looking.\n\nCarry out heading home:\n\tsay \"You sleep well.\";\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -338,7 +437,8 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "harlowe": "(storylet:) and (open-storylets:) are built into Harlowe 3.2 and later. The (storylet:) line must come first in its passage; inside it, visits means visits to that storylet.",
@@ -346,7 +446,8 @@
     "ink": "Each <- line pulls in a thread, so every card's options are gathered into one menu; a card that fails its condition adds nothing.",
     "choicescript": "ChoiceScript cannot list scenes automatically; each card is an option guarded by its own *if.",
     "renpy": "renpy.display_menu() builds the menu from a Python list, so new cards are one line each.",
-    "yarn": "Conditional options show the open cards. To let the game pick a card for the reader instead, use node groups (see the salience recipe)."
+    "yarn": "Conditional options show the open cards. To let the game pick a card for the reader instead, use node groups (see the salience recipe).",
+    "inform7": "Each card is an action with a check rule; the room description lists only the cards whose conditions are true. Keep each card's condition the same in both places."
    }
   },
   {
@@ -359,7 +460,8 @@
     "ink": "VAR fame = 6\nVAR thief = false\n\n{\n- fame >= 5:\n    The guard bows. \"Welcome, hero of the north.\"\n- thief:\n    \"Back again, thief?\" the guard sneers.\n- else:\n    \"Halt!\" says the guard.\n}\n-> END\n",
     "choicescript": "*create fame 6\n*create thief false\n*if fame >= 5\n  The guard bows. \"Welcome, hero of the north.\"\n  *finish\n*if thief\n  \"Back again, thief?\" the guard sneers.\n  *finish\n\"Halt!\" says the guard.\n*finish\n",
     "renpy": "default fame = 6\ndefault thief = False\n\nlabel start:\n    if fame >= 5:\n        \"The guard bows. \\\"Welcome, hero of the north.\\\"\"\n    elif thief:\n        \"\\\"Back again, thief?\\\" the guard sneers.\"\n    else:\n        \"\\\"Halt!\\\" says the guard.\"\n    return\n",
-    "yarn": "title: Start\n---\n<<declare $fame = 6>>\n<<declare $thief = false>>\n=> Guard: Halt!\n=> Guard: Back again, thief? <<if $thief>>\n=> Guard: Welcome, hero of the north. <<if $fame >= 5>>\n<<jump GuardScene>>\n===\ntitle: GuardScene\nwhen: $fame >= 5\n---\nThe guard steps aside and salutes.\n===\ntitle: GuardScene\nwhen: $thief\n---\nThe guard reaches for his club.\n===\ntitle: GuardScene\nwhen: always\n---\nThe guard waves you through without a glance.\n===\n"
+    "yarn": "title: Start\n---\n<<declare $fame = 6>>\n<<declare $thief = false>>\n=> Guard: Halt!\n=> Guard: Back again, thief? <<if $thief>>\n=> Guard: Welcome, hero of the north. <<if $fame >= 5>>\n<<jump GuardScene>>\n===\ntitle: GuardScene\nwhen: $fame >= 5\n---\nThe guard steps aside and salutes.\n===\ntitle: GuardScene\nwhen: $thief\n---\nThe guard reaches for his club.\n===\ntitle: GuardScene\nwhen: always\n---\nThe guard waves you through without a glance.\n===\n",
+    "inform7": "\"Salience Pick\"\n\nThe Gate is a room. \"A guard stands at the gate. (Type EXAMINE GUARD.)\"\nThe guard is a man in the Gate.\n\nFame is a number that varies. Fame is 6.\nKnown thief is a truth state that varies.\n\nInstead of examining the guard:\n\tif fame is at least 5:\n\t\tsay \"The guard bows. 'Welcome, hero of the north.'\";\n\totherwise if known thief is true:\n\t\tsay \"'Back again, thief?' the guard sneers.\";\n\totherwise:\n\t\tsay \"'Halt!' says the guard.\"\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -367,14 +469,16 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "harlowe": "An ordered (if:)/(else-if:) chain is the simple version. For scene-level salience, give storylets an (urgency:) and go to (open-storylets:)'s 1st's name.",
     "sugarcube": "Put the most specific condition first; the first true branch wins.",
     "ink": "In a multi-line conditional, the first true branch plays, so order the branches from most to least specific.",
     "choicescript": "The first true *if that ends in *finish (or *goto) wins, so order them from most to least specific. ChoiceScript does not let a branch fall through into *else, which is why each branch ends with *finish.",
-    "yarn": "Line groups (=>) and node groups (same title with when: headers) need Yarn Spinner 3. The default strategy plays the content with the most specific passing conditions and avoids repeats. In version 2, use <<if>>/<<elseif>>."
+    "yarn": "Line groups (=>) and node groups (same title with when: headers) need Yarn Spinner 3. The default strategy plays the content with the most specific passing conditions and avoids repeats. In version 2, use <<if>>/<<elseif>>.",
+    "inform7": "The first true branch plays, so order them from most to least specific. For many lines, keep them in a table and choose the first row whose condition is true."
    }
   },
   {
@@ -387,7 +491,8 @@
     "ink": "VAR hours = 3\n-> night\n\n=== night ===\n{hours <= 0: -> dawn}\n{hours} hours until dawn.\n+ [Search the attic]\n    Dust and old letters.\n+ [Search the cellar]\n    Wine and rats.\n- ~ hours -= 1\n-> night\n\n=== dawn ===\nThe sun rises. Time is up.\n-> END\n",
     "choicescript": "*create hours 3\n*label night\n*if hours <= 0\n  The sun rises. Time is up.\n  *finish\n${hours} hours until dawn.\n*choice\n  #Search the attic.\n    Dust and old letters.\n    *set hours -1\n    *goto night\n  #Search the cellar.\n    Wine and rats.\n    *set hours -1\n    *goto night\n",
     "renpy": "default hours = 3\n\nlabel start:\n    jump night\n\nlabel night:\n    if hours <= 0:\n        \"The sun rises. Time is up.\"\n        return\n    menu:\n        \"[hours] hours until dawn.\"\n        \"Search the attic\":\n            \"Dust and old letters.\"\n        \"Search the cellar\":\n            \"Wine and rats.\"\n    $ hours -= 1\n    jump night\n",
-    "yarn": "title: Night\n---\n<<declare $hours = 3>>\n<<if $hours <= 0>>\n    The sun rises. Time is up.\n    <<stop>>\n<<endif>>\n{$hours} hours until dawn.\n-> Search the attic\n    Dust and old letters.\n-> Search the cellar\n    Wine and rats.\n<<set $hours to $hours - 1>>\n<<jump Night>>\n===\n"
+    "yarn": "title: Night\n---\n<<declare $hours = 3>>\n<<if $hours <= 0>>\n    The sun rises. Time is up.\n    <<stop>>\n<<endif>>\n{$hours} hours until dawn.\n-> Search the attic\n    Dust and old letters.\n-> Search the cellar\n    Wine and rats.\n<<set $hours to $hours - 1>>\n<<jump Night>>\n===\n",
+    "inform7": "\"A Counted Clock\"\n\nThe Old House is a room. \"You could SEARCH the ATTIC or the CELLAR.\"\nThe attic is scenery in the Old House.\nThe cellar is scenery in the Old House.\n\nHours is a number that varies. Hours is 3.\n\nInstead of searching the attic:\n\tsay \"Dust and old letters.\"\n\nInstead of searching the cellar:\n\tsay \"Wine and rats.\"\n\nEvery turn:\n\tdecrease hours by 1;\n\tif hours is 0:\n\t\tsay \"The sun rises. Time is up.\";\n\t\tend the story saying \"The end\";\n\totherwise:\n\t\tsay \"[hours] hour[s] until dawn.\"\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -395,10 +500,12 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
-    "ink": "ink also counts turns for you: TURNS() is the number of choices made so far, and TURNS_SINCE(-> knot) counts since a knot was last seen."
+    "ink": "ink also counts turns for you: TURNS() is the number of choices made so far, and TURNS_SINCE(-> knot) counts since a knot was last seen.",
+    "inform7": "Every command the reader types is a turn, so an every-turn rule is a clock. Inform also keeps a time of day: rules such as At 6:00 AM: run at a set time."
    }
   },
   {
@@ -411,7 +518,8 @@
     "ink": "// ink has no clock. Tag the choice point; the game that runs ink\n// starts a timer and picks the option tagged \"timeout\" when it ends.\n\"Do you love me?\" # timer: 5\n* [\"Yes.\"] She smiles.\n* [\"No.\"] She turns away.\n* [Say nothing # timeout] The silence answers for you.\n- -> END\n",
     "choicescript": "*comment ChoiceScript has no real-time timers. Offer silence as a normal option.\n\"Do you love me?\"\n*choice\n  #\"Yes.\"\n    She smiles.\n    *finish\n  #\"No.\"\n    She turns away.\n    *finish\n  #Say nothing.\n    The silence answers for you.\n    *finish\n",
     "renpy": "screen countdown(seconds, target):\n    timer seconds action Jump(target)\n\nlabel start:\n    show screen countdown(5.0, \"silence\")\n    menu:\n        \"\\\"Do you love me?\\\"\"\n        \"Yes\":\n            hide screen countdown\n            \"She smiles.\"\n        \"No\":\n            hide screen countdown\n            \"She turns away.\"\n    return\n\nlabel silence:\n    hide screen countdown\n    \"You say nothing. The silence answers for you.\"\n    return\n",
-    "yarn": "title: Question\n---\n// Yarn has no built-in timer: the game starts one when it sees\n// the #timed line tag and picks the option tagged #timeout.\nKai: Do you love me? #timed:5\n-> Yes.\n    Kai smiles.\n-> No.\n    Kai turns away.\n-> Say nothing #timeout\n    The silence answers for you.\n===\n"
+    "yarn": "title: Question\n---\n// Yarn has no built-in timer: the game starts one when it sees\n// the #timed line tag and picks the option tagged #timeout.\nKai: Do you love me? #timed:5\n-> Yes.\n    Kai smiles.\n-> No.\n    Kai turns away.\n-> Say nothing #timeout\n    The silence answers for you.\n===\n",
+    "inform7": "\"A Timed Choice (in Turns)\"\n\nThe Porch is a room. \"'Do you love me?' she asks. (Type YES or NO.)\"\n\nAnswered is a truth state that varies.\n\nInstead of saying yes:\n\tnow answered is true;\n\tsay \"She smiles.\";\n\tend the story saying \"The end\".\n\nInstead of saying no:\n\tnow answered is true;\n\tsay \"She turns away.\";\n\tend the story saying \"The end\".\n\nEvery turn when answered is false:\n\tsay \"The silence answers for you.\";\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -419,13 +527,15 @@
     "ink": "workaround",
     "choicescript": "workaround",
     "renpy": "checked-against-docs",
-    "yarn": "workaround"
+    "yarn": "workaround",
+    "inform7": "workaround"
    },
    "notes": {
     "ink": "The timer itself must be written in the game that runs ink (Unity, Godot, inkjs on the web); ink only marks where it goes.",
     "choicescript": "No timer is possible in ChoiceScript; the nearest is a counted clock or an explicit 'say nothing' option.",
     "yarn": "Your Unity, Godot or Unreal code reads the hashtags, runs the timer and selects the #timeout option when it ends.",
-    "harlowe": "(after:) needs Harlowe 3.3 or later."
+    "harlowe": "(after:) needs Harlowe 3.3 or later.",
+    "inform7": "Inform counts turns, not seconds: here the reader has one command to answer, and doing anything else counts as silence. A real clock needs an extension for Glulx timers."
    }
   },
   {
@@ -438,7 +548,8 @@
     "ink": "VAR ana_step = 0\nVAR ben_step = 0\n-> switch\n\n=== switch ===\n{ana_step == 2 and ben_step == 2: -> meeting}\nWhose story next?\n+ {ana_step < 2} [Follow Ana] -> ana\n+ {ben_step < 2} [Follow Ben] -> ben\n\n=== ana ===\n~ ana_step++\n{ana_step:\n- 1: Ana boards the night train.\n- 2: Ana reaches the border.\n}\n-> switch\n\n=== ben ===\n~ ben_step++\n{ben_step:\n- 1: Ben burns the letters.\n- 2: Ben steals a car.\n}\n-> switch\n\n=== meeting ===\nAna and Ben meet at the station.\n-> END\n",
     "choicescript": "*create ana 0\n*create ben 0\n*label switch\n*if ((ana = 2) and (ben = 2))\n  Ana and Ben meet at the station.\n  *finish\nWhose story next?\n*choice\n  *if (ana < 2) #Follow Ana.\n    *set ana +1\n    *if ana = 1\n      Ana boards the night train.\n      *goto switch\n    Ana reaches the border.\n    *goto switch\n  *if (ben < 2) #Follow Ben.\n    *set ben +1\n    *if ben = 1\n      Ben burns the letters.\n      *goto switch\n    Ben steals a car.\n    *goto switch\n",
     "renpy": "default ana_step = 0\ndefault ben_step = 0\n\nlabel start:\n    jump switch\n\nlabel switch:\n    menu:\n        \"Whose story next?\"\n        \"Follow Ana\" if ana_step < 2:\n            jump ana\n        \"Follow Ben\" if ben_step < 2:\n            jump ben\n    \"Ana and Ben meet at the station.\"\n    return\n\nlabel ana:\n    $ ana_step += 1\n    if ana_step == 1:\n        \"Ana boards the night train.\"\n    else:\n        \"Ana reaches the border.\"\n    jump switch\n\nlabel ben:\n    $ ben_step += 1\n    if ben_step == 1:\n        \"Ben burns the letters.\"\n    else:\n        \"Ben steals a car.\"\n    jump switch\n",
-    "yarn": "title: Switch\n---\n<<declare $ana = 0>>\n<<declare $ben = 0>>\n<<if $ana == 2 and $ben == 2>>\n    Ana and Ben meet at the station.\n    <<stop>>\n<<endif>>\nWhose story next?\n-> Follow Ana <<if $ana < 2>>\n    <<set $ana to $ana + 1>>\n    <<if $ana == 1>>\n        Ana boards the night train.\n    <<else>>\n        Ana reaches the border.\n    <<endif>>\n-> Follow Ben <<if $ben < 2>>\n    <<set $ben to $ben + 1>>\n    <<if $ben == 1>>\n        Ben burns the letters.\n    <<else>>\n        Ben steals a car.\n    <<endif>>\n<<jump Switch>>\n===\n"
+    "yarn": "title: Switch\n---\n<<declare $ana = 0>>\n<<declare $ben = 0>>\n<<if $ana == 2 and $ben == 2>>\n    Ana and Ben meet at the station.\n    <<stop>>\n<<endif>>\nWhose story next?\n-> Follow Ana <<if $ana < 2>>\n    <<set $ana to $ana + 1>>\n    <<if $ana == 1>>\n        Ana boards the night train.\n    <<else>>\n        Ana reaches the border.\n    <<endif>>\n-> Follow Ben <<if $ben < 2>>\n    <<set $ben to $ben + 1>>\n    <<if $ben == 1>>\n        Ben burns the letters.\n    <<else>>\n        Ben steals a car.\n    <<endif>>\n<<jump Switch>>\n===\n",
+    "inform7": "\"Parallel Tracks\"\n\nThe Crossroads is a room. \"Whose story next? (Type ANA or BEN.)\"\n\nAna step is a number that varies.\nBen step is a number that varies.\n\nFollowing Ana is an action applying to nothing. Understand \"ana\" as following Ana.\nFollowing Ben is an action applying to nothing. Understand \"ben\" as following Ben.\n\nCheck following Ana:\n\tif Ana step is 2, say \"Ana is already waiting at the station.\" instead.\nCarry out following Ana:\n\tincrease Ana step by 1;\n\tsay \"[if Ana step is 1]Ana boards the night train.[otherwise]Ana reaches the border.[end if]\"\n\nCheck following Ben:\n\tif Ben step is 2, say \"Ben is already waiting at the station.\" instead.\nCarry out following Ben:\n\tincrease Ben step by 1;\n\tsay \"[if Ben step is 1]Ben burns the letters.[otherwise]Ben steals a car.[end if]\"\n\nEvery turn when Ana step is 2 and Ben step is 2:\n\tsay \"Ana and Ben meet at the station.\";\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -446,11 +557,13 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "renpy": "When neither option's condition is true the menu is skipped, so the meeting plays by itself.",
-    "ink": "Each track keeps its own step counter; the check at the top of the switch sends the reader to the meeting once both are done."
+    "ink": "Each track keeps its own step counter; the check at the top of the switch sends the reader to the meeting once both are done.",
+    "inform7": "Each track keeps its own counter. For tracks where the reader really becomes the other character, Inform can switch who the player is: now the player is Ben."
    }
   },
   {
@@ -463,7 +576,8 @@
     "ink": "VAR turn = 1\nVAR round = 1\nVAR last = \"\"\n-> take_turn\n\n=== take_turn ===\n{round > 4: -> finale}\nPLAYER {turn}, your move. The other player looks away.\n{last != \"\": Your rival just chose to {last}.}\n+ [Trust them]\n    ~ last = \"trust\"\n+ [Betray them]\n    ~ last = \"betray\"\n- ~ turn = 3 - turn\n~ round++\nPass the device to Player {turn}.\n+ [Ready] -> take_turn\n\n=== finale ===\nThe last move was to {last}. The game is over.\n-> END\n",
     "choicescript": "*create turn 1\n*create round 1\n*create last \"\"\n*label take_turn\n*if round > 4\n  The last move was to ${last}. The game is over.\n  *finish\n[b]Player ${turn}[/b], your move. The other player looks away.\n*if last != \"\"\n  Your rival just chose to ${last}.\n*choice\n  #Trust them.\n    *set last \"trust\"\n    *goto pass\n  #Betray them.\n    *set last \"betray\"\n    *goto pass\n*label pass\n*set turn (3 - turn)\n*set round +1\nPass the device to Player ${turn}.\n*page_break Ready\n*goto take_turn\n",
     "renpy": "default turn = 1\ndefault round_no = 1\ndefault last = \"\"\n\nlabel start:\n    jump take_turn\n\nlabel take_turn:\n    if round_no > 4:\n        \"The last move was to [last]. The game is over.\"\n        return\n    if last:\n        \"Your rival just chose to [last].\"\n    menu:\n        \"{b}Player [turn]{/b}, your move. The other player looks away.\"\n        \"Trust them\":\n            $ last = \"trust\"\n        \"Betray them\":\n            $ last = \"betray\"\n    $ turn = 3 - turn\n    $ round_no += 1\n    \"Pass the device to Player [turn].\"\n    jump take_turn\n",
-    "yarn": "title: Turn\n---\n<<declare $turn = 1>>\n<<declare $round = 1>>\n<<declare $last = \"\">>\n<<if $round > 4>>\n    The last move was to {$last}. The game is over.\n    <<stop>>\n<<endif>>\nPlayer {$turn}, your move. The other player looks away.\n<<if $last != \"\">>\n    Your rival just chose to {$last}.\n<<endif>>\n-> Trust them\n    <<set $last to \"trust\">>\n-> Betray them\n    <<set $last to \"betray\">>\n<<set $turn to 3 - $turn>>\n<<set $round to $round + 1>>\nPass the device to Player {$turn}.\n<<jump Turn>>\n===\n"
+    "yarn": "title: Turn\n---\n<<declare $turn = 1>>\n<<declare $round = 1>>\n<<declare $last = \"\">>\n<<if $round > 4>>\n    The last move was to {$last}. The game is over.\n    <<stop>>\n<<endif>>\nPlayer {$turn}, your move. The other player looks away.\n<<if $last != \"\">>\n    Your rival just chose to {$last}.\n<<endif>>\n-> Trust them\n    <<set $last to \"trust\">>\n-> Betray them\n    <<set $last to \"betray\">>\n<<set $turn to 3 - $turn>>\n<<set $round to $round + 1>>\nPass the device to Player {$turn}.\n<<jump Turn>>\n===\n",
+    "inform7": "\"Two Players, One Device\"\n\nThe Table is a room. \"Player [current player], your move. The other player looks away. (Type TRUST or BETRAY.)\"\n\nCurrent player is a number that varies. Current player is 1.\nRound is a number that varies. Round is 1.\nLast move is a text that varies.\n\nTrusting is an action applying to nothing. Understand \"trust\" as trusting.\nBetraying is an action applying to nothing. Understand \"betray\" as betraying.\n\nTo take a move of (choice - text):\n\tnow last move is choice;\n\tnow current player is 3 minus current player;\n\tincrease round by 1;\n\tif round is greater than 4:\n\t\tsay \"The last move was to [last move]. The game is over.\";\n\t\tend the story saying \"The end\";\n\totherwise:\n\t\tsay \"Pass the device to Player [current player]. Your rival just chose to [last move].\"\n\nCarry out trusting:\n\ttake a move of \"trust\".\n\nCarry out betraying:\n\ttake a move of \"betray\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -471,12 +585,14 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "harlowe": "For true online play you need a server; hot seat is the honest free option in every tool here.",
     "ink": "Use a variable, not the knot's visit count, for the round: ink does not count a knot again when it diverts to itself. A game engine running ink can keep one story per player and swap them, but ink itself has no idea of players.",
-    "renpy": "round is avoided as a variable name because it is a Python built-in."
+    "renpy": "round is avoided as a variable name because it is a Python built-in.",
+    "inform7": "A phrase (To take a move of ...) holds what both actions share, so each move is written once."
    }
   },
   {
@@ -489,7 +605,8 @@
     "ink": "// The game that runs ink saves this variable in its own file\n// and sets it again before the next playthrough starts.\nVAR saw_bad_end = false\n\n{saw_bad_end: You have died here before. This time, you hesitate.}\n* [Open the red door]\n    ~ saw_bad_end = true\n    The floor gives way. # remember: saw_bad_end\n    -> END\n* [Open the blue door]\n    Sunlight.\n    -> END\n",
     "choicescript": "*achievement bad_end visible 10 The Red Door\n  Open the red door.\n  You opened the red door.\n*check_achievements\n*if choice_achieved_bad_end\n  You have died here before. This time, you hesitate.\n*choice\n  #Open the red door.\n    *achieve bad_end\n    The floor gives way.\n    *finish\n  #Open the blue door.\n    Sunlight.\n    *finish\n",
     "renpy": "default persistent.saw_bad_end = False\n\nlabel start:\n    if persistent.saw_bad_end:\n        \"You have died here before. This time, you hesitate.\"\n    menu:\n        \"Open the red door\":\n            $ persistent.saw_bad_end = True\n            \"The floor gives way.\"\n            return\n        \"Open the blue door\":\n            \"Sunlight.\"\n            return\n",
-    "yarn": "title: Start\n---\n// The game keeps $saw_bad_end in its own save between playthroughs.\n<<declare $saw_bad_end = false>>\n<<if $saw_bad_end>>\n    You have died here before. This time, you hesitate.\n<<endif>>\n-> Open the red door\n    <<set $saw_bad_end to true>>\n    The floor gives way.\n-> Open the blue door\n    Sunlight.\n===\n"
+    "yarn": "title: Start\n---\n// The game keeps $saw_bad_end in its own save between playthroughs.\n<<declare $saw_bad_end = false>>\n<<if $saw_bad_end>>\n    You have died here before. This time, you hesitate.\n<<endif>>\n-> Open the red door\n    <<set $saw_bad_end to true>>\n    The floor gives way.\n-> Open the blue door\n    Sunlight.\n===\n",
+    "inform7": "\"Memory Across Playthroughs\"\n\nThe Corridor is a room. \"A red door and a blue door[if the File of Memories exists]. You have died here before. This time, you hesitate[end if].\"\nThe red door is scenery in the Corridor.\nThe blue door is scenery in the Corridor.\n\nThe File of Memories is called \"memories\".\n\nInstead of opening the red door:\n\twrite \"You fell through the red door.\" to the File of Memories;\n\tsay \"The floor gives way.\";\n\tend the story saying \"You have died\".\n\nInstead of opening the blue door:\n\tsay \"Sunlight.\";\n\tend the story saying \"You escaped\".\n"
    },
    "status": {
     "harlowe": "workaround",
@@ -497,7 +614,8 @@
     "ink": "workaround",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "workaround"
+    "yarn": "workaround",
+    "inform7": "tested"
    },
    "notes": {
     "harlowe": "Harlowe has no separate memory store, so this saves the whole game into a slot named after the ending and checks whether that slot exists. The slot lives in the reader's browser storage.",
@@ -505,7 +623,8 @@
     "ink": "ink keeps no data between runs; the host (Unity, Godot, inkjs) must store it and set the variable before the story starts.",
     "choicescript": "Achievements are the one thing ChoiceScript keeps across playthroughs; *check_achievements fills choice_achieved_<name>.",
     "renpy": "Fields of persistent are saved apart from save games and survive restarts.",
-    "yarn": "Yarn variables live in the game's variable storage; keep this one in storage your game does not clear on a new game."
+    "yarn": "Yarn variables live in the game's variable storage; keep this one in storage your game does not clear on a new game.",
+    "inform7": "Inform can write small files that stay after the game ends; the next playthrough checks whether the file exists. This needs the Glulx story format, which is Inform's default."
    }
   },
   {
@@ -518,7 +637,8 @@
     "ink": "The train is late. You touch the locket.\n-> memory ->\nThe train arrives.\n* [Board]\n- Somewhere past midnight you touch the locket again.\n-> memory ->\nYou fall asleep.\n-> END\n\n=== memory ===\nA summer porch, a laugh you have not heard in years.\n->->\n",
     "choicescript": "The train is late. You touch the locket.\n*gosub memory\nThe train arrives.\n*page_break Board\nSomewhere past midnight you touch the locket again.\n*gosub memory\nYou fall asleep.\n*finish\n\n*label memory\n[i]A summer porch, a laugh you have not heard in years.[/i]\n*return\n",
     "renpy": "label start:\n    \"The train is late. You touch the locket.\"\n    call memory\n    \"The train arrives.\"\n    \"Somewhere past midnight you touch the locket again.\"\n    call memory\n    \"You fall asleep.\"\n    return\n\nlabel memory:\n    \"{i}A summer porch, a laugh you have not heard in years.{/i}\"\n    return\n",
-    "yarn": "title: Station\n---\nThe train is late. You touch the locket.\n<<detour Memory>>\nThe train arrives.\nSomewhere past midnight you touch the locket again.\n<<detour Memory>>\nYou fall asleep.\n===\ntitle: Memory\n---\nA summer porch, a laugh you have not heard in years.\n===\n"
+    "yarn": "title: Station\n---\nThe train is late. You touch the locket.\n<<detour Memory>>\nThe train arrives.\nSomewhere past midnight you touch the locket again.\n<<detour Memory>>\nYou fall asleep.\n===\ntitle: Memory\n---\nA summer porch, a laugh you have not heard in years.\n===\n",
+    "inform7": "\"A Detour That Returns\"\n\nThe Platform is a room. \"(Type WAIT.)\"\n\nTo remember the summer:\n\tsay \"A summer porch, a laugh you have not heard in years.\"\n\nWhen play begins:\n\tsay \"The train is late. You touch the locket.\";\n\tremember the summer;\n\tsay \"The train arrives, and you board.\"\n\nInstead of waiting:\n\tsay \"Somewhere past midnight you touch the locket again.\";\n\tremember the summer;\n\tsay \"You fall asleep.\";\n\tend the story saying \"The end\".\n"
    },
    "status": {
     "harlowe": "checked-against-docs",
@@ -526,14 +646,16 @@
     "ink": "tested",
     "choicescript": "tested",
     "renpy": "checked-against-docs",
-    "yarn": "checked-against-docs"
+    "yarn": "checked-against-docs",
+    "inform7": "tested"
    },
    "notes": {
     "harlowe": "(display:) shows another passage's text in place. To visit it as its own page, link to it and come back with (link-goto: \"Back\", (history:)'s last).",
     "sugarcube": "<<include>> shows another passage in place; <<return>> sends the reader back to the passage they came from.",
     "ink": "-> knot -> is a tunnel: it runs the knot and ->-> returns to the line after the call.",
     "choicescript": "*gosub_scene does the same across scene files.",
-    "yarn": "<<detour>> and <<return>> need Yarn Spinner 3. In version 2, jump to the shared node and have it jump back."
+    "yarn": "<<detour>> and <<return>> need Yarn Spinner 3. In version 2, jump to the shared node and have it jump back.",
+    "inform7": "A phrase (To remember the summer) is the reusable scene: it runs wherever it is called, and the story carries on from that point."
    }
   }
  ],

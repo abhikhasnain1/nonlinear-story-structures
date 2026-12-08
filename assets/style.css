@@ -364,3 +364,13 @@ footer.site .wrap { display: grid; gap: 10px; }
 .growth, .open-qs { font-size: 16px; }
 .ipanel, .imap-wrap { scroll-margin-top: calc(var(--topbar-h, 60px) + 12px); }
 .why-intro { font-size: 20px; color: var(--muted); max-width: 70ch; }
+/* Build it: tool links */
+.tool-links { display: inline-flex; flex-wrap: wrap; gap: 4px 16px; margin-left: 12px; }
+.code-head .label a { color: inherit; }
+.tool-list { margin: 8px 0 16px; }
+.tool-list summary { cursor: pointer; font-weight: 600; }
+.tool-list table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 16px; }
+.tool-list th, .tool-list td { text-align: left; vertical-align: top; padding: 8px 10px; border-top: 1px solid var(--line); }
+.tool-list th { font-family: var(--mono); font-size: 13px; color: var(--muted); font-weight: 500; }
+pre.code { tab-size: 4; }
+@media (max-width: 700px) { .tool-list thead { display: none; } .tool-list tr { display: grid; gap: 4px; padding: 10px 0; border-top: 1px solid var(--line); } .tool-list td { border: 0; padding: 0; } }

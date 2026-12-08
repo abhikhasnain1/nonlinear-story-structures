@@ -431,17 +431,20 @@
         const st = (r.status || {})[tool];
         const used = users(r.id), SHOW = 12;
         return `<article class="panel" id="recipe-${esc(r.id)}"><h3>${esc(r.name)}</h3><p>${linkTerms(r.what)}</p>
-          <div class="code-head"><span class="label">${esc(tl.name)}</span>${st ? badge(st, statusText(st)) : ""}${code ? `<button class="btn small ghost" data-copy="${esc(r.id)}">${t("Copy code")}</button>` : ""}</div>
+          <div class="code-head"><span class="label">${(tl.docs || []).length ? `<a href="${esc(tl.docs[0].url)}" target="_blank" rel="noopener" title="${esc(t("Documentation"))}">${esc(tl.name)}</a>` : esc(tl.name)}</span>${st ? badge(st, statusText(st)) : ""}${code ? `<button class="btn small ghost" data-copy="${esc(r.id)}">${t("Copy code")}</button>` : ""}</div>
           ${code ? `<pre class="code" tabindex="0"><code>${esc(code)}</code></pre>` : `<p class="muted">${t("No recipe for this tool.")}</p>`}
           ${r.notes && r.notes[tool] ? `<p class="muted">${esc(r.notes[tool])}</p>` : ""}
           ${used.length ? `<div><span class="label">${t("Used to build {n} patterns", { n: used.length })}</span><div class="pills" style="margin-top:6px">${used.map((u, i) => pById(u) ? `<a class="pill" href="#/pattern/${esc(u)}"${i >= SHOW ? " hidden" : ""}>${esc(patName(pById(u)))}</a>` : "").join("")}</div>${used.length > SHOW ? `<button class="btn small ghost show-all" data-more="${esc(r.id)}" style="margin-top:8px">${t("Show all {n}", { n: used.length })}</button>` : ""}</div>` : ""}</article>`;
       }).join("");
       $$("#tooltabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tool === tool));
-      $("#toolnote").innerHTML = `<a href="${esc(tl.url)}" target="_blank" rel="noopener">${esc(tl.name)}</a> — ${esc(tl.note)}`;
+      const docs = tl.docs || [];
+      $("#toolnote").innerHTML = `<strong>${esc(tl.name)}</strong>: ${esc(tl.note)}<span class="tool-links"><a href="${esc(tl.url)}" target="_blank" rel="noopener">${t("Website")}</a>${docs.map(d => `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(t(d.label))}</a>`).join("")}</span>`;
     }
     $("#view").innerHTML = `
       <div class="page-head"><h1>${t("Build these shapes in free tools")}</h1><p>${t("A pattern is a shape: how a story is arranged. A recipe is a technique: one small mechanism you write in a tool, such as offering a choice, returning to a hub or checking a flag. Most patterns combine two to four recipes, and these {r} recipes build most of the {p} patterns directly. A few patterns, such as drama managers, simulations and true two-device multiplayer, need programming or a game engine; for those, the recipes give the closest version these tools allow, and the pattern's card says what is missing. Each recipe lists the patterns it helps build, and each pattern card lists its recipes.", { r: R.recipes.length, p: S.db.patterns.length })}</p><p>${t("Badges say whether a recipe was run in the real tool or checked against its documentation.")}</p></div>
       <div class="section-gap">
+        <details class="tool-list"><summary>${t("The tools, with links to their documentation")}</summary>
+          <table><thead><tr><th>${t("Tool")}</th><th>${t("What it is")}</th><th>${t("Links")}</th></tr></thead><tbody>${R.tools.map(x => `<tr><td><strong>${esc(x.name)}</strong></td><td>${esc(x.note)}</td><td><a href="${esc(x.url)}" target="_blank" rel="noopener">${t("Website")}</a>${(x.docs || []).map(d => `<br><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(t(d.label))}</a>`).join("")}</td></tr>`).join("")}</tbody></table></details>
         <div role="tablist" class="tabs" id="tooltabs" aria-label="${esc(t("Tool"))}">${R.tools.map(x => `<button role="tab" data-tool="${esc(x.id)}">${esc(x.name)}</button>`).join("")}</div>
         <p id="toolnote" class="muted"></p>
         <div class="panel-grid" id="recipes"></div>
