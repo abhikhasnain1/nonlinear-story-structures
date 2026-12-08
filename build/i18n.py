@@ -39,15 +39,17 @@ def home_part():
     H = read(os.path.join(ROOT, "data", "home.json"), {})
     out = {"hero": dict(H["hero"])}
     for sec in ("why", "path", "what"):
-        out[sec] = {"title": H[sec]["title"]}
+        if sec in H:
+            out[sec] = {"title": H[sec]["title"]}
     for it in H["why"]["items"]:
         out["why-" + it["id"]] = {"title": it["title"], "text": it["text"]}
     for it in H["what"]["items"]:
         out["what-" + it["id"]] = {"title": it["title"], "text": it["text"]}
-    for st in H["path"]["steps"]:
+    for st in H.get("path", {}).get("steps", []):
         out["step-" + st["id"]] = {"title": st["title"], "text": st["text"]}
     for sec in ("who", "honesty", "help"):
-        out[sec] = dict(H[sec])
+        if sec in H:
+            out[sec] = dict(H[sec])
     return {"ui": {k: k for k in HOME_UI}, "home": out}
 
 

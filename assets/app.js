@@ -295,12 +295,8 @@
       </section>
       <section class="block"><h2>${esc(h("why", "title", H.why.title))}</h2>
         <div class="why-grid">${H.why.items.map(it => `<article class="panel"><h3>${esc(h("why-" + it.id, "title", it.title))}</h3><p>${esc(h("why-" + it.id, "text", it.text))}</p></article>`).join("")}</div></section>
-      <section class="block"><h2>${esc(h("path", "title", H.path.title))}</h2>
-        <ol class="steps">${H.path.steps.map((st, i) => `<li><a href="${esc(st.href)}"><h3>${i + 1}. ${esc(h("step-" + st.id, "title", st.title))}</h3><p>${esc(h("step-" + st.id, "text", st.text))}</p></a></li>`).join("")}</ol></section>
       <section class="block"><h2>${esc(h("what", "title", H.what.title))}</h2>
         <div class="what-grid">${H.what.items.map(it => `<a class="panel link-panel" href="${esc(it.href)}"><h3>${esc(h("what-" + it.id, "title", it.title))}</h3><p>${esc(h("what-" + it.id, "text", it.text))}</p></a>`).join("")}</div></section>
-      <section class="block two-col"><div class="prose"><h2>${esc(h("who", "title", H.who.title))}</h2><p>${esc(h("who", "text", H.who.text))}</p></div>
-        <div class="prose"><h2>${esc(h("honesty", "title", H.honesty.title))}</h2><p>${esc(h("honesty", "text", H.honesty.text))}</p></div></section>
       <section class="block home-help"><div class="prose"><h2>${esc(h("help", "title", H.help.title))}</h2><p>${esc(h("help", "text", H.help.text))}</p></div>
         <div class="cta-row"><a class="btn" href="#/start">${esc(h("hero", "cta", H.hero.cta))} →</a><a class="btn ghost" href="#/contribute">${esc(h("help", "cta", H.help.cta))}</a></div></section>`;
   }
