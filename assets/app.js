@@ -428,7 +428,7 @@
     }
     $("#view").innerHTML = `
       <div class="page-head"><h1>${t("How real works combine shapes")}</h1><p>${t("Games, interactive fiction, books and storytelling traditions, broken down into the shapes they combine. Each one shows how a real work mixes several shapes, and what a new author can learn from it.")}</p></div>
-      <div class="section-gap"><div class="panel-grid">${S.works.map(w => `<article class="panel"><h3><a href="#/works/${esc(w.id)}">${esc(w.title)}</a></h3><p class="muted meta-line">${esc([w.origin, w.year, w.medium].filter(Boolean).join(" · "))}</p><div class="figure"><a href="#/works/${esc(w.id)}" aria-label="${esc(w.title)}">${diagramSvg(w.diagram, w.title)}</a></div><p>${esc(tc("works", w.id, "plain", w.plain))}</p><div class="pills">${(w.shapes || []).map(s => pById(s.pattern) ? pill("#/pattern/" + s.pattern, patName(pById(s.pattern))) : "").join("")}</div></article>`).join("")}</div></div>`;
+      <div class="section-gap"><div class="panel-grid">${S.works.map(w => `<article class="panel"><h3><a href="#/works/${esc(w.id)}">${esc(w.title)}</a></h3><p class="muted meta-line">${esc([w.origin, w.year, w.medium].filter(Boolean).join(" · "))}</p><div class="figure"><a href="#/works/${esc(w.id)}" aria-label="${esc(w.title)}">${diagramSvg(w.diagram, w.title)}</a></div><p>${esc(tc("works", w.id, "plain", w.plain))}</p>${w.lesson ? `<p class="work-lesson"><b>${t("Lesson:")}</b> ${esc(tc("works", w.id, "lesson", w.lesson))}</p>` : ""}<div class="pills">${(w.shapes || []).map(s => pById(s.pattern) ? pill("#/pattern/" + s.pattern, patName(pById(s.pattern))) : "").join("")}</div></article>`).join("")}</div></div>`;
   }
 
   /* ---------- Build it ---------- */

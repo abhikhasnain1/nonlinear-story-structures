@@ -378,3 +378,4 @@ pre.code { tab-size: 4; }
 .map-pill { border-color: var(--aurora); }
 .map-pills { margin-top: 4px; }
 .read-mark { color: var(--aurora); }
+.work-lesson { border-left: 3px solid var(--aurora); padding-left: 12px; }
