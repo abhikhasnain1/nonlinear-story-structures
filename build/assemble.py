@@ -222,6 +222,13 @@ def main():
 
     recipes = load("recipes.json")
     if recipes:
+        # Mappings for patterns added after the recipes were written (recipes_extra.json survives rebuilding recipes.json).
+        rx = load("recipes_extra.json", {})
+        recipes.setdefault("patternRecipes", {}).update(rx.get("patternRecipes", {}))
+        recipes.setdefault("patternNotes", {}).update(rx.get("patternNotes", {}))
+        for pid in ids:
+            if pid not in recipes["patternRecipes"]:
+                problems.append(f"recipes: pattern {pid} is not built by any recipe")
         rids = {r["id"] for r in recipes["recipes"]}
         for pid, rs in recipes.get("patternRecipes", {}).items():
             if pid not in ids:

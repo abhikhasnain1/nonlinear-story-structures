@@ -1175,6 +1175,75 @@
   "conditional-link": [
    "flag-gate",
    "salience-pick"
+  ],
+  "nested-frame-tale": [
+   "linear-passages",
+   "detour-and-return"
+  ],
+  "argument-by-story": [
+   "branching-choice",
+   "detour-and-return"
+  ],
+  "story-duel-countdown": [
+   "counted-clock",
+   "detour-and-return",
+   "quality-threshold"
+  ],
+  "present-past-connection": [
+   "linear-passages",
+   "detour-and-return",
+   "flag-gate"
+  ],
+  "link-and-shift-chain": [
+   "linear-passages"
+  ],
+  "open-question-ending": [
+   "linear-passages",
+   "branching-choice",
+   "flag-gate"
+  ],
+  "responder-line": [
+   "linear-passages",
+   "branching-choice"
+  ],
+  "canon-preserving-side-story": [
+   "branch-and-rejoin",
+   "flag-gate"
+  ],
+  "sponsor-chosen-episode": [
+   "hub-and-return",
+   "branching-choice"
+  ],
+  "three-prompt-story": [
+   "random-scene",
+   "storylet-pool"
+  ],
+  "paired-editions": [
+   "flag-gate",
+   "revisit-variation",
+   "hot-seat-turns"
+  ],
+  "two-reading-orders": [
+   "branching-choice",
+   "linear-passages",
+   "loop-with-memory"
+  ],
+  "four-beat-turn": [
+   "linear-passages"
+  ],
+  "relay-story": [
+   "linear-passages",
+   "storylet-pool"
+  ],
+  "trait-save": [
+   "flag-gate",
+   "branching-choice",
+   "branch-and-rejoin"
+  ],
+  "lose-lose-dilemma": [
+   "branch-and-rejoin",
+   "flag-gate",
+   "delayed-callback"
   ]
  },
  "patternNotes": {
@@ -1253,6 +1322,22 @@
   "locking-unlocking": "Use visited checks or flags: reading one passage opens another and can close a third.",
   "alternative-nodes": "Picking one version sets a flag that hides the others.",
   "flashback-uncommon-pattern": "Four nodes with lock relations between them: each node's flag opens or closes the others; the flashback itself is a detour.",
-  "conditional-link": "One link whose target depends on state: an if/else (or salience) picks where it goes."
+  "conditional-link": "One link whose target depends on state: an if/else (or salience) picks where it goes.",
+  "nested-frame-tale": "Each inner story is a detour that returns to the frame; put detours inside detours for stories within stories.",
+  "argument-by-story": "Let a character answer with a choice of stories; each story is a detour that returns to the argument.",
+  "story-duel-countdown": "Count the days with a clock, tell each story as a detour, and keep a number for which side is winning.",
+  "present-past-connection": "Play the present scene, detour into the past tale, then use a flag to unlock the closing scene that links the two.",
+  "link-and-shift-chain": "The rule is for writers, not the tool: each new passage links to the one before and moves away from the one before that.",
+  "open-question-ending": "End on a passage that asks a question with no fixed answer; if you like, offer answers as choices and record them with a flag.",
+  "responder-line": "After each line, offer a single short reply the reader must choose to hear the next line.",
+  "canon-preserving-side-story": "Branch into a side story, then rejoin the fixed main events; a flag can remember what happened on the side.",
+  "sponsor-chosen-episode": "Start from a menu that lets the reader pick which episode to play, then return to the menu afterwards.",
+  "three-prompt-story": "Draw three prompts at random, then show the scenes from the pool that fit those prompts.",
+  "paired-editions": "One flag set at the start picks the edition; the passage that differs reads the flag. For two players, give each one edition and take turns.",
+  "two-reading-orders": "Offer the two orders at the start; each passage links to its next passage in both orders, and the second order ends in a loop.",
+  "four-beat-turn": "Write each scene in four passages: set-up, development, a turn from an unexpected side, and an ending that ties them together.",
+  "relay-story": "Each writer adds the next passage after reading only what came before; in a tool, new contributions can be added as new scenes in a pool.",
+  "trait-save": "Set trait flags at the start; in each dilemma, show the extra way out only if its trait flag is set, and rejoin the story afterwards.",
+  "lose-lose-dilemma": "Branch into two costly outcomes, rejoin straight away, set a flag for the outcome, and call back to it later."
  }
 }

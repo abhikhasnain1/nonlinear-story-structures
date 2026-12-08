@@ -117,9 +117,7 @@
   "Workaround": "Solución alternativa",
   "Copy code": "Copiar código",
   "No recipe for this tool.": "No hay receta para esta herramienta.",
-  "Used to build": "Sirve para construir",
   "Build these shapes in free tools": "Construye estas formas en herramientas gratuitas",
-  "Small recipes for the building blocks most shapes are made of, in six free tools. Each pattern card lists the recipes that build it. Badges say whether a recipe was run in the real tool or checked against its documentation.": "Recetas breves para las piezas básicas con las que se hacen la mayoría de las formas, en seis herramientas gratuitas. Cada ficha de patrón indica las recetas que la construyen. Las insignias indican si una receta se ejecutó en la herramienta real o se comprobó con su documentación.",
   "Tool": "Herramienta",
   "Traditions": "Tradiciones",
   "Story traditions from around the world": "Tradiciones narrativas de todo el mundo",
@@ -258,7 +256,12 @@
   "By topic": "Por tema",
   "Jump to letter": "Ir a la letra",
   "{n} results": "{n} resultados",
-  "What to learn from it": "Qué aprender de esta obra"
+  "What to learn from it": "Qué aprender de esta obra",
+  "Used to build {n} patterns": "Sirve para construir {n} patrones",
+  "Show all {n}": "Mostrar los {n}",
+  "A pattern is a shape: how a story is arranged. A recipe is a technique: one small mechanism you write in a tool, such as offering a choice, returning to a hub or checking a flag. Most patterns combine two to four recipes, so {r} recipes are enough to build all {p} patterns. Each recipe lists the patterns it helps build, and each pattern card lists its recipes.": "Un patrón es una forma: cómo se organiza una historia. Una receta es una técnica: un mecanismo pequeño que escribes en una herramienta, como ofrecer una elección, volver a un centro o comprobar una bandera. La mayoría de los patrones combinan de dos a cuatro recetas, así que {r} recetas bastan para construir los {p} patrones. Cada receta indica los patrones que ayuda a construir, y cada ficha de patrón indica sus recetas.",
+  "Badges say whether a recipe was run in the real tool or checked against its documentation.": "Las etiquetas indican si una receta se probó en la herramienta real o se comprobó con su documentación.",
+  "Show fewer": "Mostrar menos"
  },
  "patterns": {
   "linear-sequence": {

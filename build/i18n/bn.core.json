@@ -117,9 +117,7 @@
   "Workaround": "বিকল্প উপায়",
   "Copy code": "কোড কপি করুন",
   "No recipe for this tool.": "এই টুলের জন্য কোনো রেসিপি নেই।",
-  "Used to build": "যা বানাতে কাজে লাগে",
   "Build these shapes in free tools": "বিনামূল্যের টুলে এই গড়নগুলো বানান",
-  "Small recipes for the building blocks most shapes are made of, in six free tools. Each pattern card lists the recipes that build it. Badges say whether a recipe was run in the real tool or checked against its documentation.": "বেশিরভাগ গড়ন যেসব ছোট গাঁথনি দিয়ে তৈরি, সেগুলোর ছোট রেসিপি। ছয়টি বিনামূল্যের টুলে। প্রতিটি প্যাটার্ন কার্ডে তা বানানোর রেসিপিগুলোর তালিকা আছে। ব্যাজ দেখায়, রেসিপিটি আসল টুলে চালানো হয়েছে, নাকি শুধু ডকুমেন্টেশনের সঙ্গে মেলানো হয়েছে।",
   "Tool": "টুল",
   "Traditions": "ঐতিহ্য",
   "Story traditions from around the world": "সারা বিশ্বের গল্প বলার ঐতিহ্য",
@@ -258,7 +256,12 @@
   "By topic": "বিষয় অনুযায়ী",
   "Jump to letter": "অক্ষরে যান",
   "{n} results": "{n}টি ফলাফল",
-  "What to learn from it": "এ থেকে কী শেখার আছে"
+  "What to learn from it": "এ থেকে কী শেখার আছে",
+  "Used to build {n} patterns": "{n}টি প্যাটার্ন বানাতে কাজে লাগে",
+  "Show all {n}": "সব {n}টি দেখান",
+  "A pattern is a shape: how a story is arranged. A recipe is a technique: one small mechanism you write in a tool, such as offering a choice, returning to a hub or checking a flag. Most patterns combine two to four recipes, so {r} recipes are enough to build all {p} patterns. Each recipe lists the patterns it helps build, and each pattern card lists its recipes.": "প্যাটার্ন হলো একটি গড়ন: গল্প কীভাবে সাজানো। রেসিপি হলো একটি কৌশল: টুলে লেখা একটি ছোট ব্যবস্থা, যেমন একটি বিকল্প দেওয়া, হাবে ফিরে আসা বা একটি ফ্ল্যাগ যাচাই করা। বেশিরভাগ প্যাটার্ন দুই থেকে চারটি রেসিপি মিলিয়ে তৈরি, তাই {r}টি রেসিপিই সব {p}টি প্যাটার্ন বানাতে যথেষ্ট। প্রতিটি রেসিপি জানায় সেটি কোন কোন প্যাটার্ন বানাতে সাহায্য করে, আর প্রতিটি প্যাটার্ন কার্ড জানায় তাতে কোন রেসিপি লাগে।",
+  "Badges say whether a recipe was run in the real tool or checked against its documentation.": "ব্যাজ জানায় রেসিপিটি আসল টুলে চালিয়ে দেখা হয়েছে, নাকি তার নথির সঙ্গে মিলিয়ে দেখা হয়েছে।",
+  "Show fewer": "কম দেখান"
  },
  "patterns": {
   "linear-sequence": {

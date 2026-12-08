@@ -432,24 +432,34 @@
       $("#recipes").innerHTML = R.recipes.map(r => {
         const code = (r.code || {})[tool];
         const st = (r.status || {})[tool];
-        const used = users(r.id).slice(0, 12);
+        const used = users(r.id), SHOW = 12;
         return `<article class="panel" id="recipe-${esc(r.id)}"><h3>${esc(r.name)}</h3><p>${linkTerms(r.what)}</p>
           <div class="code-head"><span class="label">${esc(tl.name)}</span>${st ? badge(st, statusText(st)) : ""}${code ? `<button class="btn small ghost" data-copy="${esc(r.id)}">${t("Copy code")}</button>` : ""}</div>
           ${code ? `<pre class="code" tabindex="0"><code>${esc(code)}</code></pre>` : `<p class="muted">${t("No recipe for this tool.")}</p>`}
           ${r.notes && r.notes[tool] ? `<p class="muted">${esc(r.notes[tool])}</p>` : ""}
-          ${used.length ? `<div><span class="label">${t("Used to build")}</span><div class="pills" style="margin-top:6px">${used.map(u => pById(u) ? pill("#/pattern/" + u, patName(pById(u))) : "").join("")}</div></div>` : ""}</article>`;
+          ${used.length ? `<div><span class="label">${t("Used to build {n} patterns", { n: used.length })}</span><div class="pills" style="margin-top:6px">${used.map((u, i) => pById(u) ? `<a class="pill" href="#/pattern/${esc(u)}"${i >= SHOW ? " hidden" : ""}>${esc(patName(pById(u)))}</a>` : "").join("")}</div>${used.length > SHOW ? `<button class="btn small ghost show-all" data-more="${esc(r.id)}" style="margin-top:8px">${t("Show all {n}", { n: used.length })}</button>` : ""}</div>` : ""}</article>`;
       }).join("");
       $$("#tooltabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tool === tool));
       $("#toolnote").innerHTML = `<a href="${esc(tl.url)}" target="_blank" rel="noopener">${esc(tl.name)}</a> — ${esc(tl.note)}`;
     }
     $("#view").innerHTML = `
-      <div class="page-head"><h1>${t("Build these shapes in free tools")}</h1><p>${t("Small recipes for the building blocks most shapes are made of, in six free tools. Each pattern card lists the recipes that build it. Badges say whether a recipe was run in the real tool or checked against its documentation.")}</p></div>
+      <div class="page-head"><h1>${t("Build these shapes in free tools")}</h1><p>${t("A pattern is a shape: how a story is arranged. A recipe is a technique: one small mechanism you write in a tool, such as offering a choice, returning to a hub or checking a flag. Most patterns combine two to four recipes, so {r} recipes are enough to build all {p} patterns. Each recipe lists the patterns it helps build, and each pattern card lists its recipes.", { r: R.recipes.length, p: S.db.patterns.length })}</p><p>${t("Badges say whether a recipe was run in the real tool or checked against its documentation.")}</p></div>
       <div class="section-gap">
         <div role="tablist" class="tabs" id="tooltabs" aria-label="${esc(t("Tool"))}">${R.tools.map(x => `<button role="tab" data-tool="${esc(x.id)}">${esc(x.name)}</button>`).join("")}</div>
         <p id="toolnote" class="muted"></p>
         <div class="panel-grid" id="recipes"></div>
       </div>`;
     $("#tooltabs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; tool = b.dataset.tool; store.set("tool", tool); draw(); });
+    $("#recipes").addEventListener("click", e => {
+      const more = e.target.closest("[data-more]");
+      if (more) {
+        const pills = $$(".pill", more.parentElement);
+        const open = more.dataset.open !== "1";
+        pills.forEach((p, i) => { if (i >= 12) p.hidden = !open; });
+        more.dataset.open = open ? "1" : "";
+        more.textContent = open ? t("Show fewer") : t("Show all {n}", { n: pills.length });
+      }
+    });
     $("#recipes").addEventListener("click", e => { const b = e.target.closest("[data-copy]"); if (!b) return; const r = R.recipes.find(x => x.id === b.dataset.copy); copyText(r.code[tool], b); });
     draw();
     if (rid) { const el = $("#recipe-" + CSS.escape(rid)); if (el) { el.scrollIntoView({ block: "start" }); el.style.borderColor = "var(--ink)"; } }
