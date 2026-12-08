@@ -363,3 +363,4 @@ footer.site .wrap { display: grid; gap: 10px; }
 .idea-index ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
 .growth, .open-qs { font-size: 16px; }
 .ipanel, .imap-wrap { scroll-margin-top: calc(var(--topbar-h, 60px) + 12px); }
+.why-intro { font-size: 20px; color: var(--muted); max-width: 70ch; }

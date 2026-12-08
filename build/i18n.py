@@ -40,7 +40,7 @@ def home_part():
     out = {"hero": dict(H["hero"])}
     for sec in ("why", "path", "what"):
         if sec in H:
-            out[sec] = {"title": H[sec]["title"]}
+            out[sec] = {k: H[sec][k] for k in ("title", "intro") if H[sec].get(k)}
     for it in H["why"]["items"]:
         out["why-" + it["id"]] = {"title": it["title"], "text": it["text"]}
     for it in H["what"]["items"]:

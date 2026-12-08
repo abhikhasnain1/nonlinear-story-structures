@@ -293,7 +293,7 @@
         ${row(picks.slice(0, half), false)}${row(picks.slice(half), true)}
         <button class="icon-btn gallery-pause" id="gallery-pause" type="button" aria-pressed="false" aria-label="${esc(t("Pause"))}" title="${esc(t("Pause"))}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
       </section>
-      <section class="block"><h2>${esc(h("why", "title", H.why.title))}</h2>
+      <section class="block"><h2>${esc(h("why", "title", H.why.title))}</h2>${H.why.intro ? `<p class="why-intro">${esc(h("why", "intro", H.why.intro))}</p>` : ""}
         <div class="why-grid">${H.why.items.map(it => `<article class="panel"><h3>${esc(h("why-" + it.id, "title", it.title))}</h3><p>${esc(h("why-" + it.id, "text", it.text))}</p></article>`).join("")}</div></section>
       <section class="block"><h2>${esc(h("what", "title", H.what.title))}</h2>
         <div class="what-grid">${H.what.items.map(it => `<a class="panel link-panel" href="${esc(it.href)}"><h3>${esc(h("what-" + it.id, "title", it.title))}</h3><p>${esc(h("what-" + it.id, "text", it.text))}</p></a>`).join("")}</div></section>
