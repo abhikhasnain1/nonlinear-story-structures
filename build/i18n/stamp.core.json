@@ -1434,11 +1434,6 @@
   "Writers who are new to interactive fiction, or who come from outside the Euro-American game and hypertext traditions, often do not know how many ways there are to arrange a story that branches, loops or responds to the reader.",
   "The names for these shapes are scattered across blog posts, conference talks, academic papers and fan wikis, often in English and often assuming a lot of background. This guide gathers them in one place, explains each in plain words, and shows what each costs to write and how to build it in free tools."
  ],
- "about/method/title": "How it was made",
- "about/method/paragraphs": [
-  "The first version was researched in December 2026 from published essays, talks, papers, developer writing and game documentation, with the help of an AI research assistant (Claude). Every pattern lists the sources that name it, and carries an evidence level so you can see how sure we are.",
-  "Diagrams are simplified drawings of each shape, not maps of the example works. Sample stories are short new stories written to show each shape; they are not taken from the works named."
- ],
  "about/evidence/title": "Evidence levels",
  "about/evidence/paragraphs": [
   "Sourced: a cited writer, designer or researcher names and describes the shape. Partly sourced: described from nearby sources, a single game's documentation or fan analysis. Unverified: a recognisable shape that no published source found so far names; the description is our own, and we keep it because it is useful and because a source may yet be found."

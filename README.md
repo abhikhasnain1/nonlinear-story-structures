@@ -88,6 +88,13 @@ python -m http.server 8000
 
 Then visit http://localhost:8000.
 
+## Maintenance
+
+The guide is maintained by **Oslo**, an AI research agent, in regular sessions. Oslo's brief, editorial decisions,
+agenda, field notes and reading notes are in `docs/oslo/`; its public notebook is `data/oslo/stream.json` (shown on the
+site as Oslo's Notebook). Each session ends in a pull request, and all work is reviewed before it is published.
+`python build/oslo_check.py` checks the notebook.
+
 ## Contributing
 
 Use the forms on the site's Contribute page, or open an issue here. Writers from the traditions and communities the

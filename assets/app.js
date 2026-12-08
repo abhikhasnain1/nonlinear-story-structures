@@ -567,7 +567,7 @@
   const KIND_COLOR = { book: "var(--k-book)", paper: "var(--k-paper)", talk: "var(--k-talk)", podcast: "var(--k-podcast)", essay: "var(--k-essay)", article: "var(--k-article)", docs: "var(--k-docs)", wiki: "var(--k-wiki)", archive: "var(--k-archive)", community: "var(--k-community)", tool: "var(--k-tool)", work: "var(--k-work)" };
   const REGION_NAMES = { global: "Global", "north-america": "North America", europe: "Europe", "east-asia": "East Asia", "south-asia": "South Asia", "southeast-asia": "Southeast Asia", "middle-east-north-africa": "Middle East and North Africa", "sub-saharan-africa": "Sub-Saharan Africa", "latin-america": "Latin America", oceania: "Oceania" };
   const readState = { off: new Set(), areas: new Set(), access: "", level: "", prominence: "", language: "", region: "", q: "", selected: "" };
-  function viewReading() {
+  function viewReading(openId) {
     const R = (S.reading && S.reading.sources) || [];
     const T = S.readingTax;
     if (!T || !Array.isArray(R)) { $("#view").innerHTML = `<p class="empty">${t("This page is being written.")}</p>`; return; }
@@ -752,7 +752,46 @@
     $("#rq").value = readState.q;
     $("#rq").addEventListener("input", e => { readState.q = e.target.value.trim().toLowerCase(); draw(); });
     drawKinds(); draw();
+    if (openId && R.some(r => r.id === openId)) showDetail(openId);
     window.addEventListener("resize", () => { if (location.hash.startsWith("#/reading")) drawMap(R.filter(shown)); });
+  }
+
+  /* ---------- Oslo's Notebook ---------- */
+  const NOTE_TYPES = [["read", "Read"], ["noticed", "Noticed"], ["connected", "Connected"], ["corrected", "Corrected"], ["saved", "Saved"], ["question", "Question"], ["plan", "Plan"]];
+  const noteFilter = new Set();
+  function viewNotebook() {
+    const N = (S.stream || []).slice().reverse();
+    const T = S.readingTax;
+    const linkOf = l => {
+      if (l.kind === "pattern" && pById(l.id)) return [`#/pattern/${l.id}`, patName(pById(l.id))];
+      if (l.kind === "work") { const w = S.works.find(x => x.id === l.id); if (w) return [`#/works/${l.id}`, w.title]; }
+      if (l.kind === "glossary" && gById(l.id)) return [`#/glossary/${l.id}`, tc("glossary", l.id, "term", gById(l.id).term)];
+      if (l.kind === "tradition") { const tr = [...((S.traditions || {}).items || []), ...((S.traditions || {}).scenes || [])].find(x => x.id === l.id); if (tr) return [`#/traditions/${l.id}`, tr.name || tr.language]; }
+      if (l.kind === "source") { const r = ((S.reading || {}).sources || []).find(x => x.id === l.id); if (r) return [`#/reading/${l.id}`, r.title]; }
+      return null;
+    };
+    const fmtDate = d => { try { return new Date(d + "T00:00:00").toLocaleDateString(S.lang === "zh-Hans" ? "zh-CN" : S.lang, { year: "numeric", month: "long", day: "numeric" }); } catch (e) { return d; } };
+    $("#view").innerHTML = `
+      <div class="page-head"><h1>${t("Oslo's Notebook")}</h1>
+        <p>${t("Short notes from Oslo, the AI research agent that maintains this guide: what it reads, notices, connects and corrects as it works. All of this work is reviewed before it is published.")}</p>
+        <p><a href="https://github.com/${esc(S.config.repo)}/tree/main/docs/oslo" target="_blank" rel="noopener">${t("Oslo's field notes and reading notes")}</a></p>
+        <div class="row" id="ntypes" role="group" aria-label="${esc(t("Kinds of note"))}"></div></div>
+      <div id="notes"></div>`;
+    const draw = () => {
+      $("#ntypes").innerHTML = NOTE_TYPES.filter(([k]) => N.some(e => e.type === k)).map(([k, l]) => `<button class="chip" data-type="${k}" aria-pressed="${!noteFilter.size || noteFilter.has(k)}">${t(l)}<span class="n">${N.filter(e => e.type === k).length}</span></button>`).join("");
+      const rows = N.filter(e => !noteFilter.size || noteFilter.has(e.type));
+      if (!N.length) { $("#notes").innerHTML = `<p class="empty">${t("Oslo's first notes will appear here after its first session.")}</p>`; return; }
+      let html = "", last = "";
+      rows.forEach(e => {
+        if (e.date !== last) { html += `${last ? "</div></section>" : ""}<section class="section-gap note-day"><h2>${esc(fmtDate(e.date))}</h2><div class="notes">`; last = e.date; }
+        const label = (NOTE_TYPES.find(([k]) => k === e.type) || [e.type, e.type])[1];
+        const links = (e.links || []).map(linkOf).filter(Boolean);
+        html += `<article class="note note-${esc(e.type)}"><span class="note-type">${t(label)}</span><div class="note-body"><p>${esc(e.text)}</p>${links.length ? `<div class="pills">${links.map(([h, n]) => pill(h, n)).join("")}</div>` : ""}</div>${e.confidence && e.confidence !== "high" ? `<span class="label">${t(e.confidence === "low" ? "Not sure yet" : "Fairly sure")}</span>` : ""}</article>`;
+      });
+      $("#notes").innerHTML = (html ? html + "</div></section>" : "") || `<p class="empty">${t("No notes of this kind yet.")}</p>`;
+    };
+    $("#ntypes").addEventListener("click", ev => { const b = ev.target.closest("[data-type]"); if (!b) return; const k = b.dataset.type; if (noteFilter.has(k)) noteFilter.delete(k); else noteFilter.add(k); draw(); });
+    draw();
   }
 
   /* ---------- Compare ---------- */
@@ -847,7 +886,8 @@
       case "build": viewBuild(a); setNav("build"); break;
       case "traditions": viewTraditions(a); setNav("traditions"); break;
       case "glossary": viewGlossary(a); setNav("glossary"); break;
-      case "reading": viewReading(); setNav("reading"); break;
+      case "reading": viewReading(a); setNav("reading"); break;
+      case "notebook": viewNotebook(); setNav("notebook"); break;
       case "compare": viewCompare(a, b); setNav("patterns"); break;
       case "contribute": viewContribute(); setNav("contribute"); break;
       case "about": viewAbout(); setNav("about"); break;
@@ -860,7 +900,7 @@
   }
 
   /* ---------- shell ---------- */
-  const NAV = [["start", "#/start", "Start here"], ["patterns", "#/patterns", "Patterns"], ["choose", "#/choose", "Choose"], ["works", "#/works", "Real works"], ["build", "#/build", "Build it"], ["traditions", "#/traditions", "Traditions"], ["glossary", "#/glossary", "Glossary"], ["reading", "#/reading", "Reading"], ["contribute", "#/contribute", "Contribute"], ["about", "#/about", "About"]];
+  const NAV = [["start", "#/start", "Start here"], ["patterns", "#/patterns", "Patterns"], ["choose", "#/choose", "Choose"], ["works", "#/works", "Real works"], ["build", "#/build", "Build it"], ["traditions", "#/traditions", "Traditions"], ["glossary", "#/glossary", "Glossary"], ["reading", "#/reading", "Reading"], ["notebook", "#/notebook", "Notebook"], ["contribute", "#/contribute", "Contribute"], ["about", "#/about", "About"]];
   function shell() {
     const langs = S.config.languages || [{ code: "en", name: "English" }];
     const L = langs.find(l => l.code === S.lang) || langs[0];
@@ -935,12 +975,12 @@
   }
 
   async function boot() {
-    const [db, glossary, primer, works, recipes, reading, traditions, config, credits, home, readingTax] = await Promise.all([
+    const [db, glossary, primer, works, recipes, reading, traditions, config, credits, home, readingTax, stream] = await Promise.all([
       getJSON("patterns.json", null), getJSON("data/glossary.json", []), getJSON("data/primer.json", null), getJSON("data/works.json", []),
-      getJSON("data/recipes.json", null), getJSON("data/reading.json", null), getJSON("data/traditions.json", null), getJSON("data/config.json", {}), getJSON("data/credits.json", []), getJSON("data/home.json", null), getJSON("data/reading_taxonomy.json", null)
+      getJSON("data/recipes.json", null), getJSON("data/reading.json", null), getJSON("data/traditions.json", null), getJSON("data/config.json", {}), getJSON("data/credits.json", []), getJSON("data/home.json", null), getJSON("data/reading_taxonomy.json", null), getJSON("data/oslo/stream.json", [])
     ]);
     if (!db) { $("#view").innerHTML = `<p class="empty">The pattern database could not be loaded. Try reloading the page.</p>`; return; }
-    Object.assign(S, { db, glossary, primer, works, recipes, reading, traditions, config, credits, home, readingTax });
+    Object.assign(S, { db, glossary, primer, works, recipes, reading, traditions, config, credits, home, readingTax, stream });
     S.termIndex = buildTermIndex();
     const saved = store.get("lang"), langs = (config.languages || []).map(l => l.code);
     const browser = (navigator.language || "en").toLowerCase();

@@ -1153,6 +1153,34 @@
       "url": "https://en.wikipedia.org/wiki/Chain_novel"
     },
     {
+      "id": "blacktabby2021",
+      "author": "Tony Howard-Arias (Black Tabby Games)",
+      "title": "Thinking about game balance as part of narrative design",
+      "year": 2021,
+      "url": "https://blacktabbygames.medium.com/why-you-should-care-about-balance-in-your-narrative-game-dcb7cbaa36fb"
+    },
+    {
+      "id": "blacktabby2026",
+      "author": "Tony Howard-Arias (Black Tabby Games)",
+      "title": "On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+      "year": 2026,
+      "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
+    },
+    {
+      "id": "blacktabby-hardcore",
+      "author": "Black Tabby Games",
+      "title": "Hardcore Mode is Here! (Scarlet Hollow Steam announcement)",
+      "year": 2023,
+      "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/6385581887750196165"
+    },
+    {
+      "id": "blacktabby-relationships",
+      "author": "Tony Howard-Arias (Black Tabby Games)",
+      "title": "Creating a dynamic relationship system in Scarlet Hollow",
+      "year": null,
+      "url": "https://blacktabbygames.medium.com/creating-a-dynamic-relationship-system-in-scarlet-hollow-eb175aa899a8"
+    },
+    {
       "id": "bush1945",
       "author": "Vannevar Bush",
       "title": "As We May Think",
@@ -1207,34 +1235,6 @@
       "title": "Transverse Gallery: concepts",
       "year": null,
       "url": "https://jeremydouglass.github.io/transverse-gallery/concepts.html"
-    },
-    {
-      "id": "blacktabby2021",
-      "author": "Tony Howard-Arias (Black Tabby Games)",
-      "title": "Thinking about game balance as part of narrative design",
-      "year": 2021,
-      "url": "https://blacktabbygames.medium.com/why-you-should-care-about-balance-in-your-narrative-game-dcb7cbaa36fb"
-    },
-    {
-      "id": "blacktabby2026",
-      "author": "Tony Howard-Arias (Black Tabby Games)",
-      "title": "On Writing Scarlet Hollow, Episodes 4 and 5 edition",
-      "year": 2026,
-      "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca"
-    },
-    {
-      "id": "blacktabby-hardcore",
-      "author": "Black Tabby Games",
-      "title": "Hardcore Mode is Here! (Scarlet Hollow Steam announcement)",
-      "year": 2023,
-      "url": "https://steamcommunity.com/ogg/1609230/announcements/detail/6385581887750196165"
-    },
-    {
-      "id": "blacktabby-relationships",
-      "author": "Tony Howard-Arias (Black Tabby Games)",
-      "title": "Creating a dynamic relationship system in Scarlet Hollow",
-      "year": null,
-      "url": "https://blacktabbygames.medium.com/creating-a-dynamic-relationship-system-in-scarlet-hollow-eb175aa899a8"
     }
   ],
   "patterns": [

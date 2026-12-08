@@ -48,7 +48,8 @@ def main():
     regions = set(tax["regions"])
     problems, dropped = [], []
 
-    files = [os.path.join(SRC, "existing_classified.json")] + sorted(glob.glob(os.path.join(SRC, "area_*.json")))
+    files = ([os.path.join(SRC, "existing_classified.json")] + sorted(glob.glob(os.path.join(SRC, "area_*.json")))
+             + sorted(glob.glob(os.path.join(SRC, "oslo_*.json"))))
     by_url, by_title, out, ids = {}, {}, [], set()
     merged = 0
     for path in files:
@@ -102,6 +103,15 @@ def main():
     if missing:
         problems.append(f"sources cited by patterns but missing from the reading list: {missing}")
 
+    # how deeply Oslo has read each source: read (in full, with reading notes), skimmed, or exists (confirmed only)
+    depth = load(os.path.join(SRC, "depth.json"), {})
+    for r in out:
+        r["depth"] = depth.get(r["id"], r.get("depth") or "exists")
+        if r["depth"] not in ("read", "skimmed", "exists"):
+            problems.append(f"{r['id']}: depth {r['depth']}")
+    for k in depth:
+        if k not in ids:
+            problems.append(f"depth.json names unknown source {k}")
     out.sort(key=lambda r: (RANK.get(r["prominence"], 2), -(r.get("year") or 0), r["title"].lower()))
     print(f"{len(out)} sources ({merged} duplicates merged, {len(dropped)} dropped for bad values)")
     for d in dropped[:30]:

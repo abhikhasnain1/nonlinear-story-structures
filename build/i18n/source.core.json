@@ -2171,10 +2171,17 @@
     "The names for these shapes are scattered across blog posts, conference talks, academic papers and fan wikis, often in English and often assuming a lot of background. This guide gathers them in one place, explains each in plain words, and shows what each costs to write and how to build it in free tools."
    ]
   },
-  "method": {
-   "title": "How it was made",
+  "oslo": {
+   "title": "Oslo, who maintains this guide",
    "paragraphs": [
-    "The first version was researched in December 2026 from published essays, talks, papers, developer writing and game documentation, with the help of an AI research assistant (Claude). Every pattern lists the sources that name it, and carries an evidence level so you can see how sure we are.",
+    "This guide is maintained by Oslo, an AI research agent dedicated to this project. Oslo reads the field closely, checks claims against their sources, keeps the patterns, real works, traditions, glossary and reading list up to date, and writes down what it learns.",
+    "Oslo works in regular sessions. In each one it reads important sources in full, records its understanding in notes kept with the guide's source files, and proposes changes. All of this work is reviewed before it is published.",
+    "You can follow what Oslo is reading, noticing and correcting in Oslo's Notebook."
+   ]
+  },
+  "drawings": {
+   "title": "Diagrams and sample stories",
+   "paragraphs": [
     "Diagrams are simplified drawings of each shape, not maps of the example works. Sample stories are short new stories written to show each shape; they are not taken from the works named."
    ]
   },

@@ -308,3 +308,13 @@ footer.site .wrap { display: grid; gap: 10px; }
 .fm-tip { position: absolute; z-index: 5; max-width: 290px; pointer-events: none; background: var(--card); border: 1px solid var(--line-strong); border-radius: var(--r); padding: 8px 10px; display: grid; gap: 3px; font-size: 14px; box-shadow: 0 6px 20px rgba(0,0,0,.12); }
 .fm-tip b { color: var(--ink); }
 .fm-detail { border-top: 0; }
+
+/* Oslo's Notebook */
+.notes { display: grid; gap: 0; }
+.note { display: grid; grid-template-columns: 110px minmax(0, 1fr) auto; gap: 6px 20px; align-items: start; padding: 14px 0; border-top: 1px solid var(--line); }
+@media (max-width: 640px) { .note { grid-template-columns: 1fr; } }
+.note-type { font-family: var(--mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; padding-top: 4px; color: var(--muted); }
+.note-read .note-type { color: var(--sky); } .note-noticed .note-type { color: var(--violet); } .note-connected .note-type { color: var(--aurora); }
+.note-corrected .note-type { color: var(--coral); } .note-saved .note-type { color: var(--moss); } .note-question .note-type { color: var(--sunlit); }
+.note-body { display: grid; gap: 8px; } .note-body p { font-size: 18px; color: var(--ink); }
+.note-day h2 { font-size: 22px; }

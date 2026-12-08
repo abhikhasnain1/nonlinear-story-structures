@@ -2159,13 +2159,6 @@
     "Los nombres de estas formas están dispersos en blogs, charlas de congresos, artículos académicos y wikis de aficionados. A menudo están en inglés y suponen muchos conocimientos previos. Esta guía los reúne en un solo lugar, explica cada uno con palabras sencillas y muestra cuánto cuesta escribirlo y cómo construirlo en herramientas gratuitas."
    ]
   },
-  "method": {
-   "title": "Cómo se hizo",
-   "paragraphs": [
-    "La primera versión se investigó en diciembre de 2026 a partir de ensayos, charlas, artículos académicos, textos de desarrolladores y documentación de juegos publicados, con la ayuda de un asistente de investigación de IA (Claude). Cada patrón indica las fuentes que lo nombran y tiene un nivel de evidencia para que veas qué tan seguros estamos.",
-    "Los diagramas son dibujos simplificados de cada forma, no mapas de las obras de ejemplo. Las historias de ejemplo son historias breves y nuevas, escritas para mostrar cada forma; no se tomaron de las obras citadas."
-   ]
-  },
   "evidence": {
    "title": "Niveles de evidencia",
    "paragraphs": [
