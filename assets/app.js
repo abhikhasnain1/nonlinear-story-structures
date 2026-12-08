@@ -295,7 +295,7 @@
       </section>
       <section class="block"><h2>${esc(h("why", "title", H.why.title))}</h2>${H.why.intro ? `<p class="why-intro">${esc(h("why", "intro", H.why.intro))}</p>` : ""}
         <div class="why-grid">${H.why.items.map(it => `<article class="panel"><h3>${esc(h("why-" + it.id, "title", it.title))}</h3><p>${esc(h("why-" + it.id, "text", it.text))}</p></article>`).join("")}</div></section>
-      <section class="block"><h2>${esc(h("what", "title", H.what.title))}</h2>
+      <section class="block"><h2>${esc(h("what", "title", H.what.title))}</h2>${H.what.intro ? `<p class="why-intro">${esc(h("what", "intro", H.what.intro))}</p>` : ""}
         <div class="what-grid">${H.what.items.map(it => `<a class="panel link-panel" href="${esc(it.href)}"><h3>${esc(h("what-" + it.id, "title", it.title))}</h3><p>${esc(h("what-" + it.id, "text", it.text))}</p></a>`).join("")}</div></section>
       <section class="block home-help"><div class="prose"><h2>${esc(h("help", "title", H.help.title))}</h2><p>${esc(h("help", "text", H.help.text))}</p></div>
         <div class="cta-row"><a class="btn" href="#/start">${esc(h("hero", "cta", H.hero.cta))} →</a><a class="btn ghost" href="#/contribute">${esc(h("help", "cta", H.help.cta))}</a></div></section>`;

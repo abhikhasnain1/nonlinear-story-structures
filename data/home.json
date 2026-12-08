@@ -7,27 +7,27 @@
   },
   "why": {
     "title": "Why this guide is needed",
-    "intro": "Writing about interactive story structure tends to share four problems:",
+    "intro": "Most existing guides, talks, papers and posts on how to structure interactive stories:",
     "items": [
       {
         "id": "scattered",
-        "title": "Scattered knowledge",
-        "text": "What the field has learned, its many bodies of knowledge and its conventions are scattered across different media and forms."
+        "title": "Are scattered",
+        "text": "What the field has learned, its many bodies of knowledge and its conventions are spread across different media and forms, written years apart and rarely linked."
       },
       {
         "id": "insider",
-        "title": "Presumes an insider",
-        "text": "Much of that writing assumes the reader already shares a native understanding of interactive fiction: its forms, and the ways it is written and managed. That becomes a barrier for new authors who do not share that culture, because of where they live, how they grew up, or any other reason."
+        "title": "Presume an insider",
+        "text": "They assume the reader already shares a native understanding of interactive fiction: its forms, and the ways it is written and managed. That becomes a barrier for new authors who do not share that culture, because of where they live, how they grew up, or any other reason."
       },
       {
         "id": "practical",
-        "title": "Exposes practicalities and complexities",
-        "text": "This guide shows the practical side of writing nonlinear, branching interactive stories directly: as collections of patterns, modules and combinations, each designed to serve a specific purpose or solve a specific problem. It looks at each shape through many lenses and along many axes, so you can see what it means for you as an author, designer or creator."
+        "title": "Hide the practicalities",
+        "text": "They often stay abstract, or speak to people who already build these stories. A new author rarely sees the practicalities and complexities: what the pieces are, what each one is for, and how they combine."
       },
       {
         "id": "narrow",
-        "title": "Skewed towards Euro‑American narratives",
-        "text": "The field largely carries a Euro-American, hegemonic narrative. It does not do its due diligence in acknowledging or making room for structures and patterns from across the world, and from non-dominant cultures, places and communities."
+        "title": "Are skewed towards Euro‑American narratives",
+        "text": "They largely carry a Euro-American, hegemonic narrative. They do not do their due diligence in acknowledging or making room for structures and patterns from across the world, and from non-dominant cultures, places and communities."
       }
     ]
   },
@@ -94,7 +94,8 @@
         "title": "Oslo's Notebook",
         "text": "Short notes from the guide's research agent on what it reads, notices, connects and corrects as it works."
       }
-    ]
+    ],
+    "intro": "This guide shows the practical side of writing nonlinear, branching interactive stories directly: as collections of patterns, modules and combinations, each designed to serve a specific purpose or solve a specific problem. It looks at each shape through many lenses and along many axes, so you can see what it means for you as an author, designer or creator."
   },
   "help": {
     "title": "Help build it",
