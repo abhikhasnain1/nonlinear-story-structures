@@ -1,0 +1,3168 @@
+[
+ {
+  "id": "twine-cookbook",
+  "title": "Twine Cookbook",
+  "authors": [
+   "Twine Cookbook contributors"
+  ],
+  "year": null,
+  "url": "https://twinery.org/cookbook/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "learning",
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Short worked examples for common tasks in each Twine story format, such as inventories, timed text and saving.",
+  "verified": "fetched"
+ },
+ {
+  "id": "twine-reference",
+  "title": "Twine Reference",
+  "authors": [
+   "Interactive Fiction Technology Foundation"
+  ],
+  "year": null,
+  "url": "https://twinery.org/reference/en/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "learning",
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The official guide to Twine 2: passages, links, story formats and publishing, with basic concepts for first-time users.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ink-web-tutorial",
+  "title": "Writing web-based interactive fiction with ink",
+  "authors": [
+   "inkle"
+  ],
+  "year": null,
+  "url": "https://www.inklestudios.com/ink/web-tutorial/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "learning",
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "A step-by-step tutorial that takes a beginner from an empty Inky file to a branching web story.",
+  "verified": "fetched"
+ },
+ {
+  "id": "renpy-quickstart",
+  "title": "Ren'Py Quickstart",
+  "authors": [
+   "Tom Rothamel",
+   "Ren'Py contributors"
+  ],
+  "year": null,
+  "url": "https://www.renpy.org/doc/html/quickstart.html",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "learning",
+   "visual-novels",
+   "tools"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The standard first tutorial for making a visual novel in Ren'Py, including menus and simple branching.",
+  "verified": "fetched"
+ },
+ {
+  "id": "choicescript-intro",
+  "title": "Introduction to ChoiceScript",
+  "authors": [
+   "Choice of Games"
+  ],
+  "year": null,
+  "url": "https://www.choiceofgames.com/make-your-own-games/choicescript-intro/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "learning",
+   "choice-if",
+   "tools"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "How to write a first multiple-choice game in ChoiceScript, with choices, variables and scenes.",
+  "verified": "fetched"
+ },
+ {
+  "id": "cog-blog",
+  "title": "Choice of Games blog",
+  "authors": [
+   "Choice of Games"
+  ],
+  "year": null,
+  "url": "https://www.choiceofgames.com/blog/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "learning",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Posts from a long-running publisher of choice-based novels, including craft advice on choices, stats and structure.",
+  "verified": "fetched"
+ },
+ {
+  "id": "dm4",
+  "title": "The Inform Designer's Manual, 4th edition",
+  "authors": [
+   "Graham Nelson"
+  ],
+  "year": 2001,
+  "url": "https://www.inform-fiction.org/manual/html/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "learning",
+   "parser-if",
+   "tools"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "The manual for Inform 6; besides the language, it has a large section on the craft and history of adventure design.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifwiki-tutorials",
+  "title": "IFWiki: Tutorials category",
+  "authors": [
+   "IFWiki contributors"
+  ],
+  "year": null,
+  "url": "https://www.ifwiki.org/Category:Tutorials",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "community-wiki",
+  "areas": [
+   "learning",
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An index of tutorials for many interactive fiction systems, collected by the community.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifwiki-raif",
+  "title": "Past raif topics",
+  "authors": [
+   "IFWiki contributors"
+  ],
+  "year": null,
+  "url": "https://www.ifwiki.org/Past_raif_topics",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "community-wiki",
+  "areas": [
+   "learning",
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A topic-sorted index of craft debates from the rec.arts.int-fiction newsgroup, where much early IF theory was worked out.",
+  "verified": "fetched"
+ },
+ {
+  "id": "dan-cox-youtube",
+  "title": "Dan Cox (YouTube channel)",
+  "authors": [
+   "Dan Cox"
+  ],
+  "year": null,
+  "url": "https://www.youtube.com/@DanCox",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "youtube",
+  "areas": [
+   "learning",
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Video tutorials on Twine and its story formats by a Twine documentation contributor.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ford2016-twine",
+  "title": "Writing Interactive Fiction with Twine",
+  "authors": [
+   "Melissa Ford"
+  ],
+  "year": 2016,
+  "url": "https://openlibrary.org/works/OL20903717W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "choice-if",
+   "tools"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A full beginner's book on planning, writing and coding branching stories in Twine.",
+  "verified": "search"
+ },
+ {
+  "id": "bateman2007-gamewriting",
+  "title": "Game Writing: Narrative Skills for Videogames",
+  "authors": [
+   "Chris Bateman (editor)"
+  ],
+  "year": 2007,
+  "url": "https://openlibrary.org/works/OL18492745W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "learning",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Chapters by working game writers on structure, dialogue, non-linearity and the writer's place in a team.",
+  "verified": "search"
+ },
+ {
+  "id": "nicklin2022-writingforgames",
+  "title": "Writing for Games: Theory and Practice",
+  "authors": [
+   "Hannah Nicklin"
+  ],
+  "year": 2022,
+  "url": "https://openlibrary.org/works/OL26771177W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "game-narrative",
+   "narrative-theory"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "A writer and designer's guide to game narrative, drawing on theatre, story theory and interviews with practitioners.",
+  "verified": "search"
+ },
+ {
+  "id": "sheldon2004-character",
+  "title": "Character Development and Storytelling for Games",
+  "authors": [
+   "Lee Sheldon"
+  ],
+  "year": 2004,
+  "url": "https://openlibrary.org/works/OL8946664W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A widely assigned textbook on characters, dialogue and story structure in games; a second edition came out in 2013.",
+  "verified": "search"
+ },
+ {
+  "id": "lebowitz2011-storytelling",
+  "title": "Interactive Storytelling for Video Games",
+  "authors": [
+   "Josiah Lebowitz",
+   "Chris Klug"
+  ],
+  "year": 2011,
+  "url": "https://openlibrary.org/works/OL16506225W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "game-narrative",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america",
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "A guide that sorts game stories by how much the player shapes them, with case studies from Western games and Japanese visual novels.",
+  "verified": "search"
+ },
+ {
+  "id": "heussner2015-toolbox",
+  "title": "The Game Narrative Toolbox",
+  "authors": [
+   "Tobias Heussner",
+   "Toiya Kristen Finley",
+   "Jennifer Brandes Hepler",
+   "Ann Lemay"
+  ],
+  "year": 2015,
+  "url": "https://openlibrary.org/works/OL19999797W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america",
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "A practical course in game narrative with exercises on pitching, branching, dialogue and studio work.",
+  "verified": "search"
+ },
+ {
+  "id": "heussner2019-advanced",
+  "title": "The Advanced Game Narrative Toolbox",
+  "authors": [
+   "Tobias Heussner (editor)"
+  ],
+  "year": 2019,
+  "url": "https://openlibrary.org/works/OL25221608W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "learning",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A follow-up collection of chapters by practitioners on more specialised narrative design topics.",
+  "verified": "search"
+ },
+ {
+  "id": "skolnick2014-storytelling",
+  "title": "Video Game Storytelling: What Every Developer Needs to Know about Narrative Techniques",
+  "authors": [
+   "Evan Skolnick"
+  ],
+  "year": 2014,
+  "url": "https://openlibrary.org/works/OL19999789W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A plain introduction to story basics and how they meet game development, for writers and the rest of the team.",
+  "verified": "search"
+ },
+ {
+  "id": "despain2009-genres",
+  "title": "Writing for Video Game Genres: From FPS to RPG",
+  "authors": [
+   "Wendy Despain (editor)"
+  ],
+  "year": 2009,
+  "url": "https://openlibrary.org/works/OL18604423W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "learning",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "IGDA writers explain how story work differs across game genres.",
+  "verified": "search"
+ },
+ {
+  "id": "despain2008-techniques",
+  "title": "Professional Techniques for Video Game Writing",
+  "authors": [
+   "Wendy Despain (editor)"
+  ],
+  "year": 2008,
+  "url": "https://openlibrary.org/works/OL18638068W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "learning",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Chapters on the working practice of game writing, from scripts to non-linear structure; a second edition came out in 2020.",
+  "verified": "search"
+ },
+ {
+  "id": "glassner2004-storytelling",
+  "title": "Interactive Storytelling: Techniques for 21st Century Fiction",
+  "authors": [
+   "Andrew Glassner"
+  ],
+  "year": 2004,
+  "url": "https://openlibrary.org/works/OL8896422W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "narrative-theory",
+   "interactive-drama"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "An early book-length survey of story theory and the problems of making stories interactive.",
+  "verified": "search"
+ },
+ {
+  "id": "dille2007-ultimate",
+  "title": "The Ultimate Guide to Video Game Writing and Design",
+  "authors": [
+   "Flint Dille",
+   "John Zuur Platten"
+  ],
+  "year": 2007,
+  "url": "https://openlibrary.org/works/OL16944141W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "An introduction to writing for games by two screenwriters, including design documents and story structure.",
+  "verified": "search"
+ },
+ {
+  "id": "mcrae2018-indies",
+  "title": "Narrative Design for Indies: Getting Started",
+  "authors": [
+   "Edwin McRae"
+  ],
+  "year": 2018,
+  "url": "https://openlibrary.org/works/OL20598173W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "oceania"
+  ],
+  "prominence": "useful",
+  "about": "A short self-published primer on narrative design for small teams, by a New Zealand narrative designer.",
+  "verified": "search"
+ },
+ {
+  "id": "reed2010-inform7",
+  "title": "Creating Interactive Fiction with Inform 7",
+  "authors": [
+   "Aaron A. Reed"
+  ],
+  "year": 2010,
+  "url": "https://openlibrary.org/works/OL16944065W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "parser-if",
+   "tools"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A complete course that builds one parser game in Inform 7 while teaching design and writing.",
+  "verified": "search"
+ },
+ {
+  "id": "nelson1995-craft",
+  "title": "The Craft of Adventure",
+  "authors": [
+   "Graham Nelson"
+  ],
+  "year": 1995,
+  "url": "https://www.ifarchive.org/if-archive/info/Craft.Of.Adventure.txt",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "parser-if",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "landmark",
+  "about": "A classic short treatise on designing text adventures: puzzles, fairness to the player and a short history of the form.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifreader2011",
+  "title": "IF Theory Reader",
+  "authors": [
+   "Kevin Jackson-Mead (editor)",
+   "J. Robinson Wheeler (editor)"
+  ],
+  "year": 2011,
+  "url": "https://ifarchive.org/if-archive/books/IFTheoryBook.pdf",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "learning",
+   "parser-if",
+   "narrative-theory",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "A free collection of key essays by IF authors and critics on craft, theory and the history of the form.",
+  "verified": "fetched"
+ },
+ {
+  "id": "anthropy2012-zinesters",
+  "title": "Rise of the Videogame Zinesters",
+  "authors": [
+   "Anna Anthropy"
+  ],
+  "year": 2012,
+  "url": "https://openlibrary.org/works/OL16299037W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "history-archives",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A manifesto for personal, small-scale games that pointed many new writers to tools like Twine.",
+  "verified": "search"
+ },
+ {
+  "id": "salter-moulthrop2021-twining",
+  "title": "Twining: Critical and Creative Approaches to Hypertext Narratives",
+  "authors": [
+   "Anastasia Salter",
+   "Stuart Moulthrop"
+  ],
+  "year": 2021,
+  "url": "https://openlibrary.org/works/OL24835390W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "textbook",
+  "areas": [
+   "learning",
+   "hypertext",
+   "history-archives",
+   "choice-if"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "An open-access book from Amherst College Press that pairs a history of hypertext fiction with hands-on Twine chapters.",
+  "verified": "search"
+ },
+ {
+  "id": "igda-game-writing-sig",
+  "title": "IGDA Game Writing Special Interest Group",
+  "authors": [
+   "International Game Developers Association"
+  ],
+  "year": null,
+  "url": "https://igda.org/sigs/game-writing/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "learning",
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The professional group for game writers, with events, resources and peer support.",
+  "verified": "fetched"
+ },
+ {
+  "id": "iftf",
+  "title": "Interactive Fiction Technology Foundation",
+  "authors": [
+   "Interactive Fiction Technology Foundation"
+  ],
+  "year": 2016,
+  "url": "https://iftechfoundation.org/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "learning",
+   "history-archives",
+   "tools"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The non-profit that runs IFComp, the IF Archive, IFDB and the Twine project.",
+  "verified": "fetched"
+ },
+ {
+  "id": "narrascope",
+  "title": "NarraScope",
+  "authors": [
+   "NarraScope organisers"
+  ],
+  "year": 2019,
+  "url": "https://narrascope.org/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "learning",
+   "choice-if",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A yearly conference on interactive narrative; many past talks are online.",
+  "verified": "fetched"
+ },
+ {
+  "id": "intfiction-forum",
+  "title": "Interactive Fiction Community Forum (intfiction.org)",
+  "authors": [
+   "Interactive Fiction Technology Foundation"
+  ],
+  "year": null,
+  "url": "https://intfiction.org/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "learning",
+   "history-archives",
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The main English-language forum for writing, playing and reviewing interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "cog-forum",
+  "title": "Choice of Games Forum",
+  "authors": [
+   "Choice of Games"
+  ],
+  "year": null,
+  "url": "https://forum.choiceofgames.com/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "learning",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A large forum where ChoiceScript writers share drafts, ask coding questions and discuss structure.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifcomp",
+  "title": "The Interactive Fiction Competition (IFComp)",
+  "authors": [
+   "Interactive Fiction Technology Foundation"
+  ],
+  "year": 1995,
+  "url": "https://ifcomp.org/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "competition",
+  "areas": [
+   "history-archives",
+   "learning",
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The yearly competition for short interactive fiction since 1995; its entries and reviews trace the field's history.",
+  "verified": "fetched"
+ },
+ {
+  "id": "planet-if",
+  "title": "Planet Interactive Fiction",
+  "authors": [
+   "Planet IF"
+  ],
+  "year": null,
+  "url": "https://planet-if.com/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "learning",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An aggregator of blogs about interactive fiction, for following current reviews and craft posts.",
+  "verified": "fetched"
+ },
+ {
+  "id": "fuwanovel-community",
+  "title": "Fuwanovel",
+  "authors": [
+   "Fuwanovel community"
+  ],
+  "year": null,
+  "url": "https://fuwanovel.moe/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "learning",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global",
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "An English-language visual novel fan community with forums, news and reviews.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wikicaad",
+  "title": "wikiCAAD",
+  "authors": [
+   "Club de Aventuras AD (CAAD)"
+  ],
+  "year": null,
+  "url": "http://wiki.caad.es/",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "community-wiki",
+  "areas": [
+   "history-archives",
+   "learning",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "es",
+  "regions": [
+   "europe",
+   "latin-america"
+  ],
+  "prominence": "key",
+  "about": "The wiki of the Spanish-language text adventure community, with works, authors, tools and history.",
+  "verified": "fetched"
+ },
+ {
+  "id": "caad-fanzine",
+  "title": "CAAD fanzine archive",
+  "authors": [
+   "Club de Aventuras AD"
+  ],
+  "year": null,
+  "url": "https://www.ifarchive.org/indexes/if-archive/magazines/CAAD/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "intermediate",
+  "language": "es",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Back issues of the Spanish adventure-game fanzine, kept on the IF Archive.",
+  "verified": "fetched"
+ },
+ {
+  "id": "fiction-interactive-fr",
+  "title": "Fiction-interactive.fr",
+  "authors": [
+   "Fiction-interactive.fr community"
+  ],
+  "year": null,
+  "url": "https://www.fiction-interactive.fr/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "learning",
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "fr",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The French-language interactive fiction community site, with news, games, tools and a forum.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifhub",
+  "title": "IFhub.club",
+  "authors": [
+   "IFhub community"
+  ],
+  "year": null,
+  "url": "https://ifhub.club/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "learning",
+   "history-archives",
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ru",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A Russian-language community site for interactive fiction, with news, reviews and competitions.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifwiki-instead",
+  "title": "INSTEAD (IFWiki entry)",
+  "authors": [
+   "IFWiki contributors"
+  ],
+  "year": null,
+  "url": "https://www.ifwiki.org/INSTEAD",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "community-wiki",
+  "areas": [
+   "history-archives",
+   "tools",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Background on INSTEAD, an engine at the centre of the Russian-language text game scene.",
+  "verified": "fetched"
+ },
+ {
+  "id": "orange-light-66rpg",
+  "title": "Orange Light (66RPG)",
+  "authors": [
+   "66RPG"
+  ],
+  "year": null,
+  "url": "https://www.66rpg.com/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "history-archives",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "A large Chinese platform where amateur writers publish branching interactive stories in a visual novel style.",
+  "verified": "fetched"
+ },
+ {
+  "id": "novelgame-collection",
+  "title": "Novel Game Collection (novelgame.jp)",
+  "authors": [
+   "novelgame.jp"
+  ],
+  "year": null,
+  "url": "https://novelgame.jp/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "history-archives",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Japanese site where amateurs publish free novel games that play in the browser.",
+  "verified": "fetched"
+ },
+ {
+  "id": "tyranobuilder-jp",
+  "title": "TyranoBuilder",
+  "authors": [
+   "STRIKEWORKS"
+  ],
+  "year": null,
+  "url": "https://b.tyrano.jp/",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "learning",
+   "tools",
+   "visual-novels"
+  ],
+  "perspective": "official",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Japanese visual novel maker with a drag-and-drop editor, widely used by beginners; its site has tutorials.",
+  "verified": "fetched"
+ },
+ {
+  "id": "gamebooks-org",
+  "title": "Demian's Gamebook Web Page",
+  "authors": [
+   "Demian Katz"
+  ],
+  "year": null,
+  "url": "https://gamebooks.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "history-archives",
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The largest database of gamebooks and their series, in many languages.",
+  "verified": "fetched"
+ },
+ {
+  "id": "project-aon",
+  "title": "Project Aon",
+  "authors": [
+   "Project Aon volunteers"
+  ],
+  "year": 1999,
+  "url": "https://www.projectaon.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "history-archives",
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Free, authorised online editions of Joe Dever's Lone Wolf gamebooks and related series.",
+  "verified": "fetched"
+ },
+ {
+  "id": "planete-ldvelh",
+  "title": "Planète LDVELH",
+  "authors": [
+   "Planète LDVELH"
+  ],
+  "year": null,
+  "url": "https://www.planete-ldvelh.com/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "history-archives",
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "fr",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "A French database and community for gamebooks (livres dont vous êtes le héros).",
+  "verified": "fetched"
+ },
+ {
+  "id": "librogames-land",
+  "title": "Librogame's Land",
+  "authors": [
+   "Librogame's Land"
+  ],
+  "year": null,
+  "url": "https://www.librogame.net/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "history-archives",
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "it",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The main Italian site for gamebooks (librogame), with a catalogue, news and community.",
+  "verified": "fetched"
+ },
+ {
+  "id": "green2014-hero",
+  "title": "You Are the Hero: A History of Fighting Fantasy Gamebooks",
+  "authors": [
+   "Jonathan Green"
+  ],
+  "year": 2014,
+  "url": "https://openlibrary.org/works/OL19650241W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "history-book",
+  "areas": [
+   "history-archives",
+   "gamebooks"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "A history of the Fighting Fantasy series by one of its authors.",
+  "verified": "search"
+ },
+ {
+  "id": "ifdb",
+  "title": "Interactive Fiction Database (IFDB)",
+  "authors": [
+   "Interactive Fiction Technology Foundation"
+  ],
+  "year": 2007,
+  "url": "https://ifdb.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "history-archives",
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The main catalogue of interactive fiction, with ratings, reviews, lists and competition records.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifwiki",
+  "title": "IFWiki",
+  "authors": [
+   "IFWiki contributors"
+  ],
+  "year": null,
+  "url": "https://www.ifwiki.org/",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "community-wiki",
+  "areas": [
+   "history-archives",
+   "learning",
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The community wiki of interactive fiction: authors, works, tools, events and terms.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifarchive",
+  "title": "The Interactive Fiction Archive",
+  "authors": [
+   "Interactive Fiction Technology Foundation"
+  ],
+  "year": 1992,
+  "url": "https://www.ifarchive.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "history-archives",
+   "parser-if",
+   "tools"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The long-running archive of IF games, tools, magazines and documents, online since 1992.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifwiki-history",
+  "title": "IFWiki: History",
+  "authors": [
+   "IFWiki contributors"
+  ],
+  "year": null,
+  "url": "https://www.ifwiki.org/History",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "community-wiki",
+  "areas": [
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A community overview of the history of interactive fiction, with links to its eras and events.",
+  "verified": "fetched"
+ },
+ {
+  "id": "vndb",
+  "title": "The Visual Novel Database (VNDB)",
+  "authors": [
+   "VNDB contributors"
+  ],
+  "year": 2007,
+  "url": "https://vndb.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "history-archives",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global",
+   "east-asia"
+  ],
+  "prominence": "landmark",
+  "about": "The largest open database of visual novels, with releases, staff, characters and tags.",
+  "verified": "fetched"
+ },
+ {
+  "id": "eld",
+  "title": "Electronic Literature Directory",
+  "authors": [
+   "Electronic Literature Organization"
+  ],
+  "year": null,
+  "url": "https://directory.eliterature.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A curated, described catalogue of works of electronic literature and their authors.",
+  "verified": "fetched"
+ },
+ {
+  "id": "elc",
+  "title": "Electronic Literature Collection (volumes 1-4)",
+  "authors": [
+   "Electronic Literature Organization"
+  ],
+  "year": 2006,
+  "url": "https://collection.eliterature.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Four edited anthologies of electronic literature, playable online, including many hypertext and interactive works.",
+  "verified": "fetched"
+ },
+ {
+  "id": "elmcip",
+  "title": "ELMCIP Electronic Literature Knowledge Base",
+  "authors": [
+   "University of Bergen Electronic Literature Research Group"
+  ],
+  "year": 2010,
+  "url": "https://elmcip.net/knowledgebase",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe",
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A research database linking works, critical writing, authors and events in electronic literature.",
+  "verified": "fetched"
+ },
+ {
+  "id": "cell",
+  "title": "CELL: Consortium on Electronic Literature",
+  "authors": [
+   "CELL partners"
+  ],
+  "year": null,
+  "url": "https://cellproject.net/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A shared search across several electronic literature databases.",
+  "verified": "fetched"
+ },
+ {
+  "id": "elo",
+  "title": "Electronic Literature Organization",
+  "authors": [
+   "Electronic Literature Organization"
+  ],
+  "year": 1999,
+  "url": "https://eliterature.org/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The main scholarly and artistic organisation for electronic literature; it runs the Collections and a yearly conference.",
+  "verified": "fetched"
+ },
+ {
+  "id": "the-next",
+  "title": "The NEXT: Museum, Library and Preservation Space",
+  "authors": [
+   "Electronic Literature Organization"
+  ],
+  "year": null,
+  "url": "https://the-next.eliterature.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A virtual museum that preserves and shows electronic literature collections, including early hypertexts.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ell-wsu",
+  "title": "Electronic Literature Lab",
+  "authors": [
+   "Dene Grigar"
+  ],
+  "year": null,
+  "url": "https://www.dtc-wsuv.org/wp/ell/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A lab at Washington State University Vancouver that keeps old computers and early electronic literature playable.",
+  "verified": "fetched"
+ },
+ {
+  "id": "acid-free-bits",
+  "title": "Acid-Free Bits: Recommendations for Long-Lasting Electronic Literature",
+  "authors": [
+   "Nick Montfort",
+   "Noah Wardrip-Fruin"
+  ],
+  "year": 2004,
+  "url": "https://eliterature.org/pad/afb.html",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "preprint",
+  "areas": [
+   "history-archives",
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Practical advice to authors on making digital works that will still run in the future.",
+  "verified": "fetched"
+ },
+ {
+  "id": "hayles2007-whatisit",
+  "title": "Electronic Literature: What is it?",
+  "authors": [
+   "N. Katherine Hayles"
+  ],
+  "year": 2007,
+  "url": "https://eliterature.org/pad/elp.html",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "preprint",
+  "areas": [
+   "history-archives",
+   "hypertext",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A free survey of the kinds and history of electronic literature, from hypertext fiction to interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "pathfinders",
+  "title": "Pathfinders: Documenting the Experience of Early Digital Literature",
+  "authors": [
+   "Dene Grigar",
+   "Stuart Moulthrop"
+  ],
+  "year": 2015,
+  "url": "https://scalar.usc.edu/works/pathfinders/index",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Recorded playthroughs and author interviews that preserve early hypertext works.",
+  "verified": "fetched"
+ },
+ {
+  "id": "grigar-moulthrop2017-traversals",
+  "title": "Traversals: The Use of Preservation for Early Electronic Writing",
+  "authors": [
+   "Stuart Moulthrop",
+   "Dene Grigar"
+  ],
+  "year": 2017,
+  "url": "https://openlibrary.org/works/OL21144041W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A book on how to preserve and read early hypertext works, using recorded readings by their authors.",
+  "verified": "search"
+ },
+ {
+  "id": "vghf",
+  "title": "Video Game History Foundation",
+  "authors": [
+   "Video Game History Foundation"
+  ],
+  "year": 2017,
+  "url": "https://gamehistory.org/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "history-archives"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A non-profit that preserves game history materials and runs a research library.",
+  "verified": "fetched"
+ },
+ {
+  "id": "flashpoint",
+  "title": "Flashpoint Archive",
+  "authors": [
+   "Flashpoint Archive volunteers"
+  ],
+  "year": 2018,
+  "url": "https://flashpointarchive.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A preservation project for web games and animations, including many Flash-era interactive stories.",
+  "verified": "fetched"
+ },
+ {
+  "id": "rcgs",
+  "title": "Ritsumeikan Center for Game Studies",
+  "authors": [
+   "Ritsumeikan University"
+  ],
+  "year": 2011,
+  "url": "https://www.rcgs.jp/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "history-archives",
+   "visual-novels"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "A Japanese university centre for game research and game archiving.",
+  "verified": "fetched"
+ },
+ {
+  "id": "gamepres",
+  "title": "Game Preservation Society",
+  "authors": [
+   "Game Preservation Society"
+  ],
+  "year": 2011,
+  "url": "https://www.gamepres.org/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Japanese non-profit that preserves old computer games, including early Japanese adventure games.",
+  "verified": "fetched"
+ },
+ {
+  "id": "brass-lantern",
+  "title": "Brass Lantern",
+  "authors": [
+   "Stephen Granade"
+  ],
+  "year": null,
+  "url": "http://brasslantern.org/",
+  "archived": "https://web.archive.org/web/2023/http://brasslantern.org/",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "history-archives",
+   "learning",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "broken",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "An old site of articles on writing and playing text adventures; the live site did not respond, so use the archived copy.",
+  "verified": "fetched"
+ },
+ {
+  "id": "spag",
+  "title": "SPAG: The Interactive Fiction Magazine",
+  "authors": [
+   "SPAG editors"
+  ],
+  "year": 1994,
+  "url": "https://www.sparkynet.com/spag/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A long-running review magazine for interactive fiction; its back issues record how works were received.",
+  "verified": "fetched"
+ },
+ {
+  "id": "xyzzynews",
+  "title": "XYZZYnews",
+  "authors": [
+   "Eileen Mullin (editor)"
+  ],
+  "year": 1995,
+  "url": "https://www.ifarchive.org/indexes/if-archive/magazines/XYZZYnews/",
+  "archived": "https://web.archive.org/web/20140304130156/http://www.xyzzynews.com/",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "history-archives",
+   "learning",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A 1990s interactive fiction webzine with craft articles and interviews; back issues are on the IF Archive.",
+  "verified": "fetched"
+ },
+ {
+  "id": "montfort2003-twisty",
+  "title": "Twisty Little Passages: An Approach to Interactive Fiction",
+  "authors": [
+   "Nick Montfort"
+  ],
+  "year": 2003,
+  "url": "https://openlibrary.org/works/OL9261292W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "history-book",
+  "areas": [
+   "history-archives",
+   "parser-if",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "The standard scholarly history and theory of interactive fiction, from the riddle to the commercial text adventure.",
+  "verified": "search"
+ },
+ {
+  "id": "reed2023-50years",
+  "title": "50 Years of Text Games",
+  "authors": [
+   "Aaron A. Reed"
+  ],
+  "year": 2023,
+  "url": "https://if50.substack.com/",
+  "archived": "",
+  "kind": "book",
+  "subkind": "history-book",
+  "areas": [
+   "history-archives",
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "One text game per year from 1971 to 2020, each with an essay on its making and context; the essays are free online and also a book.",
+  "verified": "fetched"
+ },
+ {
+  "id": "digital-antiquarian",
+  "title": "The Digital Antiquarian",
+  "authors": [
+   "Jimmy Maher"
+  ],
+  "year": 2011,
+  "url": "https://www.filfre.net/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "history-archives",
+   "parser-if",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A long, well-researched blog history of computer games, with deep coverage of Infocom and text adventures.",
+  "verified": "fetched"
+ },
+ {
+  "id": "renga-in-blue",
+  "title": "Renga in Blue",
+  "authors": [
+   "Jason Dyer"
+  ],
+  "year": null,
+  "url": "https://bluerenga.blog/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A blog that plays early adventure games in order and records their history.",
+  "verified": "fetched"
+ },
+ {
+  "id": "they-create-worlds",
+  "title": "They Create Worlds",
+  "authors": [
+   "Alexander Smith"
+  ],
+  "year": null,
+  "url": "https://videogamehistorian.wordpress.com/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A detailed blog history of the people and companies of the early video game industry.",
+  "verified": "fetched"
+ },
+ {
+  "id": "get-lamp",
+  "title": "Get Lamp: The Text Adventure Documentary",
+  "authors": [
+   "Jason Scott"
+  ],
+  "year": 2010,
+  "url": "http://www.getlamp.com/",
+  "archived": "https://web.archive.org/web/20231229173627/http://www.getlamp.com/",
+  "kind": "talk",
+  "subkind": "lecture",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "journalist",
+  "access": "paywalled",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A documentary film with interviews of text adventure creators and players; many raw interviews are on the Internet Archive.",
+  "verified": "fetched"
+ },
+ {
+  "id": "jerz2007-colossal",
+  "title": "Somewhere Nearby is Colossal Cave: Examining Will Crowther's Original \"Adventure\" in Code and in Kentucky",
+  "authors": [
+   "Dennis G. Jerz"
+  ],
+  "year": 2007,
+  "url": "https://www.digitalhumanities.org/dhq/vol/1/2/000009/000009.html",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A study of the first text adventure using its recovered source code and the real cave it maps.",
+  "verified": "fetched"
+ },
+ {
+  "id": "montfort-toward",
+  "title": "Toward a Theory of Interactive Fiction",
+  "authors": [
+   "Nick Montfort"
+  ],
+  "year": 2003,
+  "url": "https://nickm.com/if/toward.html",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "history-archives",
+   "parser-if",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Defines interactive fiction and its parts, such as the parser, the world model and the session.",
+  "verified": "fetched"
+ },
+ {
+  "id": "montfort2007-riddle",
+  "title": "Riddle Machines: The History and Nature of Interactive Fiction",
+  "authors": [
+   "Nick Montfort"
+  ],
+  "year": 2007,
+  "url": "https://nickm.com/if/riddle_machines.html",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A short history of interactive fiction and its link to the riddle, written for a literary studies companion.",
+  "verified": "fetched"
+ },
+ {
+  "id": "grand-text-auto",
+  "title": "Grand Text Auto",
+  "authors": [
+   "Mary Flanagan",
+   "Michael Mateas",
+   "Nick Montfort",
+   "Scott Rettberg",
+   "Andrew Stern",
+   "Noah Wardrip-Fruin"
+  ],
+  "year": 2003,
+  "url": "https://grandtextauto.soe.ucsc.edu/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "history-archives",
+   "narrative-theory",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A group blog by practitioner-scholars, active in the 2000s, where many ideas about interactive narrative were first discussed.",
+  "verified": "fetched"
+ },
+ {
+  "id": "hayles2008-newhorizons",
+  "title": "Electronic Literature: New Horizons for the Literary",
+  "authors": [
+   "N. Katherine Hayles"
+  ],
+  "year": 2008,
+  "url": "https://openlibrary.org/works/OL1950422W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "history-archives",
+   "hypertext",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "A foundational critical study of electronic literature and how it changes reading.",
+  "verified": "search"
+ },
+ {
+  "id": "rettberg2018-elit",
+  "title": "Electronic Literature",
+  "authors": [
+   "Scott Rettberg"
+  ],
+  "year": 2018,
+  "url": "https://openlibrary.org/works/OL20523209W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "history-book",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "An introductory history of electronic literature by genre, including hypertext fiction and interactive fiction.",
+  "verified": "search"
+ },
+ {
+  "id": "ensslin2014-literary",
+  "title": "Literary Gaming",
+  "authors": [
+   "Astrid Ensslin"
+  ],
+  "year": 2014,
+  "url": "https://openlibrary.org/works/OL21069936W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "history-archives",
+   "hypertext",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A study of works between literature and games, with methods for close reading them.",
+  "verified": "search"
+ },
+ {
+  "id": "salter2014-quest",
+  "title": "What Is Your Quest? From Adventure Games to Interactive Books",
+  "authors": [
+   "Anastasia Salter"
+  ],
+  "year": 2014,
+  "url": "https://openlibrary.org/works/OL23185268W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "history-book",
+  "areas": [
+   "history-archives",
+   "parser-if",
+   "game-narrative"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A history of the adventure game and its links to interactive books and electronic literature.",
+  "verified": "search"
+ },
+ {
+  "id": "kirschenbaum2008-mechanisms",
+  "title": "Mechanisms: New Media and the Forensic Imagination",
+  "authors": [
+   "Matthew G. Kirschenbaum"
+  ],
+  "year": 2008,
+  "url": "https://openlibrary.org/works/OL9359191W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A study of digital works as physical objects, with case studies of afternoon and Mystery House; basic reading for preservation.",
+  "verified": "search"
+ },
+ {
+  "id": "azuma2009-otaku",
+  "title": "Otaku: Japan's Database Animals",
+  "authors": [
+   "Hiroki Azuma"
+  ],
+  "year": 2009,
+  "url": "https://openlibrary.org/works/OL11827405W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "history-archives",
+   "visual-novels",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "landmark",
+  "about": "An influential Japanese theory of database consumption that uses novel games as a central example; first published in Japanese in 2001.",
+  "verified": "search"
+ },
+ {
+  "id": "wp-interactive-fiction",
+  "title": "Interactive fiction (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Interactive_fiction",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An overview of interactive fiction, its history and its main authoring systems.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-visual-novel",
+  "title": "Visual novel (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Visual_novel",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia",
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An overview of the visual novel form, its history in Japan and its spread elsewhere.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-gamebook",
+  "title": "Gamebook (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Gamebook",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An overview of printed branching books, their history and main series.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-cyoa",
+  "title": "Choose Your Own Adventure (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Choose_Your_Own_Adventure",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "The history of the best-known children's branching book series.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-fighting-fantasy",
+  "title": "Fighting Fantasy (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Fighting_Fantasy",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The history of the British gamebook series that added dice and stats to branching books.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-hypertext-fiction",
+  "title": "Hypertext fiction (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Hypertext_fiction",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An overview of fiction built from linked pieces, from Storyspace works to the web.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-electronic-literature",
+  "title": "Electronic literature (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Electronic_literature",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "hypertext"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An overview of literature made for computers, its genres and its institutions.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-nonlinear-gameplay",
+  "title": "Nonlinear gameplay (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Nonlinear_gameplay",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "game-narrative",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An overview of branching and open structures in video games, with examples.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-interactive-storytelling",
+  "title": "Interactive storytelling (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Interactive_storytelling",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "interactive-drama",
+   "narrative-theory"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An overview of research and practice on stories that respond to the player.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-sound-novel",
+  "title": "Sound novel (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Sound_novel",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The history of the Japanese sound novel, an early text-heavy branching game form.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-eroge",
+  "title": "Eroge (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Eroge",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Background on the adult PC game market from which many visual novel conventions came.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-colossal-cave",
+  "title": "Colossal Cave Adventure (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Colossal_Cave_Adventure",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "The history of the first text adventure and its many versions.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-infocom",
+  "title": "Infocom (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Infocom",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "The history of the leading commercial text adventure company of the 1980s.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-twine",
+  "title": "Twine (software) (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Twine_(software)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "The history of Twine and the wave of personal games it enabled.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-ifcomp",
+  "title": "Interactive Fiction Competition (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Interactive_Fiction_Competition",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "The history and winners of the yearly IF competition.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-text-based-game",
+  "title": "Text-based game (Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Text-based_game",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An overview of games played mainly through text, including MUDs and IF.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-ja-visual-novel",
+  "title": "ビジュアルノベル (Japanese Wikipedia: Visual novel)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%8E%E3%83%99%E3%83%AB",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The Japanese article on visual novels, with the Japanese history of the term.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-ja-sound-novel",
+  "title": "サウンドノベル (Japanese Wikipedia: Sound novel)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%8E%E3%83%99%E3%83%AB",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The Japanese article on sound novels and their main works.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-ja-novel-game",
+  "title": "ノベルゲーム (Japanese Wikipedia: Novel game)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%99%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The Japanese article on the novel game as an umbrella form.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-ja-gamebook",
+  "title": "ゲームブック (Japanese Wikipedia: Gamebook)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%96%E3%83%83%E3%82%AF",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The Japanese article on gamebooks, including their Japanese history.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-zh-visual-novel",
+  "title": "視覺小說 (Chinese Wikipedia: Visual novel)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://zh.wikipedia.org/wiki/%E8%A6%96%E8%A6%BA%E5%B0%8F%E8%AA%AA",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The Chinese article on visual novels.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-zh-interactive-fiction",
+  "title": "互动小说 (Chinese Wikipedia: Interactive fiction)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://zh.wikipedia.org/wiki/%E4%BA%92%E5%8A%A8%E5%B0%8F%E8%AF%B4",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The Chinese article on interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-ko-visual-novel",
+  "title": "비주얼 노벨 (Korean Wikipedia: Visual novel)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EC%A3%BC%EC%96%BC_%EB%85%B8%EB%B2%A8",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ko",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The Korean article on visual novels.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-es-ficcion-interactiva",
+  "title": "Ficción interactiva (Spanish Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://es.wikipedia.org/wiki/Ficci%C3%B3n_interactiva",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "es",
+  "regions": [
+   "europe",
+   "latin-america"
+  ],
+  "prominence": "useful",
+  "about": "The Spanish article on interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-pt-ficcao-interativa",
+  "title": "Ficção interativa (Portuguese Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://pt.wikipedia.org/wiki/Fic%C3%A7%C3%A3o_interativa",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "pt",
+  "regions": [
+   "latin-america",
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The Portuguese article on interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-pt-livro-jogo",
+  "title": "Livro-jogo (Portuguese Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://pt.wikipedia.org/wiki/Livro-jogo",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "pt",
+  "regions": [
+   "latin-america",
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The Portuguese article on gamebooks.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-fr-fiction-interactive",
+  "title": "Fiction interactive (French Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://fr.wikipedia.org/wiki/Fiction_interactive",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "fr",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The French article on interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-fr-livre-jeu",
+  "title": "Livre-jeu (French Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://fr.wikipedia.org/wiki/Livre-jeu",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "fr",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The French article on gamebooks.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-it-librogame",
+  "title": "Librogame (Italian Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://it.wikipedia.org/wiki/Librogame",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "it",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The Italian article on gamebooks, a form with a large Italian readership.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-de-interactive-fiction",
+  "title": "Interactive Fiction (German Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://de.wikipedia.org/wiki/Interactive_Fiction",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "de",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The German article on interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wp-ru-interactive-literature",
+  "title": "Интерактивная литература (Russian Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F_%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ru",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The Russian article on interactive fiction.",
+  "verified": "fetched"
+ }
+]

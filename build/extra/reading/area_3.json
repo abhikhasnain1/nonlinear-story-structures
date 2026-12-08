@@ -1,0 +1,3116 @@
+[
+ {
+  "id": "anthropy2012-zinesters",
+  "title": "Rise of the Videogame Zinesters",
+  "authors": [
+   "Anna Anthropy"
+  ],
+  "year": 2012,
+  "url": "https://www.sevenstories.com/books/3328-rise-of-the-videogame-zinesters",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "choice-if",
+   "learning",
+   "tools"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "A call for amateurs to make small personal games with free tools, which helped start the wave of Twine games.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "anthropy-twine-tutorial",
+  "title": "How to Make Games with Twine",
+  "authors": [
+   "Anna Anthropy"
+  ],
+  "year": 2012,
+  "url": "https://web.archive.org/web/20131123081915/http://www.auntiepixelante.com/twine/",
+  "archived": "https://web.archive.org/web/20131123081915/http://www.auntiepixelante.com/twine/",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "choice-if",
+   "tools",
+   "learning"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A short early Twine tutorial for people who have never made a game; the original site is gone, so read the archived copy.",
+  "verified": "fetched"
+ },
+ {
+  "id": "porpentine2012-twine-revolution",
+  "title": "Creation Under Capitalism and the Twine Revolution",
+  "authors": [
+   "Porpentine"
+  ],
+  "year": 2012,
+  "url": "https://nightmaremode.thegamerstrust.com/2012/11/25/creation-under-capitalism/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "choice-if",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A manifesto that frames making small Twine games as a way for marginalised people to write outside the commercial games industry.",
+  "verified": "fetched"
+ },
+ {
+  "id": "porpentine2012-howling-dogs",
+  "title": "howling dogs",
+  "authors": [
+   "Porpentine"
+  ],
+  "year": 2012,
+  "url": "https://ifdb.org/viewgame?id=mxj7xp4nffia9rbj",
+  "archived": "",
+  "kind": "work",
+  "subkind": "interactive-fiction",
+  "areas": [
+   "choice-if",
+   "hypertext"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "A short Twine work about confinement and escape, often named as the work that made Twine visible to critics and artists.",
+  "verified": "fetched"
+ },
+ {
+  "id": "reed2021-howling-dogs",
+  "title": "2012: Howling Dogs (50 Years of Text Games)",
+  "authors": [
+   "Aaron A. Reed"
+  ],
+  "year": 2021,
+  "url": "https://if50.substack.com/p/2012-howling-dogs",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "newsletter",
+  "areas": [
+   "choice-if",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A readable account of how howling dogs was made and received, and why it mattered for Twine.",
+  "verified": "fetched"
+ },
+ {
+  "id": "friedhoff2013-untangling-twine",
+  "title": "Untangling Twine: A Platform Study",
+  "authors": [
+   "Jane Friedhoff"
+  ],
+  "year": 2013,
+  "url": "https://dl.digra.org/index.php/dl/article/view/693",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "choice-if",
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Looks at how Twine's free, open, browser-based design shaped the personal and experimental works made with it.",
+  "verified": "fetched"
+ },
+ {
+  "id": "harvey2014-twines-revolution",
+  "title": "Twine's revolution: Democratization, depoliticization, and the queering of game design",
+  "authors": [
+   "Alison Harvey"
+  ],
+  "year": 2014,
+  "url": "https://doaj.org/article/73def19f20e24e48b3d52f3bf50c47ed",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "choice-if",
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Asks what was gained and lost when Twine was celebrated as a tool that let anyone make games.",
+  "verified": "search"
+ },
+ {
+  "id": "kopas2015-videogames-for-humans",
+  "title": "Videogames for Humans: Twine Authors in Conversation",
+  "authors": [
+   "merritt kopas (editor)"
+  ],
+  "year": 2015,
+  "url": "https://instarbooks.itch.io/videogames-for-humans",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "choice-if",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A large collection in which writers and Twine authors each play and comment on someone else's Twine game.",
+  "verified": "fetched"
+ },
+ {
+  "id": "salter-moulthrop2021-twining",
+  "title": "Twining: Critical and Creative Approaches to Hypertext Narratives",
+  "authors": [
+   "Anastasia Salter",
+   "Stuart Moulthrop"
+  ],
+  "year": 2021,
+  "url": "https://doi.org/10.3998/mpub.12255695",
+  "archived": "",
+  "kind": "book",
+  "subkind": "textbook",
+  "areas": [
+   "choice-if",
+   "hypertext",
+   "learning",
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "An open-access book that teaches Twine and reads Twine works against the longer history of hypertext fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "short2012-tools-twine",
+  "title": "Choice-based Narrative Tools: Twine",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2012,
+  "url": "https://emshort.blog/2012/11/10/choice-based-narrative-tools-twine/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Part of a series comparing choice-based tools of 2012; this post explains what Twine is good for and what it lacks.",
+  "verified": "search"
+ },
+ {
+  "id": "short2012-tools-inklewriter",
+  "title": "Choice-based Narrative Tools: inklewriter",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2012,
+  "url": "https://emshort.blog/2012/09/11/choice-based-narrative-tools-inklewriter/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Reviews inklewriter and sets out what choice-based tools need to track state without branching out of control.",
+  "verified": "search"
+ },
+ {
+  "id": "short2014-missing-tools",
+  "title": "What people said about the Missing Tools (and some that aren't missing at all)",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2014,
+  "url": "https://emshort.blog/2014/03/29/what-people-said-about-the-missing-tools-and-some-that-arent-missing-at-all/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "tools"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A round-up of readers' answers about which interactive-story tools were still missing in 2014.",
+  "verified": "search"
+ },
+ {
+  "id": "emshort-blog",
+  "title": "Emily Short's Interactive Storytelling (blog)",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": null,
+  "url": "https://emshort.blog",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "choice-if",
+   "parser-if",
+   "storylets",
+   "dialogue",
+   "tools"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The most-read long-running blog on interactive fiction craft, reviews, tools and narrative systems.",
+  "verified": "search"
+ },
+ {
+  "id": "emshort-writing-if",
+  "title": "Writing IF (resource page)",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": null,
+  "url": "https://emshort.blog/how-to-play/writing-if/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "learning",
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A starting page that links Emily Short's craft articles for new interactive-fiction writers.",
+  "verified": "search"
+ },
+ {
+  "id": "if50",
+  "title": "50 Years of Text Games",
+  "authors": [
+   "Aaron A. Reed"
+  ],
+  "year": 2021,
+  "url": "https://if50.substack.com",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "newsletter",
+  "areas": [
+   "history-archives",
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "One essay for each year from 1971 to 2020, each on a text game and what it shows about the form; later published as a book.",
+  "verified": "fetched"
+ },
+ {
+  "id": "humfrey2016-ink-gdc",
+  "title": "Ink: The Narrative Scripting Language Behind '80 Days' and 'Sorcery!'",
+  "authors": [
+   "Joseph Humfrey"
+  ],
+  "year": 2016,
+  "url": "https://www.gdcvault.com/play/1023221/Ink-The-Narrative-Scripting-Language",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A GDC talk from inkle on why they built ink and how it keeps large branching scripts readable for writers.",
+  "verified": "fetched"
+ },
+ {
+  "id": "subq-magazine",
+  "title": "Sub-Q Magazine",
+  "authors": [
+   "Tory Hoke (editor)"
+  ],
+  "year": 2015,
+  "url": "https://sub-q.com/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "choice-if",
+   "parser-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "An online magazine (2015 to 2020) that paid writers for short interactive fiction and published essays and interviews.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifcomp",
+  "title": "The Interactive Fiction Competition (IFComp)",
+  "authors": [
+   "Interactive Fiction Technology Foundation"
+  ],
+  "year": 1995,
+  "url": "https://ifcomp.org",
+  "archived": "",
+  "kind": "community",
+  "subkind": "competition",
+  "areas": [
+   "choice-if",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The main yearly competition for short interactive fiction since 1995; its entries show the range of the form.",
+  "verified": "fetched"
+ },
+ {
+  "id": "spring-thing",
+  "title": "Spring Thing",
+  "authors": [],
+  "year": 2002,
+  "url": "https://www.springthing.net",
+  "archived": "",
+  "kind": "community",
+  "subkind": "competition",
+  "areas": [
+   "choice-if",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A yearly festival of interactive fiction that welcomes longer and experimental works.",
+  "verified": "fetched"
+ },
+ {
+  "id": "xyzzy-awards",
+  "title": "The XYZZY Awards",
+  "authors": [],
+  "year": 1996,
+  "url": "https://xyzzyawards.org/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "competition",
+  "areas": [
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Yearly community awards for interactive fiction; the winner lists are a quick guide to notable works.",
+  "verified": "fetched"
+ },
+ {
+  "id": "iftf",
+  "title": "Interactive Fiction Technology Foundation",
+  "authors": [],
+  "year": 2016,
+  "url": "https://iftechfoundation.org",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "tools",
+   "choice-if",
+   "parser-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The non-profit that runs IFComp and the IF Archive and looks after Twine and other community tools.",
+  "verified": "fetched"
+ },
+ {
+  "id": "intfiction-forum",
+  "title": "The Interactive Fiction Community Forum (intfiction.org)",
+  "authors": [],
+  "year": null,
+  "url": "https://intfiction.org",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "parser-if",
+   "choice-if",
+   "tools"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The main English-language forum for interactive fiction writers, with help boards for every major tool.",
+  "verified": "fetched"
+ },
+ {
+  "id": "cog-forum",
+  "title": "Choice of Games Forum",
+  "authors": [
+   "Choice of Games LLC"
+  ],
+  "year": null,
+  "url": "https://forum.choiceofgames.com",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "choice-if",
+   "tools"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Forum where ChoiceScript writers share drafts, ask for help and discuss stats and branching.",
+  "verified": "fetched"
+ },
+ {
+  "id": "hosted-games",
+  "title": "Hosted Games",
+  "authors": [
+   "Choice of Games LLC"
+  ],
+  "year": null,
+  "url": "https://hostedgames.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The label that publishes ChoiceScript games by outside authors; a large catalogue of stat-based choice games.",
+  "verified": "fetched"
+ },
+ {
+  "id": "cog-choicescript-intro",
+  "title": "Introduction to ChoiceScript",
+  "authors": [
+   "Choice of Games LLC"
+  ],
+  "year": null,
+  "url": "https://www.choiceofgames.com/make-your-own-games/choicescript-intro/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "tools",
+   "choice-if",
+   "learning"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The official first lesson in ChoiceScript: scenes, choices, variables and stats.",
+  "verified": "fetched"
+ },
+ {
+  "id": "cog-choicescript-advanced",
+  "title": "Advanced ChoiceScript",
+  "authors": [
+   "Choice of Games LLC"
+  ],
+  "year": null,
+  "url": "https://www.choiceofgames.com/make-your-own-games/choicescript-advanced/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Official reference for ChoiceScript's more advanced commands, such as fairmath and subroutines.",
+  "verified": "fetched"
+ },
+ {
+  "id": "montfort2003-twisty",
+  "title": "Twisty Little Passages: An Approach to Interactive Fiction",
+  "authors": [
+   "Nick Montfort"
+  ],
+  "year": 2003,
+  "url": "https://nickm.com/books/twisty_little_passages/",
+  "archived": "",
+  "kind": "book",
+  "subkind": "history-book",
+  "areas": [
+   "parser-if",
+   "history-archives",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The first book-length study of interactive fiction, from riddles and Adventure through Infocom to the early 2000s.",
+  "verified": "fetched"
+ },
+ {
+  "id": "montfort-toward-theory",
+  "title": "Toward a Theory of Interactive Fiction",
+  "authors": [
+   "Nick Montfort"
+  ],
+  "year": 2003,
+  "url": "https://nickm.com/if/toward.html",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "parser-if",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Defines interactive fiction and its parts (world, parser, player character) with precise terms.",
+  "verified": "fetched"
+ },
+ {
+  "id": "montfort2008-riddle-machines",
+  "title": "Riddle Machines: The History and Nature of Interactive Fiction",
+  "authors": [
+   "Nick Montfort"
+  ],
+  "year": 2008,
+  "url": "https://nickm.com/if/riddle_machines.html",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "parser-if",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A shorter overview of the history and nature of interactive fiction, written for A Companion to Digital Literary Studies.",
+  "verified": "fetched"
+ },
+ {
+  "id": "if-theory-reader",
+  "title": "IF Theory Reader",
+  "authors": [
+   "Kevin Jackson-Mead (editor)",
+   "J. Robinson Wheeler (editor)"
+  ],
+  "year": 2011,
+  "url": "https://www.ifarchive.org/if-archive/books/IFTheoryBook.pdf",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "parser-if",
+   "narrative-theory",
+   "learning"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "A free collection of essays by interactive-fiction writers and critics on craft, puzzles, players and theory.",
+  "verified": "fetched"
+ },
+ {
+  "id": "nelson1995-craft",
+  "title": "The Craft of Adventure",
+  "authors": [
+   "Graham Nelson"
+  ],
+  "year": 1995,
+  "url": "https://www.ifarchive.org/if-archive/info/Craft.Of.Adventure.txt",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "parser-if",
+   "learning"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Classic essays on designing text adventures, including the 'Player's Bill of Rights'.",
+  "verified": "fetched"
+ },
+ {
+  "id": "nelson2001-dm4",
+  "title": "The Inform Designer's Manual, 4th edition",
+  "authors": [
+   "Graham Nelson"
+  ],
+  "year": 2001,
+  "url": "https://www.inform-fiction.org/manual/html/index.html",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "parser-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The full manual for Inform 6, with a long section on the craft of adventure games.",
+  "verified": "fetched"
+ },
+ {
+  "id": "firth-kesserich2004-ibg",
+  "title": "The Inform Beginner's Guide",
+  "authors": [
+   "Roger Firth",
+   "Sonja Kesserich"
+  ],
+  "year": 2004,
+  "url": "https://www.inform-fiction.org/manual/IBG.pdf",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "tools",
+   "parser-if",
+   "learning"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A gentle step-by-step introduction to Inform 6 through three example games.",
+  "verified": "fetched"
+ },
+ {
+  "id": "inform6-home",
+  "title": "Inform 6 home page (inform-fiction.org)",
+  "authors": [],
+  "year": null,
+  "url": "https://www.inform-fiction.org",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Home of the Inform 6 language, its manuals and libraries.",
+  "verified": "fetched"
+ },
+ {
+  "id": "lebling1979-zork",
+  "title": "Zork: A Computerized Fantasy Simulation Game",
+  "authors": [
+   "P. David Lebling",
+   "Marc S. Blank",
+   "Timothy A. Anderson"
+  ],
+  "year": 1979,
+  "url": "https://www.cs.tufts.edu/~nr/cs257/archive/david-lebling/zork.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "parser-if",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "The Zork authors explain, in IEEE Computer, how their game models a world and reads typed commands.",
+  "verified": "fetched"
+ },
+ {
+  "id": "lebling1980-zork-future",
+  "title": "Zork and the Future of Computerized Fantasy Simulations",
+  "authors": [
+   "P. David Lebling"
+  ],
+  "year": 1980,
+  "url": "https://mud.co.uk/richard/zorkfcfs.htm",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "parser-if",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A 1980 magazine article by a Zork author on where such games might go next; hosted on Richard Bartle's site.",
+  "verified": "fetched"
+ },
+ {
+  "id": "jerz2007-colossal-cave",
+  "title": "Somewhere Nearby is Colossal Cave: Examining Will Crowther's Original 'Adventure' in Code and in Kentucky",
+  "authors": [
+   "Dennis G. Jerz"
+  ],
+  "year": 2007,
+  "url": "https://dhq.digitalhumanities.org/vol/1/2/000009/000009.html",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "parser-if",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Compares the recovered original code of Adventure with the real cave it was based on.",
+  "verified": "fetched"
+ },
+ {
+  "id": "douglass2007-command-lines",
+  "title": "Command Lines: Aesthetics and Technique in Interactive Fiction and New Media",
+  "authors": [
+   "Jeremy Douglass"
+  ],
+  "year": 2007,
+  "url": "https://www.proquest.com/docview/304880875",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "parser-if",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A doctoral thesis on how parser interactive fiction works as an art form and how readers play it.",
+  "verified": "fetched"
+ },
+ {
+  "id": "salter2014-quest",
+  "title": "What Is Your Quest? From Adventure Games to Interactive Books",
+  "authors": [
+   "Anastasia Salter"
+  ],
+  "year": 2014,
+  "url": "https://muse.jhu.edu/book/34990",
+  "archived": "",
+  "kind": "book",
+  "subkind": "history-book",
+  "areas": [
+   "parser-if",
+   "gamebooks",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Traces adventure games from gamebooks and text adventures to fan games and interactive e-books.",
+  "verified": "fetched"
+ },
+ {
+  "id": "digital-antiquarian",
+  "title": "The Digital Antiquarian",
+  "authors": [
+   "Jimmy Maher"
+  ],
+  "year": 2011,
+  "url": "https://www.filfre.net",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "history-archives",
+   "parser-if"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "A very detailed history of computer games that covers Infocom and the text-adventure era in depth.",
+  "verified": "fetched"
+ },
+ {
+  "id": "renga-in-blue",
+  "title": "Renga in Blue",
+  "authors": [
+   "Jason Dyer"
+  ],
+  "year": null,
+  "url": "https://bluerenga.blog",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "parser-if",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Jason Dyer plays and writes about early adventure games, aiming to cover every one in order of release.",
+  "verified": "search"
+ },
+ {
+  "id": "get-lamp",
+  "title": "GET LAMP: The Text Adventure Documentary",
+  "authors": [
+   "Jason Scott"
+  ],
+  "year": 2010,
+  "url": "https://archive.org/details/GET_LAMP_The_Text_Adventure_Documentary",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "lecture",
+  "areas": [
+   "parser-if",
+   "history-archives"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A documentary film with interviews with the people who made and played text adventures.",
+  "verified": "fetched"
+ },
+ {
+  "id": "spag-magazine",
+  "title": "SPAG: The Interactive Fiction Magazine (archive)",
+  "authors": [],
+  "year": 1994,
+  "url": "http://www.spagmag.org/archives/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "parser-if",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Archive of SPAG, a long-running review magazine for interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "brass-lantern",
+  "title": "Brass Lantern",
+  "authors": [],
+  "year": null,
+  "url": "http://brasslantern.org",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "parser-if",
+   "learning"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An older site of articles on writing and playing adventure games and interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifwiki-cruelty-scale",
+  "title": "Cruelty scale (IFWiki)",
+  "authors": [],
+  "year": null,
+  "url": "https://www.ifwiki.org/Cruelty_scale",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "community-wiki",
+  "areas": [
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Explains Andrew Plotkin's scale for how harshly a game punishes mistakes, from merciful to cruel.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifwiki",
+  "title": "IFWiki",
+  "authors": [],
+  "year": null,
+  "url": "https://www.ifwiki.org",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "community-wiki",
+  "areas": [
+   "parser-if",
+   "choice-if",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Community wiki of interactive-fiction people, works, tools, events and terms.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifdb",
+  "title": "The Interactive Fiction Database (IFDB)",
+  "authors": [],
+  "year": 2007,
+  "url": "https://ifdb.org",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "parser-if",
+   "choice-if",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "A searchable database of interactive fiction with reviews, ratings and links to play.",
+  "verified": "fetched"
+ },
+ {
+  "id": "if-archive",
+  "title": "The Interactive Fiction Archive",
+  "authors": [],
+  "year": 1992,
+  "url": "https://www.ifarchive.org",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "parser-if",
+   "history-archives",
+   "tools"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The main long-term archive of interactive-fiction games, tools, manuals and magazines.",
+  "verified": "fetched"
+ },
+ {
+  "id": "planet-if",
+  "title": "Planet Interactive Fiction",
+  "authors": [],
+  "year": null,
+  "url": "https://planet-if.com",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A feed that gathers many interactive-fiction blogs in one place.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifwiki-infocom",
+  "title": "Infocom (IFWiki)",
+  "authors": [],
+  "year": null,
+  "url": "https://www.ifwiki.org/Infocom",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "community-wiki",
+  "areas": [
+   "parser-if",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A summary of the company, its people and its games, with links.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-infocom",
+  "title": "Infocom",
+  "authors": [],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Infocom",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "parser-if",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Encyclopedia overview of the leading text-adventure company of the 1980s.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-interactive-fiction",
+  "title": "Interactive fiction",
+  "authors": [],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Interactive_fiction",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "parser-if",
+   "choice-if",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Encyclopedia overview of interactive fiction, its history and its tools.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-twine-software",
+  "title": "Twine (software)",
+  "authors": [],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Twine_(software)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "choice-if",
+   "tools"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Encyclopedia overview of Twine, its versions and notable works made with it.",
+  "verified": "fetched"
+ },
+ {
+  "id": "meretzky-learning-zil",
+  "title": "Learning ZIL",
+  "authors": [
+   "Steven Eric Meretzky"
+  ],
+  "year": 1989,
+  "url": "https://archive.org/details/Learning_ZIL_Steven_Eric_Meretzky_1995",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "parser-if",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Infocom's internal guide to its game language ZIL, showing how the classic games were built.",
+  "verified": "fetched"
+ },
+ {
+  "id": "twine",
+  "title": "Twine",
+  "authors": [
+   "Chris Klimas"
+  ],
+  "year": 2009,
+  "url": "https://twinery.org",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Free open-source tool for writing hypertext stories as linked passages on a visual map.",
+  "verified": "fetched"
+ },
+ {
+  "id": "twine-reference",
+  "title": "Twine Reference",
+  "authors": [
+   "Chris Klimas"
+  ],
+  "year": null,
+  "url": "https://twinery.org/reference/en/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "choice-if",
+   "learning"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Official guide to the Twine 2 editor: passages, links, story formats and publishing.",
+  "verified": "fetched"
+ },
+ {
+  "id": "twine-cookbook",
+  "title": "Twine Cookbook",
+  "authors": [
+   "Interactive Fiction Technology Foundation"
+  ],
+  "year": null,
+  "url": "https://twinery.org/cookbook/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Short worked examples for common tasks in each Twine story format.",
+  "verified": "fetched"
+ },
+ {
+  "id": "harlowe-manual",
+  "title": "Harlowe manual",
+  "authors": [
+   "Leon Arnott"
+  ],
+  "year": null,
+  "url": "https://twine2.neocities.org/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Reference for Harlowe, Twine's default story format.",
+  "verified": "fetched"
+ },
+ {
+  "id": "sugarcube-docs",
+  "title": "SugarCube v2 Documentation",
+  "authors": [
+   "Thomas Michael Edwards"
+  ],
+  "year": null,
+  "url": "https://www.motoslave.net/sugarcube/2/docs/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Reference for SugarCube, the Twine story format often used for larger, stat-heavy games.",
+  "verified": "fetched"
+ },
+ {
+  "id": "chapbook-guide",
+  "title": "Chapbook Guide",
+  "authors": [
+   "Chris Klimas"
+  ],
+  "year": null,
+  "url": "https://klembot.github.io/chapbook/guide/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Guide to Chapbook, a Twine story format designed to be easy to read and write.",
+  "verified": "fetched"
+ },
+ {
+  "id": "snowman-docs",
+  "title": "Snowman Documentation",
+  "authors": [
+   "Dan Cox"
+  ],
+  "year": null,
+  "url": "https://videlais.github.io/snowman/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Reference for Snowman, a minimal Twine story format for authors who write JavaScript.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ink-home",
+  "title": "ink: inkle's narrative scripting language",
+  "authors": [
+   "inkle"
+  ],
+  "year": 2016,
+  "url": "https://www.inklestudios.com/ink/",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "choice-if",
+   "dialogue"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Home page of ink, the open-source script language behind 80 Days and many commercial games.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ink-web-tutorial",
+  "title": "Writing web-based interactive fiction with ink",
+  "authors": [
+   "inkle"
+  ],
+  "year": null,
+  "url": "https://www.inklestudios.com/ink/web-tutorial/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "tools",
+   "choice-if",
+   "learning"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Official step-by-step tutorial for writing a playable web story in ink with the Inky editor.",
+  "verified": "fetched"
+ },
+ {
+  "id": "inky",
+  "title": "Inky (ink editor)",
+  "authors": [
+   "inkle"
+  ],
+  "year": null,
+  "url": "https://github.com/inkle/inky",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "The editor for ink, which lets you write and play the story side by side.",
+  "verified": "fetched"
+ },
+ {
+  "id": "inklewriter",
+  "title": "inklewriter",
+  "authors": [
+   "inkle"
+  ],
+  "year": 2012,
+  "url": "https://www.inklewriter.com",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "choice-if",
+   "learning"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A simple browser tool for branching stories, often used in schools.",
+  "verified": "fetched"
+ },
+ {
+  "id": "inkle-blog",
+  "title": "inkle blog",
+  "authors": [
+   "inkle"
+  ],
+  "year": null,
+  "url": "https://www.inklestudios.com/blog/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "tools",
+   "game-narrative",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "inkle's own posts about their games and the design of ink.",
+  "verified": "fetched"
+ },
+ {
+  "id": "renpy-docs",
+  "title": "Ren'Py Documentation",
+  "authors": [
+   "Tom Rothamel"
+  ],
+  "year": null,
+  "url": "https://www.renpy.org/doc/html/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "visual-novels"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Official manual for Ren'Py, the most used free engine for visual novels.",
+  "verified": "fetched"
+ },
+ {
+  "id": "renpy-quickstart",
+  "title": "Ren'Py Quickstart",
+  "authors": [
+   "Tom Rothamel"
+  ],
+  "year": null,
+  "url": "https://www.renpy.org/doc/html/quickstart.html",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "tools",
+   "visual-novels",
+   "learning"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Official first tutorial for writing a short branching visual novel in Ren'Py.",
+  "verified": "fetched"
+ },
+ {
+  "id": "yarnspinner-docs",
+  "title": "Yarn Spinner Documentation",
+  "authors": [
+   "Yarn Spinner"
+  ],
+  "year": null,
+  "url": "https://docs.yarnspinner.dev",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "dialogue"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Official manual for Yarn Spinner, a dialogue language used with Unity and Godot.",
+  "verified": "fetched"
+ },
+ {
+  "id": "inform7-site",
+  "title": "Inform 7",
+  "authors": [
+   "Graham Nelson"
+  ],
+  "year": 2006,
+  "url": "https://ganelson.github.io/inform-website/",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "parser-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Home of Inform 7, the natural-language system most parser interactive fiction is now written in.",
+  "verified": "fetched"
+ },
+ {
+  "id": "inform7-writing-with-inform",
+  "title": "Writing with Inform",
+  "authors": [
+   "Graham Nelson"
+  ],
+  "year": null,
+  "url": "https://ganelson.github.io/inform-website/book/WI_1_1.html",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "parser-if",
+   "learning"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The main official manual for Inform 7.",
+  "verified": "fetched"
+ },
+ {
+  "id": "inform7-recipe-book",
+  "title": "The Inform Recipe Book",
+  "authors": [
+   "Emily Short",
+   "Graham Nelson"
+  ],
+  "year": null,
+  "url": "https://ganelson.github.io/inform-website/book/RB_1_1.html",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "tools",
+   "parser-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Inform 7 examples arranged by design problem, such as conversation, time and scenes.",
+  "verified": "fetched"
+ },
+ {
+  "id": "aikin-inform-handbook",
+  "title": "The Inform 7 Handbook",
+  "authors": [
+   "Jim Aikin"
+  ],
+  "year": 2009,
+  "url": "https://inform-7-handbook.readthedocs.io/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "tools",
+   "parser-if",
+   "learning"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A free beginner's guide to Inform 7; a newer PDF edition, The Inform Handbook, is on the IF Archive.",
+  "verified": "fetched"
+ },
+ {
+  "id": "reed2010-inform7",
+  "title": "Creating Interactive Fiction with Inform 7",
+  "authors": [
+   "Aaron A. Reed"
+  ],
+  "year": 2010,
+  "url": "https://www.ifwiki.org/Creating_Interactive_Fiction_with_Inform_7",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "tools",
+   "parser-if",
+   "learning"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A book that builds one full game in Inform 7 from start to finish; some code is out of date.",
+  "verified": "fetched"
+ },
+ {
+  "id": "tads",
+  "title": "TADS (Text Adventure Development System)",
+  "authors": [
+   "Michael J. Roberts"
+  ],
+  "year": null,
+  "url": "https://www.tads.org/",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "parser-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A long-standing programming system for parser interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "tads3-bookshelf",
+  "title": "TADS 3 Bookshelf",
+  "authors": [
+   "Michael J. Roberts",
+   "Eric Eve"
+  ],
+  "year": null,
+  "url": "https://www.tads.org/t3doc/doc/index.htm",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "parser-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "The set of TADS 3 manuals and tutorials.",
+  "verified": "fetched"
+ },
+ {
+  "id": "adv3lite-manual",
+  "title": "adv3Lite Library Manual",
+  "authors": [
+   "Eric Eve"
+  ],
+  "year": null,
+  "url": "https://faroutscience.com/adv3lite_docs/manual/index.htm",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "parser-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Manual for adv3Lite, a lighter library for TADS 3.",
+  "verified": "fetched"
+ },
+ {
+  "id": "dialog-manual",
+  "title": "The Dialog Manual",
+  "authors": [
+   "Linus Åkesson"
+  ],
+  "year": null,
+  "url": "https://linusakesson.net/dialog/docs/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "parser-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Manual for Dialog, a rule-based language for parser interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "punyinform",
+  "title": "PunyInform",
+  "authors": [
+   "Johan Berntsson",
+   "Fredrik Ramsberg"
+  ],
+  "year": null,
+  "url": "https://github.com/johanberntsson/PunyInform",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "parser-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A small Inform 6 library for parser games that run on old 8-bit computers.",
+  "verified": "fetched"
+ },
+ {
+  "id": "adrift",
+  "title": "ADRIFT",
+  "authors": [
+   "Campbell Wild"
+  ],
+  "year": null,
+  "url": "https://www.adrift.co",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "parser-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A menu-driven tool for making parser games without writing code.",
+  "verified": "fetched"
+ },
+ {
+  "id": "quest-viva",
+  "title": "Quest Viva",
+  "authors": [
+   "Alex Warren"
+  ],
+  "year": null,
+  "url": "https://questviva.com/",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Tool for making parser and choice games, the successor to Quest from textadventures.co.uk.",
+  "verified": "fetched"
+ },
+ {
+  "id": "squiffy",
+  "title": "Squiffy",
+  "authors": [
+   "Alex Warren"
+  ],
+  "year": null,
+  "url": "https://squiffystory.com/",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A simple tool for choice-based stories written in plain text with light markup.",
+  "verified": "fetched"
+ },
+ {
+  "id": "adventuron",
+  "title": "Adventuron",
+  "authors": [
+   "Chris Ainsley"
+  ],
+  "year": null,
+  "url": "https://adventuron.io",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "parser-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A browser-based tool for making parser games in the style of 8-bit text adventures.",
+  "verified": "fetched"
+ },
+ {
+  "id": "texture",
+  "title": "Texture",
+  "authors": [
+   "Jim Munroe",
+   "Juhana Leinonen"
+  ],
+  "year": null,
+  "url": "https://texturewriter.com",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A tool for touch-screen stories where the reader drags verbs onto words.",
+  "verified": "fetched"
+ },
+ {
+  "id": "undum",
+  "title": "Undum",
+  "authors": [
+   "I. D. Millington"
+  ],
+  "year": null,
+  "url": "https://idmillington.github.io/undum/",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A JavaScript framework for hypertext fiction where text grows on one page; an early influence on later tools.",
+  "verified": "fetched"
+ },
+ {
+  "id": "narrat",
+  "title": "Narrat Documentation",
+  "authors": [],
+  "year": null,
+  "url": "https://docs.narrat.dev",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Manual for Narrat, an engine for narrative role-playing games with dialogue and skill checks.",
+  "verified": "fetched"
+ },
+ {
+  "id": "articy-help",
+  "title": "Articy Help Center",
+  "authors": [
+   "Articy Software"
+  ],
+  "year": null,
+  "url": "https://www.articy.com/help/",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Manual for articy:draft, a commercial tool studios use to plan branching dialogue and quests.",
+  "verified": "fetched"
+ },
+ {
+  "id": "arcweave-docs",
+  "title": "Arcweave Documentation",
+  "authors": [
+   "Arcweave"
+  ],
+  "year": null,
+  "url": "https://docs.arcweave.com",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "game-narrative"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Manual for Arcweave, a browser tool for mapping branching stories as boards of linked elements.",
+  "verified": "fetched"
+ },
+ {
+  "id": "tyranoscript",
+  "title": "TyranoScript",
+  "authors": [],
+  "year": null,
+  "url": "https://tyrano.jp",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A free Japanese engine for visual novels and story games, widely used in Japan.",
+  "verified": "fetched"
+ },
+ {
+  "id": "instead",
+  "title": "INSTEAD",
+  "authors": [
+   "Peter Kosyh"
+  ],
+  "year": null,
+  "url": "https://instead-hub.github.io/",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "tools",
+   "world-scenes",
+   "parser-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "ru",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A Russian engine for text adventures that mix clickable text and pictures, central to the Russian scene.",
+  "verified": "fetched"
+ },
+ {
+  "id": "spierling-szilas2009",
+  "title": "Authoring Issues beyond Tools",
+  "authors": [
+   "Ulrike Spierling",
+   "Nicolas Szilas"
+  ],
+  "year": 2009,
+  "url": "https://doi.org/10.1007/978-3-642-10643-9_9",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "tools",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Argues that the 'authoring problem' in interactive storytelling is not solved by better interfaces alone.",
+  "verified": "fetched"
+ },
+ {
+  "id": "shibolet2018-tools-framework",
+  "title": "A Framework for Classifying and Describing Authoring Tools for Interactive Digital Narrative",
+  "authors": [
+   "Yotam Shibolet",
+   "Noam Knoller",
+   "Hartmut Koenitz"
+  ],
+  "year": 2018,
+  "url": "https://doi.org/10.1007/978-3-030-04028-4_61",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Proposes categories and descriptors for comparing interactive-story authoring tools, with Twine as the worked example.",
+  "verified": "fetched"
+ },
+ {
+  "id": "green2021-use-of-tools",
+  "title": "Use of Tools: UX Principles for Interactive Narrative Authoring Tools",
+  "authors": [
+   "Daniel Green",
+   "Charlie Hargood",
+   "Fred Charles"
+  ],
+  "year": 2021,
+  "url": "https://eprints.bournemouth.ac.uk/35353/",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Tests 21 authoring tools with writers and draws seven principles for how such tools should work.",
+  "verified": "fetched"
+ },
+ {
+  "id": "hargood-green2022-evaluation",
+  "title": "The Authoring Tool Evaluation Problem",
+  "authors": [
+   "Charlie Hargood",
+   "Daniel Green"
+  ],
+  "year": 2022,
+  "url": "https://eprints.bournemouth.ac.uk/37066/",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Explains why ordinary usability methods fit authoring tools poorly and what to do instead.",
+  "verified": "fetched"
+ },
+ {
+  "id": "kitromili2020-authors-think",
+  "title": "What Authors Think about Hypertext Authoring",
+  "authors": [
+   "Sofia Kitromili",
+   "James Jordan",
+   "David E. Millard"
+  ],
+  "year": 2020,
+  "url": "https://eprints.soton.ac.uk/442649",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "tools",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Interviews with 20 interactive-story authors show a gap between what writers expect and what tools do.",
+  "verified": "search"
+ },
+ {
+  "id": "gamebooks-org",
+  "title": "Demian's Gamebook Web Page",
+  "authors": [
+   "Demian Katz"
+  ],
+  "year": null,
+  "url": "https://gamebooks.org",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "gamebooks",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The largest database of printed gamebooks and branching books, with series lists and cover scans.",
+  "verified": "fetched"
+ },
+ {
+  "id": "project-aon",
+  "title": "Project Aon",
+  "authors": [],
+  "year": null,
+  "url": "https://www.projectaon.org/en/Main/Home",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Free, authorised online editions of Joe Dever's Lone Wolf gamebooks and related series.",
+  "verified": "fetched"
+ },
+ {
+  "id": "fighting-fantasy-site",
+  "title": "Fighting Fantasy (official site)",
+  "authors": [],
+  "year": null,
+  "url": "https://www.fightingfantasy.com",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "gamebooks"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Official home of the Fighting Fantasy series begun by Steve Jackson and Ian Livingstone in 1982.",
+  "verified": "fetched"
+ },
+ {
+  "id": "green2014-you-are-the-hero",
+  "title": "You Are The Hero: A History of Fighting Fantasy Gamebooks",
+  "authors": [
+   "Jonathan Green"
+  ],
+  "year": 2014,
+  "url": "https://www.snowbooks.com/books/you-are-the-hero/",
+  "archived": "",
+  "kind": "book",
+  "subkind": "history-book",
+  "areas": [
+   "gamebooks",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "An illustrated history of the Fighting Fantasy series by one of its authors.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wake2016-second-person",
+  "title": "Life and Death in the Second Person: Identification, Empathy, and Antipathy in the Adventure Gamebook",
+  "authors": [
+   "Paul Wake"
+  ],
+  "year": 2016,
+  "url": "https://e-space.mmu.ac.uk/612211/",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "gamebooks",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Studies how second-person gamebooks make readers relate to the hero, using The Warlock of Firetop Mountain.",
+  "verified": "search"
+ },
+ {
+  "id": "fabled-lands-blog",
+  "title": "Fabled Lands (blog)",
+  "authors": [
+   "Dave Morris",
+   "Jamie Thomson"
+  ],
+  "year": null,
+  "url": "https://fabledlands.blogspot.com",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "gamebooks",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Blog by the authors of the open-world Fabled Lands gamebooks, with posts on gamebook design.",
+  "verified": "fetched"
+ },
+ {
+  "id": "windhammer-prize",
+  "title": "Windhammer Prize for Short Gamebook Fiction",
+  "authors": [
+   "Wayne Densley"
+  ],
+  "year": null,
+  "url": "https://www.arborell.com/windhammer_prize.html",
+  "archived": "",
+  "kind": "community",
+  "subkind": "competition",
+  "areas": [
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "oceania"
+  ],
+  "prominence": "useful",
+  "about": "An Australian-run contest for short gamebooks, with entries free to read.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-gamebook",
+  "title": "Gamebook",
+  "authors": [],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Gamebook",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Encyclopedia overview of gamebooks and their history across countries.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-cyoa",
+  "title": "Choose Your Own Adventure",
+  "authors": [],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Choose_Your_Own_Adventure",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Encyclopedia overview of the series begun by Edward Packard and R. A. Montgomery.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-fighting-fantasy",
+  "title": "Fighting Fantasy",
+  "authors": [],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Fighting_Fantasy",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Encyclopedia overview of the British gamebook series with dice combat.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-lone-wolf",
+  "title": "Lone Wolf (gamebooks)",
+  "authors": [],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Lone_Wolf_(gamebooks)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "gamebooks"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Encyclopedia overview of Joe Dever's linked gamebook series.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-ja-gamebook",
+  "title": "ゲームブック (Gamebook)",
+  "authors": [],
+  "year": null,
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%96%E3%83%83%E3%82%AF",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "gamebooks",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Japanese encyclopedia article on gamebooks, including their history in Japan.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-it-librogame",
+  "title": "Librogame",
+  "authors": [],
+  "year": null,
+  "url": "https://it.wikipedia.org/wiki/Librogame",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "gamebooks",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "it",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Italian encyclopedia article on gamebooks, known in Italy as librogame.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-fr-livre-jeu",
+  "title": "Livre-jeu",
+  "authors": [],
+  "year": null,
+  "url": "https://fr.wikipedia.org/wiki/Livre-jeu",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "gamebooks",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "fr",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "French encyclopedia article on gamebooks ('livres dont vous êtes le héros').",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-es-elige",
+  "title": "Elige tu propia aventura",
+  "authors": [],
+  "year": null,
+  "url": "https://es.wikipedia.org/wiki/Elige_tu_propia_aventura",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "gamebooks",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "es",
+  "regions": [
+   "europe",
+   "latin-america"
+  ],
+  "prominence": "useful",
+  "about": "Spanish encyclopedia article on the Choose Your Own Adventure books in Spanish.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-de-spielbuch",
+  "title": "Spielbuch",
+  "authors": [],
+  "year": null,
+  "url": "https://de.wikipedia.org/wiki/Spielbuch",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "gamebooks",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "de",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "German encyclopedia article on gamebooks.",
+  "verified": "fetched"
+ },
+ {
+  "id": "librogames-land",
+  "title": "Librogame's Land",
+  "authors": [],
+  "year": null,
+  "url": "https://www.librogame.net",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "gamebooks",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "it",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Italian community site about gamebooks, with news, reviews and a forum.",
+  "verified": "fetched"
+ },
+ {
+  "id": "planete-ldvelh",
+  "title": "Planète LDVELH",
+  "authors": [],
+  "year": null,
+  "url": "https://www.planete-ldvelh.com",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "gamebooks",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "fr",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "French fan site about 'livres dont vous êtes le héros' gamebooks.",
+  "verified": "fetched"
+ },
+ {
+  "id": "litteraction",
+  "title": "Littéraction",
+  "authors": [],
+  "year": null,
+  "url": "https://litteraction.fr/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "gamebooks",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "fr",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "French community for writing and sharing amateur gamebooks.",
+  "verified": "fetched"
+ },
+ {
+  "id": "fiction-interactive-fr",
+  "title": "Fiction-interactive.fr",
+  "authors": [],
+  "year": null,
+  "url": "https://www.fiction-interactive.fr/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "world-scenes",
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "fr",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "French interactive-fiction portal with news, guides and community links.",
+  "verified": "fetched"
+ },
+ {
+  "id": "caad-club",
+  "title": "Club de Aventuras AD (CAAD)",
+  "authors": [],
+  "year": null,
+  "url": "https://caad.club",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "world-scenes",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "es",
+  "regions": [
+   "europe",
+   "latin-america"
+  ],
+  "prominence": "key",
+  "about": "The long-running Spanish-language interactive-fiction club and magazine.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wikicaad",
+  "title": "wikiCAAD",
+  "authors": [],
+  "year": null,
+  "url": "https://wiki.caad.es",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "community-wiki",
+  "areas": [
+   "world-scenes",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "es",
+  "regions": [
+   "europe",
+   "latin-america"
+  ],
+  "prominence": "useful",
+  "about": "Spanish-language wiki of interactive fiction, tools and authors.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifiction-ru",
+  "title": "iFiction.Ru",
+  "authors": [],
+  "year": null,
+  "url": "https://ifiction.ru/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "world-scenes",
+   "parser-if",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ru",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Russian interactive-fiction portal with a catalogue of games and a forum.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifwizz",
+  "title": "ifwizz",
+  "authors": [],
+  "year": null,
+  "url": "https://ifwizz.de/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "world-scenes",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "de",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Database of interactive fiction in German.",
+  "verified": "fetched"
+ },
+ {
+  "id": "orange-light-66rpg",
+  "title": "橙光 (Orange Light, 66rpg)",
+  "authors": [],
+  "year": null,
+  "url": "https://www.66rpg.com",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "world-scenes",
+   "choice-if",
+   "visual-novels",
+   "tools"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "A large Chinese platform where amateurs make and publish choice-based story games.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ifwiki-languages",
+  "title": "Category:Language (IFWiki)",
+  "authors": [],
+  "year": null,
+  "url": "https://www.ifwiki.org/Language",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "community-wiki",
+  "areas": [
+   "world-scenes",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "IFWiki's index of interactive fiction by language, a start for finding scenes outside English.",
+  "verified": "fetched"
+ }
+]

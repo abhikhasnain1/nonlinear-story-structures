@@ -1,0 +1,2715 @@
+[
+ {
+  "id": "freed2014-part1",
+  "title": "Branching Conversation Systems and the Working Writer, Part 1: Introduction",
+  "authors": [
+   "Alexander Freed"
+  ],
+  "year": 2014,
+  "url": "https://www.gamedeveloper.com/design/branching-conversation-systems-and-the-working-writer-part-1-introduction",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "dialogue",
+   "learning"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Defines branching conversations and explains which kinds of games gain most from them.",
+  "verified": "search"
+ },
+ {
+  "id": "freed2014-part4",
+  "title": "Branching Conversation Systems and the Working Writer, Part 4: Key Principles",
+  "authors": [
+   "Alexander Freed"
+  ],
+  "year": 2014,
+  "url": "https://www.gamedeveloper.com/design/branching-conversation-systems-and-the-working-writer-part-4-key-principles",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Sets out working rules for writing branching conversations, from a BioWare writer.",
+  "verified": "search"
+ },
+ {
+  "id": "freed2014-part5",
+  "title": "Branching Conversation Systems and the Working Writer, Part 5: Arts and Craft",
+  "authors": [
+   "Alexander Freed"
+  ],
+  "year": 2014,
+  "url": "https://www.gamedeveloper.com/design/branching-conversation-systems-and-the-working-writer-part-5-arts-and-craft",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Covers line-level craft in branching dialogue: voice, option text and pacing.",
+  "verified": "search"
+ },
+ {
+  "id": "ellison2008-dialogue-systems",
+  "title": "Defining Dialogue Systems",
+  "authors": [
+   "Brent Ellison"
+  ],
+  "year": 2008,
+  "url": "https://www.gamedeveloper.com/design/defining-dialogue-systems",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "dialogue",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Surveys player-NPC dialogue from Mass Effect to Facade and names the branching and hub-and-spoke designs.",
+  "verified": "search"
+ },
+ {
+  "id": "short-conversation-design-analysis",
+  "title": "Analysis: Conversation Design in Games",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": null,
+  "url": "https://www.gamedeveloper.com/game-platforms/analysis-conversation-design-in-games",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Shows how to shape conversation design into well-paced scenes, building on Ellison's dialogue types.",
+  "verified": "search"
+ },
+ {
+  "id": "short2009-conversation-methodologies",
+  "title": "Conversation methodologies",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2009,
+  "url": "https://emshort.blog/2009/05/12/conversation-methodologies/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "dialogue",
+   "parser-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Compares the main ways interactive fiction models conversation, from menus to topics.",
+  "verified": "search"
+ },
+ {
+  "id": "short-conversation-modeling-category",
+  "title": "Conversation modeling (blog category)",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": null,
+  "url": "https://emshort.blog/category/conversation-modeling/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "dialogue",
+   "parser-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A long series of posts on modelling conversation: quips, hub-and-spoke, scripts, scenes and group talk.",
+  "verified": "search"
+ },
+ {
+  "id": "short2019-mailbag-conversation",
+  "title": "Mailbag: Academic literature on modeling conversations",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2019,
+  "url": "https://emshort.blog/2019/04/16/mailbag/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "dialogue",
+   "interactive-drama"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Points to research on dialogue acts and dialogue generation for readers who want the academic side.",
+  "verified": "search"
+ },
+ {
+  "id": "short2015-world-plot-interface",
+  "title": "Tightening the World-Plot Interface, or Why I Am Obsessed with Conversation Models",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2015,
+  "url": "https://www.gamedeveloper.com/design/tightening-the-world-plot-interface-or-why-i-am-obsessed-with-conversation-models",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "dialogue",
+   "narrative-theory"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Argues that conversation models are where world state and plot meet, and why that matters.",
+  "verified": "search"
+ },
+ {
+  "id": "short-future-dialogue-gameplay",
+  "title": "Future of Games: Emily Short talks building interesting gameplay around dialogue",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": null,
+  "url": "https://www.gamedeveloper.com/design/future-of-games-emily-short-talks-building-interesting-gameplay-around-dialogue",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An interview on making dialogue itself the gameplay rather than a menu between actions.",
+  "verified": "search"
+ },
+ {
+  "id": "spiritai-beyond-branching",
+  "title": "Beyond Branching: Dialog Game Mechanics",
+  "authors": [
+   "Spirit AI"
+  ],
+  "year": null,
+  "url": "https://medium.com/spirit-ai/beyond-branching-dialog-game-mechanics-4c502f1dd2a2",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Lists dialogue mechanics that go past a plain branching tree.",
+  "verified": "search"
+ },
+ {
+  "id": "wiki-dialogue-tree",
+  "title": "Dialogue tree",
+  "authors": [],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Dialogue_tree",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "dialogue",
+   "learning"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A short overview of dialogue trees and dialogue wheels with examples.",
+  "verified": "search"
+ },
+ {
+  "id": "sawyer-do-say-the-right-thing",
+  "title": "Do (Say) The Right Thing: Choice Architecture, Player Expression, and Narrative Design in Fallout: New Vegas",
+  "authors": [
+   "Joshua Sawyer"
+  ],
+  "year": null,
+  "url": "https://gdcvault.com/play/1015758",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Traces conversation-tree design from Fallout to New Vegas and argues that every way of playing a character should be valid.",
+  "verified": "search"
+ },
+ {
+  "id": "gonzalez-conversation-standards",
+  "title": "Narrative Design Between the Lines: Game Development Conversation Standards",
+  "authors": [
+   "John Gonzalez"
+  ],
+  "year": null,
+  "url": "https://gdcvault.com/play/1013775",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Shows how Obsidian fitted conversation conventions to genre, with New Vegas and Alpha Protocol examples.",
+  "verified": "search"
+ },
+ {
+  "id": "avellone2012-new-vegas-dlc",
+  "title": "How to write Fallout: New Vegas DLC",
+  "authors": [
+   "Engadget (Joystiq)"
+  ],
+  "year": 2012,
+  "url": "https://www.engadget.com/2012-10-09-how-to-write-fallout-new-vegas-dlc.html",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Reports Chris Avellone's GDC Online talk on writing branching DLC stories within a fixed line budget.",
+  "verified": "search"
+ },
+ {
+  "id": "keenan2021-disco-elysium",
+  "title": "'Disco Elysium': Meaningless Choices and Impractical Advice",
+  "authors": [
+   "Justin Keenan"
+  ],
+  "year": 2021,
+  "url": "https://gdcvault.com/play/1027160",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "A ZA/UM writer on how the studio designed branching dialogue and what it learned.",
+  "verified": "search"
+ },
+ {
+  "id": "disco-gd-micro-reactive",
+  "title": "Understanding the meaningless, micro-reactive, and marvellous writing of Disco Elysium",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": 2021,
+  "url": "https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A summary of how Disco Elysium's dialogue reacts to small player choices.",
+  "verified": "search"
+ },
+ {
+  "id": "disco-gd-player-agency",
+  "title": "Player agency, politics, and narrative design in Disco Elysium",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": null,
+  "url": "https://www.gamedeveloper.com/design/player-agency-politics-and-narrative-design-in-disco-elysium-",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Disco Elysium's designers on agency and political choice in dialogue.",
+  "verified": "search"
+ },
+ {
+  "id": "pcgamer-future-of-dialogue",
+  "title": "The future of dialogue in games",
+  "authors": [
+   "PC Gamer"
+  ],
+  "year": null,
+  "url": "https://www.pcgamer.com/the-future-of-dialogue-in-games/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Writers from Obsidian, Night School and others on where game dialogue is heading.",
+  "verified": "search"
+ },
+ {
+  "id": "pcgamer-evolving-dialogue",
+  "title": "The evolving art of dialogue in games",
+  "authors": [
+   "PC Gamer"
+  ],
+  "year": null,
+  "url": "https://www.pcgamer.com/the-evolving-art-of-dialogue-in-games",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A look at how dialogue systems in games have changed over time.",
+  "verified": "search"
+ },
+ {
+  "id": "krankel2017-oxenfree",
+  "title": "Building Game Mechanics to Elevate Narrative in 'Oxenfree'",
+  "authors": [
+   "Sean Krankel"
+  ],
+  "year": 2017,
+  "url": "https://gdcvault.com/play/1024270",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Night School's director on the walk-and-talk dialogue and radio mechanics behind Oxenfree.",
+  "verified": "search"
+ },
+ {
+  "id": "gi2019-afterparty-dialogue",
+  "title": "Game Dialogue From Hell: Afterparty's Approach To Player Freedom",
+  "authors": [
+   "Game Informer"
+  ],
+  "year": 2019,
+  "url": "https://www.gameinformer.com/gdc-2019/2019/03/26/game-dialogue-from-hell-afterpartys-approach-to-player-freedom",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Night School's founders on writing free-flowing dialogue for Afterparty.",
+  "verified": "search"
+ },
+ {
+  "id": "remo-firewatch",
+  "title": "Interactive Story Without Challenge Mechanics: The Design of 'Firewatch'",
+  "authors": [
+   "Chris Remo"
+  ],
+  "year": null,
+  "url": "https://gdcvault.com/play/1026087",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "How Campo Santo made radio dialogue choices the core of Firewatch's interaction.",
+  "verified": "search"
+ },
+ {
+  "id": "hades-dialogue-gdc2021",
+  "title": "Breathing Life into Greek Myth: The Dialogue of 'Hades'",
+  "authors": [
+   "Greg Kasavin",
+   "Darren Korb"
+  ],
+  "year": 2021,
+  "url": "https://gdcvault.com/play/1026975",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "dialogue",
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Supergiant's writer and audio director on writing and recording thousands of reactive lines for Hades.",
+  "verified": "search"
+ },
+ {
+  "id": "kasavin-roguelike-narrative",
+  "title": "Roguelikes and narrative design with Hades creative director Greg Kasavin",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": 2020,
+  "url": "https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin",
+  "archived": "",
+  "kind": "podcast",
+  "subkind": "podcast-episode",
+  "areas": [
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A GDC podcast episode on tying a story to a game where the player dies and repeats.",
+  "verified": "search"
+ },
+ {
+  "id": "gmtk-talking-shooting",
+  "title": "Can We Make Talking as Much Fun as Shooting?",
+  "authors": [
+   "Mark Brown"
+  ],
+  "year": null,
+  "url": "https://amara.org/v/C3BEK/",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "youtube",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A Game Maker's Toolkit video on making conversation engaging as gameplay, with RPG examples (subtitle page; video on YouTube).",
+  "verified": "search"
+ },
+ {
+  "id": "gmtk-invisible-choices",
+  "title": "The Power of Invisible Choices",
+  "authors": [
+   "Mark Brown"
+  ],
+  "year": null,
+  "url": "https://amara.org/en-gb/videos/uPEs32mi1pEA",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "youtube",
+  "areas": [
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Contrasts explicit menu choices with choices made through ordinary play (subtitle page; video on YouTube).",
+  "verified": "search"
+ },
+ {
+  "id": "gmtk-channel",
+  "title": "Game Maker's Toolkit (YouTube channel)",
+  "authors": [
+   "Mark Brown"
+  ],
+  "year": null,
+  "url": "https://www.youtube.com/@GMTK",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "youtube",
+  "areas": [
+   "game-narrative",
+   "learning"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A widely watched video-essay channel on game design, with several episodes on choice and dialogue.",
+  "verified": "search"
+ },
+ {
+  "id": "yarn-scripting-fundamentals",
+  "title": "Yarn Spinner: Scripting Fundamentals",
+  "authors": [
+   "Yarn Spinner"
+  ],
+  "year": null,
+  "url": "https://docs.yarnspinner.dev/write-yarn-scripts/scripting-fundamentals",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "dialogue",
+   "tools"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "oceania"
+  ],
+  "prominence": "key",
+  "about": "Teaches the nodes, lines, options and jumps used to write branching dialogue in Yarn Spinner.",
+  "verified": "search"
+ },
+ {
+  "id": "gaider-rpgcodex-dialogue",
+  "title": "The Dialogue Interview",
+  "authors": [
+   "RPG Codex"
+  ],
+  "year": null,
+  "url": "https://rpgcodex.net/article.php?id=148",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "RPG writers, including David Gaider, explain how they structure dialogue trees.",
+  "verified": "search"
+ },
+ {
+  "id": "gaider-da2-writing",
+  "title": "The Writing of BioWare's Dragon Age II: David Gaider Speaks",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": 2011,
+  "url": "https://www.gamedeveloper.com/design/the-writing-of-bioware-s-i-dragon-age-ii-i-david-gaider-speaks",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "BioWare's lead writer on writing companions and dialogue for Dragon Age II.",
+  "verified": "search"
+ },
+ {
+  "id": "bioware-agdc-mass-effect",
+  "title": "AGDC: BioWare Charts Writing For Mass Effect",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": 2007,
+  "url": "https://www.gamedeveloper.com/game-platforms/agdc-bioware-charts-writing-for-i-mass-effect-i-",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Reports how BioWare's writing for Mass Effect moved through production phases tied to dialogue.",
+  "verified": "search"
+ },
+ {
+  "id": "bioware-digital-actors",
+  "title": "AGC: BioWare On Writing For Digital Actors",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": null,
+  "url": "https://www.gamedeveloper.com/game-platforms/agc-bioware-on-writing-for-digital-actors-",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "BioWare writers on writing lines for voiced, animated characters.",
+  "verified": "search"
+ },
+ {
+  "id": "venba-mobilesyrup2021",
+  "title": "Abhi on Venba, an Indian cooking game",
+  "authors": [
+   "MobileSyrup"
+  ],
+  "year": 2021,
+  "url": "https://mobilesyrup.com/2021/03/08/abhi-developer-venba-indian-cooking-game-interview/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "dialogue",
+   "world-scenes"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "south-asia",
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Visai Games' director on Venba, including how Tamil and English dialogue are shown differently.",
+  "verified": "search"
+ },
+ {
+  "id": "venba-psblog2023",
+  "title": "The story of Venba's culinary and cultural roots",
+  "authors": [
+   "Abhi"
+  ],
+  "year": 2023,
+  "url": "https://blog.playstation.com/2023/06/12/the-story-of-venbas-culinary-and-cultural-roots-from-creative-director-abhi/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "game-narrative",
+   "world-scenes"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "south-asia",
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "The director explains telling a Tamil family's story through cooking.",
+  "verified": "search"
+ },
+ {
+  "id": "venba-gd-food",
+  "title": "How Venba uses food to explore connections and disconnections with culture for immigrants",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": 2023,
+  "url": "https://www.gamedeveloper.com/design/how-venba-uses-food-to-explore-connections-and-disconnections-with-culture-for-immigrants",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative",
+   "world-scenes"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "south-asia",
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "How Venba's small dialogue choices and cooking puzzles carry its story.",
+  "verified": "search"
+ },
+ {
+  "id": "nicklin2022-writing-for-games",
+  "title": "Writing for Games: Theory and Practice",
+  "authors": [
+   "Hannah Nicklin"
+  ],
+  "year": 2022,
+  "url": "https://www.routledge.com/Writing-for-Games-Theory-and-Practice/Nicklin/p/book/9781032023052",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "An entry-level craft book on games writing, with case studies of Life is Strange, 80 Days and Last Stop.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "heussner2015-narrative-toolbox",
+  "title": "The Game Narrative Toolbox",
+  "authors": [
+   "Tobias Heussner",
+   "Toiya Kristen Finley",
+   "Jennifer Brandes Hepler",
+   "Ann Lemay"
+  ],
+  "year": 2015,
+  "url": "https://www.routledge.com/The-Game-Narrative-Toolbox/Heussner-Finley-Hepler-Lemay/p/book/9781032438962",
+  "archived": "",
+  "kind": "book",
+  "subkind": "textbook",
+  "areas": [
+   "learning",
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A workshop textbook on narrative design, with chapters on dialogue, cutscenes, visual novels and open worlds (2nd ed. 2023).",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "heussner2019-advanced-toolbox",
+  "title": "The Advanced Game Narrative Toolbox",
+  "authors": [
+   "Tobias Heussner (ed.)"
+  ],
+  "year": 2019,
+  "url": "https://www.routledge.com/The-Advanced-Game-Narrative-Toolbox/Heussner/p/book/9781041090489",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Chapters by working writers on quest design, romance, cinematics, adaptation and transmedia.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "skolnick2014-video-game-storytelling",
+  "title": "Video Game Storytelling: What Every Developer Needs to Know about Narrative Techniques",
+  "authors": [
+   "Evan Skolnick"
+  ],
+  "year": 2014,
+  "url": "https://www.penguinrandomhouse.com/books/226115/video-game-storytelling-by-evan-skolnick/",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Story basics for whole development teams, from conflict and structure to production.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "sheldon2022-character-storytelling",
+  "title": "Character Development and Storytelling for Games (3rd edition)",
+  "authors": [
+   "Lee Sheldon"
+  ],
+  "year": 2022,
+  "url": "https://www.taylorfrancis.com/books/9780429284991",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "A standard craft book on characters, dialogue and story in games, first published in 2004.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "lebowitz2011-interactive-storytelling",
+  "title": "Interactive Storytelling for Video Games: A Player-Centered Approach to Creating Memorable Characters and Stories",
+  "authors": [
+   "Josiah Lebowitz",
+   "Chris Klug"
+  ],
+  "year": 2011,
+  "url": "https://www.routledge.com/Interactive-Storytelling-for-Video-Games-A-Player-Centered-Approach-to/Lebowitz-Klug/p/book/9780240817170",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "learning",
+   "game-narrative",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Covers story structure plus branching and open-ended stories, with a player survey.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "bateman2021-game-writing",
+  "title": "Game Writing: Narrative Skills for Videogames (2nd edition)",
+  "authors": [
+   "Chris Bateman (ed.)"
+  ],
+  "year": 2021,
+  "url": "https://bookshop.org/p/books/game-writing-narrative-skills-for-videogames-chris-bateman/36665cf5748a35ac",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "learning",
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "An IGDA writers' collection on game writing craft; the 2nd edition adds script format and micronarratives.",
+  "verified": "search"
+ },
+ {
+  "id": "despain2020-professional-techniques",
+  "title": "Professional Techniques for Video Game Writing (2nd edition)",
+  "authors": [
+   "Wendy Despain (ed.)"
+  ],
+  "year": 2020,
+  "url": "https://www.routledge.com/Professional-Techniques-for-Video-Game-Writing/Despain/p/book/9780367184773",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "learning",
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Working game writers on dialogue, documentation, formatting and collaboration.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "despain2009-video-game-genres",
+  "title": "Writing for Video Game Genres: From FPS to RPG",
+  "authors": [
+   "Wendy Despain (ed.)"
+  ],
+  "year": 2009,
+  "url": "https://www.routledge.com/Writing-for-Video-Game-Genres-From-FPS-to-RPG/Despain/p/book/9781568814179",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "game-narrative",
+   "learning"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Explains how story and dialogue needs differ from one game genre to another.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "finley2018-narrative-tactics",
+  "title": "Narrative Tactics for Mobile and Social Games: Pocket-Sized Storytelling",
+  "authors": [
+   "Toiya Kristen Finley (ed.)"
+  ],
+  "year": 2018,
+  "url": "https://www.routledge.com/search?q=Narrative%20Tactics%20for%20Mobile%20and%20Social%20Games",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Writers on storytelling within the limits of mobile and social games.",
+  "verified": "search"
+ },
+ {
+  "id": "finley2023-branching-story-unlocked-dialogue",
+  "title": "Branching Story, Unlocked Dialogue: Designing and Writing Visual Novels",
+  "authors": [
+   "Toiya Kristen Finley"
+  ],
+  "year": 2023,
+  "url": "https://www.abbeys.com.au/book/branching-story-unlocked-dialogue-designing-and-writing-visual-novels-9781032059006.do",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "visual-novels",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A craft book on planning branches and writing dialogue for visual novels.",
+  "verified": "search"
+ },
+ {
+  "id": "gdc-vault",
+  "title": "GDC Vault",
+  "authors": [
+   "Game Developers Conference"
+  ],
+  "year": null,
+  "url": "https://gdcvault.com/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "official",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The archive of GDC talks, including the Game Narrative Summit; many talks are free, others need a subscription.",
+  "verified": "search"
+ },
+ {
+  "id": "gd-best-narrative-talks",
+  "title": "The best narrative talks from GDC",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": null,
+  "url": "https://www.gamedeveloper.com/marketing/the-best-narrative-talks-from-gdc",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A curated list of GDC narrative talks worth watching first.",
+  "verified": "search"
+ },
+ {
+  "id": "vanaman2013-saving-doug",
+  "title": "Saving Doug: Empathy, Character, and Choice in The Walking Dead",
+  "authors": [
+   "Sean Vanaman",
+   "Jake Rodkin"
+  ],
+  "year": 2013,
+  "url": "https://gdcvault.com/play/1017807",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Telltale's leads on moral choice moments and why setup matters more than branching payoff.",
+  "verified": "search"
+ },
+ {
+  "id": "bruner2013-twd-postmortem",
+  "title": "Classic Postmortem: Telltale Games' The Walking Dead (2012)",
+  "authors": [
+   "Kevin Bruner"
+  ],
+  "year": 2013,
+  "url": "https://www.gamedeveloper.com/design/classic-postmortem-telltale-games-the-walking-dead-2012",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Telltale's CTO on how the team designed hard, timed choices and what went wrong.",
+  "verified": "search"
+ },
+ {
+  "id": "twd-no-good-choice",
+  "title": "The Walking Dead and the art of providing no good choice",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": 2013,
+  "url": "https://www.gamedeveloper.com/design/-i-the-walking-dead-i-and-the-art-of-providing-no-good-choice",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Explains Telltale's idea of offering choices where no option is clearly right.",
+  "verified": "search"
+ },
+ {
+  "id": "gi2015-telltale-choices",
+  "title": "Why Your Choices Don't Matter In Telltale Games",
+  "authors": [
+   "Game Informer"
+  ],
+  "year": 2015,
+  "url": "https://www.gameinformer.com/b/features/archive/2015/02/03/why-your-choices-dont-matter-in-telltale-games.aspx",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A critical look at how much Telltale's branches actually diverge.",
+  "verified": "search"
+ },
+ {
+  "id": "pcgamer-telltale-choices",
+  "title": "Telltale's choices aren't about plot, but something more significant",
+  "authors": [
+   "PC Gamer"
+  ],
+  "year": null,
+  "url": "https://www.pcgamer.com/telltales-choices-arent-about-plot-but-something-more-significant/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Argues that Telltale's choices matter as character expression rather than plot change.",
+  "verified": "search"
+ },
+ {
+  "id": "telltale-wolf-qa",
+  "title": "Q&A: Turning a Telltale game into a Telltale experience",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": null,
+  "url": "https://www.gamedeveloper.com/design/q-a-turning-a-telltale-game-into-a-telltale-experience-",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Telltale staff on adapting Fables into The Wolf Among Us and keeping the story personal.",
+  "verified": "search"
+ },
+ {
+  "id": "gi2012-afterwords-twd",
+  "title": "Afterwords: The Walking Dead",
+  "authors": [
+   "Game Informer"
+  ],
+  "year": 2012,
+  "url": "https://www.gameinformer.com/b/features/archive/2012/07/04/afterwords-walking-dead.aspx",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "An early interview with Telltale on episode design and player choice.",
+  "verified": "search"
+ },
+ {
+  "id": "blacha-schrodingers-cat",
+  "title": "Schrodinger's Cat in a Mercedes: Making Games with Nonlinear Narrative",
+  "authors": [
+   "Marcin Blacha",
+   "Mateusz Tomaszkiewicz"
+  ],
+  "year": null,
+  "url": "https://gdcvault.com/play/1017730",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "CD Projekt RED on the design and production costs of nonlinear storylines.",
+  "verified": "search"
+ },
+ {
+  "id": "sasko2023-quest-design",
+  "title": "10 key takeaways from the quest design of Cyberpunk 2077 and The Witcher 3",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": 2023,
+  "url": "https://www.gamedeveloper.com/marketing/10-key-takeaways-from-the-quest-design-of-cyberpunk-2077-and-the-witcher-3",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Summarises Pawel Sasko's GDC 2023 talk on quest design lessons from two CD Projekt RED games.",
+  "verified": "search"
+ },
+ {
+  "id": "witcher3-shacknews-quests",
+  "title": "Witcher 3 quest designers talk design process, most difficult quest to create",
+  "authors": [
+   "David Craddock"
+  ],
+  "year": null,
+  "url": "https://www.shacknews.com/article/94509/witcher-3-quest-designers-talk-design-process-most-difficult-quest-to-create",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The Witcher 3's quest designers on their process and their hardest quest.",
+  "verified": "search"
+ },
+ {
+  "id": "witcher3-gamespark-pax2015",
+  "title": "How The Witcher 3's quests are made (PAX AUS 2015 report)",
+  "authors": [
+   "Game*Spark"
+  ],
+  "year": 2015,
+  "url": "https://www.gamespark.jp/article/2015/11/04/61465.html",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "ja",
+  "regions": [
+   "east-asia",
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A Japanese report of Mateusz Tomaszkiewicz's talk on Witcher 3 quest design.",
+  "verified": "search"
+ },
+ {
+  "id": "larian2024-cinematics",
+  "title": "Larian Cinematics: A Top-Down Look at Our Bottom-Up Approach in 'Baldur's Gate 3'",
+  "authors": [
+   "Jason Latino"
+  ],
+  "year": 2024,
+  "url": "https://gdcvault.com/play/1034616",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "How Baldur's Gate 3's scale and reactivity shaped its dialogue cinematics.",
+  "verified": "search"
+ },
+ {
+  "id": "larian2024-performance",
+  "title": "Animation Summit: Make a Choice: Performance Direction in 'Baldur's Gate 3'",
+  "authors": [
+   "Greg Lidstone"
+  ],
+  "year": 2024,
+  "url": "https://gdcvault.com/play/1034783",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Directing actors for a game where most lines depend on player choices.",
+  "verified": "search"
+ },
+ {
+  "id": "pcgamer-bg3-dungeon-masters",
+  "title": "Larian gave Baldur's Gate 3 its acclaimed reactivity by approaching it as 'weird Dungeon Masters'",
+  "authors": [
+   "PC Gamer"
+  ],
+  "year": 2024,
+  "url": "https://pcgamer.com/games/rpg/larian-gave-baldurs-gate-3-its-acclaimed-reactivity-by-approaching-it-as-weird-dungeon-masters",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative",
+   "tabletop"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Larian writers on designing reactivity the way a tabletop game master would.",
+  "verified": "search"
+ },
+ {
+  "id": "pcgamer-bg3-coop-dialogue",
+  "title": "Baldur's Gate 3 once featured an even deeper co-op conversation system",
+  "authors": [
+   "PC Gamer"
+  ],
+  "year": 2024,
+  "url": "https://pcgamer.com/games/rpg/baldurs-gate-3-once-featured-an-even-deeper-co-op-conversation-system-but-swen-vincke-said-their-dialogue-trees-blew-up-so-hard-we-just-couldnt-manage-it",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "dialogue",
+   "multiplayer-social"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Why Larian cut a deeper multiplayer dialogue system: the trees grew too large to manage.",
+  "verified": "search"
+ },
+ {
+  "id": "ingold2018-heavens-vault",
+  "title": "'Heaven's Vault': Creating a Dynamic Detective Story",
+  "authors": [
+   "Jon Ingold"
+  ],
+  "year": 2018,
+  "url": "https://gdcvault.com/play/1025149",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative",
+   "dialogue",
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "inkle on building a flexible detective story, building on Sorcery! and 80 Days.",
+  "verified": "search"
+ },
+ {
+  "id": "inkle2015-80days-postmortem",
+  "title": "80 DAYS Post-mortem: Letting the Game Tell the Story",
+  "authors": [
+   "inkle"
+  ],
+  "year": 2015,
+  "url": "https://gdcvault.com/play/1021666",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "A postmortem of 80 Days, inkle's large branching travel story.",
+  "verified": "search"
+ },
+ {
+  "id": "short2015-gdc-narrative-talks",
+  "title": "Interactive Narrative GDC Talks (Part 1)",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2015,
+  "url": "https://emshort.blog/2015/04/02/interactive-narrative-gdc-talks-part-1/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Notes on the interactive narrative talks at GDC 2015, including inkle's.",
+  "verified": "search"
+ },
+ {
+  "id": "kennedy2016-choice-consequence",
+  "title": "Choice, Consequence, and Complicity",
+  "authors": [
+   "Alexis Kennedy"
+  ],
+  "year": 2016,
+  "url": "https://gdcvault.com/play/1023346",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative",
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Failbetter's founder on traps in nonlinear writing and matching writing effort to outcome.",
+  "verified": "search"
+ },
+ {
+  "id": "wood2019-fallen-london",
+  "title": "The care and feeding of live narrative game Fallen London",
+  "authors": [
+   "Olivia Wood"
+  ],
+  "year": 2019,
+  "url": "https://www.gamedeveloper.com/design/video-the-care-and-feeding-of-live-narrative-game-i-fallen-london-i-",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative",
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Keeping a long-running storylet game coherent as new content is added.",
+  "verified": "search"
+ },
+ {
+  "id": "barlow2016-her-story",
+  "title": "Making 'Her Story': Telling a Story Using the Player's Imagination",
+  "authors": [
+   "Sam Barlow"
+  ],
+  "year": 2016,
+  "url": "https://gdcvault.com/play/1023430",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "How Her Story was planned so the player's imagination fills in a story found out of order.",
+  "verified": "search"
+ },
+ {
+  "id": "barlow-immortality-pillars",
+  "title": "Sam Barlow breaks down the 'pillars of interactivity' behind Immortality",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": 2022,
+  "url": "https://www.gamedeveloper.com/marketing/sam-barlow-breaks-down-the-pillars-of-interactivity-behind-i-immortality-i-",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe",
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Barlow's design principles for Immortality's nonlinear film archive.",
+  "verified": "search"
+ },
+ {
+  "id": "nicklin2020-multiple-middles",
+  "title": "Mutazione: multiple middles",
+  "authors": [
+   "Hannah Nicklin"
+  ],
+  "year": 2020,
+  "url": "https://gutefabrik.com/craft-multiple-middles/",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Die Gute Fabrik's narrative designer on giving players many middles rather than many endings.",
+  "verified": "search"
+ },
+ {
+  "id": "mutazione-deep-dive",
+  "title": "Deep Dive: Inside the narrative design and multiple middles of Mutazione",
+  "authors": [
+   "Hannah Nicklin"
+  ],
+  "year": 2020,
+  "url": "https://www.gamedeveloper.com/design/deep-dive-inside-the-narrative-design-and-multiple-middles-of-i-mutazione-i-",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "game-narrative",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A written account of how Mutazione's story is structured around player attention.",
+  "verified": "search"
+ },
+ {
+  "id": "kemenczy2014-krz-scenography",
+  "title": "Scenography of Kentucky Route Zero",
+  "authors": [
+   "Tamas Kemenczy"
+  ],
+  "year": 2014,
+  "url": "https://gdcvault.com/play/1020596",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Cardboard Computer on staging and environment design in Kentucky Route Zero.",
+  "verified": "search"
+ },
+ {
+  "id": "reed2020-krz-machines",
+  "title": "Machines for Getting Lost on Purpose: Kentucky Route Zero and the Future(s) of Adventure",
+  "authors": [
+   "Aaron A. Reed"
+  ],
+  "year": 2020,
+  "url": "https://medium.com/@aareed/machines-for-getting-lost-on-purpose-4af910f70ed7",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "game-narrative",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A NarraScope talk transcript placing Kentucky Route Zero in adventure game history.",
+  "verified": "search"
+ },
+ {
+  "id": "laidlaw2018-bioware",
+  "title": "Empires to Ages: Storytelling Lessons Learned in 14 Years at BioWare",
+  "authors": [
+   "Mike Laidlaw"
+  ],
+  "year": 2018,
+  "url": "https://gdcvault.com/play/1025114",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A former BioWare creative director on story lessons from Jade Empire to Dragon Age.",
+  "verified": "search"
+ },
+ {
+  "id": "divine2016-life-is-strange",
+  "title": "'Life is Strange': The Blue Age of Storytelling",
+  "authors": [
+   "Christian Divine"
+  ],
+  "year": 2016,
+  "url": "https://gdcvault.com/play/1023848",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Dontnod's co-writer breaks down one scene to show character, choice and branching dialogue together.",
+  "verified": "search"
+ },
+ {
+  "id": "cage-qd-from-idea-to-game",
+  "title": "From an idea to a game",
+  "authors": [
+   "Quantic Dream"
+  ],
+  "year": null,
+  "url": "https://blog.quanticdream.com/?p=3272",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Quantic Dream on writing and planning the branching script of Detroit: Become Human.",
+  "verified": "search"
+ },
+ {
+  "id": "vice-until-dawn-script",
+  "title": "Inside Until Dawn's 10,000-page video game script",
+  "authors": [
+   "Vice"
+  ],
+  "year": 2015,
+  "url": "https://vice.com/en/article/inside-until-dawns-10000-page-video-game-script",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Supermassive's writers on the size and planning of Until Dawn's branching script.",
+  "verified": "search"
+ },
+ {
+  "id": "supermassive-unreal-dark-pictures",
+  "title": "Supermassive Games explains how The Dark Pictures Anthology refines the formula for twisted tales",
+  "authors": [
+   "Epic Games"
+  ],
+  "year": 2019,
+  "url": "https://www.unrealengine.com/developer-interviews/supermassive-games-explains-how-the-dark-pictures-anthology-refines-the-formula-for-twisted-tales",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative",
+   "multiplayer-social"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Supermassive on branching structure and shared play in Man of Medan.",
+  "verified": "search"
+ },
+ {
+  "id": "pcgamesn-avellone-rpg",
+  "title": "The Big Interview: Chris Avellone on how to write an RPG",
+  "authors": [
+   "PCGamesN"
+  ],
+  "year": null,
+  "url": "https://www.pcgamesn.com/pillars-of-eternity/the-big-interview-chris-avellone-on-how-to-write-an-rpg",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A long interview with Chris Avellone on RPG writing and reactivity.",
+  "verified": "search"
+ },
+ {
+  "id": "skolnick-referee",
+  "title": "Game Design vs. Story: Playing Referee",
+  "authors": [
+   "Evan Skolnick"
+  ],
+  "year": null,
+  "url": "https://www.gamedeveloper.com/design/game-design-vs-story-playing-referee",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "On settling conflicts between game design and story on a team.",
+  "verified": "search"
+ },
+ {
+  "id": "pcgamer-narrative-choice-promise",
+  "title": "Narrative choice is one of the most misunderstood promises of the decade",
+  "authors": [
+   "PC Gamer"
+  ],
+  "year": null,
+  "url": "https://www.pcgamer.com/narrative-choice-is-one-of-the-most-misunderstood-promises-of-the-decade",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A critical essay on what players expect from choice-driven games and what they get.",
+  "verified": "search"
+ },
+ {
+  "id": "vanaman-gamesradar",
+  "title": "The man behind The Walking Dead series and Firewatch reveals the secret art of telling tales",
+  "authors": [
+   "GamesRadar"
+  ],
+  "year": null,
+  "url": "https://www.gamesradar.com/sean-vanaman-walking-dead-firewatch-interview",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Sean Vanaman on writing choice-based stories at Telltale and Campo Santo.",
+  "verified": "search"
+ },
+ {
+  "id": "benson2018-nitw-postmortem",
+  "title": "Nuke Possum Springs: A Night in the Woods Postmortem",
+  "authors": [
+   "Scott Benson"
+  ],
+  "year": 2018,
+  "url": "https://www.gamedeveloper.com/design/video-nuke-possum-springs---a-i-night-in-the-woods-i-postmortem",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Infinite Fall's co-creator on designing Night in the Woods' character-driven story.",
+  "verified": "search"
+ },
+ {
+  "id": "wayward-strand-deep-dive",
+  "title": "Deep Dive: Narrative mapping and simultaneous storytelling in Wayward Strand",
+  "authors": [
+   "Jason Bakker"
+  ],
+  "year": 2022,
+  "url": "https://www.gamedeveloper.com/design/deep-dive-dissecting-the-simultaneous-storytelling-in-wayward-strand",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "game-narrative",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "oceania"
+  ],
+  "prominence": "key",
+  "about": "How Ghost Pattern mapped many overlapping stories that run at the same time.",
+  "verified": "search"
+ },
+ {
+  "id": "mawhorter2014-choice-poetics",
+  "title": "Towards a Theory of Choice Poetics",
+  "authors": [
+   "Peter Mawhorter",
+   "Michael Mateas",
+   "Noah Wardrip-Fruin",
+   "Arnav Jhala"
+  ],
+  "year": 2014,
+  "url": "https://cs.wellesley.edu/~pmwh/research/papers/towards-choice-poetics-fdg-2014.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "narrative-theory",
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "An FDG paper giving a vocabulary for analysing what a single narrative choice does to a player.",
+  "verified": "search"
+ },
+ {
+  "id": "khonsari2014-1979-revolution",
+  "title": "1979 Revolution: A Case Study in Bringing Real Stories to Gaming",
+  "authors": [
+   "Navid Khonsari"
+  ],
+  "year": 2014,
+  "url": "https://gdcvault.com/play/1020117",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "middle-east-north-africa",
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "iNK Stories on building a choice-driven game from real accounts of Iran's 1979 revolution.",
+  "verified": "search"
+ },
+ {
+  "id": "miechowski2015-this-war-of-mine",
+  "title": "This War of Mine: Raising Emotions From Unique Narrative",
+  "authors": [
+   "Pawel Miechowski"
+  ],
+  "year": 2015,
+  "url": "https://gdcvault.com/play/1022335",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative",
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "11 bit studios on telling civilian war stories through survival play.",
+  "verified": "search"
+ },
+ {
+  "id": "golubeva2019-pathologic2",
+  "title": "Pathologic 2 narrative design: questlogs and codexes",
+  "authors": [
+   "Game World Observer"
+  ],
+  "year": 2019,
+  "url": "https://gameworldobserver.com/2019/08/12/pathologic-2-narrative-design",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Reports Ice-Pick Lodge narrative designer Alexandra Golubeva's talk on a questlog players actually read.",
+  "verified": "search"
+ },
+ {
+  "id": "blackbook-vgtimes",
+  "title": "VGTimes interview with the author of Black Book",
+  "authors": [
+   "VGTimes"
+  ],
+  "year": null,
+  "url": "https://vgtimes.com/vgtimes-interviews/115289-vgtimes-interview-with-the-author-of-black-book.html",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative",
+   "traditions"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Morteshka on building a story RPG from Russian folklore.",
+  "verified": "search"
+ },
+ {
+  "id": "taro2014-weird-games",
+  "title": "Making Weird Games for Weird People",
+  "authors": [
+   "Yoko Taro"
+  ],
+  "year": 2014,
+  "url": "https://www.gamedeveloper.com/design/video-i-nier-i-director-discusses-making-weird-games-for-weird-people",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "NieR's director on writing from the ending backwards and building stories around feeling.",
+  "verified": "search"
+ },
+ {
+  "id": "taro2014-gamespark",
+  "title": "GDC 2014: Yoko Taro on how to write a game scenario",
+  "authors": [
+   "Game*Spark"
+  ],
+  "year": 2014,
+  "url": "https://www.gamespark.jp/article/2014/03/25/47315.html",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Japanese report of Yoko Taro's GDC 2014 talk on scenario writing.",
+  "verified": "search"
+ },
+ {
+  "id": "uchikoshi-zero-time-dilemma",
+  "title": "No Escape: Zero Time Dilemma and the narrative design of Kotaro Uchikoshi",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": 2016,
+  "url": "https://www.gamedeveloper.com/design/no-escape-i-zero-time-dilemma-i-and-the-narrative-design-of-kotaro-uchikoshi",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative",
+   "visual-novels"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Uchikoshi on designing branching, fragmented stories for the Zero Escape series.",
+  "verified": "search"
+ },
+ {
+  "id": "uchikoshi-vlr-secrets",
+  "title": "The Storytelling Secrets of Virtue's Last Reward",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": 2012,
+  "url": "https://www.gamedeveloper.com/design/the-storytelling-secrets-of-i-virtue-s-last-reward-i-",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "visual-novels",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Uchikoshi on writing while imagining a conversation with the player.",
+  "verified": "search"
+ },
+ {
+  "id": "uchikoshi-ann2018",
+  "title": "Interview: Zero Escape Director Kotaro Uchikoshi",
+  "authors": [
+   "Anime News Network"
+  ],
+  "year": 2018,
+  "url": "https://www.animenewsnetwork.com/feature/2018-09-18/interview-zero-escape-director-kotaro-uchikoshi/.136019",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "An interview on Uchikoshi's process for branching mystery stories.",
+  "verified": "search"
+ },
+ {
+  "id": "coffee-talk-devlog1",
+  "title": "Coffee Talk Devlog #1: How the game came to be",
+  "authors": [
+   "Mohammad Fahmi"
+  ],
+  "year": null,
+  "url": "https://www.gamedeveloper.com/design/coffee-talk-devlog-1-how-the-game-came-to-be-the-seed-the-anxiety-and-the-belief-of-design-by-subtraction",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "game-narrative",
+   "dialogue",
+   "world-scenes"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "southeast-asia"
+  ],
+  "prominence": "useful",
+  "about": "Toge Productions' writer on the origin of Coffee Talk, a game built on listening to conversations.",
+  "verified": "search"
+ },
+ {
+  "id": "coffee-talk-ep2-xbox",
+  "title": "Creating the Perfect Blend of Storytelling in Coffee Talk Episode 2",
+  "authors": [
+   "Toge Productions"
+  ],
+  "year": 2023,
+  "url": "https://news.xbox.com/en-us/2023/04/20/blending-storytelling-in-coffee-talk-episode-2/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "dialogue",
+   "world-scenes"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "southeast-asia"
+  ],
+  "prominence": "useful",
+  "about": "The Indonesian team on writing the sequel's conversations.",
+  "verified": "search"
+ },
+ {
+  "id": "mojiken-kakuchopurei",
+  "title": "The Compelling & Breathtaking Works Of Mojiken Studios",
+  "authors": [
+   "Kakuchopurei"
+  ],
+  "year": null,
+  "url": "https://www.kakuchopurei.com/?p=181103",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative",
+   "world-scenes"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "southeast-asia"
+  ],
+  "prominence": "useful",
+  "about": "A profile of Mojiken (Indonesia) and how A Space for the Unbound's story grew from 1990s Surabaya.",
+  "verified": "search"
+ },
+ {
+  "id": "persona-theory-vulcanpost",
+  "title": "Persona Theory Games: a Malaysian indie narrative studio",
+  "authors": [
+   "Vulcan Post"
+  ],
+  "year": null,
+  "url": "https://vulcanpost.com/807622/persona-theory-games-malaysia-indie-narrative-studio",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "southeast-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Malaysian studio making narrative games and visual novels from Southeast Asian folklore.",
+  "verified": "search"
+ },
+ {
+  "id": "raji-sportskeeda-singh",
+  "title": "Avichal Singh on the storytelling of Raji: An Ancient Epic",
+  "authors": [
+   "Sportskeeda"
+  ],
+  "year": null,
+  "url": "https://www.sportskeeda.com/esports/we-wanted-write-original-story-universe-crafted-avichal-singh-co-founder-nodding-heads-games-opens-storytelling-raji",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative",
+   "world-scenes"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "south-asia"
+  ],
+  "prominence": "useful",
+  "about": "An Indian studio's co-founder on building an original story from Indian epics.",
+  "verified": "search"
+ },
+ {
+  "id": "raji-80lv",
+  "title": "Raji: Building a Game About Indian Myths",
+  "authors": [
+   "Shruti Ghosh"
+  ],
+  "year": null,
+  "url": "https://80.lv/articles/raji-building-a-game-about-indian-myths/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative",
+   "world-scenes"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "south-asia"
+  ],
+  "prominence": "useful",
+  "about": "Nodding Heads Games on drawing Raji's story and setting from Indian sources.",
+  "verified": "search"
+ },
+ {
+  "id": "aurion-gamespot-kiroo",
+  "title": "Water shortages and power outages: the challenges of making Aurion",
+  "authors": [
+   "GameSpot"
+  ],
+  "year": null,
+  "url": "https://www.gamespot.com/articles/water-shortages-and-power-outages-the-challenges-o/1100-6439171/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative",
+   "world-scenes"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "sub-saharan-africa"
+  ],
+  "prominence": "useful",
+  "about": "Kiro'o Games (Cameroon) on writing an RPG story from African myth; the game itself does not branch.",
+  "verified": "search"
+ },
+ {
+  "id": "abueideh-scoopempire",
+  "title": "Rasheed Abueideh is bringing Palestinian history into video games",
+  "authors": [
+   "Scoop Empire"
+  ],
+  "year": null,
+  "url": "https://scoopempire.com/rasheed-abueideh-is-bringing-palestinian-history-into-video-games-the-world-can-experience/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative",
+   "world-scenes"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "middle-east-north-africa"
+  ],
+  "prominence": "useful",
+  "about": "The maker of Liyla and the Shadows of War on telling real events through a short story game.",
+  "verified": "search"
+ },
+ {
+  "id": "quarta-ggj-podcast",
+  "title": "Global Game Jam Podcast: Pablo Quarta",
+  "authors": [
+   "Global Game Jam"
+  ],
+  "year": null,
+  "url": "https://share.transistor.fm/s/de173307",
+  "archived": "",
+  "kind": "podcast",
+  "subkind": "podcast-episode",
+  "areas": [
+   "game-narrative",
+   "world-scenes"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "latin-america"
+  ],
+  "prominence": "useful",
+  "about": "An Argentine narrative designer on socially minded games and the Matajuegos workers' co-op.",
+  "verified": "search"
+ }
+]

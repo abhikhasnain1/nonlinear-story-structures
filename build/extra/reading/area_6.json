@@ -1,0 +1,2897 @@
+[
+  {
+    "id": "alexandrian-three-clue-rule",
+    "title": "The Three Clue Rule",
+    "authors": [
+      "Justin Alexander"
+    ],
+    "year": 2008,
+    "url": "https://thealexandrian.net/wordpress/1118/roleplaying-games/three-clue-rule",
+    "archived": "https://web.archive.org/web/20261103123545/http://thealexandrian.net/wordpress/1118/roleplaying-games/three-clue-rule",
+    "kind": "essay",
+    "subkind": "personal-blog",
+    "areas": [
+      "tabletop",
+      "structure-patterns"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "landmark",
+    "about": "Explains why every key conclusion in a mystery scenario needs at least three clues, so players do not get stuck.",
+    "verified": "fetched"
+  },
+  {
+    "id": "alexandrian-node-design-part1",
+    "title": "Node-Based Scenario Design, Part 1: The Plotted Approach",
+    "authors": [
+      "Justin Alexander"
+    ],
+    "year": 2010,
+    "url": "https://thealexandrian.net/wordpress/7949/roleplaying-games/node-based-scenario-design-part-1-the-plotted-approach",
+    "archived": "https://web.archive.org/web/20261114184702/https://thealexandrian.net/wordpress/7949/roleplaying-games/node-based-scenario-design-part-1-the-plotted-approach",
+    "kind": "essay",
+    "subkind": "personal-blog",
+    "areas": [
+      "tabletop",
+      "structure-patterns"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "landmark",
+    "about": "Opens the series that replaces a linear plot with linked scenes (nodes) that players can reach in any order.",
+    "verified": "fetched"
+  },
+  {
+    "id": "alexandrian-dont-prep-plots",
+    "title": "Don't Prep Plots",
+    "authors": [
+      "Justin Alexander"
+    ],
+    "year": 2010,
+    "url": "https://thealexandrian.net/wordpress/4147/roleplaying-games/dont-prep-plots",
+    "archived": "https://web.archive.org/web/20261206101615/https://thealexandrian.net/wordpress/4147/roleplaying-games/dont-prep-plots",
+    "kind": "essay",
+    "subkind": "personal-blog",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "Argues that a game master should prepare situations, not sequences of events, and shows how.",
+    "verified": "fetched"
+  },
+  {
+    "id": "alexandrian-xandering-dungeon",
+    "title": "Xandering the Dungeon (first published as Jaquaying the Dungeon)",
+    "authors": [
+      "Justin Alexander"
+    ],
+    "year": 2010,
+    "url": "https://thealexandrian.net/wordpress/13085/roleplaying-games/xandering-the-dungeon",
+    "archived": "https://web.archive.org/web/20261029175257/https://thealexandrian.net/wordpress/13085/roleplaying-games/xandering-the-dungeon",
+    "kind": "essay",
+    "subkind": "personal-blog",
+    "areas": [
+      "tabletop",
+      "structure-patterns"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "Shows how loops, several entrances and links between levels turn a linear dungeon map into a nonlinear space.",
+    "verified": "fetched"
+  },
+  {
+    "id": "alexandrian-so-you-want-gm",
+    "title": "So You Want to Be a Game Master",
+    "authors": [
+      "Justin Alexander"
+    ],
+    "year": null,
+    "url": "https://thealexandrian.net/so-you-want-to-be-a-game-master",
+    "archived": "https://web.archive.org/web/20261201073357/https://thealexandrian.net/so-you-want-to-be-a-game-master",
+    "kind": "book",
+    "subkind": "craft-book",
+    "areas": [
+      "tabletop",
+      "learning"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "useful",
+    "about": "A beginner's book on running tabletop games, built on the author's ideas about preparing situations and clues.",
+    "verified": "fetched"
+  },
+  {
+    "id": "gumshoe-srd",
+    "title": "GUMSHOE System Reference Document",
+    "authors": [
+      "Robin D. Laws"
+    ],
+    "year": null,
+    "url": "https://pelgranepress.com/gumshoe/files/GUMSHOE%20SRD%20CC%20version.pdf",
+    "archived": "https://web.archive.org/web/20250816190727/https://pelgranepress.com/gumshoe/files/GUMSHOE%20SRD%20CC%20version.pdf",
+    "kind": "docs",
+    "subkind": "manual",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "official",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "key",
+    "about": "The open rules of the investigative system in which characters always find the core clues; play turns on what players make of them.",
+    "verified": "search"
+  },
+  {
+    "id": "pelgrane-giving-out-clues",
+    "title": "See Page XX: Give a Clue - Giving Out Clues in GUMSHOE",
+    "authors": [
+      "Pelgrane Press"
+    ],
+    "year": 2020,
+    "url": "https://pelgranepress.com/2020/09/16/see-page-xx-give-a-clue-giving-out-clues-in-gumshoe",
+    "archived": "https://web.archive.org/web/20251109165540/https://pelgranepress.com/2020/09/16/see-page-xx-give-a-clue-giving-out-clues-in-gumshoe/",
+    "kind": "essay",
+    "subkind": "studio-blog",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "official",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "A short publisher guide to how core clues and other clues are handed out in GUMSHOE play.",
+    "verified": "search"
+  },
+  {
+    "id": "laws-robins-laws",
+    "title": "Robin's Laws of Good Game Mastering",
+    "authors": [
+      "Robin D. Laws"
+    ],
+    "year": 2002,
+    "url": "https://www.sjgames.com/robinslaws/",
+    "archived": "https://web.archive.org/web/20261206100321/https://www.sjgames.com/robinslaws/",
+    "kind": "book",
+    "subkind": "craft-book",
+    "areas": [
+      "tabletop",
+      "learning"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "A short guide to reading what different players want and shaping the story of a session around them.",
+    "verified": "fetched"
+  },
+  {
+    "id": "laws-hamlets-hit-points",
+    "title": "Hamlet's Hit Points",
+    "authors": [
+      "Robin D. Laws"
+    ],
+    "year": 2010,
+    "url": "https://gameplaywright.net/books/hamlets-hit-points/",
+    "archived": "https://web.archive.org/web/20261206100327/https://gameplaywright.net/books/hamlets-hit-points/",
+    "kind": "book",
+    "subkind": "craft-book",
+    "areas": [
+      "tabletop",
+      "narrative-theory"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "Maps Hamlet, Dr. No and Casablanca beat by beat to show how story momentum rises and falls in play.",
+    "verified": "fetched"
+  },
+  {
+    "id": "emshort-hamlets-hit-points",
+    "title": "Hamlet's Hit Points (Robin D. Laws) - review",
+    "authors": [
+      "Emily Short"
+    ],
+    "year": 2020,
+    "url": "https://emshort.blog/2020/01/07/hamlets-hit-points-robin-d-laws/",
+    "archived": "https://web.archive.org/web/20250214151322/https://emshort.blog/2020/01/07/hamlets-hit-points-robin-d-laws/",
+    "kind": "article",
+    "subkind": "review",
+    "areas": [
+      "tabletop",
+      "game-narrative"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "An interactive fiction writer considers how Laws's beat analysis can help digital narrative design.",
+    "verified": "search"
+  },
+  {
+    "id": "apocalypse-world",
+    "title": "Apocalypse World",
+    "authors": [
+      "D. Vincent Baker",
+      "Meguey Baker"
+    ],
+    "year": 2010,
+    "url": "http://apocalypse-world.com/",
+    "archived": "https://web.archive.org/web/20261207055628/http://apocalypse-world.com/",
+    "kind": "work",
+    "subkind": "game",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "landmark",
+    "about": "The game behind Powered by the Apocalypse: moves, the MC's principles, and threat fronts with countdown clocks.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-apocalypse-world",
+    "title": "Apocalypse World (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Apocalypse_World",
+    "archived": "https://web.archive.org/web/20260719090224/https://en.wikipedia.org/wiki/Apocalypse_World",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "An overview of the game and of the many Powered by the Apocalypse games that followed it.",
+    "verified": "fetched"
+  },
+  {
+    "id": "dungeon-world-fronts",
+    "title": "Dungeon World SRD: Fronts",
+    "authors": [
+      "Sage LaTorra",
+      "Adam Koebel"
+    ],
+    "year": 2012,
+    "url": "https://www.dungeonworldsrd.com/gamemastering/fronts/",
+    "archived": "https://web.archive.org/web/20260913094128/https://www.dungeonworldsrd.com/gamemastering/fronts/",
+    "kind": "docs",
+    "subkind": "manual",
+    "areas": [
+      "tabletop",
+      "structure-patterns"
+    ],
+    "perspective": "official",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "Explains fronts: groups of dangers, each with grim portents that advance when the players do not act.",
+    "verified": "fetched"
+  },
+  {
+    "id": "blades-progress-clocks",
+    "title": "Blades in the Dark: Progress Clocks",
+    "authors": [
+      "John Harper"
+    ],
+    "year": 2017,
+    "url": "https://bladesinthedark.com/progress-clocks",
+    "archived": "https://web.archive.org/web/20261121201009/https://bladesinthedark.com/progress-clocks",
+    "kind": "docs",
+    "subkind": "manual",
+    "areas": [
+      "tabletop",
+      "structure-patterns"
+    ],
+    "perspective": "official",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "landmark",
+    "about": "The official rules for progress clocks, segmented circles that track threats, projects and faction plans.",
+    "verified": "fetched"
+  },
+  {
+    "id": "blades-in-the-dark-site",
+    "title": "Blades in the Dark (official site and reference rules)",
+    "authors": [
+      "John Harper"
+    ],
+    "year": 2017,
+    "url": "https://bladesinthedark.com/",
+    "archived": "https://web.archive.org/web/20261030172352/https://bladesinthedark.com/",
+    "kind": "docs",
+    "subkind": "manual",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "official",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "The free reference rules of a heist game built on scores, factions, downtime and clocks.",
+    "verified": "fetched"
+  },
+  {
+    "id": "fiasco-bully-pulpit",
+    "title": "Fiasco",
+    "authors": [
+      "Jason Morningstar"
+    ],
+    "year": 2009,
+    "url": "https://bullypulpitgames.com/games/fiasco/",
+    "archived": "https://web.archive.org/web/20221201134745/https://bullypulpitgames.com/games/Fiasco/",
+    "kind": "work",
+    "subkind": "game",
+    "areas": [
+      "tabletop",
+      "multiplayer-social"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "landmark",
+    "about": "A game without a game master in which players build a web of relationships and play out a plan that goes wrong.",
+    "verified": "search"
+  },
+  {
+    "id": "wikipedia-fiasco",
+    "title": "Fiasco (role-playing game) (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Fiasco_(role-playing_game)",
+    "archived": "https://web.archive.org/web/20261014233651/https://en.wikipedia.org/wiki/Fiasco_(role-playing_game)",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "An overview of Fiasco's playsets, its two-act structure and the Tilt between acts.",
+    "verified": "fetched"
+  },
+  {
+    "id": "microscope-robbins",
+    "title": "Microscope: A Fractal Role-Playing Game of Epic Histories",
+    "authors": [
+      "Ben Robbins"
+    ],
+    "year": 2011,
+    "url": "https://lamemage.com/microscope",
+    "archived": "https://web.archive.org/web/20261027161950/https://www.lamemage.com/microscope/",
+    "kind": "work",
+    "subkind": "game",
+    "areas": [
+      "tabletop",
+      "structure-patterns"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "A game without a game master in which players build a history out of order, zooming into periods, events and scenes.",
+    "verified": "search"
+  },
+  {
+    "id": "alder-quiet-year",
+    "title": "The Quiet Year",
+    "authors": [
+      "Avery Alder"
+    ],
+    "year": 2013,
+    "url": "https://buriedwithoutceremony.com/the-quiet-year",
+    "archived": "https://web.archive.org/web/20261207060539/https://buriedwithoutceremony.com/the-quiet-year",
+    "kind": "work",
+    "subkind": "game",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "A map-drawing game driven by a deck of cards; each card is a week in a community's year.",
+    "verified": "fetched"
+  },
+  {
+    "id": "alder-monsterhearts",
+    "title": "Monsterhearts 2",
+    "authors": [
+      "Avery Alder"
+    ],
+    "year": 2017,
+    "url": "https://buriedwithoutceremony.com/monsterhearts",
+    "archived": "https://web.archive.org/web/20261206110448/https://buriedwithoutceremony.com/monsterhearts",
+    "kind": "work",
+    "subkind": "game",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "useful",
+    "about": "A Powered by the Apocalypse game about teenage monsters, known for strings and relationship-driven play.",
+    "verified": "fetched"
+  },
+  {
+    "id": "ironsworn-tomkin",
+    "title": "Ironsworn",
+    "authors": [
+      "Shawn Tomkin"
+    ],
+    "year": 2018,
+    "url": "https://ironswornrpg.com/",
+    "archived": "https://web.archive.org/web/20240917153949/https://www.ironswornrpg.com/",
+    "kind": "work",
+    "subkind": "game",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "useful",
+    "about": "A free game for solo and co-op play, with oracles and vows that generate the story without a game master.",
+    "verified": "fetched"
+  },
+  {
+    "id": "lazy-dungeon-master",
+    "title": "The Lazy Dungeon Master",
+    "authors": [
+      "Mike Shea"
+    ],
+    "year": 2012,
+    "url": "https://slyflourish.com/lazydm/",
+    "archived": "https://web.archive.org/web/20261201172911/https://slyflourish.com/lazydm/",
+    "kind": "book",
+    "subkind": "craft-book",
+    "areas": [
+      "tabletop",
+      "learning"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "useful",
+    "about": "A light preparation method: a strong start, secrets and clues, and scenes as possibilities rather than scripts.",
+    "verified": "fetched"
+  },
+  {
+    "id": "fine-shared-fantasy",
+    "title": "Shared Fantasy: Role-Playing Games as Social Worlds",
+    "authors": [
+      "Gary Alan Fine"
+    ],
+    "year": 1983,
+    "url": "https://www.press.uchicago.edu/ucp/books/book/chicago/S/bo5949823.html",
+    "archived": "https://web.archive.org/web/20261101191352/https://press.uchicago.edu/ucp/books/book/chicago/S/bo5949823.html",
+    "kind": "book",
+    "subkind": "monograph",
+    "areas": [
+      "tabletop",
+      "history-archives"
+    ],
+    "perspective": "academic",
+    "access": "print-only",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "landmark",
+    "about": "The first ethnography of role-playing groups: how players share and negotiate a fantasy world.",
+    "verified": "fetched"
+  },
+  {
+    "id": "zagal-deterding-rpg-studies",
+    "title": "Role-Playing Game Studies: Transmedia Foundations",
+    "authors": [
+      "Sebastian Deterding",
+      "José P. Zagal"
+    ],
+    "year": 2018,
+    "url": "https://www.routledge.com/Role-Playing-Game-Studies-Transmedia-Foundations/Deterding-Zagal/p/book/9781138638907",
+    "archived": "https://web.archive.org/web/20261015154249/https://www.routledge.com/Role-Playing-Game-Studies-Transmedia-Foundations/Deterding-Zagal/p/book/9781138638907",
+    "kind": "book",
+    "subkind": "edited-collection",
+    "areas": [
+      "tabletop",
+      "multiplayer-social",
+      "narrative-theory"
+    ],
+    "perspective": "academic",
+    "access": "paywalled",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "landmark",
+    "about": "A handbook on tabletop, live-action and digital role-playing: their history, design and study.",
+    "verified": "fetched"
+  },
+  {
+    "id": "peterson-playing-at-the-world",
+    "title": "Playing at the World",
+    "authors": [
+      "Jon Peterson"
+    ],
+    "year": 2012,
+    "url": "https://playingattheworld.blogspot.com/",
+    "archived": "https://web.archive.org/web/20261016000313/https://playingattheworld.blogspot.com/",
+    "kind": "book",
+    "subkind": "history-book",
+    "areas": [
+      "tabletop",
+      "history-archives"
+    ],
+    "perspective": "academic",
+    "access": "print-only",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "north-america",
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "A detailed history of how wargames and fantasy fiction led to Dungeons & Dragons; the linked blog continues the research.",
+    "verified": "fetched"
+  },
+  {
+    "id": "edwards-system-does-matter",
+    "title": "System Does Matter",
+    "authors": [
+      "Ron Edwards"
+    ],
+    "year": 1999,
+    "url": "http://www.indie-rpgs.com/_articles/system_does_matter.html",
+    "archived": "https://web.archive.org/web/20261119234146/http://www.indie-rpgs.com/_articles/system_does_matter.html",
+    "kind": "essay",
+    "subkind": "personal-blog",
+    "areas": [
+      "tabletop",
+      "narrative-theory"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "The essay that began Forge theory: the rules shape which kind of play, including story-focused play, a group gets.",
+    "verified": "search"
+  },
+  {
+    "id": "wikipedia-gns-theory",
+    "title": "GNS theory (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/GNS_theory",
+    "archived": "https://web.archive.org/web/20261120125850/https://en.wikipedia.org/wiki/GNS_theory",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "tabletop",
+      "narrative-theory"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "A summary of the Forge's gamist, narrativist and simulationist model and its critics.",
+    "verified": "fetched"
+  },
+  {
+    "id": "stark-leaving-mundania",
+    "title": "Leaving Mundania",
+    "authors": [
+      "Lizzie Stark"
+    ],
+    "year": 2012,
+    "url": "https://lizziestark.com/books/leaving-mundania/",
+    "archived": "https://web.archive.org/web/20261116072847/https://lizziestark.com/books/leaving-mundania/",
+    "kind": "book",
+    "subkind": "history-book",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "journalist",
+    "access": "print-only",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america",
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "A journalist's tour of larp in the United States and the Nordic countries.",
+    "verified": "fetched"
+  },
+  {
+    "id": "analog-game-studies",
+    "title": "Analog Game Studies",
+    "authors": [
+      "Analog Game Studies editors"
+    ],
+    "year": 2014,
+    "url": "https://analoggamestudies.org/",
+    "archived": "https://web.archive.org/web/20261105141824/https://analoggamestudies.org/",
+    "kind": "community",
+    "subkind": "organization",
+    "areas": [
+      "tabletop",
+      "multiplayer-social"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "key",
+    "about": "An open journal on tabletop, larp and other non-digital games, with many essays on story and play.",
+    "verified": "fetched"
+  },
+  {
+    "id": "ijrp-journal",
+    "title": "International Journal of Role-Playing",
+    "authors": [
+      "IJRP editors"
+    ],
+    "year": 2008,
+    "url": "https://journals.uu.se/IJRP",
+    "archived": "https://web.archive.org/web/20261116010236/https://journals.uu.se/IJRP",
+    "kind": "community",
+    "subkind": "organization",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "key",
+    "about": "The peer-reviewed open journal of role-playing studies, covering tabletop and larp.",
+    "verified": "fetched"
+  },
+  {
+    "id": "nordiclarp-org",
+    "title": "Nordic Larp (nordiclarp.org)",
+    "authors": [
+      "Nordic larp community"
+    ],
+    "year": null,
+    "url": "https://www.nordiclarp.org/",
+    "archived": "https://web.archive.org/web/20261104043344/https://www.nordiclarp.org/",
+    "kind": "community",
+    "subkind": "organization",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "News, essays and talks from the Nordic larp community, the main home of its design writing.",
+    "verified": "fetched"
+  },
+  {
+    "id": "nordiclarp-wiki",
+    "title": "Nordic Larp Wiki",
+    "authors": [
+      "Nordic larp community"
+    ],
+    "year": null,
+    "url": "https://www.nordiclarp.org/wiki/Main_Page",
+    "archived": "https://web.archive.org/web/20261204015734/https://www.nordiclarp.org/wiki/Main_Page",
+    "kind": "wiki",
+    "subkind": "community-wiki",
+    "areas": [
+      "tabletop",
+      "history-archives"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "A community wiki of larps, terms, methods and people from the Nordic tradition.",
+    "verified": "fetched"
+  },
+  {
+    "id": "nordiclarp-knutepunkt-books",
+    "title": "Knutepunkt Books (Nordic Larp Wiki)",
+    "authors": [
+      "Nordic larp community"
+    ],
+    "year": null,
+    "url": "https://www.nordiclarp.org/wiki/Knutepunkt_Books",
+    "archived": "https://web.archive.org/web/20230203192205/https://nordiclarp.org/wiki/Knutepunkt_books",
+    "kind": "archive",
+    "subkind": "collection",
+    "areas": [
+      "tabletop",
+      "history-archives"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "Lists the yearly books of the Knutepunkt conference, the core written record of Nordic larp design.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-knutepunkt",
+    "title": "Knutepunkt (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Knutepunkt",
+    "archived": "https://web.archive.org/web/20261007021224/https://en.wikipedia.org/wiki/Knutepunkt",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "Explains the rotating Nordic larp conference and its publishing tradition.",
+    "verified": "fetched"
+  },
+  {
+    "id": "stenros-montola-nordic-larp",
+    "title": "Nordic Larp",
+    "authors": [
+      "Jaakko Stenros",
+      "Markus Montola"
+    ],
+    "year": 2010,
+    "url": "https://trepo.tuni.fi/bitstream/handle/10024/95123/nordic_larp_2010.pdf",
+    "archived": "https://web.archive.org/web/20240630010429/https://trepo.tuni.fi/bitstream/handle/10024/95123/nordic_larp_2010.pdf?",
+    "kind": "book",
+    "subkind": "edited-collection",
+    "areas": [
+      "tabletop",
+      "history-archives"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "landmark",
+    "about": "Documents about thirty landmark Nordic larps, with photos and design notes.",
+    "verified": "fetched"
+  },
+  {
+    "id": "larp-design-2019",
+    "title": "Larp Design: Creating Role-Play Experiences",
+    "authors": [
+      "Johanna Koljonen",
+      "Jaakko Stenros",
+      "Anne Serup Grove",
+      "Aina D. Skjønsfjell",
+      "Elin Nilsen"
+    ],
+    "year": 2019,
+    "url": "https://researchportal.tuni.fi/en/publications/larp-design-creating-role-play-experiences/",
+    "archived": "https://web.archive.org/web/20260808133345/https://researchportal.tuni.fi/en/publications/larp-design-creating-role-play-experiences/",
+    "kind": "book",
+    "subkind": "craft-book",
+    "areas": [
+      "tabletop",
+      "learning"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "More than sixty larp designers give short, practical advice on designing larps.",
+    "verified": "fetched"
+  },
+  {
+    "id": "mixing-desk-of-larp",
+    "title": "The Mixing Desk of Larp",
+    "authors": [
+      "Martin Eckhoff Andresen",
+      "Martin Nielsen"
+    ],
+    "year": null,
+    "url": "https://larpschool.blogspot.com/p/mixing-desk.html",
+    "archived": "https://web.archive.org/web/20260823111754/http://larpschool.blogspot.com/p/mixing-desk.html",
+    "kind": "docs",
+    "subkind": "tutorial",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "A design tool of 'faders', such as openness and transparency, for choosing how a larp is built.",
+    "verified": "fetched"
+  },
+  {
+    "id": "stenros-mixing-desk-history",
+    "title": "The Mixing Desk of Larp: History and Current State of a Design Theory",
+    "authors": [
+      "Jaakko Stenros",
+      "Martin Eckhoff Andresen",
+      "Martin Nielsen"
+    ],
+    "year": 2019,
+    "url": "https://press.etc.cmu.edu/node/3291",
+    "archived": "",
+    "kind": "paper",
+    "subkind": "book-chapter",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "Traces how the Mixing Desk was made and examines each of its faders.",
+    "verified": "search"
+  },
+  {
+    "id": "jeepen-dictionary",
+    "title": "Jeepform Dictionary",
+    "authors": [
+      "Jeepen"
+    ],
+    "year": null,
+    "url": "https://jeepen.org/dict/",
+    "archived": "https://web.archive.org/web/20260802202130/https://jeepen.org/dict/",
+    "kind": "wiki",
+    "subkind": "community-wiki",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "Defines the terms of jeepform, the Swedish-Norwegian style of short, scene-based freeform games.",
+    "verified": "fetched"
+  },
+  {
+    "id": "nordiclarp-wiki-jeepform",
+    "title": "Jeepform (Nordic Larp Wiki)",
+    "authors": [
+      "Nordic larp community"
+    ],
+    "year": null,
+    "url": "https://www.nordiclarp.org/wiki/Jeepform",
+    "archived": "https://web.archive.org/web/20261021022829/https://www.nordiclarp.org/wiki/Jeepform",
+    "kind": "wiki",
+    "subkind": "community-wiki",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "A short history of jeepform and the designers behind it.",
+    "verified": "fetched"
+  },
+  {
+    "id": "nordiclarp-wiki-black-box",
+    "title": "Black Box (Nordic Larp Wiki)",
+    "authors": [
+      "Nordic larp community"
+    ],
+    "year": null,
+    "url": "https://www.nordiclarp.org/wiki/Black_box",
+    "archived": "https://web.archive.org/web/20260614093539/https://www.nordiclarp.org/wiki/Black_box",
+    "kind": "wiki",
+    "subkind": "community-wiki",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "Explains black box larp, played in an empty room where light and sound frame each scene.",
+    "verified": "fetched"
+  },
+  {
+    "id": "nordiclarp-wiki-fastaval",
+    "title": "Fastaval (Nordic Larp Wiki)",
+    "authors": [
+      "Nordic larp community"
+    ],
+    "year": null,
+    "url": "https://www.nordiclarp.org/wiki/Fastaval",
+    "archived": "https://web.archive.org/web/20260817011415/https://www.nordiclarp.org/wiki/Fastaval",
+    "kind": "wiki",
+    "subkind": "community-wiki",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "The Danish convention known for short written scenarios that mix tabletop and larp.",
+    "verified": "fetched"
+  },
+  {
+    "id": "nordiclarp-wiki-just-a-little-lovin",
+    "title": "Just a Little Lovin' (Nordic Larp Wiki)",
+    "authors": [
+      "Nordic larp community"
+    ],
+    "year": null,
+    "url": "https://www.nordiclarp.org/wiki/Just_a_Little_Lovin%27",
+    "archived": "https://web.archive.org/web/20260906040655/https://www.nordiclarp.org/wiki/Just_a_Little_Lovin%27",
+    "kind": "wiki",
+    "subkind": "community-wiki",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "Documents a widely discussed Nordic larp about friendship and the early years of AIDS.",
+    "verified": "fetched"
+  },
+  {
+    "id": "nordiclarp-wiki-college-of-wizardry",
+    "title": "College of Wizardry (Nordic Larp Wiki)",
+    "authors": [
+      "Nordic larp community"
+    ],
+    "year": null,
+    "url": "https://nordiclarp.org/wiki/College_of_Wizardry",
+    "archived": "https://web.archive.org/web/20260212163705/https://www.nordiclarp.org/wiki/College_of_Wizardry",
+    "kind": "wiki",
+    "subkind": "community-wiki",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "Documents a large international larp in a Polish castle that brought Nordic methods to many new players.",
+    "verified": "fetched"
+  },
+  {
+    "id": "halat-hisar-wiki",
+    "title": "Halat hisar (Nordic Larp Wiki)",
+    "authors": [
+      "Nordic larp community"
+    ],
+    "year": 2013,
+    "url": "https://www.nordiclarp.org/wiki/Halat_hisar",
+    "archived": "https://web.archive.org/web/20260816064338/https://www.nordiclarp.org/wiki/Halat_hisar",
+    "kind": "wiki",
+    "subkind": "community-wiki",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "europe",
+      "middle-east-north-africa"
+    ],
+    "prominence": "key",
+    "about": "A Finnish-Palestinian larp that set everyday life under occupation in a fictional occupied Finland.",
+    "verified": "fetched"
+  },
+  {
+    "id": "life-under-occupation",
+    "title": "Life Under Occupation: The Documentation Book of Halat hisar",
+    "authors": [
+      "Pohjoismaisen roolipelaamisen seura"
+    ],
+    "year": null,
+    "url": "https://prs.itch.io/life-under-occupation",
+    "archived": "https://web.archive.org/web/20251211130606/https://prs.itch.io/life-under-occupation",
+    "kind": "book",
+    "subkind": "edited-collection",
+    "areas": [
+      "tabletop"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "europe",
+      "middle-east-north-africa"
+    ],
+    "prominence": "useful",
+    "about": "The free design and documentation book of Halat hisar, by its Finnish and Palestinian makers.",
+    "verified": "fetched"
+  },
+  {
+    "id": "kamm-rpgs-of-japan",
+    "title": "Role-Playing Games of Japan: Transcultural Dynamics and Orderings",
+    "authors": [
+      "Björn-Ole Kamm"
+    ],
+    "year": 2020,
+    "url": "https://link.springer.com/book/10.1007/978-3-030-50953-8",
+    "archived": "https://web.archive.org/web/20250723010215/https://link.springer.com/book/10.1007/978-3-030-50953-8",
+    "kind": "book",
+    "subkind": "monograph",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "academic",
+    "access": "paywalled",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "east-asia"
+    ],
+    "prominence": "key",
+    "about": "One of the first book-length studies of tabletop and live role-playing in Japan.",
+    "verified": "fetched"
+  },
+  {
+    "id": "kamm-japan-replays-2019",
+    "title": "A Short History of Table-Talk and Live-Action Role-Playing in Japan: Replays and the Horror Genre as Drivers of Popularity",
+    "authors": [
+      "Björn-Ole Kamm"
+    ],
+    "year": 2019,
+    "url": "https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/266540/1/1046878119879738.pdf",
+    "archived": "https://web.archive.org/web/20220518205715/https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/266540/1/1046878119879738.pdf",
+    "kind": "paper",
+    "subkind": "journal-article",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "east-asia"
+    ],
+    "prominence": "key",
+    "about": "Shows how replays (published transcripts of play) and horror videos spread role-playing in Japan.",
+    "verified": "fetched"
+  },
+  {
+    "id": "ja-wikipedia-trpg-replay",
+    "title": "リプレイ (TRPG) [Replay (TRPG)]",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%97%E3%83%AC%E3%82%A4_(TRPG)",
+    "archived": "https://web.archive.org/web/20260615091623/https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%97%E3%83%AC%E3%82%A4_%28TRPG%29",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "ja",
+    "regions": [
+      "east-asia"
+    ],
+    "prominence": "useful",
+    "about": "Japanese article on replays, the published play reports that made tabletop RPGs popular in Japan.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-sword-world-rpg",
+    "title": "Sword World RPG (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Sword_World_RPG",
+    "archived": "https://web.archive.org/web/20260704131138/https://en.wikipedia.org/wiki/Sword_World_RPG",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "east-asia"
+    ],
+    "prominence": "useful",
+    "about": "Japan's best-known home-grown fantasy tabletop RPG, closely tied to the replay tradition.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-record-of-lodoss-war",
+    "title": "Record of Lodoss War (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Record_of_Lodoss_War",
+    "archived": "https://web.archive.org/web/20261116000226/https://en.wikipedia.org/wiki/Record_of_Lodoss_War",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "east-asia"
+    ],
+    "prominence": "useful",
+    "about": "A fantasy series that began as published replays of tabletop play in a Japanese magazine.",
+    "verified": "fetched"
+  },
+  {
+    "id": "peixoto-rpgs-brasileiros",
+    "title": "Notas sobre a história dos RPGs (RolePlaying Games) de mesa brasileiros",
+    "authors": [
+      "Cláudio Baixo Peixoto Filho",
+      "Rafael Marques de Albuquerque"
+    ],
+    "year": 2021,
+    "url": "https://ojs.uel.br/revistas/uel/index.php/projetica/article/view/39900",
+    "archived": "https://web.archive.org/web/20261124192848/https://ojs.uel.br/revistas/uel/index.php/projetica/article/view/39900",
+    "kind": "paper",
+    "subkind": "journal-article",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "pt",
+    "regions": [
+      "latin-america"
+    ],
+    "prominence": "key",
+    "about": "A history of tabletop RPGs made in Brazil, from Tagmar in 1991 onward.",
+    "verified": "fetched"
+  },
+  {
+    "id": "tagmar-official",
+    "title": "Tagmar (official site)",
+    "authors": [
+      "Projeto Tagmar"
+    ],
+    "year": 1991,
+    "url": "https://tagmar.com.br/",
+    "archived": "https://web.archive.org/web/20261028033441/https://tagmar.com.br/",
+    "kind": "work",
+    "subkind": "game",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "official",
+    "access": "free",
+    "level": "beginner",
+    "language": "pt",
+    "regions": [
+      "latin-america"
+    ],
+    "prominence": "useful",
+    "about": "Often called the first Brazilian RPG; free to download from its official site.",
+    "verified": "fetched"
+  },
+  {
+    "id": "pt-wikipedia-tormenta",
+    "title": "Tormenta (RPG) (Wikipedia em português)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://pt.wikipedia.org/wiki/Tormenta_(RPG)",
+    "archived": "https://web.archive.org/web/20250516061556/https://pt.wikipedia.org/wiki/Tormenta_(RPG)",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "pt",
+    "regions": [
+      "latin-america"
+    ],
+    "prominence": "useful",
+    "about": "Portuguese article on Tormenta, a widely played Brazilian fantasy RPG setting.",
+    "verified": "fetched"
+  },
+  {
+    "id": "rappler-canoza-arc",
+    "title": "Q&A: 'ARC' creator Bianca Canoza on tabletop game design, inspirations, PH scene",
+    "authors": [
+      "Kyle Chua"
+    ],
+    "year": 2021,
+    "url": "https://www.rappler.com/technology/features/qa-arc-creator-bianca-canoza-interview-inspiration-sea-scene/",
+    "archived": "https://web.archive.org/web/20240716194210/https://www.rappler.com/technology/features/qa-arc-creator-bianca-canoza-interview-inspiration-sea-scene/",
+    "kind": "article",
+    "subkind": "interview",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "journalist",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "southeast-asia"
+    ],
+    "prominence": "useful",
+    "about": "A Filipino designer talks about making a tabletop RPG and about the Philippine and Southeast Asian scene.",
+    "verified": "fetched"
+  },
+  {
+    "id": "screenrant-filipino-ttrpg",
+    "title": "Filipino tabletop gaming renaissance (Screen Rant)",
+    "authors": [
+      "Coleman Gailloreto"
+    ],
+    "year": 2021,
+    "url": "https://screenrant.com/rpgs-filipino-tabletop-gaming-renaissance-ttrpg/",
+    "archived": "https://web.archive.org/web/20250918234211/https://screenrant.com/rpgs-filipino-tabletop-gaming-renaissance-ttrpg/",
+    "kind": "article",
+    "subkind": "magazine",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "journalist",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "southeast-asia"
+    ],
+    "prominence": "useful",
+    "about": "A survey of Filipino tabletop RPGs that draw on local myth, history and folklore.",
+    "verified": "fetched"
+  },
+  {
+    "id": "afraid-of-encounters-indonesia",
+    "title": "Afraid of Communities: the Indonesian tabletop RPG scene",
+    "authors": [
+      "Isaac (Afraid of Encounters)"
+    ],
+    "year": 2026,
+    "url": "https://afraidofencounters.bearblog.dev/afraid-of-communities-indonesian-tabletop-rpg-scene-lfg/",
+    "archived": "https://web.archive.org/web/20260722193512/https://afraidofencounters.bearblog.dev/afraid-of-communities-indonesian-tabletop-rpg-scene-lfg/",
+    "kind": "essay",
+    "subkind": "personal-blog",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "southeast-asia"
+    ],
+    "prominence": "useful",
+    "about": "An Indonesian designer describes the country's tabletop RPG communities, events and growth.",
+    "verified": "fetched"
+  },
+  {
+    "id": "jakarta-post-dnd-communities",
+    "title": "Indonesian Dungeons & Dragons communities grow online",
+    "authors": [
+      "The Jakarta Post"
+    ],
+    "year": 2022,
+    "url": "https://www.thejakartapost.com/culture/2022/02/18/indonesian-dungeons-dragons-communities-grow-online",
+    "archived": "",
+    "kind": "article",
+    "subkind": "magazine",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "journalist",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "southeast-asia"
+    ],
+    "prominence": "useful",
+    "about": "A news report on Indonesian tabletop role-playing groups that moved online.",
+    "verified": "fetched"
+  },
+  {
+    "id": "rascal-bludgeon",
+    "title": "Bludgeon wants you to embrace roleplaying in your own, radical way",
+    "authors": [
+      "Rascal News"
+    ],
+    "year": 2026,
+    "url": "https://www.rascal.news/bludgeon-wants-you-to-fully-embrace-roleplaying-in-your-own-radical-way/",
+    "archived": "https://web.archive.org/web/20260618105544/https://www.rascal.news/bludgeon-wants-you-to-fully-embrace-roleplaying-in-your-own-radical-way/",
+    "kind": "article",
+    "subkind": "interview",
+    "areas": [
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "journalist",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "south-asia"
+    ],
+    "prominence": "useful",
+    "about": "An Indian team explains how their RPG handles classes and divinity outside Western conventions.",
+    "verified": "fetched"
+  },
+  {
+    "id": "mcgonigal-reality-is-broken",
+    "title": "Reality Is Broken: Why Games Make Us Better and How They Can Change the World",
+    "authors": [
+      "Jane McGonigal"
+    ],
+    "year": 2011,
+    "url": "https://www.penguinrandomhouse.com/books/305501/reality-is-broken-by-jane-mcgonigal/",
+    "archived": "https://web.archive.org/web/20260615144122/http://www.penguinrandomhouse.com/books/305501/reality-is-broken-by-jane-mcgonigal/",
+    "kind": "book",
+    "subkind": "monograph",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "landmark",
+    "about": "An ARG designer argues for games played together in the real world, with many ARG case studies.",
+    "verified": "fetched"
+  },
+  {
+    "id": "mcgonigal-this-might-be-a-game",
+    "title": "This Might Be a Game: Ubiquitous Play and Performance at the Turn of the Twenty-First Century",
+    "authors": [
+      "Jane McGonigal"
+    ],
+    "year": 2006,
+    "url": "https://old.rhizome.org/editorial/2006/nov/08/jane-mcgonigal/",
+    "archived": "",
+    "kind": "paper",
+    "subkind": "thesis",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "A PhD thesis on alternate reality and pervasive games as performance; the linked page gives its abstract.",
+    "verified": "fetched"
+  },
+  {
+    "id": "mcgonigal-this-is-not-a-game",
+    "title": "'This Is Not a Game': Immersive Aesthetics and Collective Play",
+    "authors": [
+      "Jane McGonigal"
+    ],
+    "year": 2003,
+    "url": "https://elmcip.net/critical-writing/not-game-immersive-aesthetics-and-collective-play",
+    "archived": "https://web.archive.org/web/20240902145435/https://elmcip.net/critical-writing/not-game-immersive-aesthetics-and-collective-play",
+    "kind": "paper",
+    "subkind": "conference-paper",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "Studies how players of The Beast solved and performed an alternate reality game together.",
+    "verified": "fetched"
+  },
+  {
+    "id": "mcgonigal-real-little-game",
+    "title": "A Real Little Game: The Pinocchio Effect in Pervasive Play",
+    "authors": [
+      "Jane McGonigal"
+    ],
+    "year": 2003,
+    "url": "https://dl.digra.org/index.php/dl/article/download/103/103",
+    "archived": "https://web.archive.org/web/20261014194329/https://dl.digra.org/index.php/dl/article/download/103/103",
+    "kind": "paper",
+    "subkind": "conference-paper",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "useful",
+    "about": "Argues that players of pervasive games perform belief in the fiction rather than truly believing it.",
+    "verified": "search"
+  },
+  {
+    "id": "dena-transmedia-practice",
+    "title": "Transmedia Practice: Theorising the Practice of Expressing a Fictional World across Distinct Media and Environments",
+    "authors": [
+      "Christy Dena"
+    ],
+    "year": 2009,
+    "url": "https://www.christydena.com/research_/phd/",
+    "archived": "https://web.archive.org/web/20261201041322/https://www.christydena.com/research_/phd/",
+    "kind": "paper",
+    "subkind": "thesis",
+    "areas": [
+      "multiplayer-social",
+      "narrative-theory"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "oceania"
+    ],
+    "prominence": "key",
+    "about": "A PhD thesis on how one story world is built across several media, including ARGs.",
+    "verified": "fetched"
+  },
+  {
+    "id": "jenkins-convergence-culture",
+    "title": "Convergence Culture: Where Old and New Media Collide",
+    "authors": [
+      "Henry Jenkins"
+    ],
+    "year": 2006,
+    "url": "https://nyupress.org/9780814742952/convergence-culture/",
+    "archived": "https://web.archive.org/web/20261205130108/https://nyupress.org/9780814742952/convergence-culture/",
+    "kind": "book",
+    "subkind": "monograph",
+    "areas": [
+      "multiplayer-social",
+      "narrative-theory"
+    ],
+    "perspective": "academic",
+    "access": "print-only",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "landmark",
+    "about": "The book that made 'transmedia storytelling' a common term, with The Matrix and fan communities as cases.",
+    "verified": "fetched"
+  },
+  {
+    "id": "jenkins-transmedia-101",
+    "title": "Transmedia Storytelling 101",
+    "authors": [
+      "Henry Jenkins"
+    ],
+    "year": 2007,
+    "url": "https://henryjenkins.org/blog/2007/03/transmedia_storytelling_101.html",
+    "archived": "https://web.archive.org/web/20261202204908/https://henryjenkins.org/blog/2007/03/transmedia_storytelling_101.html",
+    "kind": "essay",
+    "subkind": "personal-blog",
+    "areas": [
+      "multiplayer-social",
+      "learning"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "A short, plain definition of transmedia storytelling and its main features.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-transmedia-storytelling",
+    "title": "Transmedia storytelling (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Transmedia_storytelling",
+    "archived": "https://web.archive.org/web/20261105113718/https://en.wikipedia.org/wiki/Transmedia_storytelling",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "An overview of the term, its history and major examples.",
+    "verified": "fetched"
+  },
+  {
+    "id": "szulborski-this-is-not-a-game",
+    "title": "This Is Not a Game: A Guide to Alternate Reality Gaming",
+    "authors": [
+      "Dave Szulborski"
+    ],
+    "year": 2005,
+    "url": "https://en.wikipedia.org/wiki/Dave_Szulborski",
+    "archived": "https://web.archive.org/web/20260513163356/https://en.wikipedia.org/wiki/Dave_Szulborski",
+    "kind": "book",
+    "subkind": "craft-book",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "An early guide to ARG history and design by an independent ARG maker; the link is the author's Wikipedia page.",
+    "verified": "search"
+  },
+  {
+    "id": "montola-pervasive-games",
+    "title": "Pervasive Games: Theory and Design",
+    "authors": [
+      "Markus Montola",
+      "Jaakko Stenros",
+      "Annika Waern"
+    ],
+    "year": 2009,
+    "url": "https://www.routledge.com/products/9781138427792",
+    "archived": "",
+    "kind": "book",
+    "subkind": "monograph",
+    "areas": [
+      "multiplayer-social",
+      "tabletop"
+    ],
+    "perspective": "academic",
+    "access": "print-only",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "landmark",
+    "about": "The standard book on games that spill into everyday places and lives, from ARGs to city games and larp.",
+    "verified": "search"
+  },
+  {
+    "id": "wikipedia-alternate-reality-game",
+    "title": "Alternate reality game (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Alternate_reality_game",
+    "archived": "https://web.archive.org/web/20261129131821/https://en.wikipedia.org/wiki/Alternate_reality_game",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "An overview of ARGs, their terms such as rabbit hole and puppet master, and major examples.",
+    "verified": "fetched"
+  },
+  {
+    "id": "sfe-alternate-reality-game",
+    "title": "Alternate Reality Game (The Encyclopedia of Science Fiction)",
+    "authors": [
+      "The Encyclopedia of Science Fiction"
+    ],
+    "year": null,
+    "url": "https://sf-encyclopedia.com/entry/alternate_reality_game",
+    "archived": "https://web.archive.org/web/20260817223753/https://sf-encyclopedia.com/entry/alternate_reality_game",
+    "kind": "wiki",
+    "subkind": "community-wiki",
+    "areas": [
+      "multiplayer-social",
+      "history-archives"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "A short reference entry on the history of ARGs, with further reading.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-the-beast",
+    "title": "The Beast (game) (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/The_Beast_(game)",
+    "archived": "https://web.archive.org/web/20261021223008/https://en.wikipedia.org/wiki/The_Beast_(game)",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social",
+      "history-archives"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "The 2001 promotional ARG for the film A.I., often called the first large alternate reality game.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-i-love-bees",
+    "title": "I Love Bees (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/I_Love_Bees",
+    "archived": "https://web.archive.org/web/20261103191422/https://en.wikipedia.org/wiki/I_Love_Bees",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "The 2004 ARG for Halo 2 that used ringing payphones and an audio drama told in fragments.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-year-zero-arg",
+    "title": "Year Zero (game) (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Year_Zero_(game)",
+    "archived": "https://web.archive.org/web/20261119054040/https://en.wikipedia.org/wiki/Year_Zero_(game)",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "useful",
+    "about": "The 2007 ARG tied to a Nine Inch Nails album, with clues hidden in songs, websites and concerts.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-perplex-city",
+    "title": "Perplex City (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Perplex_City",
+    "archived": "https://web.archive.org/web/20261206191542/https://en.wikipedia.org/wiki/Perplex_City",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "A British ARG sold as puzzle cards, with an ongoing story and a real buried prize.",
+    "verified": "fetched"
+  },
+  {
+    "id": "argnet",
+    "title": "ARGNet",
+    "authors": [
+      "ARGNet"
+    ],
+    "year": null,
+    "url": "https://www.argn.com/",
+    "archived": "https://web.archive.org/web/20261116234053/http://www.argn.com/",
+    "kind": "community",
+    "subkind": "organization",
+    "areas": [
+      "multiplayer-social",
+      "history-archives"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "key",
+    "about": "The long-running news site for alternate reality games and transmedia storytelling.",
+    "verified": "fetched"
+  },
+  {
+    "id": "unfiction-forums",
+    "title": "Unfiction forums",
+    "authors": [
+      "Unfiction community"
+    ],
+    "year": null,
+    "url": "https://forums.unfiction.com/",
+    "archived": "https://web.archive.org/web/20261124220902/https://forums.unfiction.com/",
+    "kind": "community",
+    "subkind": "forum",
+    "areas": [
+      "multiplayer-social",
+      "history-archives"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "The main forum where players gathered to solve and record ARGs in the 2000s.",
+    "verified": "fetched"
+  },
+  {
+    "id": "hargood-storyplaces-platform",
+    "title": "The StoryPlaces Platform: Building a Web-Based Locative Hypertext System",
+    "authors": [
+      "Charlie Hargood",
+      "Mark J. Weal",
+      "David E. Millard"
+    ],
+    "year": 2018,
+    "url": "https://eprints.soton.ac.uk/421122/",
+    "archived": "https://web.archive.org/web/20250930103720/https://eprints.soton.ac.uk/421122/",
+    "kind": "paper",
+    "subkind": "conference-paper",
+    "areas": [
+      "multiplayer-social",
+      "tools",
+      "hypertext"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "Describes the open-source StoryPlaces tool and lessons from more than twenty public location-based stories.",
+    "verified": "search"
+  },
+  {
+    "id": "reid-parallel-worlds-riot-1831",
+    "title": "Parallel Worlds: Immersion in Location-Based Experiences",
+    "authors": [
+      "Josephine Reid",
+      "Erik Geelhoed",
+      "Richard Hull",
+      "Kirsten Cater",
+      "Ben Clayton"
+    ],
+    "year": 2005,
+    "url": "https://doi.org/10.1145/1056808.1057009",
+    "archived": "",
+    "kind": "paper",
+    "subkind": "conference-paper",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "academic",
+    "access": "paywalled",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "Studies immersion in Riot! 1831, an audio drama triggered by walking through a square in Bristol.",
+    "verified": "search"
+  },
+  {
+    "id": "benford-performing-mixed-reality",
+    "title": "Performing Mixed Reality",
+    "authors": [
+      "Steve Benford",
+      "Gabriella Giannachi"
+    ],
+    "year": 2011,
+    "url": "https://mitpress.mit.edu/9780262015769/performing-mixed-reality/",
+    "archived": "https://web.archive.org/web/20240917183023/http://mitpress.mit.edu/9780262015769/performing-mixed-reality/",
+    "kind": "book",
+    "subkind": "monograph",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "academic",
+    "access": "print-only",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "Uses Blast Theory's works to describe how participants move through mixed-reality performances along planned trajectories.",
+    "verified": "search"
+  },
+  {
+    "id": "blast-theory-can-you-see-me-now",
+    "title": "Can You See Me Now? (Blast Theory)",
+    "authors": [
+      "Blast Theory"
+    ],
+    "year": 2001,
+    "url": "https://www.blasttheory.co.uk/projects/can-you-see-me-now/",
+    "archived": "https://web.archive.org/web/20261119011820/https://www.blasttheory.co.uk/projects/can-you-see-me-now/",
+    "kind": "work",
+    "subkind": "game",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "A chase game in which online players and runners in real streets share one city map.",
+    "verified": "fetched"
+  },
+  {
+    "id": "blast-theory-uncle-roy",
+    "title": "Uncle Roy All Around You (Blast Theory)",
+    "authors": [
+      "Blast Theory"
+    ],
+    "year": 2003,
+    "url": "https://www.blasttheory.co.uk/projects/uncle-roy-all-around-you/",
+    "archived": "https://web.archive.org/web/20261113151937/https://www.blasttheory.co.uk/projects/uncle-roy-all-around-you/",
+    "kind": "work",
+    "subkind": "game",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "A city game in which online and street players search together for a fictional figure.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-zombies-run",
+    "title": "Zombies, Run! (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Zombies,_Run!",
+    "archived": "https://web.archive.org/web/20261122055241/https://en.wikipedia.org/wiki/Zombies,_Run!",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "A running app co-created by Naomi Alderman that tells an audio story in missions while you run.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-ingress",
+    "title": "Ingress (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Ingress_(video_game)",
+    "archived": "https://web.archive.org/web/20261126041549/https://en.wikipedia.org/wiki/Ingress_(video_game)",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "Niantic's location-based game with two factions and an ongoing story told through live events.",
+    "verified": "fetched"
+  },
+  {
+    "id": "machon-immersive-theatres",
+    "title": "Immersive Theatres: Intimacy and Immediacy in Contemporary Performance",
+    "authors": [
+      "Josephine Machon"
+    ],
+    "year": 2013,
+    "url": "https://pure.gsmd.ac.uk/en/publications/immersive-theatres-intimacy-and-immediacy-in-contemporary-perform/",
+    "archived": "https://web.archive.org/web/20260311005707/https://pure.gsmd.ac.uk/en/publications/immersive-theatres-intimacy-and-immediacy-in-contemporary-perform/",
+    "kind": "book",
+    "subkind": "monograph",
+    "areas": [
+      "multiplayer-social",
+      "traditions"
+    ],
+    "perspective": "academic",
+    "access": "print-only",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "A survey of immersive theatre's theory, history and practice, with interviews with artists.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-immersive-theater",
+    "title": "Immersive theater (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Immersive_theater",
+    "archived": "https://web.archive.org/web/20261104084042/https://en.wikipedia.org/wiki/Immersive_theater",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "An overview of theatre in which the audience moves through the space and chooses what to follow.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-sleep-no-more",
+    "title": "Sleep No More (2011 play) (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Sleep_No_More_(2011_play)",
+    "archived": "https://web.archive.org/web/20261001093052/https://en.wikipedia.org/wiki/Sleep_No_More_(2011_play)",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america",
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "Punchdrunk's Macbeth staging in which each audience member wanders the building and makes their own path.",
+    "verified": "fetched"
+  },
+  {
+    "id": "punchdrunk",
+    "title": "Punchdrunk",
+    "authors": [
+      "Punchdrunk"
+    ],
+    "year": null,
+    "url": "https://www.punchdrunk.com/",
+    "archived": "https://web.archive.org/web/20261204030856/https://www.punchdrunk.com/",
+    "kind": "community",
+    "subkind": "organization",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "official",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "The company whose walk-through productions shaped immersive theatre.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-tamara-play",
+    "title": "Tamara (play) (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Tamara_(play)",
+    "archived": "https://web.archive.org/web/20261017042846/https://en.wikipedia.org/wiki/Tamara_(play)",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social",
+      "traditions"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "A 1981 play staged in many rooms at once, where audience members follow the characters they choose.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-kinoautomat",
+    "title": "Kinoautomat (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Kinoautomat",
+    "archived": "https://web.archive.org/web/20261116174855/https://en.wikipedia.org/wiki/Kinoautomat",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social",
+      "history-archives"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "The 1967 Czechoslovak film in which the audience voted at set points on what happened next.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-edwin-drood-musical",
+    "title": "The Mystery of Edwin Drood (musical) (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood_(musical)",
+    "archived": "https://web.archive.org/web/20261028095603/https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood_(musical)",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "useful",
+    "about": "A 1985 musical whose audience votes each night on the murderer and the ending.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-bandersnatch",
+    "title": "Black Mirror: Bandersnatch (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Black_Mirror:_Bandersnatch",
+    "archived": "https://web.archive.org/web/20261123133919/https://en.wikipedia.org/wiki/Black_Mirror:_Bandersnatch",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social",
+      "game-narrative"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "Netflix's 2018 branching film; useful as a contrast between one viewer's choices and audience voting.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-late-shift",
+    "title": "Late Shift (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Late_Shift_(video_game)",
+    "archived": "https://web.archive.org/web/20260404103340/https://en.wikipedia.org/wiki/Late_Shift_(video_game)",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "A full-motion-video crime film with a mode in which a group votes on each choice.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-twitch-plays-pokemon",
+    "title": "Twitch Plays Pokémon (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon",
+    "archived": "https://web.archive.org/web/20261114064321/https://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "The 2014 stream in which thousands of viewers controlled one game and built a shared story around it.",
+    "verified": "fetched"
+  },
+  {
+    "id": "seering-audience-participation-games",
+    "title": "Audience Participation Games: Blurring the Line Between Player and Spectator",
+    "authors": [
+      "Joseph Seering",
+      "et al."
+    ],
+    "year": 2017,
+    "url": "https://joseph.seering.org/papers/Seering_etal_2017_Audience_Participation_Games.pdf",
+    "archived": "https://web.archive.org/web/20250320054249/https://joseph.seering.org/papers/Seering_etal_2017_Audience_Participation_Games.pdf",
+    "kind": "paper",
+    "subkind": "conference-paper",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "useful",
+    "about": "Tests prototype games in which a livestream audience shapes play, and names the design problems.",
+    "verified": "fetched"
+  },
+  {
+    "id": "bartle-hearts-clubs",
+    "title": "Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs",
+    "authors": [
+      "Richard Bartle"
+    ],
+    "year": 1996,
+    "url": "https://mud.co.uk/richard/hcds.htm",
+    "archived": "https://web.archive.org/web/20261206224758/https://mud.co.uk/richard/hcds.htm",
+    "kind": "paper",
+    "subkind": "journal-article",
+    "areas": [
+      "multiplayer-social",
+      "game-narrative"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "landmark",
+    "about": "The four player types of MUDs (achievers, explorers, socialisers, killers) and how they balance a shared world.",
+    "verified": "fetched"
+  },
+  {
+    "id": "bartle-designing-virtual-worlds",
+    "title": "Designing Virtual Worlds",
+    "authors": [
+      "Richard Bartle"
+    ],
+    "year": 2003,
+    "url": "https://www.peachpit.com/store/designing-virtual-worlds-9780131018167",
+    "archived": "https://web.archive.org/web/20261111073947/https://www.peachpit.com/store/designing-virtual-worlds-9780131018167",
+    "kind": "book",
+    "subkind": "textbook",
+    "areas": [
+      "multiplayer-social",
+      "game-narrative"
+    ],
+    "perspective": "practitioner",
+    "access": "print-only",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "landmark",
+    "about": "The co-creator of the first MUD on designing shared online worlds, including story and the player's journey.",
+    "verified": "fetched"
+  },
+  {
+    "id": "curtis-mudding",
+    "title": "Mudding: Social Phenomena in Text-Based Virtual Realities",
+    "authors": [
+      "Pavel Curtis"
+    ],
+    "year": 1992,
+    "url": "https://w2.eff.org/Net_culture/MOO_MUD_IRC/curtis_mudding.article",
+    "archived": "https://web.archive.org/web/20261021055602/https://w2.eff.org/Net_culture/MOO_MUD_IRC/curtis_mudding.article",
+    "kind": "paper",
+    "subkind": "conference-paper",
+    "areas": [
+      "multiplayer-social",
+      "history-archives"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "LambdaMOO's founder describes how people behave and build community in a shared text world.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-rape-in-cyberspace",
+    "title": "A Rape in Cyberspace (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/A_Rape_in_Cyberspace",
+    "archived": "https://web.archive.org/web/20261124230838/https://en.wikipedia.org/wiki/A_Rape_in_Cyberspace",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social",
+      "history-archives"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "useful",
+    "about": "About Julian Dibbell's 1993 report on a LambdaMOO crisis and how the community governed itself.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-lambdamoo",
+    "title": "LambdaMOO (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/LambdaMOO",
+    "archived": "https://web.archive.org/web/20261202183333/https://en.wikipedia.org/wiki/LambdaMOO",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social",
+      "history-archives"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "useful",
+    "about": "The long-running text world that its players built and storied together from 1990.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-mud",
+    "title": "MUD (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/MUD",
+    "archived": "",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social",
+      "history-archives"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "An overview of multi-user dungeons, the text worlds behind later online role-playing games.",
+    "verified": "fetched"
+  },
+  {
+    "id": "zhu-ontanon-experience-management-multiplayer",
+    "title": "Experience Management in Multi-player Games",
+    "authors": [
+      "Jichen Zhu",
+      "Santiago Ontañón"
+    ],
+    "year": 2019,
+    "url": "https://arxiv.org/abs/1907.02349",
+    "archived": "",
+    "kind": "paper",
+    "subkind": "preprint",
+    "areas": [
+      "multiplayer-social",
+      "interactive-drama"
+    ],
+    "perspective": "academic",
+    "access": "free",
+    "level": "academic",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "useful",
+    "about": "Argues that a story-directing AI in multiplayer games must model groups of players, not single players.",
+    "verified": "fetched"
+  },
+  {
+    "id": "chen-designing-journey",
+    "title": "Designing Journey",
+    "authors": [
+      "Jenova Chen"
+    ],
+    "year": 2013,
+    "url": "https://www.gdcvault.com/play/1017700/",
+    "archived": "",
+    "kind": "talk",
+    "subkind": "conference-talk",
+    "areas": [
+      "multiplayer-social",
+      "game-narrative"
+    ],
+    "perspective": "practitioner",
+    "access": "free",
+    "level": "intermediate",
+    "language": "en",
+    "regions": [
+      "north-america"
+    ],
+    "prominence": "key",
+    "about": "How thatgamecompany shaped an emotional arc for two anonymous strangers who can only sing to each other.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-a-way-out",
+    "title": "A Way Out (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/A_Way_Out_(video_game)",
+    "archived": "",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social",
+      "game-narrative"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "useful",
+    "about": "A split-screen game that can only be played by two, whose story turns the two characters against each other.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-mafia-party-game",
+    "title": "Mafia (party game) (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Mafia_(party_game)",
+    "archived": "",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "europe"
+    ],
+    "prominence": "key",
+    "about": "The 1986 Soviet party game of hidden roles that led to Werewolf and many social story games.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-murder-mystery-game",
+    "title": "Murder mystery game (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Murder_mystery_game",
+    "archived": "",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social",
+      "tabletop"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "global"
+    ],
+    "prominence": "useful",
+    "about": "Party games in which each guest plays a suspect with secret information, from boxed kits to staged events.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-jubensha",
+    "title": "Jubensha (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Jubensha",
+    "archived": "",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social",
+      "tabletop",
+      "world-scenes"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "east-asia"
+    ],
+    "prominence": "key",
+    "about": "China's 'script murder' games, in which players read character scripts and solve a mystery together.",
+    "verified": "fetched"
+  },
+  {
+    "id": "zh-wikipedia-jubensha",
+    "title": "剧本杀 [Jubensha]",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://zh.wikipedia.org/wiki/%E5%89%A7%E6%9C%AC%E6%9D%80",
+    "archived": "https://web.archive.org/web/20251025162038/https://zh.wikipedia.org/wiki/%E5%89%A7%E6%9C%AC%E6%9D%80",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social",
+      "world-scenes"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "zh",
+    "regions": [
+      "east-asia"
+    ],
+    "prominence": "useful",
+    "about": "The Chinese-language article on script murder games, their formats and their industry.",
+    "verified": "fetched"
+  },
+  {
+    "id": "sixth-tone-jubensha",
+    "title": "Sixth Tone report on China's murder mystery games",
+    "authors": [
+      "Sixth Tone"
+    ],
+    "year": 2019,
+    "url": "https://www.sixthtone.com/news/1004985",
+    "archived": "https://web.archive.org/web/20261020180149/https://www.sixthtone.com/news/1004985",
+    "kind": "article",
+    "subkind": "magazine",
+    "areas": [
+      "multiplayer-social",
+      "world-scenes"
+    ],
+    "perspective": "journalist",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "east-asia"
+    ],
+    "prominence": "useful",
+    "about": "A news report on the boom of script murder games in China and the debate about their plots.",
+    "verified": "fetched"
+  },
+  {
+    "id": "wikipedia-real-escape-game",
+    "title": "Real Escape Game (Wikipedia)",
+    "authors": [
+      "Wikipedia contributors"
+    ],
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Real_Escape_Game",
+    "archived": "https://web.archive.org/web/20261010100015/https://en.wikipedia.org/wiki/Real_Escape_Game",
+    "kind": "wiki",
+    "subkind": "wikipedia",
+    "areas": [
+      "multiplayer-social",
+      "world-scenes"
+    ],
+    "perspective": "community",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "east-asia"
+    ],
+    "prominence": "key",
+    "about": "SCRAP's Japanese live story-puzzle events from 2007, a major root of escape rooms.",
+    "verified": "fetched"
+  },
+  {
+    "id": "scrap-realdgame",
+    "title": "リアル脱出ゲーム [Real Escape Game] (SCRAP)",
+    "authors": [
+      "SCRAP"
+    ],
+    "year": null,
+    "url": "https://realdgame.jp/",
+    "archived": "https://web.archive.org/web/20261108033208/https://realdgame.jp/",
+    "kind": "community",
+    "subkind": "organization",
+    "areas": [
+      "multiplayer-social",
+      "world-scenes"
+    ],
+    "perspective": "official",
+    "access": "free",
+    "level": "beginner",
+    "language": "ja",
+    "regions": [
+      "east-asia"
+    ],
+    "prominence": "useful",
+    "about": "The official Japanese site of SCRAP's story-driven live escape games.",
+    "verified": "fetched"
+  },
+  {
+    "id": "gamesradar-wagadu-chronicles",
+    "title": "The Wagadu Chronicles (GamesRadar)",
+    "authors": [
+      "Joshua Adams"
+    ],
+    "year": 2020,
+    "url": "https://www.gamesradar.com/the-wagadu-chronicles-is-animal-crossing-meets-dungeons-and-dragons-in-an-african-sauce",
+    "archived": "https://web.archive.org/web/20251006090042/https://www.gamesradar.com/the-wagadu-chronicles-is-animal-crossing-meets-dungeons-and-dragons-in-an-african-sauce/",
+    "kind": "article",
+    "subkind": "interview",
+    "areas": [
+      "multiplayer-social",
+      "world-scenes"
+    ],
+    "perspective": "journalist",
+    "access": "free",
+    "level": "beginner",
+    "language": "en",
+    "regions": [
+      "sub-saharan-africa"
+    ],
+    "prominence": "useful",
+    "about": "Introduces an online role-playing world built on African cultures and traditions, with its makers' aims.",
+    "verified": "fetched"
+  }
+]

@@ -1,0 +1,2915 @@
+[
+ {
+  "id": "landow-2006-hypertext-3",
+  "title": "Hypertext 3.0: Critical Theory and New Media in an Era of Globalization",
+  "authors": [
+   "George P. Landow"
+  ],
+  "year": 2006,
+  "url": "https://doi.org/10.56021/9780801882562",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "hypertext",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The standard account of how hypertext links echo ideas from literary theory; first published in 1992 as Hypertext.",
+  "verified": "search"
+ },
+ {
+  "id": "landow-1994-hyper-text-theory",
+  "title": "Hyper/Text/Theory",
+  "authors": [
+   "George P. Landow (ed.)"
+  ],
+  "year": 1994,
+  "url": "https://doi.org/10.56021/9780801848377",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "hypertext",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Early essays by Aarseth, Moulthrop, Joyce and others on how reading changes when a text branches.",
+  "verified": "search"
+ },
+ {
+  "id": "bolter-2001-writing-space",
+  "title": "Writing Space: Computers, Hypertext, and the Remediation of Print (2nd ed.)",
+  "authors": [
+   "Jay David Bolter"
+  ],
+  "year": 2001,
+  "url": "https://doi.org/10.4324/9781410600110",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "A history of writing that places hypertext fiction after the scroll, codex and printed book; first edition 1991.",
+  "verified": "search"
+ },
+ {
+  "id": "joyce-1995-of-two-minds",
+  "title": "Of Two Minds: Hypertext Pedagogy and Poetics",
+  "authors": [
+   "Michael Joyce"
+  ],
+  "year": 1995,
+  "url": "https://doi.org/10.3998/mpub.10599",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Essays by the author of afternoon on writing and teaching hypertext, including his split of exploratory and constructive hypertext.",
+  "verified": "search"
+ },
+ {
+  "id": "douglas-2000-end-of-books",
+  "title": "The End of Books, or Books without End? Reading Interactive Narratives",
+  "authors": [
+   "J. Yellowlees Douglas"
+  ],
+  "year": 2000,
+  "url": "https://doi.org/10.3998/mpub.16751",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "hypertext",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Close readings of early hypertext fictions that ask how a reader reaches closure without one ending.",
+  "verified": "search"
+ },
+ {
+  "id": "hayles-2008-electronic-literature",
+  "title": "Electronic Literature: New Horizons for the Literary",
+  "authors": [
+   "N. Katherine Hayles"
+  ],
+  "year": 2008,
+  "url": "https://undpress.nd.edu/9780268030872/electronic-literature/",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "A widely taught overview of electronic literature, its genres and how to read it.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "hayles-2007-elit-what-is-it",
+  "title": "Electronic Literature: What Is It?",
+  "authors": [
+   "N. Katherine Hayles"
+  ],
+  "year": 2007,
+  "url": "https://eliterature.org/pad/elp.html",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A free survey essay that defines electronic literature and walks through its main forms, from hypertext fiction to interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "rettberg-2018-electronic-literature",
+  "title": "Electronic Literature",
+  "authors": [
+   "Scott Rettberg"
+  ],
+  "year": 2018,
+  "url": "https://www.politybooks.com/bookdetail?book_slug=electronic-literature--9781509516773",
+  "archived": "",
+  "kind": "book",
+  "subkind": "textbook",
+  "areas": [
+   "hypertext",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A textbook history of electronic literature by genre, including a chapter on hypertext fiction.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "ensslin-2014-literary-gaming",
+  "title": "Literary Gaming",
+  "authors": [
+   "Astrid Ensslin"
+  ],
+  "year": 2014,
+  "url": "https://doi.org/10.7551/mitpress/9450.001.0001",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "hypertext",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Studies works that sit between games and literature and offers tools for reading them.",
+  "verified": "search"
+ },
+ {
+  "id": "bell-2010-possible-worlds-hypertext",
+  "title": "The Possible Worlds of Hypertext Fiction",
+  "authors": [
+   "Alice Bell"
+  ],
+  "year": 2010,
+  "url": "https://doi.org/10.1057/9780230281288",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "hypertext",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Applies possible-worlds theory to Storyspace fictions to explain how readers build a story from linked fragments.",
+  "verified": "search"
+ },
+ {
+  "id": "ciccoricco-2007-reading-network-fiction",
+  "title": "Reading Network Fiction",
+  "authors": [
+   "David Ciccoricco"
+  ],
+  "year": 2007,
+  "url": "https://doi.org/10.2307/jj.30347832",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "oceania",
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Shows how repetition and recurring nodes give structure to networked fiction such as afternoon and Patchwork Girl.",
+  "verified": "search"
+ },
+ {
+  "id": "moulthrop-grigar-2017-traversals",
+  "title": "Traversals: The Use of Preservation for Early Electronic Writing",
+  "authors": [
+   "Stuart Moulthrop",
+   "Dene Grigar"
+  ],
+  "year": 2017,
+  "url": "https://doi.org/10.7551/mitpress/9780262035972.001.0001",
+  "archived": "",
+  "kind": "book",
+  "subkind": "history-book",
+  "areas": [
+   "hypertext",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Records authors replaying early hypertext works such as afternoon and Patchwork Girl, and discusses keeping them readable.",
+  "verified": "search"
+ },
+ {
+  "id": "grigar-moulthrop-pathfinders",
+  "title": "Pathfinders: Documenting the Experience of Early Digital Literature",
+  "authors": [
+   "Dene Grigar",
+   "Stuart Moulthrop"
+  ],
+  "year": 2015,
+  "url": "https://dtc-wsuv.org/wp/pathfinders/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "hypertext",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Videos and notes of authors reading their own early hypertext works on original hardware.",
+  "verified": "fetched"
+ },
+ {
+  "id": "kirschenbaum-2008-mechanisms",
+  "title": "Mechanisms: New Media and the Forensic Imagination",
+  "authors": [
+   "Matthew G. Kirschenbaum"
+  ],
+  "year": 2008,
+  "url": "https://doi.org/10.7551/mitpress/7393.001.0001",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "hypertext",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Studies the material side of digital texts, with case studies of afternoon and the text adventure Mystery House.",
+  "verified": "search"
+ },
+ {
+  "id": "tabbi-2017-bloomsbury-elit",
+  "title": "The Bloomsbury Handbook of Electronic Literature",
+  "authors": [
+   "Joseph Tabbi (ed.)"
+  ],
+  "year": 2017,
+  "url": "https://doi.org/10.5040/9781474230285",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A large handbook of essays on electronic literature, its theory and its scenes.",
+  "verified": "search"
+ },
+ {
+  "id": "pressman-2014-digital-modernism",
+  "title": "Digital Modernism: Making It New in New Media",
+  "authors": [
+   "Jessica Pressman"
+  ],
+  "year": 2014,
+  "url": "https://doi.org/10.1093/acprof:oso/9780199937080.001.0001",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Links later electronic literature to modernist writing techniques.",
+  "verified": "search"
+ },
+ {
+  "id": "funkhouser-2007-prehistoric-digital-poetry",
+  "title": "Prehistoric Digital Poetry: An Archaeology of Forms, 1959-1995",
+  "authors": [
+   "C. T. Funkhouser"
+  ],
+  "year": 2007,
+  "url": "https://www.uapress.ua.edu/9780817315627/prehistoric-digital-poetry/",
+  "archived": "",
+  "kind": "book",
+  "subkind": "history-book",
+  "areas": [
+   "hypertext",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A history of early computer and hypertext poetry before the web.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "walker-1999-piecing-together",
+  "title": "Piecing Together and Tearing Apart: Finding the Story in afternoon",
+  "authors": [
+   "Jill Walker"
+  ],
+  "year": 1999,
+  "url": "https://doi.org/10.1145/294469.294496",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "hypertext",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "A Hypertext '99 paper that reads afternoon closely to show how a reader finds a story in a web of links.",
+  "verified": "search"
+ },
+ {
+  "id": "walker-2005-feral-hypertext",
+  "title": "Feral Hypertext: When Hypertext Literature Escapes Control",
+  "authors": [
+   "Jill Walker"
+  ],
+  "year": 2005,
+  "url": "https://doi.org/10.1145/1083356.1083366",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Argues that hypertext narrative moved from closed literary works to open, shared networks on the web.",
+  "verified": "search"
+ },
+ {
+  "id": "bernstein-2001-card-shark-thespis",
+  "title": "Card Shark and Thespis: Exotic Tools for Hypertext Narrative",
+  "authors": [
+   "Mark Bernstein"
+  ],
+  "year": 2001,
+  "url": "https://doi.org/10.1145/504216.504233",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "hypertext",
+   "tools",
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Describes two experimental tools in which hypertext scenes are picked by conditions, an early relative of storylets.",
+  "verified": "search"
+ },
+ {
+  "id": "bernstein-2002-storyspace-1",
+  "title": "Storyspace 1",
+  "authors": [
+   "Mark Bernstein"
+  ],
+  "year": 2002,
+  "url": "https://doi.org/10.1145/513338.513383",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "hypertext",
+   "tools",
+   "history-archives"
+  ],
+  "perspective": "official",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A history and description of the Storyspace authoring tool and its guard fields that make links conditional.",
+  "verified": "search"
+ },
+ {
+  "id": "bernstein-1998-hypertext-gardens",
+  "title": "Hypertext Gardens: Delightful Vistas",
+  "authors": [
+   "Mark Bernstein"
+  ],
+  "year": 1998,
+  "url": "https://www.eastgate.com/garden/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "hypertext",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A short illustrated essay on shaping a hypertext like a garden, between a rigid tree and an unstructured wild.",
+  "verified": "fetched"
+ },
+ {
+  "id": "bernstein-greco-2009-reading-hypertext",
+  "title": "Reading Hypertext",
+  "authors": [
+   "Mark Bernstein (ed.)",
+   "Diane Greco (ed.)"
+  ],
+  "year": 2009,
+  "url": "https://www.eastgate.com/catalog/ReadingHypertext.html",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Essays on how to read and criticise hypertext fiction.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "kolb-1994-socrates-labyrinth",
+  "title": "Socrates in the Labyrinth: Hypertext, Argument, Philosophy",
+  "authors": [
+   "David Kolb"
+  ],
+  "year": 1994,
+  "url": "https://www.eastgate.com/catalog/Socrates.html",
+  "archived": "",
+  "kind": "work",
+  "subkind": "hypertext-work",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A philosophical hypertext that tests how an argument can be built from linked parts.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "moulthrop-1991-revolution",
+  "title": "You Say You Want a Revolution? Hypertext and the Laws of Media",
+  "authors": [
+   "Stuart Moulthrop"
+  ],
+  "year": 1991,
+  "url": "https://doi.org/10.1353/pmc.1991.0019",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "An early essay that questions the claim that hypertext frees the reader.",
+  "verified": "search"
+ },
+ {
+  "id": "nelson-1965-complex-information",
+  "title": "Complex Information Processing: A File Structure for the Complex, the Changing and the Indeterminate",
+  "authors": [
+   "Theodor H. Nelson"
+  ],
+  "year": 1965,
+  "url": "https://doi.org/10.1145/800197.806036",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "hypertext",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "The 1965 paper in which Ted Nelson coined the word hypertext.",
+  "verified": "search"
+ },
+ {
+  "id": "nelson-1981-literary-machines",
+  "title": "Literary Machines",
+  "authors": [
+   "Theodor H. Nelson"
+  ],
+  "year": 1981,
+  "url": "https://en.wikipedia.org/wiki/Literary_Machines",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "hypertext",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "Nelson's self-published book on Project Xanadu and non-sequential writing; this link is the Wikipedia summary.",
+  "verified": "fetched"
+ },
+ {
+  "id": "coover-1992-end-of-books",
+  "title": "The End of Books",
+  "authors": [
+   "Robert Coover"
+  ],
+  "year": 1992,
+  "url": "https://www.nytimes.com/books/98/09/27/specials/coover-end.html",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "A novelist's New York Times essay that brought hypertext fiction to a wide audience.",
+  "verified": "fetched"
+ },
+ {
+  "id": "coover-1999-golden-age",
+  "title": "Literary Hypertext: The Passing of the Golden Age",
+  "authors": [
+   "Robert Coover"
+  ],
+  "year": 1999,
+  "url": "https://nickm.com/vox/golden_age.html",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "hypertext",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A keynote looking back on the Storyspace era as the web changed hypertext writing.",
+  "verified": "fetched"
+ },
+ {
+  "id": "flores-2019-third-generation",
+  "title": "Third Generation Electronic Literature",
+  "authors": [
+   "Leonardo Flores"
+  ],
+  "year": 2019,
+  "url": "https://electronicbookreview.com/essay/third-generation-electronic-literature/",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "hypertext",
+   "world-scenes"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "latin-america",
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Proposes three generations of electronic literature, the third built on social media and mass platforms.",
+  "verified": "fetched"
+ },
+ {
+  "id": "joyce-1990-afternoon",
+  "title": "afternoon, a story",
+  "authors": [
+   "Michael Joyce"
+  ],
+  "year": 1990,
+  "url": "https://www.eastgate.com/catalog/Afternoon.html",
+  "archived": "",
+  "kind": "work",
+  "subkind": "hypertext-work",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "The first widely known hypertext novel, written in Storyspace; readers move by guarded links through fragments.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "moulthrop-1991-victory-garden",
+  "title": "Victory Garden",
+  "authors": [
+   "Stuart Moulthrop"
+  ],
+  "year": 1991,
+  "url": "https://www.eastgate.com/catalog/VictoryGarden.html",
+  "archived": "",
+  "kind": "work",
+  "subkind": "hypertext-work",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A large Storyspace hypertext novel set during the Gulf War, with a map of paths that echoes Borges's garden of forking paths.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "jackson-1995-patchwork-girl",
+  "title": "Patchwork Girl",
+  "authors": [
+   "Shelley Jackson"
+  ],
+  "year": 1995,
+  "url": "https://www.eastgate.com/catalog/PatchworkGirl.html",
+  "archived": "",
+  "kind": "work",
+  "subkind": "hypertext-work",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "A hypertext retelling of Frankenstein whose linked structure mirrors a body sewn from parts.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "joyce-1996-twilight",
+  "title": "Twilight, A Symphony",
+  "authors": [
+   "Michael Joyce"
+  ],
+  "year": 1996,
+  "url": "https://www.eastgate.com/catalog/Twilight.html",
+  "archived": "",
+  "kind": "work",
+  "subkind": "hypertext-work",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Joyce's second major Storyspace novel.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "larsen-1993-marble-springs",
+  "title": "Marble Springs",
+  "authors": [
+   "Deena Larsen"
+  ],
+  "year": 1993,
+  "url": "https://www.eastgate.com/catalog/MarbleSprings.html",
+  "archived": "",
+  "kind": "work",
+  "subkind": "hypertext-work",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A hypertext of poems about the women of a mining town, built in HyperCard.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "malloy-1986-uncle-roger",
+  "title": "Uncle Roger",
+  "authors": [
+   "Judy Malloy"
+  ],
+  "year": 1986,
+  "url": "https://elmcip.net/creative-work/uncle-roger",
+  "archived": "",
+  "kind": "work",
+  "subkind": "hypertext-work",
+  "areas": [
+   "hypertext",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "One of the first online narrative databases, where readers chose keywords to pull story files; this is its ELMCIP record.",
+  "verified": "fetched"
+ },
+ {
+  "id": "rogue-2004-cloak-room",
+  "title": "Cloak Room",
+  "authors": [
+   "RoGue (pseudonym)"
+  ],
+  "year": 2004,
+  "url": "https://cloakroom.blogspot.com/",
+  "archived": "http://web.archive.org/web/20230801100751/http://cloakroom.blogspot.com/",
+  "kind": "work",
+  "subkind": "literary-work",
+  "areas": [
+   "hypertext",
+   "world-scenes"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "south-asia"
+  ],
+  "prominence": "useful",
+  "about": "An Indian SMS novel told in text messages with a reader blog, often named as the first Indian electronic literature.",
+  "verified": "search"
+ },
+ {
+  "id": "eastgate-storyspace",
+  "title": "Storyspace",
+  "authors": [
+   "Eastgate Systems"
+  ],
+  "year": null,
+  "url": "https://www.eastgate.com/storyspace/",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "hypertext",
+   "tools"
+  ],
+  "perspective": "official",
+  "access": "paywalled",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The hypertext authoring tool behind most classic hypertext fiction, still sold by Eastgate.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-storyspace",
+  "title": "Storyspace",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Storyspace",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "hypertext",
+   "tools"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A short history of the Storyspace tool and the works made with it.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-hypertext-fiction",
+  "title": "Hypertext fiction",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Hypertext_fiction",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A quick overview of hypertext fiction with a list of known works.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-electronic-literature",
+  "title": "Electronic literature",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Electronic_literature",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "hypertext",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An overview of electronic literature that also lists scenes in India, Africa and East Asia.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-afternoon",
+  "title": "afternoon, a story",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Afternoon,_a_story",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A summary of afternoon and how its guarded links work.",
+  "verified": "fetched"
+ },
+ {
+  "id": "elo-organization",
+  "title": "Electronic Literature Organization",
+  "authors": [
+   "Electronic Literature Organization"
+  ],
+  "year": 1999,
+  "url": "https://eliterature.org/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The main organisation for electronic literature; runs a yearly conference and publishes the Collections.",
+  "verified": "fetched"
+ },
+ {
+  "id": "elc-vol-1",
+  "title": "Electronic Literature Collection, Volume 1",
+  "authors": [
+   "N. Katherine Hayles",
+   "Nick Montfort",
+   "Scott Rettberg",
+   "Stephanie Strickland (eds.)"
+  ],
+  "year": 2006,
+  "url": "https://collection.eliterature.org/1/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A free curated set of works of electronic literature, including hypertext fiction and interactive fiction.",
+  "verified": "fetched"
+ },
+ {
+  "id": "elc-vol-2",
+  "title": "Electronic Literature Collection, Volume 2",
+  "authors": [
+   "Electronic Literature Organization"
+  ],
+  "year": 2011,
+  "url": "https://collection.eliterature.org/2/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A second free curated anthology, with more works in languages other than English.",
+  "verified": "fetched"
+ },
+ {
+  "id": "elc-vol-3",
+  "title": "Electronic Literature Collection, Volume 3",
+  "authors": [
+   "Electronic Literature Organization"
+  ],
+  "year": 2016,
+  "url": "https://collection.eliterature.org/3/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "hypertext",
+   "world-scenes"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A third free anthology of electronic literature from many countries.",
+  "verified": "fetched"
+ },
+ {
+  "id": "elc-vol-4",
+  "title": "Electronic Literature Collection, Volume 4",
+  "authors": [
+   "Electronic Literature Organization"
+  ],
+  "year": 2022,
+  "url": "https://collection.eliterature.org/4/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "hypertext",
+   "world-scenes"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "The fourth free anthology, with works from many regions and languages.",
+  "verified": "fetched"
+ },
+ {
+  "id": "elmcip-knowledge-base",
+  "title": "ELMCIP Electronic Literature Knowledge Base",
+  "authors": [
+   "University of Bergen"
+  ],
+  "year": null,
+  "url": "https://elmcip.net/knowledgebase",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "hypertext",
+   "history-archives",
+   "world-scenes"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A large open database of electronic literature works, authors, critical writing and events worldwide.",
+  "verified": "fetched"
+ },
+ {
+  "id": "eld-directory",
+  "title": "Electronic Literature Directory",
+  "authors": [
+   "Electronic Literature Organization"
+  ],
+  "year": null,
+  "url": "https://directory.eliterature.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A directory of works and authors of electronic literature with short descriptions.",
+  "verified": "fetched"
+ },
+ {
+  "id": "cell-project",
+  "title": "CELL: Consortium on Electronic Literature",
+  "authors": [
+   "CELL partners"
+  ],
+  "year": null,
+  "url": "https://cellproject.net/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "hypertext",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A shared search across several electronic literature databases.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ebr-journal",
+  "title": "electronic book review",
+  "authors": [
+   "Joseph Tabbi (founding ed.)"
+  ],
+  "year": 1995,
+  "url": "https://electronicbookreview.com/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "hypertext",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "An open journal of essays on electronic literature and digital narrative; it hosts many First Person essays.",
+  "verified": "fetched"
+ },
+ {
+  "id": "acm-hypertext-conference",
+  "title": "ACM Conference on Hypertext and Social Media",
+  "authors": [
+   "ACM SIGWEB"
+  ],
+  "year": 1987,
+  "url": "https://ht.acm.org/",
+  "archived": "http://web.archive.org/web/20260811231755/https://ht.acm.org/",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "hypertext"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "The long-running conference series where much hypertext narrative research first appeared.",
+  "verified": "search"
+ },
+ {
+  "id": "litelat-antologia",
+  "title": "Antología Lit(e)Lat",
+  "authors": [
+   "Red de Literatura Electrónica Latinoamericana"
+  ],
+  "year": 2020,
+  "url": "https://antologia.litelat.net/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "hypertext",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "es",
+  "regions": [
+   "latin-america"
+  ],
+  "prominence": "key",
+  "about": "A free two-volume anthology of electronic literature from Latin America and the Caribbean.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ludion-exploratorio",
+  "title": "Ludión: Exploratorio Latinoamericano de Poéticas/Políticas Tecnológicas",
+  "authors": [
+   "Ludión"
+  ],
+  "year": null,
+  "url": "https://www.ludion.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "hypertext",
+   "world-scenes"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "es",
+  "regions": [
+   "latin-america"
+  ],
+  "prominence": "useful",
+  "about": "An Argentine research hub that documents Latin American electronic writing and technopoetics.",
+  "verified": "fetched"
+ },
+ {
+  "id": "hermeneia",
+  "title": "Hermeneia: Literary Studies and Digital Technologies",
+  "authors": [
+   "Hermeneia research group"
+  ],
+  "year": null,
+  "url": "https://www.hermeneia.net/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "hypertext",
+   "world-scenes"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "es",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A Barcelona research group that studies and collects electronic literature in Spanish and Catalan.",
+  "verified": "fetched"
+ },
+ {
+  "id": "po-ex-archive",
+  "title": "PO.EX: Arquivo Digital da Poesia Experimental Portuguesa",
+  "authors": [
+   "PO.EX"
+  ],
+  "year": null,
+  "url": "https://po-ex.net/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "hypertext",
+   "world-scenes"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "pt",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A digital archive of Portuguese experimental and digital poetry, including early computer texts.",
+  "verified": "fetched"
+ },
+ {
+  "id": "indian-elit-anthology-2024",
+  "title": "Indian Electronic Literature Anthology, Volume 1",
+  "authors": [
+   "IIT Indore (publisher)"
+  ],
+  "year": 2024,
+  "url": "https://iitikship.iiti.ac.in/site/books/e/10.57004/book1/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "hypertext",
+   "world-scenes"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "south-asia"
+  ],
+  "prominence": "useful",
+  "about": "An anthology of 17 Indian works of electronic literature in Hindi and English.",
+  "verified": "search"
+ },
+ {
+  "id": "aarseth-2001-year-one",
+  "title": "Computer Game Studies, Year One",
+  "authors": [
+   "Espen Aarseth"
+  ],
+  "year": 2001,
+  "url": "https://gamestudies.org/0101/editorial.html",
+  "archived": "http://web.archive.org/web/20261001040431/https://gamestudies.org/0101/editorial.html",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The first editorial of the Game Studies journal, which argued that games need their own field and not borrowed narrative theory.",
+  "verified": "search"
+ },
+ {
+  "id": "aarseth-2004-genre-trouble",
+  "title": "Genre Trouble: Narrativism and the Art of Simulation",
+  "authors": [
+   "Espen Aarseth"
+  ],
+  "year": 2004,
+  "url": "https://electronicbookreview.com/essay/genre-trouble/",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Aarseth's First Person essay on why simulations and stories are different kinds of text.",
+  "verified": "fetched"
+ },
+ {
+  "id": "aarseth-2012-narrative-theory-games",
+  "title": "A Narrative Theory of Games",
+  "authors": [
+   "Espen Aarseth"
+  ],
+  "year": 2012,
+  "url": "https://doi.org/10.1145/2282338.2282365",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "narrative-theory",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Proposes a model of how much story a game has, along world, object, agent and event dimensions.",
+  "verified": "search"
+ },
+ {
+  "id": "juul-1999-clash",
+  "title": "A Clash between Game and Narrative",
+  "authors": [
+   "Jesper Juul"
+  ],
+  "year": 1999,
+  "url": "https://www.jesperjuul.net/thesis/",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Juul's MA thesis arguing that games and narratives work in conflicting ways.",
+  "verified": "fetched"
+ },
+ {
+  "id": "juul-2001-games-telling-stories",
+  "title": "Games Telling Stories? A Brief Note on Games and Narratives",
+  "authors": [
+   "Jesper Juul"
+  ],
+  "year": 2001,
+  "url": "https://www.gamestudies.org/0101/juul-gts/",
+  "archived": "http://web.archive.org/web/20260921195937/https://www.gamestudies.org/0101/juul-gts/",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "A key early ludology paper on why games are not simply stories.",
+  "verified": "search"
+ },
+ {
+  "id": "juul-2002-open-closed",
+  "title": "The Open and the Closed: Games of Emergence and Games of Progression",
+  "authors": [
+   "Jesper Juul"
+  ],
+  "year": 2002,
+  "url": "https://dl.digra.org/index.php/dl/article/view/9",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "narrative-theory",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Splits games into emergence (rules make variety) and progression (set sequence), a basic idea for story structure.",
+  "verified": "fetched"
+ },
+ {
+  "id": "juul-2005-half-real",
+  "title": "Half-Real: Video Games between Real Rules and Fictional Worlds",
+  "authors": [
+   "Jesper Juul"
+  ],
+  "year": 2005,
+  "url": "https://half-real.net/",
+  "archived": "http://web.archive.org/web/20261206113938/https://mitpress.mit.edu/9780262101103/half-real/",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "A foundational book on how games combine real rules with imagined fictional worlds.",
+  "verified": "search"
+ },
+ {
+  "id": "eskelinen-2001-gaming-situation",
+  "title": "The Gaming Situation",
+  "authors": [
+   "Markku Eskelinen"
+  ],
+  "year": 2001,
+  "url": "http://www.gamestudies.org/0101/eskelinen/",
+  "archived": "http://web.archive.org/web/20261008163852/https://www.gamestudies.org/0101/eskelinen/",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "The sharpest early ludologist essay, arguing against treating games as stories.",
+  "verified": "search"
+ },
+ {
+  "id": "frasca-1999-ludology-meets-narratology",
+  "title": "Ludology Meets Narratology: Similitude and Differences between (Video)games and Narrative",
+  "authors": [
+   "Gonzalo Frasca"
+  ],
+  "year": 1999,
+  "url": "https://www.ludology.org/articles/ludology.htm",
+  "archived": "http://web.archive.org/web/20190416185729/https://www.ludology.org/articles/ludology.htm",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "latin-america",
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The essay that brought the word ludology into English game studies.",
+  "verified": "search"
+ },
+ {
+  "id": "frasca-2001-videogames-oppressed",
+  "title": "Videogames of the Oppressed: Videogames as a Means for Critical Thinking and Debate",
+  "authors": [
+   "Gonzalo Frasca"
+  ],
+  "year": 2001,
+  "url": "https://www.ludology.org/articles/thesis/FrascaThesisVideogames.pdf",
+  "archived": "http://web.archive.org/web/20170829085705/http://www.ludology.org:80/articles/thesis/FrascaThesisVideogames.pdf",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "latin-america"
+  ],
+  "prominence": "useful",
+  "about": "Frasca's thesis applying Augusto Boal's Theatre of the Oppressed to games.",
+  "verified": "search"
+ },
+ {
+  "id": "frasca-2003-simulation-vs-narrative",
+  "title": "Simulation versus Narrative: Introduction to Ludology",
+  "authors": [
+   "Gonzalo Frasca"
+  ],
+  "year": 2003,
+  "url": "https://ludology.typepad.com/weblog/articles/VGT_final.pdf",
+  "archived": "http://web.archive.org/web/20250808021150/https://ludology.typepad.com/weblog/articles/VGT_final.pdf",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "latin-america",
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Explains simulation as a way of representing that differs from narration.",
+  "verified": "search"
+ },
+ {
+  "id": "frasca-2003-ludologists-love-stories",
+  "title": "Ludologists Love Stories, Too: Notes from a Debate that Never Took Place",
+  "authors": [
+   "Gonzalo Frasca"
+  ],
+  "year": 2003,
+  "url": "https://dl.digra.org/index.php/dl/article/view/64",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "latin-america",
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Argues that the ludology versus narratology debate was mostly a misunderstanding.",
+  "verified": "fetched"
+ },
+ {
+  "id": "murray-2005-last-word",
+  "title": "The Last Word on Ludology v Narratology",
+  "authors": [
+   "Janet H. Murray"
+  ],
+  "year": 2005,
+  "url": "https://inventingthemedium.com/2013/06/28/the-last-word-on-ludology-v-narratology-2005/",
+  "archived": "http://web.archive.org/web/20261204071747/https://inventingthemedium.com/2013/06/28/the-last-word-on-ludology-v-narratology-2005/",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Murray's DiGRA 2005 keynote answering the ludologists.",
+  "verified": "search"
+ },
+ {
+  "id": "murray-2011-inventing-the-medium",
+  "title": "Inventing the Medium: Principles of Interaction Design as a Cultural Practice",
+  "authors": [
+   "Janet H. Murray"
+  ],
+  "year": 2011,
+  "url": "https://mitpress.mit.edu/9780262016148/inventing-the-medium/",
+  "archived": "http://web.archive.org/web/20251003022536/https://mitpress.mit.edu/9780262016148/inventing-the-medium/",
+  "kind": "book",
+  "subkind": "textbook",
+  "areas": [
+   "narrative-theory",
+   "learning"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A design textbook built on Murray's four properties of digital media.",
+  "verified": "search"
+ },
+ {
+  "id": "jenkins-2004-narrative-architecture",
+  "title": "Game Design as Narrative Architecture",
+  "authors": [
+   "Henry Jenkins"
+  ],
+  "year": 2004,
+  "url": "https://electronicbookreview.com/essay/game-design-as-narrative-architecture/",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "narrative-theory",
+   "game-narrative"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Names evoked, enacted, embedded and emergent narrative, and treats game space as a way to tell story.",
+  "verified": "fetched"
+ },
+ {
+  "id": "jenkins-2006-convergence-culture",
+  "title": "Convergence Culture: Where Old and New Media Collide",
+  "authors": [
+   "Henry Jenkins"
+  ],
+  "year": 2006,
+  "url": "https://doi.org/10.18574/nyu/9780814743683.001.0001",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory",
+   "multiplayer-social"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The book that made transmedia storytelling a common term.",
+  "verified": "search"
+ },
+ {
+  "id": "laurel-2013-computers-as-theatre",
+  "title": "Computers as Theatre (2nd ed.)",
+  "authors": [
+   "Brenda Laurel"
+  ],
+  "year": 2013,
+  "url": "https://www.informit.com/store/computers-as-theatre-9780321918628",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory",
+   "interactive-drama"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Uses Aristotle's Poetics to model interaction as drama; first published in 1991.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "mateas-2001-preliminary-poetics",
+  "title": "A Preliminary Poetics for Interactive Drama and Games",
+  "authors": [
+   "Michael Mateas"
+  ],
+  "year": 2001,
+  "url": "https://doi.org/10.1076/digc.12.3.140.3224",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "narrative-theory",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Joins Murray's and Laurel's ideas into a theory of agency as balance between material and formal limits.",
+  "verified": "search"
+ },
+ {
+  "id": "wardrip-fruin-2009-agency-reconsidered",
+  "title": "Agency Reconsidered",
+  "authors": [
+   "Noah Wardrip-Fruin",
+   "Michael Mateas",
+   "Steven Dow",
+   "Serdar Sali"
+  ],
+  "year": 2009,
+  "url": "https://dl.digra.org/index.php/dl/article/view/369",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Rethinks agency as the match between what a player expects and what the system can do.",
+  "verified": "fetched"
+ },
+ {
+  "id": "tanenbaum-2010-agency-commitment",
+  "title": "Agency as Commitment to Meaning: Communicative Competence in Games",
+  "authors": [
+   "Karen Tanenbaum",
+   "Joshua Tanenbaum"
+  ],
+  "year": 2010,
+  "url": "https://doi.org/10.1080/14626261003654509",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Describes agency as the player committing to meanings the game supports, not as free choice.",
+  "verified": "search"
+ },
+ {
+  "id": "louchart-aylett-2004-emergent",
+  "title": "Narrative Theory and Emergent Interactive Narrative",
+  "authors": [
+   "Sandy Louchart",
+   "Ruth Aylett"
+  ],
+  "year": 2004,
+  "url": "https://doi.org/10.1504/ijceell.2004.006017",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "narrative-theory",
+   "storylets",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Sets out emergent narrative, where story arises from characters acting, against plotted narrative.",
+  "verified": "search"
+ },
+ {
+  "id": "ryan-1991-possible-worlds",
+  "title": "Possible Worlds, Artificial Intelligence, and Narrative Theory",
+  "authors": [
+   "Marie-Laure Ryan"
+  ],
+  "year": 1991,
+  "url": "https://doi.org/10.2979/2675.0",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Ryan's first book, linking possible-worlds logic and AI story generation to narrative theory.",
+  "verified": "search"
+ },
+ {
+  "id": "ryan-2006-avatars-of-story",
+  "title": "Avatars of Story",
+  "authors": [
+   "Marie-Laure Ryan"
+  ],
+  "year": 2006,
+  "url": "https://doi.org/10.5749/9780816697861",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Studies how narrative changes across digital media, with a chapter on interactive narrative modes.",
+  "verified": "search"
+ },
+ {
+  "id": "ryan-2009-playable-stories",
+  "title": "From Narrative Games to Playable Stories: Toward a Poetics of Interactive Narrative",
+  "authors": [
+   "Marie-Laure Ryan"
+  ],
+  "year": 2009,
+  "url": "https://doi.org/10.1353/stw.0.0003",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Sorts interactive narratives by how much the player's actions shape the story.",
+  "verified": "search"
+ },
+ {
+  "id": "koenitz-2015-idn-book",
+  "title": "Interactive Digital Narrative: History, Theory and Practice",
+  "authors": [
+   "Hartmut Koenitz",
+   "Gabriele Ferri",
+   "Mads Haahr",
+   "Diğdem Sezen",
+   "Tonguç İbrahim Sezen (eds.)"
+  ],
+  "year": 2015,
+  "url": "https://www.routledge.com/Interactive-Digital-Narrative-History-Theory-and-Practice/Koenitz-Ferri-Haahr-Sezen-Sezen/p/book/9781138782396",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "narrative-theory",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A broad collection on the history and theory of interactive digital narrative, with Turkish and European editors.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "koenitz-2015-specific-theory",
+  "title": "Towards a Specific Theory of Interactive Digital Narrative",
+  "authors": [
+   "Hartmut Koenitz"
+  ],
+  "year": 2015,
+  "url": "https://doi.org/10.4324/9781315769189-8",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Argues that interactive narrative needs its own theory rather than borrowed literary terms.",
+  "verified": "search"
+ },
+ {
+  "id": "koenitz-2023-understanding-idn",
+  "title": "Understanding Interactive Digital Narrative: Immersive Expressive Experiences",
+  "authors": [
+   "Hartmut Koenitz"
+  ],
+  "year": 2023,
+  "url": "https://doi.org/10.4324/9781003106425",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A recent book-length theory of interactive digital narrative.",
+  "verified": "search"
+ },
+ {
+  "id": "domsch-2013-storyplaying",
+  "title": "Storyplaying: Agency and Narrative in Video Games",
+  "authors": [
+   "Sebastian Domsch"
+  ],
+  "year": 2013,
+  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110272451/html",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Studies how player choices and narrative structure interact, with attention to nodes and branching.",
+  "verified": "search"
+ },
+ {
+  "id": "thon-2016-transmedial-narratology",
+  "title": "Transmedial Narratology and Contemporary Media Culture",
+  "authors": [
+   "Jan-Noël Thon"
+  ],
+  "year": 2016,
+  "url": "https://doi.org/10.2307/j.ctt1d8h8vn",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A narratology that works across film, comics and games.",
+  "verified": "search"
+ },
+ {
+  "id": "simons-2007-narrative-games-theory",
+  "title": "Narrative, Games, and Theory",
+  "authors": [
+   "Jan Simons"
+  ],
+  "year": 2007,
+  "url": "https://www.gamestudies.org/0701/articles/simons",
+  "archived": "http://web.archive.org/web/20261004004355/https://gamestudies.org/0701/articles/simons",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "A reply to the ludologists arguing that narrative theory can handle games.",
+  "verified": "search"
+ },
+ {
+  "id": "mukherjee-2015-video-games-storytelling",
+  "title": "Video Games and Storytelling: Reading Games and Playing Books",
+  "authors": [
+   "Souvik Mukherjee"
+  ],
+  "year": 2015,
+  "url": "https://doi.org/10.1057/9781137525055",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "south-asia",
+   "global"
+  ],
+  "prominence": "key",
+  "about": "An Indian scholar's book on games as stories, using ideas such as the database and the many endings of a game.",
+  "verified": "search"
+ },
+ {
+  "id": "mukherjee-2017-postcolonialism",
+  "title": "Videogames and Postcolonialism: Empire Plays Back",
+  "authors": [
+   "Souvik Mukherjee"
+  ],
+  "year": 2017,
+  "url": "https://doi.org/10.1007/978-3-319-54822-7",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "south-asia",
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Reads games through postcolonial theory, including how they tell stories of empire.",
+  "verified": "search"
+ },
+ {
+  "id": "azuma-2009-database-animals",
+  "title": "Otaku: Japan's Database Animals",
+  "authors": [
+   "Hiroki Azuma"
+  ],
+  "year": 2009,
+  "url": "https://www.upress.umn.edu/9780816651078/otaku/",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory",
+   "visual-novels"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "Argues that otaku culture reads stories as a database of parts, with visual novels as a main example; Japanese original 2001.",
+  "verified": "search"
+ },
+ {
+  "id": "calleja-2011-in-game",
+  "title": "In-Game: From Immersion to Incorporation",
+  "authors": [
+   "Gordon Calleja"
+  ],
+  "year": 2011,
+  "url": "https://doi.org/10.7551/mitpress/8429.001.0001",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A model of player involvement with a dimension for narrative.",
+  "verified": "search"
+ },
+ {
+  "id": "mitchell-mcgee-2012-rereading",
+  "title": "Reading Again for the First Time: A Model of Rereading in Interactive Stories",
+  "authors": [
+   "Alex Mitchell",
+   "Kevin McGee"
+  ],
+  "year": 2012,
+  "url": "https://doi.org/10.1007/978-3-642-34851-8_20",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "southeast-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Singapore-based study of why people replay branching stories and what they look for.",
+  "verified": "search"
+ },
+ {
+  "id": "roth-2009-motivational-appeal",
+  "title": "The Motivational Appeal of Interactive Storytelling: Towards a Dimensional Model of the User Experience",
+  "authors": [
+   "Christian Roth",
+   "Peter Vorderer",
+   "Christoph Klimmt"
+  ],
+  "year": 2009,
+  "url": "https://doi.org/10.1007/978-3-642-10643-9_7",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Proposes measurable dimensions of how players experience interactive stories.",
+  "verified": "search"
+ },
+ {
+  "id": "wolf-perron-2003-vgt-reader",
+  "title": "The Video Game Theory Reader",
+  "authors": [
+   "Mark J. P. Wolf",
+   "Bernard Perron (eds.)"
+  ],
+  "year": 2003,
+  "url": "https://doi.org/10.4324/9780203700457",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A core early reader of game theory essays, including Frasca on simulation.",
+  "verified": "search"
+ },
+ {
+  "id": "wolf-perron-2014-routledge-companion",
+  "title": "The Routledge Companion to Video Game Studies",
+  "authors": [
+   "Mark J. P. Wolf",
+   "Bernard Perron (eds.)"
+  ],
+  "year": 2014,
+  "url": "https://doi.org/10.4324/9780203114261",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A reference with short chapters on narrative, ludology and related ideas; second edition 2023.",
+  "verified": "search"
+ },
+ {
+  "id": "wardrip-fruin-harrigan-2004-first-person",
+  "title": "First Person: New Media as Story, Performance, and Game",
+  "authors": [
+   "Noah Wardrip-Fruin",
+   "Pat Harrigan (eds.)"
+  ],
+  "year": 2004,
+  "url": "https://mitpress.mit.edu/9780262232326/first-person/",
+  "archived": "http://web.archive.org/web/20260228215547/https://mitpress.mit.edu/9780262232326/first-person/",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "narrative-theory",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The collection that staged the ludology and narratology debate with responses between authors.",
+  "verified": "search"
+ },
+ {
+  "id": "wardrip-fruin-harrigan-2009-third-person",
+  "title": "Third Person: Authoring and Exploring Vast Narratives",
+  "authors": [
+   "Pat Harrigan",
+   "Noah Wardrip-Fruin (eds.)"
+  ],
+  "year": 2009,
+  "url": "https://mitpress.mit.edu/9780262232630/third-person/",
+  "archived": "http://web.archive.org/web/20240917170453/http://mitpress.mit.edu/9780262232630/third-person/",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "narrative-theory",
+   "game-narrative"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Essays by scholars and writers on very large stories across games, comics and television.",
+  "verified": "search"
+ },
+ {
+  "id": "montfort-wardrip-fruin-2003-new-media-reader",
+  "title": "The New Media Reader",
+  "authors": [
+   "Noah Wardrip-Fruin",
+   "Nick Montfort (eds.)"
+  ],
+  "year": 2003,
+  "url": "https://newmediareader.com/",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "hypertext",
+   "narrative-theory",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Collects key texts from Bush, Nelson, Laurel and others that shaped hypertext and interactive media.",
+  "verified": "fetched"
+ },
+ {
+  "id": "salen-zimmerman-2004-rules-of-play",
+  "title": "Rules of Play: Game Design Fundamentals",
+  "authors": [
+   "Katie Salen",
+   "Eric Zimmerman"
+  ],
+  "year": 2004,
+  "url": "https://mitpress.mit.edu/9780262240451/rules-of-play/",
+  "archived": "http://web.archive.org/web/20261207132404/https://mitpress.mit.edu/9780262240451/rules-of-play/",
+  "kind": "book",
+  "subkind": "textbook",
+  "areas": [
+   "narrative-theory",
+   "learning"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A major game design textbook with chapters on games as narrative play.",
+  "verified": "search"
+ },
+ {
+  "id": "bogost-2007-persuasive-games",
+  "title": "Persuasive Games: The Expressive Power of Videogames",
+  "authors": [
+   "Ian Bogost"
+  ],
+  "year": 2007,
+  "url": "https://doi.org/10.7551/mitpress/5334.001.0001",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Introduces procedural rhetoric: games make arguments through their rules.",
+  "verified": "search"
+ },
+ {
+  "id": "bogost-2017-better-without-stories",
+  "title": "Video Games Are Better Without Stories",
+  "authors": [
+   "Ian Bogost"
+  ],
+  "year": 2017,
+  "url": "https://www.theatlantic.com/technology/archive/2017/04/video-games-stories/524148/",
+  "archived": "http://web.archive.org/web/20260725204709/https://www.theatlantic.com/technology/archive/2017/04/video-games-stories/524148/",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A widely discussed opinion piece arguing games should not chase film-like stories.",
+  "verified": "search"
+ },
+ {
+  "id": "nitsche-2008-video-game-spaces",
+  "title": "Video Game Spaces: Image, Play, and Structure in 3D Worlds",
+  "authors": [
+   "Michael Nitsche"
+  ],
+  "year": 2008,
+  "url": "https://doi.org/10.7551/mitpress/9780262141017.001.0001",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory",
+   "game-narrative"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Studies how 3D game space carries narrative.",
+  "verified": "search"
+ },
+ {
+  "id": "mayra-2008-intro-game-studies",
+  "title": "An Introduction to Game Studies: Games in Culture",
+  "authors": [
+   "Frans Mäyrä"
+  ],
+  "year": 2008,
+  "url": "https://doi.org/10.4135/9781446214572",
+  "archived": "",
+  "kind": "book",
+  "subkind": "textbook",
+  "areas": [
+   "narrative-theory",
+   "learning"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A beginner-friendly textbook on game studies, including the narrative debates.",
+  "verified": "search"
+ },
+ {
+  "id": "hocking-2007-ludonarrative-dissonance",
+  "title": "Ludonarrative Dissonance in Bioshock",
+  "authors": [
+   "Clint Hocking"
+  ],
+  "year": 2007,
+  "url": "https://clicknothing.typepad.com/click_nothing/2007/10/ludonarrative-d.html",
+  "archived": "http://web.archive.org/web/20250924215901/https://clicknothing.typepad.com/click_nothing/2007/10/ludonarrative-d.html",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "narrative-theory",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The blog post that coined ludonarrative dissonance: a clash between what the rules and the story say.",
+  "verified": "search"
+ },
+ {
+  "id": "adams-1999-three-problems",
+  "title": "Three Problems for Interactive Storytellers",
+  "authors": [
+   "Ernest Adams"
+  ],
+  "year": 1999,
+  "url": "https://www.gamedeveloper.com/design/three-problems-for-interactive-storytellers",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "narrative-theory",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A designer's column on amnesia, agency and the problem of interactive story.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-ludology",
+  "title": "Ludology",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Ludology",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A summary of ludology and its debate with narratology.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-ludonarrative",
+  "title": "Ludonarrative",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Ludonarrative",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A short entry on ludonarrative and ludonarrative dissonance.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-game-studies",
+  "title": "Game studies",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Game_studies",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An overview of game studies as a field.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-hamlet-holodeck",
+  "title": "Hamlet on the Holodeck",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Hamlet_on_the_Holodeck",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A summary of Murray's book and its idea of the multiform story.",
+  "verified": "fetched"
+ },
+ {
+  "id": "game-studies-journal",
+  "title": "Game Studies: The International Journal of Computer Game Research",
+  "authors": [
+   "Game Studies"
+  ],
+  "year": 2001,
+  "url": "https://gamestudies.org/",
+  "archived": "http://web.archive.org/web/20080820201123/http://www.gamestudies.org/",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The open-access journal at the centre of the ludology debate, publishing since 2001.",
+  "verified": "search"
+ },
+ {
+  "id": "digra-digital-library",
+  "title": "DiGRA Digital Library",
+  "authors": [
+   "Digital Games Research Association"
+  ],
+  "year": null,
+  "url": "https://dl.digra.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Free archive of DiGRA conference papers, including many on games and narrative.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ardin-association",
+  "title": "ARDIN: Association for Research in Digital Interactive Narratives",
+  "authors": [
+   "ARDIN"
+  ],
+  "year": null,
+  "url": "https://ardin.online/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "narrative-theory",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The association behind the ICIDS conference on interactive digital storytelling.",
+  "verified": "fetched"
+ },
+ {
+  "id": "lhn-living-handbook",
+  "title": "The Living Handbook of Narratology",
+  "authors": [
+   "Peter Hühn et al. (eds.)"
+  ],
+  "year": null,
+  "url": "https://www.lhn.uni-hamburg.de/",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "community-wiki",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A free reference of narratology terms by experts, useful for basic narrative vocabulary.",
+  "verified": "fetched"
+ }
+]

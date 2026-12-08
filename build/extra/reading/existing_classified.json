@@ -1,0 +1,3545 @@
+[
+ {
+  "id": "ashwell2015",
+  "title": "Standard Patterns in Choice-Based Games",
+  "authors": [
+   "Sam Kabo Ashwell"
+  ],
+  "year": 2015,
+  "url": "https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/",
+  "archived": "http://web.archive.org/web/20261202165823/https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "structure-patterns",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The best-known practical catalogue of choice-game shapes (time cave, gauntlet, branch and bottleneck, quest, open map, sorting hat, floating modules, loop and grow), each with a diagram and examples.",
+  "verified": "search"
+ },
+ {
+  "id": "short2016",
+  "title": "Beyond Branching: Quality-Based, Salience-Based, and Waypoint Narrative Structures",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2016,
+  "url": "https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/",
+  "archived": "http://web.archive.org/web/20260928234603/https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "storylets",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Defines quality-based, salience-based and waypoint narrative as alternatives to branching, explaining how each chooses what content to show next.",
+  "verified": "search"
+ },
+ {
+  "id": "short2019",
+  "title": "Storylets: You Want Them",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2019,
+  "url": "https://emshort.blog/2019/11/29/storylets-you-want-them/",
+  "archived": "http://web.archive.org/web/20260922171248/https://emshort.blog/2019/11/29/storylets-you-want-them/",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "storylets",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "An overview of storylets: small self-contained pieces of story with prerequisites, and why and how to structure a game around them.",
+  "verified": "search"
+ },
+ {
+  "id": "short2020",
+  "title": "Pacing Storylet Structures",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2020,
+  "url": "https://emshort.blog/2020/01/21/pacing-storylet-structures/",
+  "archived": "http://web.archive.org/web/20260806132353/https://emshort.blog/2020/01/21/pacing-storylet-structures/",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "storylets",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Practical ways to control pacing and progression in storylet games so a loose pool of content still builds toward something.",
+  "verified": "search"
+ },
+ {
+  "id": "short2009",
+  "title": "Conversational analysis studies",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2009,
+  "url": "https://emshort.blog/2009/08/08/conversational-analysis-studies/",
+  "archived": "http://web.archive.org/web/20250605232222/https://emshort.blog/2009/08/08/conversational-analysis-studies/",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "dialogue",
+   "parser-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Short case studies of how individual IF works model conversation, comparing menu, topic and quip systems.",
+  "verified": "search"
+ },
+ {
+  "id": "short2013",
+  "title": "Versu: Conversation Implementation",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2013,
+  "url": "https://emshort.blog/2013/02/26/versu/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "dialogue",
+   "interactive-drama",
+   "tools"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Explains how Versu handles turn-taking, topic salience, character moods and per-character evaluations in conversation.",
+  "verified": "search"
+ },
+ {
+  "id": "evans2014",
+  "title": "Versu: A Simulationist Storytelling System",
+  "authors": [
+   "Richard Evans",
+   "Emily Short"
+  ],
+  "year": 2014,
+  "url": "https://www.cs.uky.edu/~sgware/reading/papers/evans2014versu.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "interactive-drama",
+   "dialogue",
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The academic paper on Versu, a simulation-driven storytelling system where characters act through social practices instead of a scripted tree.",
+  "verified": "fetched"
+ },
+ {
+  "id": "conley-tc",
+  "title": "Threaded Conversation (Inform 7 extension documentation)",
+  "authors": [
+   "Chris Conley",
+   "Emily Short"
+  ],
+  "year": null,
+  "url": "https://rileypb.github.io/I7extdocs/10.1/Extensions/Chris%20Conley/Threaded%20Conversation-eg3.html",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "dialogue",
+   "parser-if",
+   "tools"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Documentation and worked examples for an Inform 7 extension that models conversation as threaded quips with prerequisites.",
+  "verified": "fetched"
+ },
+ {
+  "id": "fabulich2011",
+  "title": "By the Numbers: How to Write a Long Interactive Novel That Doesn't Suck",
+  "authors": [
+   "Dan Fabulich"
+  ],
+  "year": 2011,
+  "url": "https://www.choiceofgames.com/2011/07/by-the-numbers-how-to-write-a-long-interactive-novel-that-doesnt-suck/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "choice-if",
+   "learning",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Choice of Games' advice on keeping long branching novels manageable, with the arithmetic of how branching cost grows.",
+  "verified": "fetched"
+ },
+ {
+  "id": "strongmorse2010",
+  "title": "Vignette Structure as a Means of Controlling Branching",
+  "authors": [
+   "Adam Strong-Morse"
+  ],
+  "year": 2010,
+  "url": "https://choiceofgames.com/2010/01/vignette-structure-as-a-means-of-controlling-branching",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "choice-if",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Explains the vignette structure: self-contained episodes whose outcomes are carried forward as stats rather than as separate branches.",
+  "verified": "fetched"
+ },
+ {
+  "id": "cogforum",
+  "title": "Structures of interactive games (thread)",
+  "authors": [
+   "Choice of Games forum members"
+  ],
+  "year": 2015,
+  "url": "https://forum.choiceofgames.com/t/structures-of-interactive-games/7118",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "choice-if",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A forum discussion in which authors compare the structures they use for choice-based games and the trade-offs of re-merging.",
+  "verified": "fetched"
+ },
+ {
+  "id": "failbetter2010a",
+  "title": "Echo Bazaar narrative structures, part one",
+  "authors": [
+   "Alexis Kennedy"
+  ],
+  "year": 2010,
+  "url": "https://www.failbettergames.com/news/echo-bazaar-narrative-structures-part-one",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "storylets",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Failbetter's first post on Echo Bazaar (Fallen London) structures, introducing qualities, storylets and patterns such as the Venture and Midnight Staircase.",
+  "verified": "fetched"
+ },
+ {
+  "id": "failbetter2010b",
+  "title": "Echo Bazaar narrative structures, part two",
+  "authors": [
+   "Alexis Kennedy"
+  ],
+  "year": 2010,
+  "url": "https://www.failbettergames.com/news/echo-bazaar-narrative-structures-part-two",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "storylets",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Second Echo Bazaar structures post, with further quality-driven storylet patterns and diagrams.",
+  "verified": "fetched"
+ },
+ {
+  "id": "failbetter2010c",
+  "title": "Echo Bazaar narrative structures, part three",
+  "authors": [
+   "Alexis Kennedy"
+  ],
+  "year": 2010,
+  "url": "https://www.failbettergames.com/news/echo-bazaar-narrative-structures-part-three",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "storylets",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Third Echo Bazaar structures post, continuing the catalogue of quality-based narrative patterns.",
+  "verified": "fetched"
+ },
+ {
+  "id": "failbetter-new",
+  "title": "New narrative structures",
+  "authors": [
+   "Failbetter Games"
+  ],
+  "year": 2010,
+  "url": "https://www.failbettergames.com/news/new-narrative-structures",
+  "archived": "http://web.archive.org/web/20260313142948/https://www.failbettergames.com/news/new-narrative-structures",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "storylets",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Failbetter (Aug 2010) names and defines the Carousel, Midnight Buffet and Grandfather Clock storylet structures.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ink",
+  "title": "Writing With Ink (ink documentation)",
+  "authors": [
+   "inkle"
+  ],
+  "year": null,
+  "url": "https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "tools",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The official guide to the ink scripting language, covering knots, stitches, weaves, diverts and state as used in inkle's games.",
+  "verified": "fetched"
+ },
+ {
+  "id": "blooloop2021",
+  "title": "The past, present & future of interactive narrative storytelling: multi-branching narrative",
+  "authors": [
+   "Alfieri",
+   "Madison"
+  ],
+  "year": 2021,
+  "url": "https://blooloop.com/theme-park/opinion/multi-branching-narrative/",
+  "archived": "http://web.archive.org/web/20260921164901/https://blooloop.com/theme-park/opinion/multi-branching-narrative/",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "structure-patterns",
+   "multiplayer-social"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A theme-park industry opinion piece describing branching-narrative models (linear chain, string of pearls and others) for attractions.",
+  "verified": "fetched"
+ },
+ {
+  "id": "patrickson2021",
+  "title": "What Do We Call This? (ELO 2021)",
+  "authors": [
+   "Bronwin Patrickson"
+  ],
+  "year": 2021,
+  "url": "https://conferences.au.dk/fileadmin/conferences/2021/ELO2021/Full_papers/Bronwin_Patrickson_What_Do_We_Call_This-2___143.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "narrative-theory",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A conference paper examining the inconsistent vocabulary used for interactive narrative forms and proposing terms.",
+  "verified": "fetched"
+ },
+ {
+  "id": "crawford2005",
+  "title": "Chris Crawford on Interactive Storytelling (chapter on branching and foldback schemes)",
+  "authors": [
+   "Chris Crawford"
+  ],
+  "year": 2005,
+  "url": "https://www.oreilly.com/library/view/chris-crawford-on/0321278909/ch07.html",
+  "archived": "http://web.archive.org/web/20250831175017/https://www.oreilly.com/library/view/chris-crawford-on/0321278909/ch07.html",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "interactive-drama",
+   "narrative-theory",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Crawford's book chapter on branching and foldback schemes and why foldback undermines meaningful choice; the O'Reilly online copy needs a subscription.",
+  "verified": "search"
+ },
+ {
+  "id": "ryan2001",
+  "title": "Narrative as Virtual Reality (nine architectures; names via secondary sources)",
+  "authors": [
+   "Marie-Laure Ryan"
+  ],
+  "year": 2001,
+  "url": "https://immersive-design.gitbook.io/immersive-design/-LVZotDI37V2-xJeHLYj/related-materials",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory",
+   "structure-patterns",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Ryan's book (2001; 2nd ed. 2015) with nine diagrams of interactive architectures; the linked page is a free secondary summary listing them.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ryan2001gs",
+  "title": "Beyond Myth and Metaphor: The Case of Narrative in Digital Media (Game Studies 1:1)",
+  "authors": [
+   "Marie-Laure Ryan"
+  ],
+  "year": 2001,
+  "url": "http://web.archive.org/web/2023/http://www.gamestudies.org/0101/ryan/",
+  "archived": "http://web.archive.org/web/20231216024727/https://gamestudies.org/0101/ryan/",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Ryan's Game Studies essay on whether and how digital media can tell stories, including tree-shaped interactive structures.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ryan2005",
+  "title": "Peeling the Onion: Layers of Interactivity in Digital Narrative Texts",
+  "authors": [
+   "Marie-Laure Ryan"
+  ],
+  "year": 2005,
+  "url": "https://marilaur.info/onion.htm",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "preprint",
+  "areas": [
+   "narrative-theory",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Ryan's own free essay on layers of interactivity, defining the tree, flowchart, network/maze and sea anemone structures in her words.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ryan2008",
+  "title": "Multivariant Narratives (A Companion to Digital Literary Studies, ch. 28)",
+  "authors": [
+   "Marie-Laure Ryan"
+  ],
+  "year": 2008,
+  "url": "https://companions.digitalhumanities.org/DH/content/9781405103213_chapter_28.html",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "narrative-theory",
+   "structure-patterns",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Ryan's chapter on multivariant narratives in A Companion to Digital Literary Studies, covering trees, networks and parallel tracks.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ryan-plot",
+  "title": "Interactive Narrative, Plot Types, and Interpersonal Relations",
+  "authors": [
+   "Marie-Laure Ryan"
+  ],
+  "year": null,
+  "url": "https://www.academia.edu/11929989/Interactive_Narrative_Plot_Types_and_Interpersonal_Relations",
+  "archived": "http://web.archive.org/web/20251004071005/https://www.academia.edu/11929989/Interactive_Narrative_Plot_Types_and_Interpersonal_Relations",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "login",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Ryan's paper relating interactive narrative architectures to plot types and character relations; Academia.edu requires an account to download.",
+  "verified": "search"
+ },
+ {
+  "id": "bernstein1998",
+  "title": "Patterns of Hypertext (Hypertext '98)",
+  "authors": [
+   "Mark Bernstein"
+  ],
+  "year": 1998,
+  "url": "https://www.eastgate.com/patterns/Print.html",
+  "archived": "http://web.archive.org/web/20261202171543/http://www.eastgate.com/patterns/Print.html",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "hypertext",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The founding catalogue of hypertext patterns (cycle, Joyce's and Douglas's cycles, counterpoint, mirrorworld, tangle, sieve, montage and more).",
+  "verified": "fetched"
+ },
+ {
+  "id": "aarseth1997",
+  "title": "Cybertext: Perspectives on Ergodic Literature",
+  "authors": [
+   "Espen Aarseth"
+  ],
+  "year": 1997,
+  "url": "https://doi.org/10.56021/9780801855788",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Aarseth's book defining ergodic literature and cybertext, with a typology of textual machines; the earlier link was an unauthorised full-text copy, replaced with the publisher record.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "joyce-koskimaa",
+  "title": "Chapter III: Replacement and Displacement: At the Limits of Print Fiction (on Joyce's exploratory vs constructive hypertext)",
+  "authors": [
+   "Raine Koskimaa"
+  ],
+  "year": null,
+  "url": "https://users.jyu.fi/~koskimaa/thesis/chapter3.htm",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "hypertext",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A thesis chapter explaining Michael Joyce's distinction between exploratory and constructive hypertext.",
+  "verified": "fetched"
+ },
+ {
+  "id": "murray1997",
+  "title": "Hamlet on the Holodeck (multiform story; maze vs rhizome, via secondary sources)",
+  "authors": [
+   "Janet Murray"
+  ],
+  "year": 1997,
+  "url": "https://scalar.case.edu/aiqs-workbook-spring-2025/janet-murrays-agency",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "narrative-theory",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Course-workbook notes on Murray's Hamlet on the Holodeck chapter on agency (the solvable maze and the tangled rhizome); the book itself is print-only.",
+  "verified": "fetched"
+ },
+ {
+  "id": "koenitz2018",
+  "title": "The Myth of ‘Universal’ Narrative Models: Expanding the Design Space of Narrative Structures for Interactive Digital Narratives (ICIDS 2018)",
+  "authors": [
+   "Hartmut Koenitz",
+   "Andrea Di Pastena",
+   "Dennis Jansen",
+   "Brian de Lint",
+   "Amanda Moss"
+  ],
+  "year": 2018,
+  "url": "https://doi.org/10.1007/978-3-030-04028-4_8",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "narrative-theory",
+   "structure-patterns",
+   "traditions"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "An ICIDS 2018 paper arguing that the Western dramatic arc is not a universal story model, and widening the range of narrative structures open to interactive digital narrative designers.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "koenitz2021",
+  "title": "Solving the Babylonian Confusion: an Encyclopedia for Interactive Digital Narrative (ELO 2021)",
+  "authors": [
+   "Hartmut Koenitz",
+   "Mirjam Eladhari",
+   "Sandy Louchart",
+   "Frank Nack"
+  ],
+  "year": 2021,
+  "url": "https://conferences.au.dk/fileadmin/conferences/2021/ELO2021/Full_papers/Hartmut_Koenitz__Mirjam_Eladhari__Sandy_Louchart_and_Frank_Nack_Solving_the_Babylonian_Confusion__an_Encyclopedia_for_Interactive_Digital_Narrative__197.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Describes a shared encyclopedia project to fix conflicting terms in interactive digital narrative research.",
+  "verified": "fetched"
+ },
+ {
+  "id": "carstensdottir2019",
+  "title": "Player interaction in narrative games: structure and narrative progression mechanics (FDG 2019)",
+  "authors": [
+   "Elin Carstensdottir",
+   "Erica Kleinman",
+   "Magy Seif El-Nasr"
+  ],
+  "year": 2019,
+  "url": "https://doi.org/10.1145/3337722.3337730",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "narrative-theory",
+   "game-narrative",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "FDG 2019 paper analysing how narrative games structure player interaction and progression mechanics; the ACM version is not open access.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "partlan2018",
+  "title": "Exploratory Automated Analysis of Structural Features of Interactive Narrative (AIIDE 2018)",
+  "authors": [
+   "Nathan Partlan et al."
+  ],
+  "year": 2018,
+  "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/13019",
+  "archived": "http://web.archive.org/web/20260221202905/https://ojs.aaai.org/index.php/AIIDE/article/view/13019",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "structure-patterns",
+   "choice-if"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "AIIDE 2018 paper that automatically analyses many interactive narratives' graphs to measure structural features such as branching and merging.",
+  "verified": "fetched"
+ },
+ {
+  "id": "swinehart",
+  "title": "One Book, Many Readings",
+  "authors": [
+   "Christian Swinehart"
+  ],
+  "year": 2009,
+  "url": "https://samizdat.co/cyoa/",
+  "archived": "http://web.archive.org/web/20261109045650/https://samizdat.co/cyoa/",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "gamebooks",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Interactive visual maps of classic Choose Your Own Adventure books, showing how their branching, merging and endings actually look.",
+  "verified": "fetched"
+ },
+ {
+  "id": "millard2022",
+  "title": "Strange Patterns: Structure and Post-Structure in Interactive Digital Narratives (The Authoring Problem)",
+  "authors": [
+   "David E. Millard"
+  ],
+  "year": 2022,
+  "url": "https://eprints.soton.ac.uk/458014/1/Strange_Patterns.pdf",
+  "archived": "http://web.archive.org/web/20240709060949/https://eprints.soton.ac.uk/458014/1/Strange_Patterns.pdf",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "structure-patterns",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Millard's survey chapter indexing micro, meso and macro patterns from hypertext and IDN literature in large tables, plus a post-structuralist critique.",
+  "verified": "search"
+ },
+ {
+  "id": "millard2022nht",
+  "title": "Authoring with IDN Structural Patterns (NHT'22)",
+  "authors": [
+   "David E. Millard"
+  ],
+  "year": 2022,
+  "url": "https://nht.ecs.soton.ac.uk/2022/papers/millardNHT.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "structure-patterns",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Short workshop paper on authoring with IDN structural patterns at micro, meso and macro scale.",
+  "verified": "fetched"
+ },
+ {
+  "id": "millard2013",
+  "title": "Canyons, deltas and plains: towards a unified sculptural model of location-based hypertext (HT'13)",
+  "authors": [
+   "David E. Millard",
+   "Charlie Hargood",
+   "Michael O. Jewell",
+   "Mark J. Weal"
+  ],
+  "year": 2013,
+  "url": "https://eprints.soton.ac.uk/349937/",
+  "archived": "http://web.archive.org/web/20250520092025/https://eprints.soton.ac.uk/349937/1/hypertext13.pdf",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "hypertext",
+   "multiplayer-social",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "HT'13 paper defining canyons (fixed sequences), deltas (branching trees) and plains (open sets) for location-based sculptural hypertext.",
+  "verified": "search"
+ },
+ {
+  "id": "hargood2016",
+  "title": "Patterns of Sculptural Hypertext in Location Based Narratives (HT'16)",
+  "authors": [
+   "Charlie Hargood",
+   "Verity Hunt",
+   "Mark J. Weal",
+   "David E. Millard"
+  ],
+  "year": 2016,
+  "url": "https://eprints.soton.ac.uk/390748/",
+  "archived": "http://web.archive.org/web/20240803192450/https://eprints.soton.ac.uk/390748/1/hargood-ht16.pdf",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "hypertext",
+   "multiplayer-social",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "HT'16 paper analysing 40 student location-based stories and defining seven patterns: Parallel Threads, Gating, Concurrent Nodes, Alternative Nodes, Foldbacks, Phasing and Unlocking.",
+  "verified": "search"
+ },
+ {
+  "id": "tiree2017",
+  "title": "Tiree Tales (HT'17)",
+  "authors": [
+   "Charlie Hargood et al."
+  ],
+  "year": 2017,
+  "url": "https://eprints.bournemouth.ac.uk/29301/1/HT17.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "multiplayer-social",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "HT'17 case study of a location-based story on Tiree, showing phasing and other sculptural patterns in practice.",
+  "verified": "fetched"
+ },
+ {
+  "id": "spawforth2018",
+  "title": "Uncommon Patterns: Authoring with Story Specific Structures (ICIDS 2018 workshop, via Millard NHT'22)",
+  "authors": [
+   "Callum Spawforth",
+   "Nicholas Gibbins",
+   "David E. Millard"
+  ],
+  "year": 2018,
+  "url": "https://nht.ecs.soton.ac.uk/2022/papers/millardNHT.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "structure-patterns",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Story-specific 'uncommon' patterns (e.g. flashback) as reported in Millard's NHT'22 paper; the original workshop paper is not linked.",
+  "verified": "fetched"
+ },
+ {
+  "id": "kreminski2018",
+  "title": "Sketching a Map of the Storylets Design Space (ICIDS 2018)",
+  "authors": [
+   "Max Kreminski",
+   "Noah Wardrip-Fruin"
+  ],
+  "year": 2018,
+  "url": "https://mkremins.github.io/publications/Storylets_SketchingAMap.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "storylets",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Maps the design space of storylet systems: how storylets are selected, gated and sequenced.",
+  "verified": "fetched"
+ },
+ {
+  "id": "riedl2011",
+  "title": "Robust and Authorable Multiplayer Storytelling Experiences (MUSE, AIIDE 2011)",
+  "authors": [
+   "Mark O. Riedl",
+   "Boyang Li",
+   "Hua Ai",
+   "Ashwin Ram"
+  ],
+  "year": 2011,
+  "url": "https://faculty.cc.gatech.edu/~riedl/pubs/aiide11.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama",
+   "multiplayer-social"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "AIIDE 2011 paper on authoring multiplayer story experiences that adapt to several players' actions.",
+  "verified": "fetched"
+ },
+ {
+  "id": "freed2014",
+  "title": "Branching Conversation Systems and the Working Writer, Part 2: Design Considerations",
+  "authors": [
+   "Alexander Freed"
+  ],
+  "year": 2014,
+  "url": "https://www.gamedeveloper.com/design/branching-conversation-systems-and-the-working-writer-part-2-design-considerations",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A working game writer compares hub-and-spoke and waterfall conversation structures and other design choices for branching dialogue.",
+  "verified": "fetched"
+ },
+ {
+  "id": "freed2014c",
+  "title": "Branching Conversation Systems and the Working Writer, Part 3: Building a Conversation Tree",
+  "authors": [
+   "Alexander Freed"
+  ],
+  "year": 2014,
+  "url": "https://www.gamedeveloper.com/design/branching-conversation-systems-and-the-working-writer-part-3-building-a-conversation-tree",
+  "archived": "http://web.archive.org/web/20260123051846/https://www.alexanderfreed.com/2014/09/17/branching-conversation-systems-and-the-working-writer-part-3-building-a-conversation-tree/",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "How to build a branching conversation in practice: tools, the critical path as backbone, and keeping trees reviewable.",
+  "verified": "fetched"
+ },
+ {
+  "id": "strayspark",
+  "title": "Designing Dialogue Trees That Don't Suck: Branching Narrative for Game Developers",
+  "authors": [
+   "StraySpark"
+  ],
+  "year": 2026,
+  "url": "https://www.strayspark.studio/blog/designing-dialogue-trees-branching-narrative",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A short studio blog post on dialogue-tree design that mentions the diamond shape without defining it.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ruskin2012",
+  "title": "AI-driven Dynamic Dialog through Fuzzy Pattern Matching (GDC 2012)",
+  "authors": [
+   "Elan Ruskin"
+  ],
+  "year": 2012,
+  "url": "https://www.gdcvault.com/play/1015528/AI-driven-Dynamic-Dialog-through",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "dialogue",
+   "storylets",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "Valve's GDC talk on choosing dialogue lines by matching rules against world state (the system behind Left 4 Dead's barks); free in GDC Vault.",
+  "verified": "fetched"
+ },
+ {
+  "id": "yarn",
+  "title": "Storylets and Saliency: a primer",
+  "authors": [
+   "Yarn Spinner"
+  ],
+  "year": null,
+  "url": "https://docs.yarnspinner.dev/write-yarn-scripts/advanced-scripting/storylets-and-saliency-a-primer",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "tutorial",
+  "areas": [
+   "tools",
+   "storylets"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Yarn Spinner's primer on storylets and saliency, explaining how content is chosen from a pool by conditions and scores.",
+  "verified": "fetched"
+ },
+ {
+  "id": "heavensvault",
+  "title": "Ideas and dynamic conversation in Heaven's Vault",
+  "authors": [
+   "Jon Ingold"
+  ],
+  "year": 2018,
+  "url": "https://www.gamedeveloper.com/business/ideas-and-dynamic-conversation-in-heaven-s-vault",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "inkle's article on Heaven's Vault's idea-driven conversation system, where topics come from what the player has learned.",
+  "verified": "fetched"
+ },
+ {
+  "id": "disco2016",
+  "title": "Disco Elysium devblog: On skill checks",
+  "authors": [
+   "ZA/UM"
+  ],
+  "year": 2016,
+  "url": "https://discoelysium.com/devblog/2016/09/19/on-skill-checks",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Disco Elysium devblog post explaining passive skill checks and how skills interject in dialogue.",
+  "verified": "fetched"
+ },
+ {
+  "id": "disco2016b",
+  "title": "Disco Elysium devblog: Active skill checks",
+  "authors": [
+   "ZA/UM"
+  ],
+  "year": 2016,
+  "url": "https://discoelysium.com/devblog/2016/10/06/active-skill-checks",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Disco Elysium devblog post on active (white and red) skill checks: retryable and one-shot checks.",
+  "verified": "fetched"
+ },
+ {
+  "id": "oxenfree",
+  "title": "Why choosing to interrupt dialogue in Oxenfree makes the conversations feel natural",
+  "authors": [
+   "Jordan Erica Webber"
+  ],
+  "year": 2017,
+  "url": "https://www.gamesradar.com/interrupt-dialogue-in-oxenfree-makes-conversations-feel-natural/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A games-press piece on Oxenfree's interruptible walk-and-talk dialogue.",
+  "verified": "fetched"
+ },
+ {
+  "id": "firewatch",
+  "title": "Firewatch Game Narrative Review (GDC 2019)",
+  "authors": [
+   "Aimee Zhang"
+  ],
+  "year": 2019,
+  "url": "https://media.gdcvault.com/gdc2019/GameNarrativeReview/Aimee%20Zhang_Firewatch%20GDC%20Game%20Narrative%20Review.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "preprint",
+  "areas": [
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A GDC Game Narrative Review paper on Firewatch, including its always-available radio dialogue with Delilah.",
+  "verified": "fetched"
+ },
+ {
+  "id": "hades-gd",
+  "title": "How Supergiant weaves narrative rewards into Hades' cycle of perpetual death",
+  "authors": [
+   "Alissa McAloon"
+  ],
+  "year": 2020,
+  "url": "https://gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative",
+   "storylets",
+   "dialogue"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "How Supergiant chose Hades' dialogue from prioritised pools of eligible conversations across repeated runs.",
+  "verified": "fetched"
+ },
+ {
+  "id": "hades-inlander",
+  "title": "Hades writer Greg Kasavin on how he made video game deaths drive a feel-good story",
+  "authors": [
+   "Daniel Walters"
+  ],
+  "year": null,
+  "url": "https://www.inlander.com/archive/hades-writer-greg-kasavin-on-how-he-made-video-game-deaths-drive-a-feel-good/article_f508bf3c-7c29-5586-80ed-1cd615017dc1.html",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "An interview with Greg Kasavin on writing Hades so that dying advances the story.",
+  "verified": "fetched"
+ },
+ {
+  "id": "frangie2023",
+  "title": "Mass Effect: Game Narrative Review (GDC 2023)",
+  "authors": [
+   "Nicholas Frangie"
+  ],
+  "year": 2023,
+  "url": "https://media.gdcvault.com/gdc2023/GNR/Frangie+Paper+(1).pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "preprint",
+  "areas": [
+   "game-narrative",
+   "dialogue"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A GDC Game Narrative Review paper analysing Mass Effect's narrative design.",
+  "verified": "fetched"
+ },
+ {
+  "id": "techraptor-me",
+  "title": "Bullet points: Mass Effect's dialogue wheel",
+  "authors": [
+   "TechRaptor"
+  ],
+  "year": null,
+  "url": "https://techraptor.net/content/bullet-points-mass-effects-dialogue-wheel",
+  "archived": "http://web.archive.org/web/20190921134236/https://techraptor.net/content/bullet-points-mass-effects-dialogue-wheel",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A short games-press explainer on Mass Effect's dialogue wheel and its paraphrase-and-tone layout.",
+  "verified": "search"
+ },
+ {
+  "id": "telltale-gb",
+  "title": "Why the illusion of player choice in The Walking Dead is important",
+  "authors": [
+   "GamesBeat"
+  ],
+  "year": 2012,
+  "url": "https://gamesbeat.com/the-illusion-of-player-choice-in-the-walking-dead/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative",
+   "choice-if"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A GamesBeat piece on the illusion of choice in Telltale's The Walking Dead and why it still works.",
+  "verified": "fetched"
+ },
+ {
+  "id": "aceattorney",
+  "title": "Phoenix Wright: Ace Attorney / Gameplay",
+  "authors": [
+   "StrategyWiki contributors"
+  ],
+  "year": null,
+  "url": "https://strategywiki.org/wiki/Phoenix_Wright%3A_Ace_Attorney/Gameplay",
+  "archived": "http://web.archive.org/web/20260626011940/https://strategywiki.org/wiki/Phoenix_Wright:_Ace_Attorney/Gameplay",
+  "kind": "wiki",
+  "subkind": "fan-wiki",
+  "areas": [
+   "visual-novels",
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A StrategyWiki page describing Ace Attorney's investigation and cross-examination gameplay loop.",
+  "verified": "search"
+ },
+ {
+  "id": "endsky2022",
+  "title": "The Common Route – An Anatomy of Visual Novels",
+  "authors": [
+   "Towards the End Sky"
+  ],
+  "year": 2022,
+  "url": "https://towardstheendsky.blogspot.com/2022/07/the-anatomy-of-visual-novels-common-route.html",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "visual-novels",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A blog essay on the visual-novel common route: the shared opening before character routes split.",
+  "verified": "fetched"
+ },
+ {
+  "id": "endsky2023",
+  "title": "The True Ending: Anatomy of Visual Novels",
+  "authors": [
+   "Towards the End Sky"
+  ],
+  "year": 2023,
+  "url": "https://towardstheendsky.blogspot.com/2023/03/the-true-ending-anatomy-of-visual-novels.html",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "visual-novels",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A blog essay on visual-novel true endings and routes that unlock only after others are finished.",
+  "verified": "fetched"
+ },
+ {
+  "id": "fuwanovel",
+  "title": "True routes (thread)",
+  "authors": [
+   "Fuwanovel forum members"
+  ],
+  "year": 2017,
+  "url": "https://forums.fuwanovel.moe/topic/19305-true-routes",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A 2017 fan forum thread debating what true routes add to (or take from) a visual novel's other routes.",
+  "verified": "search"
+ },
+ {
+  "id": "typemoon",
+  "title": "Unlimited Blade Works (route)",
+  "authors": [
+   "TYPE-MOON Wiki contributors"
+  ],
+  "year": null,
+  "url": "https://typemoon.fandom.com/wiki/Unlimited_Blade_Works_%28route%29",
+  "archived": "http://web.archive.org/web/20260812063702/https://typemoon.fandom.com/wiki/Unlimited_Blade_Works_(route)",
+  "kind": "wiki",
+  "subkind": "fan-wiki",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A fan wiki page on the Unlimited Blade Works route of Fate/stay night, an example of a locked, sequenced route.",
+  "verified": "search"
+ },
+ {
+  "id": "vlr-gd",
+  "title": "Virtue's Last Reward: The Art of Correcting Mistakes",
+  "authors": [
+   "Gawel Ciepielewski"
+  ],
+  "year": 2013,
+  "url": "https://www.gamedeveloper.com/design/virtue-s-last-reward-the-art-of-correcting-mistakes",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "visual-novels",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Game Developer analysis of Virtue's Last Reward's flowchart, where the player jumps back to earlier branch points with knowledge.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-428",
+  "title": "428: Shibuya Scramble",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/428:_Shibuya_Scramble",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on 428: Shibuya Scramble, whose parallel protagonists' choices affect each other on a shared timeline.",
+  "verified": "fetched"
+ },
+ {
+  "id": "zarf2025",
+  "title": "Whence metroidvania",
+  "authors": [
+   "Andrew Plotkin"
+  ],
+  "year": 2025,
+  "url": "https://www.blog.zarfhome.com/2025/04/whence-metroidvania",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "parser-if",
+   "game-narrative",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Andrew Plotkin traces where the 'metroidvania' idea of knowledge- or ability-gated exploration came from.",
+  "verified": "fetched"
+ },
+ {
+  "id": "outerwilds-gd",
+  "title": "Outer Wilds critical analysis",
+  "authors": [
+   "Andrew Haining"
+  ],
+  "year": 2020,
+  "url": "https://gamedeveloper.com/design/outer-wilds-critical-analysis",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A critical analysis of Outer Wilds' knowledge-gated time loop.",
+  "verified": "fetched"
+ },
+ {
+  "id": "echoweaver",
+  "title": "Building Echo Weaver, a Time Loop Metroidbrainia",
+  "authors": [
+   "Fergus Baird"
+  ],
+  "year": 2026,
+  "url": "https://unity.com/blog/echo-weaver-time-loop-unity",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "game-narrative",
+   "tools"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A Unity blog post on how one developer built the time-loop puzzle game Echo Weaver, where knowledge rather than items opens the way.",
+  "verified": "fetched"
+ },
+ {
+  "id": "slay-gd",
+  "title": "How Black Tabby Games crafted a player-centric narrative in Slay the Princess",
+  "authors": [
+   "Tony Howard-Arias"
+  ],
+  "year": 2024,
+  "url": "https://gamedeveloper.com/design/deep-dive-player-centered-narrative-design-in-slay-the-princess",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "game-narrative",
+   "visual-novels"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "How Black Tabby structured Slay the Princess' looping, player-reactive narrative.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-nier",
+  "title": "NieR: Automata",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Nier:_Automata",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on NieR: Automata, whose story continues across successive playthroughs from new perspectives.",
+  "verified": "fetched"
+ },
+ {
+  "id": "undertale-wiki",
+  "title": "Reset",
+  "authors": [
+   "Undertale Wiki contributors"
+  ],
+  "year": null,
+  "url": "https://undertale.wiki/w/Reset",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "fan-wiki",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Fan wiki page on Undertale's SAVE/RESET mechanics and how the game remembers resets.",
+  "verified": "fetched"
+ },
+ {
+  "id": "witcher2-gp",
+  "title": "The Witcher 2 guide: Act 3",
+  "authors": [
+   "Gamepressure"
+  ],
+  "year": null,
+  "url": "https://www.gamepressure.com/thewitcher2assassinsofkings/act-3/z92ca3",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A game guide to The Witcher 2's Act 3, showing how the Act 2 Roche/Iorveth split carries forward.",
+  "verified": "fetched"
+ },
+ {
+  "id": "detroit-ps",
+  "title": "David Cage on Detroit: Become Human's branching narrative",
+  "authors": [
+   "Stephen Tailby"
+  ],
+  "year": 2018,
+  "url": "https://www.pushsquare.com/news/2018/08/david_cage_offers_behind_the_scenes_look_at_detroit_become_humans_complex_branching_narrative",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative",
+   "structure-patterns"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "News piece showing David Cage's behind-the-scenes look at Detroit: Become Human's branching flowcharts.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ingold2017",
+  "title": "Narrative Sorcery: Coherent Storytelling in an Open World (GDC 2017)",
+  "authors": [
+   "Jon Ingold",
+   "Xsolla"
+  ],
+  "year": 2017,
+  "url": "https://accelerator.xsolla.com/blog/narrative-sorcery-coherent-storytelling-in-an-open-world",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "game-narrative",
+   "choice-if",
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A summary of Jon Ingold's GDC 2017 talk on keeping an open-world story (Sorcery!) coherent using state.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-herstory",
+  "title": "Her Story (video game)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Her_Story_(video_game)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Her Story, a database narrative searched by keyword.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-tellinglies",
+  "title": "Telling Lies (video game)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Telling_Lies_(video_game)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Telling Lies, a video-database narrative.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-obradinn",
+  "title": "Return of the Obra Dinn",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Return of the Obra Dinn and its deduction ledger confirmed in sets of three.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-goldenidol",
+  "title": "The Case of the Golden Idol",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/The_Case_of_the_Golden_Idol",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on The Case of the Golden Idol and its fill-in-the-blank deduction screens.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-majora",
+  "title": "The Legend of Zelda: Majora's Mask",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Majora%27s_Mask",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Majora's Mask and its repeating three-day cycle.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-12min",
+  "title": "12 Minutes",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/12_Minutes",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Twelve Minutes, a short repeating time loop.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-forgottencity",
+  "title": "The Forgotten City",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/The_Forgotten_City",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "oceania"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on The Forgotten City and its time loop governed by a collective rule.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-deathloop",
+  "title": "Deathloop",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Deathloop",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Deathloop's day-long loop split into districts and time periods.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-steinsgate",
+  "title": "Steins;Gate",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Steins;Gate",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Steins;Gate, whose story moves between world lines that can be undone.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-ddlc",
+  "title": "Doki Doki Literature Club!",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club!",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Doki Doki Literature Club!, which manipulates its own files and restarts.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-inscryption",
+  "title": "Inscryption",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Inscryption",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Inscryption's nested, genre-shifting acts.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-me2",
+  "title": "Mass Effect 2",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Mass_Effect_2",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Mass Effect 2's hub, loyalty missions and suicide-mission finale.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-untildawn",
+  "title": "Until Dawn",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Until_Dawn",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Until Dawn, where any of eight characters can live or die.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-heavyrain",
+  "title": "Heavy Rain",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Heavy_Rain",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Heavy Rain's four playable characters and branching outcomes.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-detroit",
+  "title": "Detroit: Become Human",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Detroit:_Become_Human",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Detroit: Become Human's three braided protagonists and flowcharts.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-stanley",
+  "title": "The Stanley Parable",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/The_Stanley_Parable",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on The Stanley Parable, its many endings, resets and narrator.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-edithfinch",
+  "title": "What Remains of Edith Finch",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/What_Remains_of_Edith_Finch",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on What Remains of Edith Finch, a house of self-contained vignettes.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-krz",
+  "title": "Kentucky Route Zero",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Kentucky_Route_Zero",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Kentucky Route Zero, a mostly linear story with expressive dialogue choices.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-pentiment",
+  "title": "Pentiment (video game)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Pentiment_(video_game)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Pentiment, where the player accuses a suspect each act without confirmation.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-bg3",
+  "title": "Baldur's Gate 3",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Baldur%27s_Gate_3",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Baldur's Gate 3's three acts tied to large explorable areas.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-80days",
+  "title": "80 Days (2014 video game)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/80_Days_(2014_video_game)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "game-narrative",
+   "choice-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on 80 Days, a travel-graph narrative written in ink.",
+  "verified": "fetched"
+ },
+ {
+  "id": "atropes-groundhog",
+  "title": "Groundhog Day Loop",
+  "authors": [
+   "All The Tropes contributors"
+  ],
+  "year": null,
+  "url": "https://allthetropes.org/wiki/Groundhog_Day_Loop",
+  "archived": "http://web.archive.org/web/20260308200811/https://allthetropes.org/wiki/Groundhog_Day_Loop",
+  "kind": "wiki",
+  "subkind": "trope-wiki",
+  "areas": [
+   "game-narrative",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A trope-wiki entry on the Groundhog Day loop, with examples across media.",
+  "verified": "search"
+ },
+ {
+  "id": "rimworld-wiki",
+  "title": "AI Storytellers",
+  "authors": [
+   "RimWorld Wiki contributors"
+  ],
+  "year": null,
+  "url": "https://rimworldwiki.com/wiki/AI_storytellers",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "fan-wiki",
+  "areas": [
+   "storylets",
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Fan wiki page on RimWorld's AI storytellers, which pace events by difficulty curves.",
+  "verified": "fetched"
+ },
+ {
+  "id": "darkpictures",
+  "title": "Horror game Man of Medan's co-op mode will let you undermine your friends' choices",
+  "authors": [
+   "Lauren Morton"
+  ],
+  "year": 2019,
+  "url": "https://www.pcgamer.com/your-friend-might-get-you-killed-in-man-of-medans-co-op-mode/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "multiplayer-social",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "PC Gamer preview of Man of Medan's two-player Shared Story mode, where each player's choices affect the other.",
+  "verified": "fetched"
+ },
+ {
+  "id": "darkpictures-bn",
+  "title": "The Dark Pictures: Man of Medan – Multiplayer Walkthrough: Shared Story",
+  "authors": [
+   "Bandai Namco Europe"
+  ],
+  "year": 2019,
+  "url": "https://en.bandainamcoent.eu/news/the-dark-pictures-man-of-medan-multiplayer-walkthrough-shared-story",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "multiplayer-social",
+   "game-narrative"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The publisher's walkthrough of Man of Medan's online Shared Story mode.",
+  "verified": "fetched"
+ },
+ {
+  "id": "awayout",
+  "title": "A Way Out review",
+  "authors": [
+   "Digital Trends"
+  ],
+  "year": 2018,
+  "url": "https://digitaltrends.com/gaming/a-way-out-review",
+  "archived": "http://web.archive.org/web/20251219060719/https://www.digitaltrends.com/gaming/a-way-out-review/",
+  "kind": "article",
+  "subkind": "review",
+  "areas": [
+   "multiplayer-social",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A review of A Way Out discussing its always-split-screen two-player story.",
+  "verified": "search"
+ },
+ {
+  "id": "hazelight",
+  "title": "Josef Fares Is Keeping Couch Co-Op Gaming Alive",
+  "authors": [
+   "Ben Lindbergh"
+  ],
+  "year": 2021,
+  "url": "https://www.theringer.com/2021/04/22/video-games/josef-fares-it-takes-two-interview-co-op-gaming",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "multiplayer-social",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "An interview with Josef Fares about designing co-op-only story games like It Takes Two.",
+  "verified": "fetched"
+ },
+ {
+  "id": "asym-coop",
+  "title": "Asymmetric Information in Co-op Games, Explained",
+  "authors": [
+   "Murder Mystery For 2"
+  ],
+  "year": 2026,
+  "url": "https://murdermysteryfor2.com/blog/asymmetric-information-coop-games/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "multiplayer-social"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A blog explainer on asymmetric-information co-op games, where each player knows something the other doesn't.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-elsewhere",
+  "title": "Elsewhere Electric",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Elsewhere_Electric",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "multiplayer-social"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Elsewhere Electric, a co-op game splitting roles between VR and mobile players.",
+  "verified": "fetched"
+ },
+ {
+  "id": "taylorlaird2016",
+  "title": "The Shapes in Your Story: Narrative Mapping Frameworks (GDC 2016)",
+  "authors": [
+   "Jay Taylor-Laird"
+  ],
+  "year": 2016,
+  "url": "https://www.youtube.com/watch?v=_Xrsn2HBs6w",
+  "archived": "http://web.archive.org/web/20220816070605/https://www.gdcvault.com/play/1023443/contactUs",
+  "kind": "talk",
+  "subkind": "youtube",
+  "areas": [
+   "structure-patterns",
+   "game-narrative",
+   "learning"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Free GDC 2016 talk on drawing story maps to analyse interactive narratives; chapters include Choose Your Own Adventure, The Diamond, Loops, The Zipper and a Lock and Key template.",
+  "verified": "fetched"
+ },
+ {
+  "id": "medium-bifurcation",
+  "title": "Narrative bifurcation",
+  "authors": [
+   "Michael Filimowicz"
+  ],
+  "year": 2023,
+  "url": "https://medium.com/narrative-and-new-media/narrative-bifurcation-27671a314686",
+  "archived": "http://web.archive.org/web/20240810181053/https://medium.com/narrative-and-new-media/narrative-bifurcation-27671a314686",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "structure-patterns",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Filimowicz (2023) summarises Ryan-style structures (linear, cyclical, vector with side branches, parallel, branching, foldback, maze, network, sea anemone/fractal).",
+  "verified": "search"
+ },
+ {
+  "id": "pmc-nexus",
+  "title": "At the nexus of ludology and narratology: Advances in reality-based story-driven games",
+  "authors": [
+   "Lei Chen et al."
+  ],
+  "year": 2023,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9978239/",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "narrative-theory",
+   "game-narrative"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An open-access review of reality-based story games that quotes Ryan's complete-graph structure (2001, p. 247).",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-1001nights",
+  "title": "One Thousand and One Nights",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "middle-east-north-africa",
+   "south-asia"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on the One Thousand and One Nights, the best-known frame tale, where stories open inside other stories and return to the point they interrupted.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-panchatantra",
+  "title": "Panchatantra",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Panchatantra",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "south-asia"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on the Panchatantra, an ancient Indian collection of animal fables nested in a frame story, where characters argue by telling stories.",
+  "verified": "fetched"
+ },
+ {
+  "id": "britannica-sevenmasters",
+  "title": "Seven Wise Masters",
+  "authors": [
+   "Encyclopaedia Britannica"
+  ],
+  "year": null,
+  "url": "https://britannica.com/topic/Seven-Wise-Masters",
+  "archived": "http://web.archive.org/web/20250512100044/https://www.britannica.com/topic/Seven-Wise-Masters",
+  "kind": "wiki",
+  "subkind": "encyclopedia",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "middle-east-north-africa",
+   "south-asia",
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Encyclopaedia Britannica entry on the Seven Wise Masters cycle, in which advisers and a queen trade stories over several days to decide a prince's fate.",
+  "verified": "search"
+ },
+ {
+  "id": "kunz-cordel",
+  "title": "“Para cantador valente/ tenho um chicote de aço”: homens em confronto na peleja brasileira (Mester 50)",
+  "authors": [
+   "Carlos Nogueira",
+   "John Rex Amuzu Gadzekpo"
+  ],
+  "year": 2021,
+  "url": "https://escholarship.org/content/qt0m48p68n/qt0m48p68n.pdf?t=r3wjdh",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "pt",
+  "regions": [
+   "latin-america"
+  ],
+  "prominence": "useful",
+  "about": "A Portuguese-language journal article on the peleja, the Brazilian poetic duel between two singers, in oral performance and in printed cordel booklets.",
+  "verified": "fetched"
+ },
+ {
+  "id": "abt-jataka",
+  "title": "Introduction to the Birth Stories (Jataka)",
+  "authors": [
+   "Ānandajoti Bhikkhu"
+  ],
+  "year": null,
+  "url": "https://ancient-buddhist-texts.net/English-Texts/Jataka/000-AJ.htm",
+  "archived": "",
+  "kind": "work",
+  "subkind": "literary-work",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "south-asia"
+  ],
+  "prominence": "useful",
+  "about": "An English introduction to the Jataka birth stories, which pair a present-day event with a past-life story and end by saying who in the past is who in the present.",
+  "verified": "fetched"
+ },
+ {
+  "id": "whr-renku",
+  "title": "Shisan – the anatomy of a renku sequence",
+  "authors": [
+   "John Carley",
+   "Eiko Yachimoto"
+  ],
+  "year": 2003,
+  "url": "https://sites.google.com/site/worldhaikureview2/whr-archives/anatomy-of-renku",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A commented record of one renku (linked verse) sequence, showing how each verse links to the one before and shifts away from the one before that.",
+  "verified": "fetched"
+ },
+ {
+  "id": "bascom1975",
+  "title": "African Dilemma Tales",
+  "authors": [
+   "William Bascom"
+  ],
+  "year": 1975,
+  "url": "https://libcat.library.tamu.edu/Record/in00000606255/Description",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "sub-saharan-africa"
+  ],
+  "prominence": "key",
+  "about": "Bascom's study of African dilemma tales: stories that end with a question for the audience to debate rather than a fixed resolution.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "wiki-dilemma",
+  "title": "Dilemma story",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Dilemma_story",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "sub-saharan-africa"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on the dilemma story, a mainly African oral form that ends with an open question for listeners to argue over.",
+  "verified": "fetched"
+ },
+ {
+  "id": "jansen-kela",
+  "title": "An Ethnography of the Epic of Sunjata in Kela",
+  "authors": [
+   "Jan Jansen"
+  ],
+  "year": 1999,
+  "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A3146278/view",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "sub-saharan-africa"
+  ],
+  "prominence": "useful",
+  "about": "An ethnography of how the Sunjata epic is told and kept in Kela (Mali), including the role of the responding voice in performance.",
+  "verified": "fetched"
+ },
+ {
+  "id": "leiden-wayang",
+  "title": "Shaping the Javanese Play: Improvisation of the Script in Theatre Performance (glossary: lakon carangan)",
+  "authors": [
+   "J. E. Bosnak"
+  ],
+  "year": 2006,
+  "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A2960582/view",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "southeast-asia"
+  ],
+  "prominence": "useful",
+  "about": "A thesis on how Javanese theatre performers improvise around a known script; its glossary explains lakon carangan, new side stories that leave the canon intact.",
+  "verified": "fetched"
+ },
+ {
+  "id": "soas-wayang",
+  "title": "No tree is untouched by the wind: aspects of composition and improvisation in Balinese gender wayang",
+  "authors": [
+   "Nicholas Gray"
+  ],
+  "year": 2007,
+  "url": "https://doi.org/10.25501/SOAS.00029236",
+  "archived": "http://web.archive.org/web/20240813025120/https://eprints.soas.ac.uk/29236/1/10731331.pdf",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "southeast-asia"
+  ],
+  "prominence": "useful",
+  "about": "A thesis on composition and improvisation in the music of Balinese shadow-puppet theatre (wayang), useful context for how known stories are retold in performance.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "sahapedia-yakshagana",
+  "title": "Yakshagana: the performance",
+  "authors": [
+   "Sahapedia"
+  ],
+  "year": null,
+  "url": "https://www.sahapedia.org/yakshagana-the-performance",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "south-asia"
+  ],
+  "prominence": "useful",
+  "about": "An introduction to Yakshagana, the dance-drama of coastal Karnataka, including how an episode from the epics is chosen and performed for each night.",
+  "verified": "fetched"
+ },
+ {
+  "id": "nugroho-harmonia",
+  "title": "Social Criticism in Wayang Kulit Purwa Performance by Purbo Asmoro, Study of Interpretation (Sanggit) and Treatment (Garap)",
+  "authors": [
+   "Sugeng Nugroho"
+  ],
+  "year": 2023,
+  "url": "https://doi.org/10.15294/harmonia.v23i2.45759",
+  "archived": "http://web.archive.org/web/20250216080757/https://journal.unnes.ac.id/nju/harmonia/article/download/45759/15344",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "southeast-asia"
+  ],
+  "prominence": "useful",
+  "about": "A study of two new wayang kulit plays by the puppeteer Purbo Asmoro, noting that the story performed is chosen from a repertoire to suit the host's occasion.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "tml-rakugo",
+  "title": "Sandai-banashi: Impromptu Rakugo Based on Three Themes (Great-Edo Entertainment: rakugo)",
+  "authors": [
+   "Tokyo Metropolitan Library"
+  ],
+  "year": null,
+  "url": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/english/rakugo/page2-1.html",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "traditions"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Tokyo Metropolitan Library page on sandai-banashi, rakugo stories improvised from three themes given by the audience.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-khazars",
+  "title": "Dictionary of the Khazars",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Dictionary_of_the_Khazars",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "traditions",
+   "hypertext"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Milorad Pavić's Dictionary of the Khazars, a lexicon novel published in \"male\" and \"female\" editions that differ in one passage.",
+  "verified": "fetched"
+ },
+ {
+  "id": "khazars-com",
+  "title": "Difference between Male and Female Version of Dictionary of the Khazars",
+  "authors": [
+   "khazars.com (official Milorad Pavić site)"
+  ],
+  "year": null,
+  "url": "https://khazars.com/index.php/en/catalog/i-grupa/difference-between-male-and-female-version-of-dictionary-of-the-khazars.html",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "traditions",
+   "hypertext"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A page on the official Milorad Pavić site explaining the one passage that differs between the male and female editions of Dictionary of the Khazars.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-hopscotch",
+  "title": "Hopscotch (Cortázar novel)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Hopscotch_(Cort%C3%A1zar_novel)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "traditions",
+   "hypertext"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "latin-america"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on Julio Cortázar's Hopscotch, a novel that offers two reading orders through the same chapters.",
+  "verified": "fetched"
+ },
+ {
+  "id": "larb-hopscotch",
+  "title": "How to Win at Hopscotch: the 50th anniversary of Julio Cortázar's novel",
+  "authors": [
+   "Los Angeles Review of Books"
+  ],
+  "year": null,
+  "url": "https://lareviewofbooks.org/article/how-to-win-at-hopscotch-the-50th-anniversary-of-julio-cortazars-novel/",
+  "archived": "http://web.archive.org/web/20260305033049/https://lareviewofbooks.org/article/how-to-win-at-hopscotch-the-50th-anniversary-of-julio-cortazars-novel/",
+  "kind": "article",
+  "subkind": "review",
+  "areas": [
+   "traditions",
+   "hypertext"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "latin-america"
+  ],
+  "prominence": "useful",
+  "about": "A Los Angeles Review of Books essay on Hopscotch at fifty, discussing its two reading orders and how readers move through them.",
+  "verified": "search"
+ },
+ {
+  "id": "wiki-kishotenketsu",
+  "title": "Kishōtenketsu",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Kish%C5%8Dtenketsu",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "traditions",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on kishōtenketsu, the four-part East Asian structure of introduction, development, twist and conclusion.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-chainnovel",
+  "title": "Chain novel",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Chain_novel",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "traditions",
+   "multiplayer-social"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Wikipedia article on the chain novel, where several writers each add a part to one story in turn.",
+  "verified": "fetched"
+ },
+ {
+  "id": "bush1945",
+  "title": "As We May Think",
+  "authors": [
+   "Vannevar Bush"
+  ],
+  "year": 1945,
+  "url": "https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/",
+  "archived": "http://web.archive.org/web/20260921194435/https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "hypertext",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "Bush's 1945 essay imagining the memex, a desk that stores linked \"trails\" through documents; it is the usual starting point of hypertext history.",
+  "verified": "search"
+ },
+ {
+  "id": "hargood2012",
+  "title": "Exploring (the Poetics of) Strange (and Fractal) Hypertexts (HT'12)",
+  "authors": [
+   "Charlie Hargood",
+   "David E. Millard",
+   "Mark Taylor",
+   "Rosamund Davies",
+   "Samuel Brooker"
+  ],
+  "year": 2012,
+  "url": "https://eprints.soton.ac.uk/338870/",
+  "archived": "http://web.archive.org/web/20250519030844/https://eprints.soton.ac.uk/338870/",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "hypertext",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "HT'12 paper exploring \"strange\" hypertexts, including fractal structures where the same shape repeats at several scales.",
+  "verified": "search"
+ },
+ {
+  "id": "suckling-walton2012",
+  "title": "Video Game Writing: From Macro to Micro",
+  "authors": [
+   "Maurice Suckling",
+   "Marek Walton"
+  ],
+  "year": 2012,
+  "url": "https://openlibrary.org/works/OL16671347W",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "game-narrative",
+   "learning"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A short craft book on writing for games, from overall story structure down to individual lines.",
+  "verified": "fetched"
+ },
+ {
+  "id": "short2009moods",
+  "title": "Moods in conversation",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2009,
+  "url": "https://emshort.blog/2009/12/10/moods-in-conversation/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "dialogue",
+   "parser-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Emily Short on modelling a character's mood in conversation, so that the same question gets different answers in different emotional states.",
+  "verified": "search"
+ },
+ {
+  "id": "short2019emotion",
+  "title": "Emotional Mechanics",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2019,
+  "url": "https://emshort.blog/2019/03/12/39385/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "dialogue",
+   "interactive-drama"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Emily Short surveys ways games model characters' emotions as mechanics, and what each approach allows a writer to do.",
+  "verified": "fetched"
+ },
+ {
+  "id": "farkouh2020",
+  "title": "The Emotional State Machine",
+  "authors": [
+   "Chris Farkouh"
+  ],
+  "year": 2020,
+  "url": "https://chris.farkouh.net/blog/emotional-state-machine",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "dialogue",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A designer's explanation of an emotional state machine for dialogue, where each mood has its own lines and player choices move between moods.",
+  "verified": "fetched"
+ },
+ {
+  "id": "alexandrian2010",
+  "title": "Node-Based Scenario Design, Part 5: Alternative Node Designs (layer cake and funnel)",
+  "authors": [
+   "Justin Alexander"
+  ],
+  "year": 2010,
+  "url": "https://thealexandrian.net/creations/misc/node-design/node-design5.html",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "tabletop",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Part of a widely read tabletop series on node-based scenario design; this part shows alternative node layouts such as the layer cake and the funnel.",
+  "verified": "fetched"
+ },
+ {
+  "id": "transverse-gallery",
+  "title": "Transverse Gallery: concepts",
+  "authors": [
+   "Jeremy Douglass",
+   "Transverse Reading Project (UCSB)"
+  ],
+  "year": 2017,
+  "url": "https://jeremydouglass.github.io/transverse-gallery/concepts.html",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "structure-patterns",
+   "choice-if"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A research gallery of concepts for describing the shapes of interactive works, such as linear versus branching structure, with visual examples.",
+  "verified": "fetched"
+ },
+ {
+  "id": "blacktabby2021",
+  "title": "Thinking about game balance as part of narrative design",
+  "authors": [
+   "Tony Howard-Arias"
+  ],
+  "year": 2021,
+  "url": "https://blacktabbygames.medium.com/why-you-should-care-about-balance-in-your-narrative-game-dcb7cbaa36fb",
+  "archived": "http://web.archive.org/web/20260829190256/https://blacktabbygames.medium.com/why-you-should-care-about-balance-in-your-narrative-game-dcb7cbaa36fb",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "game-narrative",
+   "visual-novels"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Black Tabby Games' writer on treating balance as part of narrative design, including choices where every option costs something.",
+  "verified": "search"
+ },
+ {
+  "id": "blacktabby2026",
+  "title": "On Writing Scarlet Hollow, Episodes 4 and 5 edition",
+  "authors": [
+   "Tony Howard-Arias"
+  ],
+  "year": 2026,
+  "url": "https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca",
+  "archived": "http://web.archive.org/web/20261124073505/https://blacktabbygames.medium.com/on-writing-scarlet-hollow-episodes-4-and-5-edition-and-maybe-the-roads-untraveled-too-490a012808ca",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "game-narrative",
+   "visual-novels"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Black Tabby Games' writer reflects on writing episodes 4 and 5 of Scarlet Hollow, including how early traits open ways out of later dilemmas.",
+  "verified": "search"
+ },
+ {
+  "id": "blacktabby-hardcore",
+  "title": "Hardcore Mode is Here! (Scarlet Hollow Steam announcement)",
+  "authors": [
+   "Black Tabby Games"
+  ],
+  "year": 2023,
+  "url": "https://steamcommunity.com/games/1609230/announcements/detail/6385581887750196165",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "game-narrative",
+   "visual-novels"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Black Tabby Games' announcement of Scarlet Hollow's Hardcore Mode, explaining how traits chosen early decide which hard outcomes a player can avoid.",
+  "verified": "fetched"
+ },
+ {
+  "id": "blacktabby-relationships",
+  "title": "Creating a dynamic relationship system in Scarlet Hollow",
+  "authors": [
+   "Tony Howard-Arias"
+  ],
+  "year": null,
+  "url": "https://blacktabbygames.medium.com/creating-a-dynamic-relationship-system-in-scarlet-hollow-eb175aa899a8",
+  "archived": "http://web.archive.org/web/20261115161434/https://blacktabbygames.medium.com/creating-a-dynamic-relationship-system-in-scarlet-hollow-eb175aa899a8",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "game-narrative",
+   "visual-novels"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Black Tabby Games' writer explains how Scarlet Hollow tracks relationships with each character and lets them shape later scenes.",
+  "verified": "search"
+ }
+]

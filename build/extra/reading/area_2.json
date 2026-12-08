@@ -1,0 +1,2322 @@
+[
+ {
+  "id": "short2016smallscale",
+  "title": "Small-Scale Structures in CYOA",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2016,
+  "url": "https://emshort.blog/2016/11/05/small-scale-structures-in-cyoa/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "structure-patterns",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Names local choice patterns, such as confirmation and track-switching choices, that sit inside a larger structure.",
+  "verified": "search"
+ },
+ {
+  "id": "cog2016intentional",
+  "title": "How to Write Intentional Choices",
+  "authors": [
+   "Choice of Games"
+  ],
+  "year": 2016,
+  "url": "https://www.choiceofgames.com/2016/12/how-to-write-intentional-choices/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "structure-patterns",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Explains how Choice of Games makes each choice meaningful through consequence and emotional weight.",
+  "verified": "search"
+ },
+ {
+  "id": "cog2010tensions",
+  "title": "Tensions and Difficulties Created by the Vignette Structure",
+  "authors": [
+   "Choice of Games"
+  ],
+  "year": 2010,
+  "url": "https://www.choiceofgames.com/2010/01/tensions-and-difficulties-created-by-the-vignette-structure/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "structure-patterns",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Discusses the pull between making choices matter and reusing later scenes in a vignette structure.",
+  "verified": "search"
+ },
+ {
+  "id": "cog-whymultiplechoice",
+  "title": "Why Multiple Choice Games?",
+  "authors": [
+   "Choice of Games"
+  ],
+  "year": null,
+  "url": "https://www.choiceofgames.com/about-us/why-multiple-choice-games/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "structure-patterns",
+   "choice-if"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "States why one publisher builds stories from menus of choices rather than a parser.",
+  "verified": "search"
+ },
+ {
+  "id": "lebowitz2011",
+  "title": "Interactive Storytelling for Video Games: A Player-Centered Approach to Creating Memorable Characters and Stories",
+  "authors": [
+   "Josiah Lebowitz",
+   "Chris Klug"
+  ],
+  "year": 2011,
+  "url": "https://www.routledge.com/Interactive-Storytelling-for-Video-Games-A-Player-Centered-Approach-to/Lebowitz-Klug/p/book/9780240817170",
+  "archived": "",
+  "kind": "book",
+  "subkind": "craft-book",
+  "areas": [
+   "structure-patterns",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A textbook that sorts game stories by how much control the player has, from linear to fully player-driven, with case studies.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "tvtropes-storybranching",
+  "title": "Story Branching",
+  "authors": [
+   "TV Tropes contributors"
+  ],
+  "year": null,
+  "url": "https://tvtropes.org/pmwiki/pmwiki.php/Main/StoryBranching",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "trope-wiki",
+  "areas": [
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A trope index of branching devices, with subtropes such as multiple endings and big first choice.",
+  "verified": "search"
+ },
+ {
+  "id": "tvtropes-mergingbranches",
+  "title": "Merging the Branches",
+  "authors": [
+   "TV Tropes contributors"
+  ],
+  "year": null,
+  "url": "https://tvtropes.org/pmwiki/pmwiki.php/Main/MergingTheBranches",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "trope-wiki",
+  "areas": [
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Shows how sequels treat all exclusive endings of a branching work as having happened.",
+  "verified": "search"
+ },
+ {
+  "id": "tvtropes-multipleendings-vg",
+  "title": "Multiple Endings: Video Games",
+  "authors": [
+   "TV Tropes contributors"
+  ],
+  "year": null,
+  "url": "https://tvtropes.org/pmwiki/pmwiki.php/MultipleEndings/VideoGames",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "trope-wiki",
+  "areas": [
+   "structure-patterns",
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A long list of games with multiple endings, useful for finding examples by genre.",
+  "verified": "search"
+ },
+ {
+  "id": "tvtropes-istropes",
+  "title": "Interactive Storytelling Tropes",
+  "authors": [
+   "TV Tropes contributors"
+  ],
+  "year": null,
+  "url": "https://tvtropes.org/pmwiki/pmwiki.php/Main/InteractiveStorytellingTropes",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "trope-wiki",
+  "areas": [
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An index of the recurring devices of interactive stories, each linked to examples.",
+  "verified": "search"
+ },
+ {
+  "id": "mawhorter2014",
+  "title": "Towards a Theory of Choice Poetics",
+  "authors": [
+   "Peter Mawhorter",
+   "Michael Mateas",
+   "Noah Wardrip-Fruin",
+   "Arnav Jhala"
+  ],
+  "year": 2014,
+  "url": "https://cs.wellesley.edu/~pmwh/research/papers/towards-choice-poetics-fdg-2014.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "structure-patterns",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Gives a vocabulary for what a single choice does to a player: modes of engagement, choice idioms and dimensions of experience.",
+  "verified": "search"
+ },
+ {
+  "id": "mawhorter2018",
+  "title": "Choice Poetics by Example",
+  "authors": [
+   "Peter Mawhorter"
+  ],
+  "year": 2018,
+  "url": "https://doi.org/10.3390/arts7030047",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "structure-patterns",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Applies choice poetics by hand to Undertale and Papers, Please.",
+  "verified": "search"
+ },
+ {
+  "id": "fendt2012",
+  "title": "Achieving the Illusion of Agency",
+  "authors": [
+   "Matthew Fendt",
+   "Brent Harrison",
+   "Stephen G. Ware",
+   "Rogelio E. Cardona-Rivera",
+   "David L. Roberts"
+  ],
+  "year": 2012,
+  "url": "https://www.cs.uky.edu/~sgware/reading/papers/fendt2012achieving.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "structure-patterns",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A player study comparing a branching story with non-branching versions, testing whether players keep a sense of agency.",
+  "verified": "search"
+ },
+ {
+  "id": "riedl2005branching",
+  "title": "From Linear Story Generation to Branching Story Graphs",
+  "authors": [
+   "Mark O. Riedl",
+   "R. Michael Young"
+  ],
+  "year": 2005,
+  "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/18725",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "structure-patterns",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Argues that a generated linear plot with mediation can express any acyclic branching story graph.",
+  "verified": "search"
+ },
+ {
+  "id": "gcores2021pearl",
+  "title": "论文译介丨游戏叙事理论化（五）：游戏中的珍珠串和枝桠模型 (Theorizing game narrative 5: the string-of-pearls and branching models)",
+  "authors": [
+   "7acques"
+  ],
+  "year": 2021,
+  "url": "https://www.gcores.com/articles/140582",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "structure-patterns",
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "intermediate",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Chinese-language introduction to the string-of-pearls and branching models of game story, part of a translated theory series.",
+  "verified": "fetched"
+ },
+ {
+  "id": "kobayashi-scenario-structure",
+  "title": "ゲームシナリオ構成論 (Game scenario structure)",
+  "authors": [
+   "小林信行 (Nobuyuki Kobayashi)"
+  ],
+  "year": null,
+  "url": "https://www.slideshare.net/slideshow/ss-12559078/12559078",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "lecture",
+  "areas": [
+   "structure-patterns",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Japanese slides on why branching makes game scenarios hard and how to extend dramatic structure to multiple endings.",
+  "verified": "search"
+ },
+ {
+  "id": "cedec2025-ensemble-adv",
+  "title": "群像劇アドベンチャーゲームの可能性とは?『かまいたちの夜』からシナリオゲームが抜け出すためのトライアルを読む【CEDEC2025】 (CEDEC 2025 report on ensemble-drama adventure games)",
+  "authors": [
+   "Game*Spark"
+  ],
+  "year": 2025,
+  "url": "https://www.gamespark.jp/article/2025/08/14/155999.html",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "structure-patterns",
+   "visual-novels"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Japanese report of a CEDEC 2025 talk on branching, loops and multi-viewpoint structure in Japanese sound-novel and adventure games.",
+  "verified": "search"
+ },
+ {
+  "id": "failbetter-problembranching",
+  "title": "The Problem with Branching",
+  "authors": [
+   "Failbetter Games"
+  ],
+  "year": null,
+  "url": "https://www.failbettergames.com/the-problem-with-branching/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "storylets",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Failbetter on the cost of branching trees and on building stories from qualities and storylets instead.",
+  "verified": "search"
+ },
+ {
+  "id": "failbetter-kodp",
+  "title": "Anything Nice: King of Dragon Pass (David Dunham)",
+  "authors": [
+   "Failbetter Games",
+   "David Dunham"
+  ],
+  "year": null,
+  "url": "https://www.failbettergames.com/news/anything-nice-king-of-dragon-pass-david-dunham",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Looks at King of Dragon Pass, where many short scenes sit on a strategy game and are drawn by game state, an early storylet-like design.",
+  "verified": "search"
+ },
+ {
+  "id": "loading-dunham",
+  "title": "An Interview with David Dunham, lead designer of King of Dragon Pass",
+  "authors": [
+   "Loading journal"
+  ],
+  "year": null,
+  "url": "https://loading.journals.publicknowledgeproject.org/index.php/loading/article/view/166",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "storylets",
+   "game-narrative"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Dunham explains the scene-based narrative of King of Dragon Pass and its debt to Icelandic sagas.",
+  "verified": "search"
+ },
+ {
+  "id": "gd-sixages-systemic",
+  "title": "The designer of Six Ages, King of Dragon Pass on the power of systemic stories",
+  "authors": [
+   "Game Developer"
+  ],
+  "year": null,
+  "url": "https://gamedeveloper.com/design/the-designer-of-i-six-ages-i-i-king-of-dragon-pass-i-on-the-power-of-systemic-stories",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "storylets"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An interview on telling stories through many systemic scenes rather than one branching tree.",
+  "verified": "search"
+ },
+ {
+  "id": "sixages-scenetags",
+  "title": "Scene Tags",
+  "authors": [
+   "David Dunham"
+  ],
+  "year": null,
+  "url": "https://blog.sixages.com/?p=81",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "studio-blog",
+  "areas": [
+   "storylets",
+   "tools"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A developer note on tagging scenes so a storylet-style game can pick suitable ones, written after King of Dragon Pass.",
+  "verified": "search"
+ },
+ {
+  "id": "if50-kodp",
+  "title": "1999: King of Dragon Pass",
+  "authors": [
+   "Aaron A. Reed"
+  ],
+  "year": 2021,
+  "url": "https://if50.substack.com/p/1999-king-of-dragon-pass",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "newsletter",
+  "areas": [
+   "storylets",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A short history and reading of King of Dragon Pass from the 50 Years of Text Games series.",
+  "verified": "search"
+ },
+ {
+  "id": "levine2014",
+  "title": "Narrative Legos: Building Replayable Narrative Out of Lots of Tiny Pieces (GDC 2014)",
+  "authors": [
+   "Ken Levine"
+  ],
+  "year": 2014,
+  "url": "https://gdcvault.com/play/1021234/Narrative",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "storylets",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Proposes building replayable story from small recombinable pieces driven by character passions.",
+  "verified": "search"
+ },
+ {
+  "id": "kasavin2021",
+  "title": "Breathing Life into Greek Myth: The Dialogue of Hades (GDC 2021)",
+  "authors": [
+   "Greg Kasavin",
+   "Darren Korb"
+  ],
+  "year": 2021,
+  "url": "https://gdconf.com/news/dive-dialogue-hades-gdc-2021",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "storylets",
+   "dialogue"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Supergiant on writing, recording and placing the 22,000-plus lines that let Hades react to each run.",
+  "verified": "search"
+ },
+ {
+  "id": "gdcpodcast-kasavin",
+  "title": "Roguelikes and narrative design with Hades creative director Greg Kasavin (GDC Podcast ep. 16)",
+  "authors": [
+   "GDC",
+   "Greg Kasavin"
+  ],
+  "year": null,
+  "url": "https://gdconf.com/news/roguelikes-and-narrative-design-hades-creative-director-greg-kasavin-gdc-podcast-ep-16",
+  "archived": "",
+  "kind": "podcast",
+  "subkind": "podcast-episode",
+  "areas": [
+   "storylets",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A conversation on writing story for a game the player repeats many times.",
+  "verified": "search"
+ },
+ {
+  "id": "austin2022wildermyth",
+  "title": "Wildermyth: Independent Games Summit session on procedural characters (GDC 2022)",
+  "authors": [
+   "Nate Austin"
+  ],
+  "year": 2022,
+  "url": "https://gdcvault.com/play/1027614/Independent-Games-Summit-Session-Getting",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "How Wildermyth gets players attached to procedurally generated heroes and avoids moments that break that bond.",
+  "verified": "search"
+ },
+ {
+  "id": "gmn-wildermyth",
+  "title": "Balancing Procedural and Intimate Storytelling in Wildermyth",
+  "authors": [
+   "AIAS Game Maker's Notebook",
+   "Nate Austin",
+   "Anne Austin",
+   "Douglas Austin"
+  ],
+  "year": 2025,
+  "url": "https://gamemakersnotebook.libsyn.com/balancing-procedural-and-intimate-storytelling-in-wildermyth",
+  "archived": "",
+  "kind": "podcast",
+  "subkind": "podcast-episode",
+  "areas": [
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "The Wildermyth team on making memorable characters inside a procedural story game.",
+  "verified": "search"
+ },
+ {
+  "id": "short-adams2019",
+  "title": "Procedural Storytelling in Game Design",
+  "authors": [
+   "Tanya X. Short (ed.)",
+   "Tarn Adams (ed.)"
+  ],
+  "year": 2019,
+  "url": "https://www.routledge.com/Procedural-Storytelling-in-Game-Design/Short-Adams/p/book/9781138595309",
+  "archived": "",
+  "kind": "book",
+  "subkind": "edited-collection",
+  "areas": [
+   "storylets",
+   "interactive-drama",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Essays by working designers on plot generators, procedural dialogue, emergent narrative and Dwarf Fortress.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "grinblat2017",
+  "title": "Subverting Historical Cause & Effect: Generation of Mythic Biographies in Caves of Qud",
+  "authors": [
+   "Jason Grinblat",
+   "C. Brian Bucklew"
+  ],
+  "year": 2017,
+  "url": "https://pcgworkshop.com/archive/grinblat2017subverting.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Shows how Caves of Qud picks a historical event first and then invents a cause for it from world state.",
+  "verified": "search"
+ },
+ {
+  "id": "grinblat2018gdc",
+  "title": "Procedurally generating history in Caves of Qud (GDC 2018 video)",
+  "authors": [
+   "Jason Grinblat"
+  ],
+  "year": 2018,
+  "url": "https://gamedeveloper.com/design/video-procedurally-generating-history-in-i-caves-of-qud-i-",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A talk version of the Caves of Qud history generator, for designers rather than researchers.",
+  "verified": "search"
+ },
+ {
+  "id": "alliot2017reigns",
+  "title": "The Casual (but Regal) Swipe: Creating Game Mechanics in 'Reigns' (GDC 2017)",
+  "authors": [
+   "François Alliot"
+  ],
+  "year": 2017,
+  "url": "https://gdcvault.com/play/1024278/The-Casual-(but-Regal)-Swipe",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "The co-creator of Reigns on building a story game from a deck of swipe cards.",
+  "verified": "search"
+ },
+ {
+  "id": "alliot-reigns-deepdive",
+  "title": "Game Design Deep Dive: Creating an adaptive narrative in Reigns",
+  "authors": [
+   "François Alliot"
+  ],
+  "year": null,
+  "url": "https://gamedeveloper.com/design/game-design-deep-dive-creating-an-adaptive-narrative-in-i-reigns-i-",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "Explains how Reigns removes cards that do not fit the kingdom's state and weights the rest, a plain storylet deck.",
+  "verified": "search"
+ },
+ {
+  "id": "aylett1999",
+  "title": "Narrative in Virtual Environments - Towards Emergent Narrative",
+  "authors": [
+   "Ruth Aylett"
+  ],
+  "year": 1999,
+  "url": "https://www.cs.cmu.edu/afs/cs/user/michaelm/www/nidocs/Aylett.html",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "storylets",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "landmark",
+  "about": "The short paper that proposed emergent narrative as a way out of the clash between scripted plot and user freedom.",
+  "verified": "search"
+ },
+ {
+  "id": "aylett2000",
+  "title": "Emergent Narrative, Social Immersion and \"Storification\"",
+  "authors": [
+   "Ruth Aylett"
+  ],
+  "year": 2000,
+  "url": "https://www.macs.hw.ac.uk/~ruth/Papers/narrative/NILE00.html",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "storylets",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Develops emergent narrative and the narrative paradox between user participation and coherent plot.",
+  "verified": "search"
+ },
+ {
+  "id": "louchart2003",
+  "title": "Solving the Narrative Paradox in VEs - Lessons from RPGs",
+  "authors": [
+   "Sandy Louchart",
+   "Ruth Aylett"
+  ],
+  "year": 2003,
+  "url": "https://narrativestudies.lib.unb.ca/bibcite/reference/21116",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "storylets",
+   "interactive-drama",
+   "tabletop"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Uses tabletop role-playing as a model for emergent story in virtual worlds.",
+  "verified": "search"
+ },
+ {
+  "id": "ryan2018curating",
+  "title": "Curating Simulated Storyworlds",
+  "authors": [
+   "James Ryan"
+  ],
+  "year": 2018,
+  "url": "https://escholarship.org/uc/item/1340j5h2",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "storylets",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A long, openly licensed thesis on emergent narrative that argues for curating stories out of a simulation.",
+  "verified": "search"
+ },
+ {
+  "id": "short2019ryanreview",
+  "title": "Curating Simulated Storyworlds (James Ryan) - Ch 1-3",
+  "authors": [
+   "Emily Short"
+  ],
+  "year": 2019,
+  "url": "https://emshort.blog/2019/05/21/curating-simulated-storyworlds-james-ryan/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "storylets"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A practitioner's reading of Ryan's thesis in parts, easier to start with than the thesis itself.",
+  "verified": "search"
+ },
+ {
+  "id": "ryan2015challenges",
+  "title": "Open Design Challenges for Interactive Emergent Narrative",
+  "authors": [
+   "James Owen Ryan",
+   "Michael Mateas",
+   "Noah Wardrip-Fruin"
+  ],
+  "year": 2015,
+  "url": "https://users.soe.ucsc.edu/~jor/publications/ryanOpenDesignChallengesForInteractiveEmergentNarrative.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "storylets",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Names four design problems for emergent story games, including story recognition and story support.",
+  "verified": "search"
+ },
+ {
+  "id": "kreminski2021ienhistory",
+  "title": "A Coauthorship-Centric History of Interactive Emergent Narrative",
+  "authors": [
+   "Max Kreminski",
+   "Michael Mateas"
+  ],
+  "year": 2021,
+  "url": "https://mkremins.github.io/publications/IENHistory_ICIDS2021.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "storylets",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Traces the history of emergent narrative, with the player treated as a coauthor.",
+  "verified": "search"
+ },
+ {
+  "id": "kreminski2019felt",
+  "title": "Felt: A Simple Story Sifter",
+  "authors": [
+   "Max Kreminski",
+   "Melanie Dickinson",
+   "Noah Wardrip-Fruin"
+  ],
+  "year": 2019,
+  "url": "https://mkremins.github.io/publications/Felt_SimpleStorySifter.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "storylets",
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Introduces a small query language for finding story patterns in a simulation's event log.",
+  "verified": "fetched"
+ },
+ {
+  "id": "kreminski2021winnow",
+  "title": "Winnow: A Domain-Specific Language for Incremental Story Sifting",
+  "authors": [
+   "Max Kreminski",
+   "Melanie Dickinson",
+   "Michael Mateas"
+  ],
+  "year": 2021,
+  "url": "https://mkremins.github.io/publications/Winnow_AIIDE2021.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "storylets",
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A language for spotting story patterns as they unfold, event by event.",
+  "verified": "fetched"
+ },
+ {
+  "id": "kreminski-authoringsifters",
+  "title": "Authoring for Story Sifters",
+  "authors": [
+   "Max Kreminski",
+   "Noah Wardrip-Fruin",
+   "Michael Mateas"
+  ],
+  "year": null,
+  "url": "https://mkremins.github.io/publications/AuthoringSifters_TAP.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "storylets"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Guidance on writing the patterns a story sifter looks for, from the book The Authoring Problem.",
+  "verified": "fetched"
+ },
+ {
+  "id": "kreminski2020wawlt",
+  "title": "Why Are We Like This?: The AI Architecture of a Co-Creative Storytelling Game",
+  "authors": [
+   "Max Kreminski",
+   "Melanie Dickinson",
+   "Michael Mateas",
+   "Noah Wardrip-Fruin"
+  ],
+  "year": 2020,
+  "url": "https://mkremins.github.io/publications/WAWLT_FDG2020.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "storylets",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Describes a game where players and a simulation write a story together, using story sifting to suggest directions.",
+  "verified": "fetched"
+ },
+ {
+  "id": "kreminski-narrativeinstruments",
+  "title": "Narrative Instruments: AI-Based Playable Media for Storytelling",
+  "authors": [
+   "Max Kreminski"
+  ],
+  "year": null,
+  "url": "https://escholarship.org/uc/item/4vj649w6",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "storylets",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "A thesis on games and tools that help players build stories with AI support, including storylets and story sifting.",
+  "verified": "fetched"
+ },
+ {
+  "id": "sun2025dramallama",
+  "title": "Drama Llama: An LLM-Powered Storylets Framework for Authorable Responsiveness in Interactive Narrative",
+  "authors": [
+   "Yuqian Sun",
+   "Phoebe J. Wang",
+   "John Joon Young Chung",
+   "Melissa Roemmele",
+   "Taewook Kim",
+   "Max Kreminski"
+  ],
+  "year": 2025,
+  "url": "https://arxiv.org/abs/2501.09099",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "preprint",
+  "areas": [
+   "storylets",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "Joins authored storylets with a large language model that judges when each storylet's plain-language trigger is met.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wang2025dramamancer",
+  "title": "Dramamancer: Interactive Narratives with LLM-Powered Storylets",
+  "authors": [
+   "Tiffany Wang",
+   "Yuqian Sun",
+   "Yi Wang",
+   "Melissa Roemmele",
+   "John Joon Young Chung",
+   "Max Kreminski"
+  ],
+  "year": 2025,
+  "url": "https://dl.acm.org/doi/10.1145/3746058.3758995",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "storylets",
+   "interactive-drama",
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "An authoring system where writers set storylets and a language model plays them out.",
+  "verified": "fetched"
+ },
+ {
+  "id": "booth2009l4d",
+  "title": "The AI Systems of Left 4 Dead",
+  "authors": [
+   "Michael Booth"
+  ],
+  "year": 2009,
+  "url": "https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "interactive-drama",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Slides on the AI Director, a commercial system that paces drama by changing what happens around the players.",
+  "verified": "search"
+ },
+ {
+  "id": "mateas2003facade",
+  "title": "Façade: An Experiment in Building a Fully-Realized Interactive Drama",
+  "authors": [
+   "Michael Mateas",
+   "Andrew Stern"
+  ],
+  "year": 2003,
+  "url": "https://faculty.cc.gatech.edu/~isbell/classes/reading/papers/MateasSternGDC03.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "The GDC paper that set out Façade's goals: a short, replayable drama driven by beats, believable agents and typed dialogue.",
+  "verified": "search"
+ },
+ {
+  "id": "mateas2005structuring",
+  "title": "Structuring Content in the Façade Interactive Drama Architecture",
+  "authors": [
+   "Michael Mateas",
+   "Andrew Stern"
+  ],
+  "year": 2005,
+  "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/18722",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "Explains how Façade's beats, drama manager and authoring languages fit together, and what the authors learned.",
+  "verified": "search"
+ },
+ {
+  "id": "mateas2003tidse",
+  "title": "Integrating Plot, Character and Natural Language Processing in the Interactive Drama Façade",
+  "authors": [
+   "Michael Mateas",
+   "Andrew Stern"
+  ],
+  "year": 2003,
+  "url": "https://users.soe.ucsc.edu/~michaelm/tenurereview/publications/mateas-tidse2003.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama",
+   "dialogue"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Shows how Façade links the drama manager, character behaviour and language understanding.",
+  "verified": "search"
+ },
+ {
+  "id": "mateas2002thesis",
+  "title": "Interactive Drama, Art and Artificial Intelligence",
+  "authors": [
+   "Michael Mateas"
+  ],
+  "year": 2002,
+  "url": "https://www.csd.cmu.edu/sites/default/files/phd-thesis/CMU-CS-02-206.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "interactive-drama",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Mateas's thesis presenting Façade and a neo-Aristotelian theory of interactive drama.",
+  "verified": "search"
+ },
+ {
+  "id": "wiki-facade",
+  "title": "Façade (video game)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Fa%C3%A7ade_(video_game)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "Overview of Façade (2005), the free one-act interactive drama by Mateas and Stern.",
+  "verified": "search"
+ },
+ {
+  "id": "mateas2007writingfacade",
+  "title": "Writing Façade: A Case Study in Procedural Authorship",
+  "authors": [
+   "Michael Mateas",
+   "Andrew Stern"
+  ],
+  "year": 2007,
+  "url": "https://electronicbookreview.com/publications/writing-facade-a-case-study-in-procedural-authorship/",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "interactive-drama",
+   "tools"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "The authors describe what it was like to write content for Façade's beats and characters.",
+  "verified": "search"
+ },
+ {
+  "id": "mateas2001poetics",
+  "title": "A Preliminary Poetics for Interactive Drama and Games",
+  "authors": [
+   "Michael Mateas"
+  ],
+  "year": 2001,
+  "url": "https://electronicbookreview.com/essay/a-preliminary-poetics/",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "interactive-drama",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "Joins Murray's aesthetic categories with Aristotle's structure to explain when players feel agency.",
+  "verified": "search"
+ },
+ {
+  "id": "weyhrauch1997",
+  "title": "Guiding Interactive Drama",
+  "authors": [
+   "Peter Weyhrauch"
+  ],
+  "year": 1997,
+  "url": "https://www.csd.cmu.edu/academics/doctoral/degrees-conferred/peter-weyhrauch",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "The Oz Project thesis that built Moe, an early search-based drama manager that steers a player's experience.",
+  "verified": "search"
+ },
+ {
+  "id": "riedl2013",
+  "title": "Interactive Narrative: An Intelligent Systems Approach",
+  "authors": [
+   "Mark O. Riedl",
+   "Vadim Bulitko"
+  ],
+  "year": 2013,
+  "url": "https://ojs.aaai.org/index.php/aimagazine/article/view/2449",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "A survey of two decades of interactive narrative research, centred on experience management and drama managers.",
+  "verified": "search"
+ },
+ {
+  "id": "riedl2010",
+  "title": "Narrative Planning: Balancing Plot and Character",
+  "authors": [
+   "Mark O. Riedl",
+   "R. Michael Young"
+  ],
+  "year": 2010,
+  "url": "https://jair.org/index.php/jair/article/view/10669",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "Introduces IPOCL, a planner that keeps generated plots coherent and characters' actions believable.",
+  "verified": "search"
+ },
+ {
+  "id": "roberts2008",
+  "title": "A Survey and Qualitative Analysis of Recent Advances in Drama Management",
+  "authors": [
+   "David L. Roberts",
+   "Charles L. Isbell"
+  ],
+  "year": 2008,
+  "url": "https://www.cs.uky.edu/~sgware/reading/papers/roberts2008survey.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Surveys drama managers and gives criteria, such as speed and ease of authoring, for comparing them.",
+  "verified": "search"
+ },
+ {
+  "id": "thue2007passage",
+  "title": "Interactive Storytelling: A Player Modelling Approach",
+  "authors": [
+   "David Thue",
+   "Vadim Bulitko",
+   "Marcia Spetch",
+   "Eric Wasylishen"
+  ],
+  "year": 2007,
+  "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/18780",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "PaSSAGE learns a player's play style and picks story events to suit it.",
+  "verified": "search"
+ },
+ {
+  "id": "cavazza2002",
+  "title": "Character-Based Interactive Storytelling",
+  "authors": [
+   "Marc Cavazza",
+   "Fred Charles",
+   "Steven J. Mead"
+  ],
+  "year": 2002,
+  "url": "https://www.cs.uky.edu/~sgware/reading/papers/cavazza2002character.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Story emerges from characters who plan their roles in real time, with the user able to step in.",
+  "verified": "search"
+ },
+ {
+  "id": "szilas2008idtension",
+  "title": "IDtension - Highly Interactive Drama",
+  "authors": [
+   "Nicolas Szilas"
+  ],
+  "year": 2008,
+  "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/18704",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Demonstrates IDtension, a narrative engine built on narratological models of goals, obstacles and the user.",
+  "verified": "search"
+ },
+ {
+  "id": "mccoy2013promweek",
+  "title": "Prom Week: Designing past the Game/Story Dilemma",
+  "authors": [
+   "Joshua McCoy",
+   "Mike Treanor",
+   "Ben Samuel",
+   "Aaron A. Reed",
+   "Michael Mateas",
+   "Noah Wardrip-Fruin"
+  ],
+  "year": 2013,
+  "url": "https://researchr.org/publication/McCoyTSRMW13-0",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama",
+   "storylets"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Describes Prom Week's social physics and how it grew from a paper prototype.",
+  "verified": "search"
+ },
+ {
+  "id": "mccoy2011cif",
+  "title": "Comme il Faut: A System for Authoring Playable Social Models",
+  "authors": [
+   "Joshua McCoy",
+   "Mike Treanor",
+   "Ben Samuel",
+   "Noah Wardrip-Fruin",
+   "Michael Mateas"
+  ],
+  "year": 2011,
+  "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/12454",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama",
+   "storylets",
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "The social AI behind Prom Week, which lets authors write reusable social norms and exchanges.",
+  "verified": "search"
+ },
+ {
+  "id": "promweek-site",
+  "title": "Prom Week (project site)",
+  "authors": [
+   "Expressive Intelligence Studio, UC Santa Cruz"
+  ],
+  "year": 2012,
+  "url": "https://promweek.soe.ucsc.edu/",
+  "archived": "",
+  "kind": "work",
+  "subkind": "game",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Home of Prom Week, a social simulation game where players shape a week of high-school relationships.",
+  "verified": "search"
+ },
+ {
+  "id": "stern2008combinatorial",
+  "title": "Embracing the Combinatorial Explosion: A Brief Prescription for Interactive Story R&D",
+  "authors": [
+   "Andrew Stern"
+  ],
+  "year": 2008,
+  "url": "https://doi.org/10.1007/978-3-540-89454-4_1",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama",
+   "structure-patterns"
+  ],
+  "perspective": "practitioner",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Façade's co-author argues that interactive story must accept, not avoid, the growth of possible states.",
+  "verified": "search"
+ },
+ {
+  "id": "nelson2005anchorhead",
+  "title": "Search-Based Drama Management in the Interactive Fiction Anchorhead",
+  "authors": [
+   "Mark J. Nelson",
+   "Michael Mateas"
+  ],
+  "year": 2005,
+  "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/18723",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama",
+   "parser-if"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Tests search-based drama management on a parser IF story and finds it does not scale well.",
+  "verified": "search"
+ },
+ {
+  "id": "magerko2005ida",
+  "title": "Story Representation and Interactive Drama",
+  "authors": [
+   "Brian Magerko"
+  ],
+  "year": 2005,
+  "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/18721",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Presents IDA, where a director agent predicts player actions and nudges them to keep the plot on course.",
+  "verified": "search"
+ },
+ {
+  "id": "young2001mimesis",
+  "title": "An Overview of the Mimesis Architecture: Integrating Intelligent Narrative Control into an Existing Gaming Environment",
+  "authors": [
+   "R. Michael Young"
+  ],
+  "year": 2001,
+  "url": "https://www.cs.uky.edu/~sgware/reading/papers/young2001overview.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Describes Mimesis, which links a plan-based story controller to a commercial game engine.",
+  "verified": "search"
+ },
+ {
+  "id": "ware2021sabre",
+  "title": "Sabre: A Narrative Planner Supporting Intention and Deep Theory of Mind",
+  "authors": [
+   "Stephen G. Ware",
+   "Cory Siler"
+  ],
+  "year": 2021,
+  "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/18896",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A narrative planner where every character's action must be explained by that character's goals and beliefs.",
+  "verified": "search"
+ },
+ {
+  "id": "sabre-tool",
+  "title": "The Sabre Narrative Planner",
+  "authors": [
+   "Stephen G. Ware"
+  ],
+  "year": null,
+  "url": "https://www.cs.uky.edu/~sgware/projects/sabre",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "interactive-drama",
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "Project page for the Sabre planner.",
+  "verified": "search"
+ },
+ {
+  "id": "laurel2013",
+  "title": "Computers as Theatre (2nd edition)",
+  "authors": [
+   "Brenda Laurel"
+  ],
+  "year": 2013,
+  "url": "https://www.oreilly.com/library/view/computers-as-theatre/9780133390889/",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "interactive-drama",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "The 1991 book, revised in 2013, that applied Aristotle's poetics to interaction and framed the user as an actor.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "wardripfruin2009",
+  "title": "Expressive Processing: Digital Fictions, Computer Games, and Software Studies",
+  "authors": [
+   "Noah Wardrip-Fruin"
+  ],
+  "year": 2009,
+  "url": "https://mitpressbookstore.mit.edu/book/9780262517539",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "interactive-drama",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "Reads the processes behind story systems such as Eliza, Tale-Spin and Façade.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "meehan1977",
+  "title": "TALE-SPIN, An Interactive Program that Writes Stories",
+  "authors": [
+   "James R. Meehan"
+  ],
+  "year": 1977,
+  "url": "https://ijcai.org/proceedings/1977/17",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "landmark",
+  "about": "An early story generator that made fables by simulating characters with goals.",
+  "verified": "search"
+ },
+ {
+  "id": "gta-talespin",
+  "title": "The Story of Meehan's Tale-Spin",
+  "authors": [
+   "Grand Text Auto"
+  ],
+  "year": 2006,
+  "url": "https://grandtextauto.soe.ucsc.edu/2006/09/13/the-story-of-meehans-tale-spin/",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "interactive-drama",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "useful",
+  "about": "A readable account of how Tale-Spin worked and what survives of it.",
+  "verified": "search"
+ },
+ {
+  "id": "perezyperez2001mexica",
+  "title": "MEXICA: A Computer Model of a Cognitive Account of Creative Writing",
+  "authors": [
+   "Rafael Pérez y Pérez",
+   "Mike Sharples"
+  ],
+  "year": 2001,
+  "url": "https://www.cs.uky.edu/~sgware/reading/papers/perezyperez2001mexica.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "latin-america",
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "A Mexican-built story generator that alternates engagement and reflection, as a writer does.",
+  "verified": "search"
+ },
+ {
+  "id": "karlsson2006logtell",
+  "title": "Improving the Scene: Extending LOGTELL to Support a Plan-recognition / Plan-generation Paradigm",
+  "authors": [
+   "Börje Karlsson",
+   "Cesar T. Pozzer",
+   "Angelo E. M. Ciarlini",
+   "Antonio L. Furtado",
+   "Bruno Feijó"
+  ],
+  "year": 2006,
+  "url": "https://www.cin.ufpe.br/~sbgames/proceedings/files/Improving%20the%20Scene.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "latin-america"
+  ],
+  "prominence": "useful",
+  "about": "From PUC-Rio's Logtell project, which generates plots from a logical genre model and stages them in 3D.",
+  "verified": "search"
+ },
+ {
+  "id": "barbosa2014detective",
+  "title": "Generation and Dramatization of Detective Stories",
+  "authors": [
+   "Simone D. J. Barbosa",
+   "Edirlei Soares de Lima",
+   "Antonio L. Furtado",
+   "Bruno Feijó"
+  ],
+  "year": 2014,
+  "url": "https://doi.org/10.5753/jis.2014.648",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "latin-america"
+  ],
+  "prominence": "useful",
+  "about": "A Brazilian system that generates and stages interactive detective plots.",
+  "verified": "search"
+ },
+ {
+  "id": "gervas2009",
+  "title": "Computational Approaches to Storytelling and Creativity",
+  "authors": [
+   "Pablo Gervás"
+  ],
+  "year": 2009,
+  "url": "https://ojs.aaai.org/index.php/aimagazine/article/view/2250",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "A history of story generation systems, judged against models of creativity.",
+  "verified": "search"
+ },
+ {
+  "id": "kybartas2017",
+  "title": "A Survey on Story Generation Techniques for Authoring Computational Narratives",
+  "authors": [
+   "Ben Kybartas",
+   "Rafael Bidarra"
+  ],
+  "year": 2017,
+  "url": "https://research.tudelft.nl/en/publications/a-survey-on-story-generation-techniques-for-authoring-computation",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "interactive-drama",
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Sorts story generation research by how much the author does and how much the system does.",
+  "verified": "search"
+ },
+ {
+  "id": "yannakakis2018",
+  "title": "Artificial Intelligence and Games",
+  "authors": [
+   "Georgios N. Yannakakis",
+   "Julian Togelius"
+  ],
+  "year": 2018,
+  "url": "https://link.springer.com/book/10.1007/978-3-319-63519-4",
+  "archived": "",
+  "kind": "book",
+  "subkind": "textbook",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A textbook on AI in games, including procedural content and narrative generation.",
+  "verified": "publisher-page"
+ },
+ {
+  "id": "park2023generativeagents",
+  "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+  "authors": [
+   "Joon Sung Park",
+   "Joseph C. O'Brien",
+   "Carrie J. Cai",
+   "Meredith Ringel Morris",
+   "Percy Liang",
+   "Michael S. Bernstein"
+  ],
+  "year": 2023,
+  "url": "https://arxiv.org/abs/2304.03442",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama",
+   "storylets"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "north-america"
+  ],
+  "prominence": "key",
+  "about": "Language-model agents with memory and reflection live in a small town, a new basis for emergent stories.",
+  "verified": "search"
+ },
+ {
+  "id": "sun2023-1001nights",
+  "title": "Language as Reality: A Co-Creative Storytelling Game Experience in 1001 Nights Using Generative AI",
+  "authors": [
+   "Yuqian Sun",
+   "Zhouyi Li",
+   "Ke Fang",
+   "Chang Hee Lee",
+   "Ali Asadipour"
+  ],
+  "year": 2023,
+  "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/27539",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama",
+   "traditions"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia",
+   "europe"
+  ],
+  "prominence": "useful",
+  "about": "A game where the player steers a language-model king through stories, and words in the story become items in battle.",
+  "verified": "search"
+ },
+ {
+  "id": "ogata2016",
+  "title": "Computational and Cognitive Approaches to Narratology from the Perspective of Narrative Generation",
+  "authors": [
+   "Takashi Ogata"
+  ],
+  "year": 2016,
+  "url": "https://cir.nii.ac.jp/crid/1361699995783993728",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "book-chapter",
+  "areas": [
+   "interactive-drama",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Japanese researcher's survey of story generation and his Integrated Narrative Generation System.",
+  "verified": "search"
+ },
+ {
+  "id": "ardin-icids",
+  "title": "ARDIN and the International Conference on Interactive Digital Storytelling (ICIDS)",
+  "authors": [
+   "Association for Research in Digital Interactive Narratives"
+  ],
+  "year": 2008,
+  "url": "https://ardin.online/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "organization",
+  "areas": [
+   "interactive-drama",
+   "structure-patterns",
+   "narrative-theory"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The main research association and yearly conference for interactive digital narrative, joining technical and humanities work.",
+  "verified": "search"
+ },
+ {
+  "id": "wiki-interactive-storytelling",
+  "title": "Interactive storytelling",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Interactive_storytelling",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "interactive-drama"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A general overview of the term, drama managers and systems such as Façade.",
+  "verified": "search"
+ },
+ {
+  "id": "wiki-aidungeon",
+  "title": "AI Dungeon",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/AI_Dungeon",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "interactive-drama",
+   "parser-if"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "History of AI Dungeon (2019), a widely played text adventure written live by a language model.",
+  "verified": "search"
+ },
+ {
+  "id": "spierling2009",
+  "title": "Authoring Issues beyond Tools",
+  "authors": [
+   "Ulrike Spierling",
+   "Nicolas Szilas"
+  ],
+  "year": 2009,
+  "url": "https://doi.org/10.1007/978-3-642-10643-9_9",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "interactive-drama",
+   "tools"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "europe"
+  ],
+  "prominence": "key",
+  "about": "Argues that the authoring bottleneck in interactive drama is about how authors work, not only about tools.",
+  "verified": "search"
+ }
+]

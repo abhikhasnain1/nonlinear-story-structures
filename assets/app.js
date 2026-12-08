@@ -184,7 +184,8 @@
     const seen = new Set();
     const list = a => a && a.length ? `<ul>${a.map(x => `<li>${linkTerms(x, seen)}</li>`).join("")}</ul>` : "<p>—</p>";
     const named = (p.namedBy || []).map(n => {
-      const s = S.db.sources.find(x => x.id === n.source);
+      const rs = Array.isArray((S.reading || {}).sources) ? S.reading.sources.find(x => x.id === n.source) : null;
+      const s = rs ? { author: (rs.authors || []).join(", "), title: rs.title, year: rs.year, url: rs.url } : S.db.sources.find(x => x.id === n.source);
       if (!s) return `<li><b>${esc(n.term)}</b></li>`;
       return `<li><b>${esc(n.term)}</b> — ${esc(s.author)}${s.year ? ", " + esc(s.year) : ""}, ${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)}</li>`;
     }).join("");
@@ -560,24 +561,198 @@
   }
 
   /* ---------- Reading list ---------- */
+  /* ---------- Reading list: a map of the field ----------
+     Rows are areas of the field, the horizontal axis is the year, each dot is a source (colour = kind, size =
+     prominence). Every filter changes both the map and the list. */
+  const KIND_COLOR = { book: "var(--k-book)", paper: "var(--k-paper)", talk: "var(--k-talk)", podcast: "var(--k-podcast)", essay: "var(--k-essay)", article: "var(--k-article)", docs: "var(--k-docs)", wiki: "var(--k-wiki)", archive: "var(--k-archive)", community: "var(--k-community)", tool: "var(--k-tool)", work: "var(--k-work)" };
+  const REGION_NAMES = { global: "Global", "north-america": "North America", europe: "Europe", "east-asia": "East Asia", "south-asia": "South Asia", "southeast-asia": "Southeast Asia", "middle-east-north-africa": "Middle East and North Africa", "sub-saharan-africa": "Sub-Saharan Africa", "latin-america": "Latin America", oceania: "Oceania" };
+  const readState = { off: new Set(), areas: new Set(), access: "", level: "", prominence: "", language: "", region: "", q: "", selected: "" };
   function viewReading() {
-    const ex = (S.reading && S.reading.sources) || {};
-    const all = [...S.db.sources.map(s => Object.assign({}, s, ex[s.id] || {}, { url: (ex[s.id] && ex[s.id].url) || s.url })), ...((S.reading && S.reading.newSources) || [])];
+    const R = (S.reading && S.reading.sources) || [];
+    const T = S.readingTax;
+    if (!T || !Array.isArray(R)) { $("#view").innerHTML = `<p class="empty">${t("This page is being written.")}</p>`; return; }
+    try { const saved = JSON.parse(store.get("reading-off") || "[]"); saved.forEach(k => readState.off.add(k)); } catch (e) { /* ignore */ }
+    const name = (list, id) => (list.find(x => x.id === id) || { name: id }).name;
+    const kindOf = id => T.kinds.find(k => k.id === id) || { name: id, subkinds: [] };
     const used = id => S.db.patterns.filter(p => (p.namedBy || []).some(n => n.source === id)).length;
-    const accessText = a => ({ free: t("Free to read"), paywalled: t("Paywalled"), login: t("Needs login"), "print-only": t("Book or print"), broken: t("Link broken") }[a] || a || t("Not checked"));
-    let f = { access: "", level: "" };
+    const langs = [...new Set(R.map(r => r.language).filter(Boolean))].sort();
+    const langName = c => { try { return new Intl.DisplayNames([S.lang === "zh-Hans" ? "zh" : S.lang], { type: "language" }).of(c); } catch (e) { return c; } };
+    const opts = (list, label) => `<option value="">${esc(label)}</option>` + list.map(x => `<option value="${esc(x.id || x)}">${esc(x.name || x)}</option>`).join("");
     $("#view").innerHTML = `
-      <div class="page-head"><h1>${t("Reading list")}</h1><p>${t("Every source this guide draws on, marked by whether you can read it for free.")}</p>
-      <div class="row"><select id="ra"><option value="">${t("Any access")}</option><option value="free">${t("Free to read")}</option><option value="paywalled">${t("Paywalled")}</option><option value="print-only">${t("Book or print")}</option></select>
-      <select id="rl"><option value="">${t("Any level")}</option><option value="beginner">${t("Beginner")}</option><option value="intermediate">${t("Intermediate")}</option><option value="academic">${t("Academic")}</option></select></div></div>
-      <div id="rlist" class="gloss"></div>`;
-    const draw = () => {
-      const rows = all.filter(s => (!f.access || s.access === f.access) && (!f.level || s.level === f.level)).sort((a, b) => (a.access === "free" ? 0 : 1) - (b.access === "free" ? 0 : 1) || String(a.author).localeCompare(String(b.author)));
-      $("#rlist").innerHTML = rows.map(s => `<article><div><h3 style="font-size:20px">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)}</h3><p class="muted">${esc(s.author)}${s.year ? ", " + esc(s.year) : ""}</p></div><div class="body">${s.about ? `<p>${esc(s.about)}</p>` : ""}<div class="row">${badge(s.access || "", accessText(s.access))}${s.level ? `<span class="label">${esc(t(s.level))}</span>` : ""}${s.kind ? `<span class="label">${esc(t(s.kind))}</span>` : ""}${used(s.id) ? `<span class="label">${t("cited by {n} patterns", { n: used(s.id) })}</span>` : ""}${s.archived ? `<a href="${esc(s.archived)}" target="_blank" rel="noopener">${t("Archived copy")}</a>` : ""}</div></div></article>`).join("");
-    };
-    $("#ra").onchange = e => { f.access = e.target.value; draw(); };
-    $("#rl").onchange = e => { f.level = e.target.value; draw(); };
-    draw();
+      <div class="page-head"><h1>${t("Reading list")}</h1>
+        <p>${t("A map of the field: books, papers, talks, essays, documentation, archives and communities about nonlinear interactive storytelling. Each dot is a source, placed by area and year; its colour shows the kind of source, and bigger dots with a dark ring are landmarks of the field. Point at a dot to see what it is; click it to read more, or click an area to list its sources.")}</p>
+        <div class="stats" id="rstats"></div></div>
+      <section class="block" style="border:0">
+        <div class="row"><input type="search" id="rq" placeholder="${esc(t("Search titles, authors, topics"))}" aria-label="${esc(t("Search the reading list"))}">
+          <select id="racc">${opts(T.access, t("Any access"))}</select>
+          <select id="rlev">${opts(T.levels, t("Any level"))}</select>
+          <select id="rpro">${opts(T.prominence, t("Any prominence"))}</select>
+          <select id="rlang">${opts(langs.map(c => ({ id: c, name: langName(c) })), t("Any language"))}</select>
+          <select id="rreg">${opts(T.regions.map(g => ({ id: g, name: t(REGION_NAMES[g] || g) })), t("Any region"))}</select></div>
+        <div class="kind-legend" id="rkinds" role="group" aria-label="${esc(t("Kinds of source"))}"></div>
+        <details class="kind-detail"><summary>${t("Choose exactly which kinds to show")}</summary><div id="rsubkinds" class="subkinds"></div></details>
+        <div class="row presets"><span class="muted">${t("Quick choices:")}</span>
+          <button class="chip" data-preset="no-wiki">${t("Hide wikis")}</button><button class="chip" data-preset="no-video">${t("Hide videos and podcasts")}</button>
+          <button class="chip" data-preset="no-blog">${t("Hide blog posts")}</button><button class="chip" data-preset="scholarly">${t("Only books and papers")}</button>
+          <button class="chip" data-preset="all">${t("Show everything")}</button></div>
+      </section>
+      <div class="fieldmap-wrap" id="fmwrap"><div id="fieldmap"></div><div class="fm-tip" id="fmtip" hidden></div></div>
+      <div id="rdetail"></div>
+      <section class="block"><h2 id="rlisth"></h2><div id="rlist" class="gloss"></div></section>`;
+    const subKey = (k, s) => k + "/" + s;
+    function shown(r) {
+      if (readState.off.has(r.kind) || readState.off.has(subKey(r.kind, r.subkind))) return false;
+      if (readState.areas.size && !r.areas.some(a => readState.areas.has(a))) return false;
+      if (readState.access && r.access !== readState.access) return false;
+      if (readState.level && r.level !== readState.level) return false;
+      if (readState.prominence && r.prominence !== readState.prominence) return false;
+      if (readState.language && r.language !== readState.language) return false;
+      if (readState.region && !(r.regions || []).includes(readState.region)) return false;
+      if (readState.q) {
+        const hay = [r.title, ...(r.authors || []), r.about, ...r.areas.map(a => name(T.areas, a))].join(" ").toLowerCase();
+        if (!readState.q.split(/\s+/).every(w => hay.includes(w))) return false;
+      }
+      return true;
+    }
+    function drawKinds() {
+      const count = k => R.filter(r => r.kind === k).length;
+      $("#rkinds").innerHTML = T.kinds.filter(k => count(k.id)).map(k => `<button class="kind-chip" data-kind="${esc(k.id)}" aria-pressed="${!readState.off.has(k.id)}"><span class="dot" style="background:${KIND_COLOR[k.id]}"></span>${esc(t(k.name))}<span class="n">${count(k.id)}</span></button>`).join("");
+      $("#rsubkinds").innerHTML = T.kinds.filter(k => count(k.id)).map(k => `<fieldset><legend>${esc(t(k.name))}</legend>${k.subkinds.filter(sk => R.some(r => r.kind === k.id && r.subkind === sk.id)).map(sk => `<label><input type="checkbox" data-sub="${esc(subKey(k.id, sk.id))}" ${readState.off.has(k.id) || readState.off.has(subKey(k.id, sk.id)) ? "" : "checked"}> ${esc(t(sk.name))} <span class="muted">${R.filter(r => r.kind === k.id && r.subkind === sk.id).length}</span></label>`).join("")}</fieldset>`).join("");
+    }
+    function drawMap(rows) {
+      const host = $("#fieldmap");
+      const width = Math.max(900, host.clientWidth || 900);
+      const left = 250, right = 16, top = 40, laneH = 11, pad = 9, maxLanes = 5;
+      const years = rows.map(r => r.year).filter(Boolean);
+      const y0 = 1980, y1 = Math.max(new Date().getFullYear(), ...years);
+      const early = rows.some(r => r.year && r.year < y0);
+      const earlyW = early ? 64 : 0, undW = 170, gap = 14;
+      const plotX0 = left + earlyW + (early ? gap : 0), plotX1 = width - right - undW - gap;
+      const zones = {
+        early: [left + 6, left + earlyW - 6],
+        plot: [plotX0, plotX1],
+        und: [width - right - undW + 6, width - right - 6]
+      };
+      const xOfYear = yr => plotX0 + ((yr - y0) / Math.max(1, y1 - y0)) * (plotX1 - plotX0);
+      const rad = r => ({ landmark: 5.6, key: 3.9, useful: 2.8 }[r.prominence] || 2.8);
+      const order = { landmark: 0, key: 1, useful: 2 };
+      let y = top;
+      const bands = [], dots = [];
+      T.areas.forEach((a, ai) => {
+        // landmarks first so they get the best spots
+        const inRow = rows.filter(r => r.areas[0] === a.id).sort((p, q) => order[p.prominence] - order[q.prominence] || (p.year || 9999) - (q.year || 9999));
+        const placed = [];
+        let lanesUsed = 1;
+        inRow.forEach(r => {
+          const rr = rad(r);
+          const zone = !r.year ? zones.und : r.year < y0 ? zones.early : zones.plot;
+          const want = !r.year ? zone[0] + rr : r.year < y0 ? (zone[0] + zone[1]) / 2 : xOfYear(r.year);
+          let spot = null;
+          for (let k = 0; k < 400 && !spot; k++) {
+            const step = 2 * rr + 1.2, off = !r.year ? k * step : (k % 2 ? 1 : -1) * Math.ceil(k / 2) * step;
+            const x = Math.min(zone[1] - rr, Math.max(zone[0] + rr, want + off));
+            for (let lane = 0; lane < maxLanes; lane++) {
+              const ly = lane * laneH;
+              if (placed.every(p => Math.hypot(p.x - x, p.ly - ly) >= p.rr + rr + 1.2)) { spot = { x, ly, lane }; break; }
+            }
+          }
+          if (!spot) spot = { x: want, ly: 0, lane: 0 };
+          lanesUsed = Math.max(lanesUsed, spot.lane + 1);
+          const d = { r, x: spot.x, ly: spot.ly, rr, ai };
+          placed.push(d); dots.push(d);
+        });
+        const h = Math.max(30, pad * 2 + lanesUsed * laneH);
+        bands.push({ a, y, h, n: inRow.length });
+        dots.filter(d => d.ai === ai).forEach(d => { d.y = y + pad + laneH / 2 + d.ly; });
+        y += h;
+      });
+      const H = y + 8;
+      const ticks = [];
+      for (let yr = Math.ceil(y0 / 5) * 5; yr <= y1; yr += 5) ticks.push(yr);
+      const sel = readState.selected;
+      const axisText = (x, txt, anchor = "middle") => `<text x="${x}" y="${top - 16}" font-size="11" text-anchor="${anchor}" fill="var(--muted)" font-family="var(--mono)">${esc(txt)}</text>`;
+      host.innerHTML = `<svg class="fieldmap" viewBox="0 0 ${width} ${H}" width="${width}" height="${H}" role="img" aria-label="${esc(t("Map of the field: sources by area and year"))}">
+        ${bands.map((b, i) => `<rect x="0" y="${b.y}" width="${width}" height="${b.h}" fill="${i % 2 ? "var(--bg)" : "var(--paper)"}"/>
+          <text class="fm-area${readState.areas.has(b.a.id) ? " on" : ""}" data-area="${esc(b.a.id)}" x="12" y="${b.y + b.h / 2 + 5}" font-size="13" fill="var(--ink)">${esc(t(b.a.name))} <tspan fill="var(--muted)" font-weight="400">${b.n}</tspan></text>`).join("")}
+        ${ticks.map(yr => `<line x1="${xOfYear(yr)}" x2="${xOfYear(yr)}" y1="${top - 8}" y2="${H - 8}" stroke="var(--line)" stroke-width="1"/>${axisText(xOfYear(yr), yr)}`).join("")}
+        ${early ? `${axisText(left + earlyW / 2, t("earlier"))}<line x1="${left + earlyW + gap / 2}" x2="${left + earlyW + gap / 2}" y1="${top - 8}" y2="${H - 8}" stroke="var(--line-strong)" stroke-dasharray="3 3"/>` : ""}
+        <line x1="${zones.und[0] - gap / 2 - 6}" x2="${zones.und[0] - gap / 2 - 6}" y1="${top - 8}" y2="${H - 8}" stroke="var(--line-strong)" stroke-dasharray="3 3"/>
+        ${axisText((zones.und[0] + zones.und[1]) / 2, t("ongoing or undated"))}
+        ${dots.map(d => `<circle class="fm-dot${d.r.id === sel ? " sel" : ""}" data-id="${esc(d.r.id)}" cx="${d.x.toFixed(1)}" cy="${d.y.toFixed(1)}" r="${d.rr}" fill="${KIND_COLOR[d.r.kind] || "var(--fg)"}" ${d.r.prominence === "landmark" ? 'stroke="var(--ink)" stroke-width="1.2"' : 'stroke="var(--bg)" stroke-width=".6"'} tabindex="0" role="button" aria-label="${esc(d.r.title)}"/>`).join("")}
+      </svg>`;
+    }
+    function itemHtml(r) {
+      const k = kindOf(r.kind), sk = (k.subkinds || []).find(s => s.id === r.subkind);
+      const n = used(r.id);
+      return `<article id="src-${esc(r.id)}"><div><h3 style="font-size:20px"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></h3><p class="muted">${esc((r.authors || []).join(", "))}${r.year ? ", " + esc(r.year) : ""}</p></div>
+        <div class="body">${r.about ? `<p>${esc(r.about)}</p>` : ""}
+        <div class="row"><span class="badge" style="color:${KIND_COLOR[r.kind]}">${esc(t(sk ? sk.name : k.name))}</span>${badge(r.access || "", t(name(T.access, r.access)))}${badge("cost-" + ({ landmark: "very-high", key: "medium", useful: "low" }[r.prominence]), t(name(T.prominence, r.prominence)))}<span class="label">${esc(t(name(T.levels, r.level)))}</span>${r.language && r.language !== "en" ? `<span class="label">${esc(langName(r.language))}</span>` : ""}${n ? `<span class="label">${t("cited by {n} patterns", { n })}</span>` : ""}${r.archived ? `<a href="${esc(r.archived)}" target="_blank" rel="noopener">${t("Archived copy")}</a>` : ""}</div>
+        <div class="pills">${r.areas.map(a => `<button class="pill" data-area="${esc(a)}">${esc(t(name(T.areas, a)))}</button>`).join("")}</div></div></article>`;
+    }
+    function draw() {
+      const rows = R.filter(shown);
+      $("#rstats").innerHTML = `<span><b>${rows.length}</b> ${t("of {n} sources shown", { n: R.length })}</span><span><b>${rows.filter(r => r.prominence === "landmark").length}</b> ${t("landmarks")}</span><span><b>${rows.filter(r => r.access === "free").length}</b> ${t("free to read")}</span><span><b>${new Set(rows.map(r => r.language)).size}</b> ${t("languages")}</span>`;
+      drawMap(rows);
+      $("#rlisth").textContent = readState.areas.size ? [...readState.areas].map(a => t(name(T.areas, a))).join(", ") : t("All sources");
+      const LIMIT = 150;
+      $("#rlist").innerHTML = rows.slice(0, LIMIT).map(itemHtml).join("") + (rows.length > LIMIT ? `<p class="muted" style="padding:16px 0">${t("Showing the first {n}. Narrow the filters or click a dot to see the rest.", { n: LIMIT })}</p>` : "");
+      if (readState.selected) showDetail(readState.selected, false);
+    }
+    function showDetail(id, scroll = true) {
+      const r = R.find(x => x.id === id); if (!r) return;
+      readState.selected = id;
+      $("#rdetail").innerHTML = `<section class="block fm-detail"><div class="gloss">${itemHtml(r)}</div></section>`;
+      $$(".fm-dot").forEach(d => d.classList.toggle("sel", d.dataset.id === id));
+      if (scroll) $("#rdetail").scrollIntoView({ block: "nearest" });
+    }
+    const tip = $("#fmtip");
+    $("#fieldmap").addEventListener("mousemove", e => {
+      const d = e.target.closest(".fm-dot");
+      if (!d) { tip.hidden = true; return; }
+      const r = R.find(x => x.id === d.dataset.id);
+      tip.innerHTML = `<b>${esc(r.title)}</b><span>${esc((r.authors || []).join(", "))}${r.year ? " · " + r.year : ""}</span><span class="muted">${esc(t(kindOf(r.kind).name))} · ${esc(t(name(T.prominence, r.prominence)))}</span>`;
+      const box = $("#fmwrap").getBoundingClientRect();
+      tip.hidden = false;
+      tip.style.left = Math.min(e.clientX - box.left + 14, box.width - 300) + "px";
+      tip.style.top = (e.clientY - box.top + 14) + "px";
+    });
+    $("#fieldmap").addEventListener("mouseleave", () => { tip.hidden = true; });
+    $("#fieldmap").addEventListener("click", e => {
+      const d = e.target.closest(".fm-dot"); if (d) { showDetail(d.dataset.id); return; }
+      const a = e.target.closest("[data-area]"); if (a) { toggleArea(a.dataset.area); }
+    });
+    $("#fieldmap").addEventListener("keydown", e => { const d = e.target.closest(".fm-dot"); if (d && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); showDetail(d.dataset.id); } });
+    const toggleArea = id => { readState.areas.has(id) ? readState.areas.delete(id) : readState.areas.add(id); draw(); };
+    $("#rlist").addEventListener("click", e => { const a = e.target.closest("[data-area]"); if (a) toggleArea(a.dataset.area); });
+    $("#rdetail").addEventListener("click", e => { const a = e.target.closest("[data-area]"); if (a) toggleArea(a.dataset.area); });
+    const saveOff = () => store.set("reading-off", JSON.stringify([...readState.off]));
+    $("#rkinds").addEventListener("click", e => {
+      const b = e.target.closest("[data-kind]"); if (!b) return;
+      const k = b.dataset.kind;
+      if (readState.off.has(k)) readState.off.delete(k); else readState.off.add(k);
+      saveOff(); drawKinds(); draw();
+    });
+    $("#rsubkinds").addEventListener("change", e => {
+      const c = e.target.closest("[data-sub]"); if (!c) return;
+      const [k] = c.dataset.sub.split("/");
+      if (c.checked) { readState.off.delete(c.dataset.sub); readState.off.delete(k); } else readState.off.add(c.dataset.sub);
+      saveOff(); drawKinds(); draw();
+    });
+    $$(".presets [data-preset]").forEach(b => b.addEventListener("click", () => {
+      const p = b.dataset.preset;
+      if (p === "all") readState.off.clear();
+      if (p === "no-wiki") readState.off.add("wiki");
+      if (p === "no-video") { readState.off.add("talk/youtube"); readState.off.add("podcast"); }
+      if (p === "no-blog") readState.off.add("essay");
+      if (p === "scholarly") { readState.off.clear(); T.kinds.forEach(k => { if (k.id !== "book" && k.id !== "paper") readState.off.add(k.id); }); }
+      saveOff(); drawKinds(); draw();
+    }));
+    const bind = (sel, key) => { const el = $(sel); el.value = readState[key]; el.onchange = e => { readState[key] = e.target.value; draw(); }; };
+    bind("#racc", "access"); bind("#rlev", "level"); bind("#rpro", "prominence"); bind("#rlang", "language"); bind("#rreg", "region");
+    $("#rq").value = readState.q;
+    $("#rq").addEventListener("input", e => { readState.q = e.target.value.trim().toLowerCase(); draw(); });
+    drawKinds(); draw();
+    window.addEventListener("resize", () => { if (location.hash.startsWith("#/reading")) drawMap(R.filter(shown)); });
   }
 
   /* ---------- Compare ---------- */
@@ -760,12 +935,12 @@
   }
 
   async function boot() {
-    const [db, glossary, primer, works, recipes, reading, traditions, config, credits, home] = await Promise.all([
+    const [db, glossary, primer, works, recipes, reading, traditions, config, credits, home, readingTax] = await Promise.all([
       getJSON("patterns.json", null), getJSON("data/glossary.json", []), getJSON("data/primer.json", null), getJSON("data/works.json", []),
-      getJSON("data/recipes.json", null), getJSON("data/reading.json", null), getJSON("data/traditions.json", null), getJSON("data/config.json", {}), getJSON("data/credits.json", []), getJSON("data/home.json", null)
+      getJSON("data/recipes.json", null), getJSON("data/reading.json", null), getJSON("data/traditions.json", null), getJSON("data/config.json", {}), getJSON("data/credits.json", []), getJSON("data/home.json", null), getJSON("data/reading_taxonomy.json", null)
     ]);
     if (!db) { $("#view").innerHTML = `<p class="empty">The pattern database could not be loaded. Try reloading the page.</p>`; return; }
-    Object.assign(S, { db, glossary, primer, works, recipes, reading, traditions, config, credits, home });
+    Object.assign(S, { db, glossary, primer, works, recipes, reading, traditions, config, credits, home, readingTax });
     S.termIndex = buildTermIndex();
     const saved = store.get("lang"), langs = (config.languages || []).map(l => l.code);
     const browser = (navigator.language || "en").toLowerCase();

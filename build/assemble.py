@@ -240,7 +240,7 @@ def main():
 
     reading = load("sources_extra.json")
     if reading:
-        out["reading.json"] = reading
+        # data/reading.json is written by build/reading.py; here the old source checks only upgrade pattern evidence.
         for up in reading.get("upgrades", []):
             p = next((x for x in db["patterns"] if x["id"] == up["pattern"]), None)
             if not p:

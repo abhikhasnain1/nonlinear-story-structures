@@ -1,0 +1,407 @@
+{
+  "areas": [
+    {
+      "id": "hypertext",
+      "name": "Hypertext and electronic literature",
+      "description": "Literary hypertext, e-lit, and the theory that grew around them."
+    },
+    {
+      "id": "narrative-theory",
+      "name": "Interactive narrative theory",
+      "description": "Narratology of games and interactive stories: agency, ergodic literature, models of interactive narrative."
+    },
+    {
+      "id": "structure-patterns",
+      "name": "Structure patterns and taxonomies",
+      "description": "Named shapes of branching stories and attempts to classify them."
+    },
+    {
+      "id": "choice-if",
+      "name": "Choice-based interactive fiction",
+      "description": "Twine, ink, ChoiceScript and other choice-based IF: craft, history and communities."
+    },
+    {
+      "id": "parser-if",
+      "name": "Parser interactive fiction",
+      "description": "Text adventures and parser IF: Infocom to Inform, craft and history."
+    },
+    {
+      "id": "gamebooks",
+      "name": "Gamebooks and print CYOA",
+      "description": "Choose-your-own-adventure books, gamebooks and other branching print."
+    },
+    {
+      "id": "visual-novels",
+      "name": "Visual novels and route design",
+      "description": "Visual novels, dating sims and route structures, in Japan and worldwide."
+    },
+    {
+      "id": "storylets",
+      "name": "Storylets, QBN and procedural narrative",
+      "description": "Quality-based and salience-based narrative, storylets, emergent and procedural stories."
+    },
+    {
+      "id": "dialogue",
+      "name": "Dialogue and conversation systems",
+      "description": "Branching dialogue, conversation models, barks and reactive dialogue."
+    },
+    {
+      "id": "game-narrative",
+      "name": "Game narrative design and case studies",
+      "description": "How studios design branching and nonlinear game stories: talks, postmortems, interviews."
+    },
+    {
+      "id": "interactive-drama",
+      "name": "Interactive drama and AI storytelling",
+      "description": "Drama managers, story planners, character-based and generative storytelling."
+    },
+    {
+      "id": "multiplayer-social",
+      "name": "Multiplayer, social and location-based stories",
+      "description": "Stories for several players, alternate reality games, location-based and social narrative."
+    },
+    {
+      "id": "tabletop",
+      "name": "Tabletop and live roleplay",
+      "description": "Scenario structure in tabletop roleplaying games and larp."
+    },
+    {
+      "id": "tools",
+      "name": "Authoring tools and systems",
+      "description": "Tools for writing interactive stories, their documentation, and research on authoring."
+    },
+    {
+      "id": "traditions",
+      "name": "Storytelling traditions and precursors",
+      "description": "Frame tales, oral and performance traditions, and literary works that anticipate interactive structure."
+    },
+    {
+      "id": "world-scenes",
+      "name": "Interactive fiction scenes worldwide",
+      "description": "Communities, platforms and works outside the English-language scene."
+    },
+    {
+      "id": "learning",
+      "name": "Learning and teaching",
+      "description": "Beginner guides, courses, textbooks and craft books for new writers."
+    },
+    {
+      "id": "history-archives",
+      "name": "History, criticism and archives",
+      "description": "Histories of the field, criticism, databases and archives of works."
+    }
+  ],
+  "kinds": [
+    {
+      "id": "book",
+      "name": "Book",
+      "subkinds": [
+        {
+          "id": "monograph",
+          "name": "Scholarly book"
+        },
+        {
+          "id": "craft-book",
+          "name": "Craft or how-to book"
+        },
+        {
+          "id": "edited-collection",
+          "name": "Edited collection"
+        },
+        {
+          "id": "textbook",
+          "name": "Textbook"
+        },
+        {
+          "id": "history-book",
+          "name": "History or criticism book"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "name": "Academic paper",
+      "subkinds": [
+        {
+          "id": "journal-article",
+          "name": "Journal article"
+        },
+        {
+          "id": "conference-paper",
+          "name": "Conference paper"
+        },
+        {
+          "id": "book-chapter",
+          "name": "Book chapter"
+        },
+        {
+          "id": "thesis",
+          "name": "Thesis or dissertation"
+        },
+        {
+          "id": "preprint",
+          "name": "Preprint or report"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "name": "Talk or video",
+      "subkinds": [
+        {
+          "id": "conference-talk",
+          "name": "Conference talk (e.g. GDC)"
+        },
+        {
+          "id": "youtube",
+          "name": "YouTube video or video essay"
+        },
+        {
+          "id": "lecture",
+          "name": "Lecture or course video"
+        }
+      ]
+    },
+    {
+      "id": "podcast",
+      "name": "Podcast or audio",
+      "subkinds": [
+        {
+          "id": "podcast-episode",
+          "name": "Podcast episode"
+        }
+      ]
+    },
+    {
+      "id": "essay",
+      "name": "Essay or blog post",
+      "subkinds": [
+        {
+          "id": "personal-blog",
+          "name": "Personal blog"
+        },
+        {
+          "id": "studio-blog",
+          "name": "Studio or developer blog"
+        },
+        {
+          "id": "newsletter",
+          "name": "Newsletter"
+        },
+        {
+          "id": "medium-post",
+          "name": "Post on a publishing platform"
+        }
+      ]
+    },
+    {
+      "id": "article",
+      "name": "Article or interview",
+      "subkinds": [
+        {
+          "id": "magazine",
+          "name": "Magazine or news article"
+        },
+        {
+          "id": "interview",
+          "name": "Interview"
+        },
+        {
+          "id": "review",
+          "name": "Review"
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "name": "Documentation or tutorial",
+      "subkinds": [
+        {
+          "id": "manual",
+          "name": "Tool manual or reference"
+        },
+        {
+          "id": "tutorial",
+          "name": "Tutorial or cookbook"
+        }
+      ]
+    },
+    {
+      "id": "wiki",
+      "name": "Wiki or encyclopedia",
+      "subkinds": [
+        {
+          "id": "wikipedia",
+          "name": "Wikipedia"
+        },
+        {
+          "id": "encyclopedia",
+          "name": "Encyclopedia (e.g. Britannica)"
+        },
+        {
+          "id": "community-wiki",
+          "name": "Community wiki (e.g. IFWiki)"
+        },
+        {
+          "id": "fan-wiki",
+          "name": "Fan wiki (e.g. Fandom)"
+        },
+        {
+          "id": "trope-wiki",
+          "name": "Trope wiki"
+        }
+      ]
+    },
+    {
+      "id": "archive",
+      "name": "Database or archive",
+      "subkinds": [
+        {
+          "id": "database",
+          "name": "Database of works (e.g. IFDB, VNDB)"
+        },
+        {
+          "id": "collection",
+          "name": "Archive or collection"
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "name": "Community or event",
+      "subkinds": [
+        {
+          "id": "forum",
+          "name": "Forum or discussion site"
+        },
+        {
+          "id": "competition",
+          "name": "Competition or jam"
+        },
+        {
+          "id": "organization",
+          "name": "Organisation"
+        }
+      ]
+    },
+    {
+      "id": "tool",
+      "name": "Tool or software",
+      "subkinds": [
+        {
+          "id": "authoring-tool",
+          "name": "Authoring tool"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "name": "Primary work",
+      "subkinds": [
+        {
+          "id": "game",
+          "name": "Game"
+        },
+        {
+          "id": "interactive-fiction",
+          "name": "Interactive fiction"
+        },
+        {
+          "id": "literary-work",
+          "name": "Literary work"
+        },
+        {
+          "id": "hypertext-work",
+          "name": "Hypertext work"
+        }
+      ]
+    }
+  ],
+  "perspectives": [
+    {
+      "id": "practitioner",
+      "name": "Practitioner (writer, designer, developer)"
+    },
+    {
+      "id": "academic",
+      "name": "Academic"
+    },
+    {
+      "id": "journalist",
+      "name": "Journalist or critic"
+    },
+    {
+      "id": "community",
+      "name": "Community or fan"
+    },
+    {
+      "id": "official",
+      "name": "Official (tool maker, publisher, institution)"
+    }
+  ],
+  "access": [
+    {
+      "id": "free",
+      "name": "Free to read"
+    },
+    {
+      "id": "paywalled",
+      "name": "Paywalled"
+    },
+    {
+      "id": "login",
+      "name": "Needs login"
+    },
+    {
+      "id": "print-only",
+      "name": "Book or print"
+    },
+    {
+      "id": "broken",
+      "name": "Link broken"
+    }
+  ],
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Beginner"
+    },
+    {
+      "id": "intermediate",
+      "name": "Intermediate"
+    },
+    {
+      "id": "academic",
+      "name": "Academic"
+    }
+  ],
+  "prominence": [
+    {
+      "id": "landmark",
+      "name": "Landmark",
+      "description": "Foundational and widely cited; anyone in the field is expected to know it."
+    },
+    {
+      "id": "key",
+      "name": "Key",
+      "description": "Important within its area."
+    },
+    {
+      "id": "useful",
+      "name": "Useful",
+      "description": "Helpful, narrower or newer."
+    }
+  ],
+  "regions": [
+    "global",
+    "north-america",
+    "europe",
+    "east-asia",
+    "south-asia",
+    "southeast-asia",
+    "middle-east-north-africa",
+    "sub-saharan-africa",
+    "latin-america",
+    "oceania"
+  ]
+}

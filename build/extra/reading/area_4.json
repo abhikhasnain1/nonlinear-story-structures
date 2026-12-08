@@ -1,0 +1,2146 @@
+[
+ {
+  "id": "azuma2009-otaku",
+  "title": "Otaku: Japan's Database Animals",
+  "authors": [
+   "Hiroki Azuma"
+  ],
+  "year": 2009,
+  "url": "https://www.upress.umn.edu/9780816653522/otaku/",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "visual-novels",
+   "narrative-theory",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "landmark",
+  "about": "Azuma's theory of database consumption, with a close reading of how multi-route bishojo games and novel games are built and read.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ja-wiki-azuma-dobutsuka",
+  "title": "動物化するポストモダン (Animalizing Postmodernity; Japanese Wikipedia article on Azuma's 2001 book)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://ja.wikipedia.org/wiki/動物化するポストモダン",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "narrative-theory",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Japanese summary of the 2001 original of Otaku: Japan's Database Animals and the debate it started.",
+  "verified": "fetched"
+ },
+ {
+  "id": "azuma2007-game-realism",
+  "title": "ゲーム的リアリズムの誕生 動物化するポストモダン2 (The Birth of Game-like Realism: Animalizing Postmodernity 2)",
+  "authors": [
+   "東浩紀 (Hiroki Azuma)"
+  ],
+  "year": 2007,
+  "url": "https://www.kodansha.co.jp/book/products/0000147343",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "visual-novels",
+   "narrative-theory",
+   "world-scenes"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "landmark",
+  "about": "Azuma's argument that multi-ending games and light novels created a new 'game-like' realism, with readings of novel games such as AIR and Higurashi.",
+  "verified": "fetched"
+ },
+ {
+  "id": "cavallaro2010",
+  "title": "Anime and the Visual Novel: Narrative Structure, Design and Play at the Crossroads of Animation and Computer Games",
+  "authors": [
+   "Dani Cavallaro"
+  ],
+  "year": 2010,
+  "url": "https://mcfarlandbooks.com/?p=14028",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "visual-novels",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "The first English-language book on visual novels, covering their narrative structure and their anime adaptations.",
+  "verified": "search"
+ },
+ {
+  "id": "galbraith2011",
+  "title": "Bishōjo Games: 'Techno-Intimacy' and the Virtually Human in Japan",
+  "authors": [
+   "Patrick W. Galbraith"
+  ],
+  "year": 2011,
+  "url": "https://gamestudies.org/1102/articles/galbraith",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "visual-novels",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "A widely cited Game Studies article on how bishojo games build closeness between player and character, ending with LovePlus.",
+  "verified": "search"
+ },
+ {
+  "id": "galbraith2019",
+  "title": "Otaku and the Struggle for Imagination in Japan",
+  "authors": [
+   "Patrick W. Galbraith"
+  ],
+  "year": 2019,
+  "url": "https://www.dukeupress.edu/otaku-and-the-struggle-for-imagination-in-japan",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "visual-novels",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "print-only",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "An ethnography of male fans and their relationships with fictional characters, which gives cultural context for bishojo games.",
+  "verified": "fetched"
+ },
+ {
+  "id": "galbraith2021-ethics",
+  "title": "The Ethics of Affect: Lines and Life in a Tokyo Neighborhood",
+  "authors": [
+   "Patrick W. Galbraith"
+  ],
+  "year": 2021,
+  "url": "https://doi.org/10.16993/bbn",
+  "archived": "",
+  "kind": "book",
+  "subkind": "monograph",
+  "areas": [
+   "visual-novels",
+   "history-archives"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "An open-access book that continues Galbraith's work on fiction, desire and play in Akihabara, including bishojo games.",
+  "verified": "search"
+ },
+ {
+  "id": "kim2009-womens-games",
+  "title": "Women's Games in Japan: Gendered Identity and Narrative Construction",
+  "authors": [
+   "Hyeshin Kim"
+  ],
+  "year": 2009,
+  "url": "https://journals.sagepub.com/doi/10.1177/0263276409103132",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "visual-novels",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "The standard early study of otome games such as Angelique and Harukanaru Toki no Naka de, and how their branching stories are gendered.",
+  "verified": "search"
+ },
+ {
+  "id": "andlauer2018-otome",
+  "title": "Pursuing One's Own Prince: Love's Fantasy in Otome Game Contents and Fan Practice",
+  "authors": [
+   "Leticia Andlauer"
+  ],
+  "year": 2018,
+  "url": "https://doi.org/10.5749/mech.11.1.0166",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Mechademia article on how otome games build romance around a heroine and her chosen routes, and how fans respond.",
+  "verified": "search"
+ },
+ {
+  "id": "ganzon2019-mystic",
+  "title": "Investing Time for Your In-Game Boyfriends and BFFs: Time as Commodity and the Simulation of Emotional Labor in Mystic Messenger",
+  "authors": [
+   "Sarah Christina Ganzon"
+  ],
+  "year": 2019,
+  "url": "https://doi.org/10.1177/1555412018793068",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "A study of the Korean real-time otome game Mystic Messenger and how its clock-based routes turn the player's time into emotional labour.",
+  "verified": "search"
+ },
+ {
+  "id": "ganzon2019-fanlabor",
+  "title": "Growing the Otome Game Market: Fan Labor and Otome Game Communities Online",
+  "authors": [
+   "Sarah Christina Ganzon"
+  ],
+  "year": 2019,
+  "url": "https://jyx.jyu.fi/jyx/Record/jyx_123456789_66651",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia",
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "How English-speaking fans translate, blog about and promote Japanese and Korean otome games.",
+  "verified": "search"
+ },
+ {
+  "id": "bruno2017",
+  "title": "Interpreting/subverting the database: Character-conveyed narrative in Japanese visual novel PC games",
+  "authors": [
+   "Luca Paolo Bruno"
+  ],
+  "year": 2017,
+  "url": "https://mutualimages-journal.org/index.php/mi/article/view/Vol3-6",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "visual-novels",
+   "narrative-theory"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "An open-access reading of Nitroplus's Soukou Akki Muramasa that shows how heroine routes carry the story, using Azuma's database idea.",
+  "verified": "fetched"
+ },
+ {
+  "id": "camingue2021",
+  "title": "What is a Visual Novel?",
+  "authors": [
+   "Julia Camingue",
+   "Elin Carstensdottir",
+   "Edward F. Melcer"
+  ],
+  "year": 2021,
+  "url": "https://dl.acm.org/doi/10.1145/3474712",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "visual-novels",
+   "narrative-theory",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A CHI PLAY paper that compares thirty earlier definitions and proposes one working definition of the visual novel, with notes on story structure.",
+  "verified": "search"
+ },
+ {
+  "id": "wang2025-digra",
+  "title": "Avatar and Real Me: Identity Anxiety of Chinese Mobile Otome Game Players - A Case Study of Papergames",
+  "authors": [
+   "Yutong Wang"
+  ],
+  "year": 2025,
+  "url": "https://dl.digra.org/index.php/dl/article/download/2653/2646/2682",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "conference-paper",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A DiGRA 2025 extended abstract on Chinese players of Love and Producer and Love and Deepspace and how they relate to the heroine.",
+  "verified": "fetched"
+ },
+ {
+  "id": "zhou-mrlove-thesis",
+  "title": "Mr. Love: Queen's Choice and its female players in China (master's thesis)",
+  "authors": [
+   "Zhou Yuanyuan"
+  ],
+  "year": null,
+  "url": "https://thesis.eur.nl/pub/57236/Zhou-Yuanyuan.pdf",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A feminist study based on interviews with twelve Chinese women who play the mobile otome game Mr. Love: Queen's Choice.",
+  "verified": "search"
+ },
+ {
+  "id": "lee2018-multiscenario",
+  "title": "비주얼 노블 멀티 시나리오 분석 (A Study of Multi-scenario in Visual Novel)",
+  "authors": [
+   "이소희 (So-Hee Lee)"
+  ],
+  "year": 2018,
+  "url": "https://koreascience.kr/article/JAKO201821464985980.page",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "visual-novels",
+   "world-scenes",
+   "structure-patterns"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "ko",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Korea Game Society paper that sorts visual novel route structures into two types: routes driven by play and routes built per character.",
+  "verified": "fetched"
+ },
+ {
+  "id": "lee2016-hypertext-thesis",
+  "title": "하이퍼텍스트로서의 비주얼 노블 연구 (A Study of the Visual Novel as Hypertext)",
+  "authors": [
+   "이소희 (So-Hee Lee)"
+  ],
+  "year": 2016,
+  "url": "https://repository.hanyang.ac.kr/handle/20.500.11754/127073",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "visual-novels",
+   "world-scenes",
+   "hypertext"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "ko",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Hanyang University master's thesis that reads visual novels as hypertext, focusing on loops and choice-based multiple endings.",
+  "verified": "search"
+ },
+ {
+  "id": "han2018-nameless",
+  "title": "여성향 연애 시뮬레이션 게임의 다중 서사적 특징과 그 효과: 체리츠 사의 <네임리스>(2013)를 중심으로 (Multiple narratives in women's romance games: Cheritz's Nameless)",
+  "authors": [
+   "한상윤 (Han Sang-yun)"
+  ],
+  "year": 2018,
+  "url": "https://doi.org/10.18856/jpn.2018.24.2.008",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "ko",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Korean study of how the Korean otome game Nameless uses replayed routes to change the meaning of its romance stories.",
+  "verified": "fetched"
+ },
+ {
+  "id": "kim2026-llm-branching",
+  "title": "비주얼 노벨 창작자 유형 분류 및 LLM 기반 적응형 내러티브 분기 생성 파이프라인 연구 (Creator types and LLM-based branch generation for visual novels)",
+  "authors": [
+   "김태완 (Kim Tae-wan)",
+   "김태훈 (Kim Tae-hun)"
+  ],
+  "year": 2026,
+  "url": "https://scholarworks.sogang.ac.kr/item/9ed2fcec-b3dd-4542-9170-841a43e750e6",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "visual-novels",
+   "world-scenes",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "ko",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A recent Korean paper that surveys 145 visual novel creators and proposes a pipeline that generates branches to suit each creator type.",
+  "verified": "fetched"
+ },
+ {
+  "id": "zhen2025-hudongyingyou",
+  "title": "互动影游的影游融合机制探析——创造性与局限性的双向考辨 (The film-game fusion mechanism of interactive film games)",
+  "authors": [
+   "甄铎 (Zhen Duo)"
+  ],
+  "year": 2025,
+  "url": "https://qikan.com.cn/article/tzrp20250216.html",
+  "archived": "",
+  "kind": "paper",
+  "subkind": "journal-article",
+  "areas": [
+   "world-scenes",
+   "game-narrative"
+  ],
+  "perspective": "academic",
+  "access": "paywalled",
+  "level": "academic",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Chinese journal article on interactive film games (hudong yingyou): what mixing film and game makes possible, and where it falls short.",
+  "verified": "fetched"
+ },
+ {
+  "id": "gcores-yingyou-2024",
+  "title": "影游融合：互动式电影的跨媒介叙事探究 (Film-game fusion: cross-media narrative in interactive films)",
+  "authors": [
+   "HAGURO"
+  ],
+  "year": 2024,
+  "url": "https://www.gcores.com/articles/185177",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "world-scenes",
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "intermediate",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Chinese essay on how branching interactive films move the viewer from audience to participant.",
+  "verified": "fetched"
+ },
+ {
+  "id": "gcores-66rpg",
+  "title": "66RPG 网站的历史 (A history of the 66RPG site, now Orange Light)",
+  "authors": [
+   "芒果冰 (Mangguobing)"
+  ],
+  "year": null,
+  "url": "https://www.gcores.com/articles/119154",
+  "archived": "",
+  "kind": "essay",
+  "subkind": "medium-post",
+  "areas": [
+   "world-scenes",
+   "visual-novels",
+   "tools"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "A history of 66RPG, from a major Chinese RPG Maker forum to Orange Light, a platform for fan-made and women-oriented visual novels.",
+  "verified": "fetched"
+ },
+ {
+  "id": "tmtpost-wandan",
+  "title": "钛媒体对话《完蛋！我被美女包围了》主创：我们一直在用爱发电 (Interview with the makers of Love Is All Around)",
+  "authors": [
+   "钛媒体 (TMTPost)"
+  ],
+  "year": 2023,
+  "url": "https://www.tmtpost.com/6778919.html",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "world-scenes",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "An interview with the team behind the 2023 Chinese live-action branching romance game about how they made it.",
+  "verified": "fetched"
+ },
+ {
+  "id": "36kr-zhenren-yingyou",
+  "title": "在爆火与泡沫中循环的真人影游，与正在消融的行业界限 (Live-action interactive film games between boom and bubble)",
+  "authors": [
+   "36氪 (36Kr)"
+  ],
+  "year": null,
+  "url": "https://www.36kr.com/p/3354596420388612",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "world-scenes",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Industry reporting on the Chinese live-action interactive film game boom, its costs and its effect on film and game makers.",
+  "verified": "search"
+ },
+ {
+  "id": "scmp2018-loveproducer",
+  "title": "China's women gamers take centre-stage with 'virtual boyfriend' game Love and Producer",
+  "authors": [
+   "South China Morning Post"
+  ],
+  "year": 2018,
+  "url": "https://www.scmp.com/news/china/society/article/2127116/chinas-women-gamers-take-centre-stage-virtual-boyfriend-game-love",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "world-scenes",
+   "visual-novels"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "News context on the success of the Chinese otome game Love and Producer.",
+  "verified": "fetched"
+ },
+ {
+  "id": "uchikoshi2013-gdc",
+  "title": "Visual Novels: Narrative Design in Virtue's Last Reward (GDC 2013)",
+  "authors": [
+   "Kotaro Uchikoshi"
+  ],
+  "year": 2013,
+  "url": "https://www.gdcvault.com/play/1017871/Visual-Novels-Narrative-Design-in",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "visual-novels",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "login",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "landmark",
+  "about": "Uchikoshi explains how visual novels are designed and how the flowchart and branching of Kamaitachi no Yoru shaped Virtue's Last Reward.",
+  "verified": "fetched"
+ },
+ {
+  "id": "uchikoshi2013-slides",
+  "title": "Visual Novels: Narrative Design in Virtue's Last Reward (GDC 2013 slides)",
+  "authors": [
+   "Kotaro Uchikoshi"
+  ],
+  "year": 2013,
+  "url": "https://media.gdcvault.com/gdc2013/slides/824343Uchikoshi_Kotaro_VisualNovelsNarrative.pdf",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "visual-novels",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "The free slide deck of Uchikoshi's GDC talk, with his diagrams of branching and of 'flags in the player's brain'.",
+  "verified": "fetched"
+ },
+ {
+  "id": "gd-vlr-storytelling-secrets",
+  "title": "The Storytelling Secrets of Virtue's Last Reward",
+  "authors": [
+   "Game Developer (Gamasutra)"
+  ],
+  "year": 2013,
+  "url": "https://www.gamedeveloper.com/design/the-storytelling-secrets-of-i-virtue-s-last-reward-i-",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "visual-novels",
+   "game-narrative"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A written report of Uchikoshi's 2013 GDC talk for readers who cannot watch the video.",
+  "verified": "fetched"
+ },
+ {
+  "id": "gd-vlr-gameplay-story",
+  "title": "How gameplay and story intertwine in Virtue's Last Reward",
+  "authors": [
+   "Game Developer (Gamasutra)"
+  ],
+  "year": null,
+  "url": "https://www.gamedeveloper.com/design/how-gameplay-and-story-intertwine-in-i-virtue-s-last-reward-i-",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "visual-novels",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "Uchikoshi on planning branching scenarios, including working out the story flow in a spreadsheet.",
+  "verified": "fetched"
+ },
+ {
+  "id": "gd-ztd-uchikoshi",
+  "title": "No escape: Zero Time Dilemma and the narrative design of Kotaro Uchikoshi",
+  "authors": [
+   "Game Developer (Gamasutra)"
+  ],
+  "year": 2016,
+  "url": "https://www.gamedeveloper.com/design/no-escape-i-zero-time-dilemma-i-and-the-narrative-design-of-kotaro-uchikoshi",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "visual-novels",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "An interview on how Uchikoshi builds fragmented, nonlinear stories, with Zero Time Dilemma as the example.",
+  "verified": "fetched"
+ },
+ {
+  "id": "gd-vn-sense-of-narrative",
+  "title": "Video: How visual novels cultivate a strong sense of narrative",
+  "authors": [
+   "Game Developer (Gamasutra)"
+  ],
+  "year": null,
+  "url": "https://www.gamedeveloper.com/design/video-how-visual-novels-cultivate-a-strong-sense-of-narrative",
+  "archived": "",
+  "kind": "talk",
+  "subkind": "conference-talk",
+  "areas": [
+   "visual-novels",
+   "game-narrative"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A free GDC video post about how visual novels build their sense of story.",
+  "verified": "fetched"
+ },
+ {
+  "id": "gamewatch2013-uchikoshi",
+  "title": "【GDC 2013】打越鋼太郎氏「善人シボウデス」セッションレポート (GDC 2013 session report: Kotaro Uchikoshi on Virtue's Last Reward)",
+  "authors": [
+   "GAME Watch"
+  ],
+  "year": 2013,
+  "url": "https://game.watch.impress.co.jp/docs/news/593825.html",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A Japanese report of Uchikoshi's GDC talk, including the link he draws to Kamaitachi no Yoru.",
+  "verified": "fetched"
+ },
+ {
+  "id": "automaton-nakamura-02",
+  "title": "「開発者のセーブデータ」第二回 スパイク・チュンソフト 中村光一氏インタビュー (Developer's Save Data, part 2: interview with Koichi Nakamura)",
+  "authors": [
+   "AUTOMATON"
+  ],
+  "year": null,
+  "url": "https://automaton-media.com/devlog/developers-save-002-kouichi-nakamura/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "visual-novels",
+   "world-scenes",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "Chunsoft's founder on how the company made Otogirisou, the first sound novel, after Dragon Quest.",
+  "verified": "fetched"
+ },
+ {
+  "id": "famitsu2014-chunsoft30",
+  "title": "すべては『ドアドア』から始まった――チュンソフト30周年のすべてを中村光一氏と振り返る (Chunsoft's 30 years, with Koichi Nakamura)",
+  "authors": [
+   "Famitsu"
+  ],
+  "year": 2014,
+  "url": "https://www.famitsu.com/news/201406/08054671.html",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "visual-novels",
+   "world-scenes",
+   "history-archives"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A long Japanese interview on Chunsoft's history, including the sound novel series.",
+  "verified": "fetched"
+ },
+ {
+  "id": "excite-abiko-kamaitachi",
+  "title": "「真かまいたちの夜」制作者に聞く (Interview with the makers of Shin Kamaitachi no Yoru)",
+  "authors": [
+   "Excite News"
+  ],
+  "year": null,
+  "url": "https://www.excite.co.jp/news/article/E1323959594872/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Takemaru Abiko and others recall how the Kamaitachi no Yoru scenario was written with Chunsoft.",
+  "verified": "fetched"
+ },
+ {
+  "id": "bunshun-tsukihime",
+  "title": "「あの日、ゲームライターになろうと決めた」伝説の『月姫』誕生秘話 (How Tsukihime was born)",
+  "authors": [
+   "文藝春秋 (Bungeishunju)"
+  ],
+  "year": null,
+  "url": "https://bunshun.jp/bungeishunju/articles/h7437",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Kinoko Nasu on how the doujin visual novel Tsukihime came about and led to Type-Moon.",
+  "verified": "fetched"
+ },
+ {
+  "id": "insidegames-yuno-adms",
+  "title": "【インタビュー】『この世の果てで恋を唄う少女YU-NO』浅田プロデューサー (Interview: YU-NO remake producer Asada)",
+  "authors": [
+   "inside-games"
+  ],
+  "year": 2016,
+  "url": "https://www.inside-games.jp/article/2016/07/03/100059.html",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The remake producer on keeping YU-NO's A.D.M.S. branch map, an early on-screen map of parallel story branches.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ann2021-ryukishi07",
+  "title": "Ryukishi07 Explains How Higurashi GOU and SOTSU Reinvent the Franchise",
+  "authors": [
+   "Anime News Network"
+  ],
+  "year": 2021,
+  "url": "https://www.animenewsnetwork.com/interview/2021-09-30/ryukishi07-explains-how-higurashi-gou-and-sotsu-reinvent-the-franchise/.177492",
+  "archived": "",
+  "kind": "article",
+  "subkind": "interview",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Ryukishi07 on reworking Higurashi's question-and-answer arc structure for a new telling.",
+  "verified": "fetched"
+ },
+ {
+  "id": "4gamer2026-gamebook-japan",
+  "title": "ゲームブックブームの爛熟と終焉。短期連載「『ファイティング・ファンタジー』とその時代」 (The peak and end of the gamebook boom: Fighting Fantasy and its era)",
+  "authors": [
+   "4Gamer.net"
+  ],
+  "year": 2026,
+  "url": "https://www.4gamer.net/games/758/G075800/20260119001/",
+  "archived": "",
+  "kind": "article",
+  "subkind": "magazine",
+  "areas": [
+   "gamebooks",
+   "world-scenes",
+   "history-archives"
+  ],
+  "perspective": "journalist",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "Part of a Japanese series on the 1980s gamebook boom in Japan, its publishers and why it ended.",
+  "verified": "fetched"
+ },
+ {
+  "id": "vndb",
+  "title": "The Visual Novel Database (VNDB)",
+  "authors": [
+   "VNDB contributors"
+  ],
+  "year": 2007,
+  "url": "https://vndb.org/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "database",
+  "areas": [
+   "visual-novels",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global",
+   "east-asia"
+  ],
+  "prominence": "landmark",
+  "about": "The main open database of visual novels, with releases, staff, characters and tags.",
+  "verified": "fetched"
+ },
+ {
+  "id": "renpy",
+  "title": "Ren'Py Visual Novel Engine",
+  "authors": [
+   "Tom Rothamel"
+  ],
+  "year": 2004,
+  "url": "https://www.renpy.org/",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "visual-novels",
+   "tools"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "landmark",
+  "about": "The free, open-source engine behind most Western and indie visual novels.",
+  "verified": "fetched"
+ },
+ {
+  "id": "renpy-docs",
+  "title": "Ren'Py Documentation: Quickstart",
+  "authors": [
+   "Tom Rothamel",
+   "Ren'Py contributors"
+  ],
+  "year": null,
+  "url": "https://www.renpy.org/doc/html/quickstart.html",
+  "archived": "",
+  "kind": "docs",
+  "subkind": "manual",
+  "areas": [
+   "visual-novels",
+   "tools",
+   "learning"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The official step-by-step start for writing a visual novel with menus, labels and jumps in Ren'Py.",
+  "verified": "fetched"
+ },
+ {
+  "id": "lemmasoft",
+  "title": "Lemma Soft Forums",
+  "authors": [
+   "Lemma Soft community"
+  ],
+  "year": null,
+  "url": "https://lemmasoft.renai.us/forums/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "visual-novels",
+   "tools"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "The long-running English forum for making visual novels and the home of Ren'Py support.",
+  "verified": "search"
+ },
+ {
+  "id": "nanoreno",
+  "title": "NaNoRenO (yearly visual novel jam)",
+  "authors": [
+   "Lemma Soft community"
+  ],
+  "year": 2025,
+  "url": "https://itch.io/jam/nanoreno-2025",
+  "archived": "",
+  "kind": "community",
+  "subkind": "competition",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A yearly jam where people make a whole visual novel in March; past entries give many short examples.",
+  "verified": "fetched"
+ },
+ {
+  "id": "fuwanovel-site",
+  "title": "Fuwanovel",
+  "authors": [
+   "Fuwanovel community"
+  ],
+  "year": 2012,
+  "url": "https://fuwanovel.moe/",
+  "archived": "",
+  "kind": "community",
+  "subkind": "forum",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global",
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "A Western visual novel fan community with reviews, news and forums that grew up around translated Japanese visual novels.",
+  "verified": "fetched"
+ },
+ {
+  "id": "tvtropes-vn",
+  "title": "Visual Novel (TV Tropes)",
+  "authors": [
+   "TV Tropes contributors"
+  ],
+  "year": null,
+  "url": "https://tvtropes.org/pmwiki/pmwiki.php/Main/VisualNovel",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "trope-wiki",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "useful",
+  "about": "A fan overview of visual novel conventions, including routes, flags and endings.",
+  "verified": "fetched"
+ },
+ {
+  "id": "orangelight-66rpg",
+  "title": "橙光 (Orange Light, formerly 66RPG)",
+  "authors": [
+   "北京六趣网络科技有限公司 (Beijing Liuqu Network Technology)"
+  ],
+  "year": null,
+  "url": "https://www.66rpg.com/",
+  "archived": "",
+  "kind": "archive",
+  "subkind": "collection",
+  "areas": [
+   "world-scenes",
+   "visual-novels",
+   "tools"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "China's main platform for user-made choice-based 'interactive reading' games, with its own simple making tool.",
+  "verified": "fetched"
+ },
+ {
+  "id": "tyranoscript",
+  "title": "ティラノスクリプト (TyranoScript)",
+  "authors": [
+   "シケモクMK (ShikemokuMK)"
+  ],
+  "year": null,
+  "url": "https://tyrano.jp/",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "visual-novels",
+   "tools",
+   "world-scenes"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A free Japanese engine for novel games that runs in the browser and is widely used by hobby creators.",
+  "verified": "fetched"
+ },
+ {
+  "id": "kirikiri",
+  "title": "吉里吉里/KAG (KiriKiri and the KiriKiri Adventure Game system)",
+  "authors": [
+   "W.Dee"
+  ],
+  "year": 1998,
+  "url": "https://kirikirikag.sourceforge.net/",
+  "archived": "",
+  "kind": "tool",
+  "subkind": "authoring-tool",
+  "areas": [
+   "visual-novels",
+   "tools",
+   "world-scenes"
+  ],
+  "perspective": "official",
+  "access": "free",
+  "level": "intermediate",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A classic Japanese visual novel engine and script system used by many commercial and doujin works.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-nscripter",
+  "title": "NScripter",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/NScripter",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "tools"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The closed-source Japanese engine behind many doujin sound novels, including the original Higurashi.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-visual-novel",
+  "title": "Visual novel",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Visual_novel",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global",
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "An overview of the form, its history in Japan and abroad, and the vocabulary of routes and endings.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-otome",
+  "title": "Otome game",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Otome_game",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "An overview of story games for women, from Angelique to mobile otome games in Korea and China.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-bishojo",
+  "title": "Bishōjo game",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Bishōjo_game",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Background on the Japanese romance game genre that shaped route design.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ja-wiki-visual-novel",
+  "title": "ビジュアルノベル (Visual novel, Japanese Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://ja.wikipedia.org/wiki/ビジュアルノベル",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The Japanese article on the visual novel, including Leaf's first use of the term.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ja-wiki-sound-novel",
+  "title": "サウンドノベル (Sound novel, Japanese Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://ja.wikipedia.org/wiki/サウンドノベル",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "The Japanese article on Chunsoft's sound novel form and the works that followed it.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ja-wiki-gamebook",
+  "title": "ゲームブック (Gamebook, Japanese Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://ja.wikipedia.org/wiki/ゲームブック",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "gamebooks",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "The Japanese article on gamebooks, with the 1980s Japanese boom and Japanese authors and series.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ja-wiki-zero-nendai",
+  "title": "ゼロ年代の想像力 (The Imagination of the 2000s; Japanese Wikipedia article on Uno Tsunehiro's book)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://ja.wikipedia.org/wiki/ゼロ年代の想像力",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "narrative-theory",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ja",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "A summary of Uno's 2008 critique of 'sekai-kei' stories, a debate that includes novel games and answers Azuma.",
+  "verified": "fetched"
+ },
+ {
+  "id": "zh-wiki-visual-novel",
+  "title": "视觉小说 (Visual novel, Chinese Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://zh.wikipedia.org/wiki/视觉小说",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The Chinese overview of the visual novel and its terms.",
+  "verified": "fetched"
+ },
+ {
+  "id": "ko-wiki-visual-novel",
+  "title": "비주얼 노벨 (Visual novel, Korean Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://ko.wikipedia.org/wiki/비주얼_노벨",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "ko",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The Korean overview of the visual novel.",
+  "verified": "fetched"
+ },
+ {
+  "id": "zh-wiki-orangelight",
+  "title": "橙光游戏 (Orange Light games, Chinese Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://zh.wikipedia.org/wiki/橙光游戏",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "world-scenes",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Background on the Orange Light platform and its user-made interactive stories.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-invisible-guardian",
+  "title": "The Invisible Guardian",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/The_Invisible_Guardian",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "world-scenes",
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "The best-known Chinese interactive film game: a 2019 wartime spy story with many branches and endings.",
+  "verified": "fetched"
+ },
+ {
+  "id": "zh-wiki-wandan",
+  "title": "完蛋！我被美女包围了！ (Love Is All Around, Chinese Wikipedia)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://zh.wikipedia.org/wiki/完蛋！我被美女包围了！",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "world-scenes",
+   "game-narrative"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "zh",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The 2023 Chinese live-action dating game with many branches that started a new wave of interactive film games.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-mrlove",
+  "title": "Mr Love: Queen's Choice",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Mr_Love:_Queen%27s_Choice",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "world-scenes",
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The Chinese mobile otome game (Love and Producer) that made the genre popular in China in 2017.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-mystic-messenger",
+  "title": "Mystic Messenger",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Mystic_Messenger",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "The Korean otome game told through a fake chat app in real time, whose routes depend on when you play.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-otogiriso",
+  "title": "Otogirisō",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Otogirisō",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "Chunsoft's 1992 Otogirisou, the first 'sound novel', with branching text over images and sound.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-kamaitachi",
+  "title": "Kamaitachi no Yoru",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Kamaitachi_no_Yoru",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "landmark",
+  "about": "The 1994 sound novel mystery whose many branching scenarios set the model for later Japanese novel games.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-yuno",
+  "title": "YU-NO: A Girl Who Chants Love at the Bound of this World",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/YU-NO:_A_Girl_Who_Chants_Love_at_the_Bound_of_this_World",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "A 1996 game whose A.D.M.S. map shows parallel-world branches, an early ancestor of the visual novel flowchart.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-shizuku",
+  "title": "Shizuku (video game)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Shizuku_(video_game)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "Leaf's 1996 game that began its 'Visual Novel' series and gave the form its name.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-tokimemo",
+  "title": "Tokimeki Memorial",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Tokimeki_Memorial",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "The 1994 dating sim that shaped stat-driven romance routes in Japan.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-angelique",
+  "title": "Angelique (video game series)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Angelique_(video_game)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "history-archives"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "The 1994 Koei series often named as the first otome game.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-kanon",
+  "title": "Kanon (video game)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Kanon_(video_game)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "Key's 1999 'crying game' with heroine routes that each lead to an emotional ending.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-air",
+  "title": "Air (visual novel)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Air_(visual_novel)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "Key's 2000 visual novel whose heroine routes unlock a final story told across time; Azuma reads it closely.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-clannad",
+  "title": "Clannad (video game)",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Clannad_(video_game)",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "Key's 2004 visual novel where lights gathered across routes open the After Story and true ending.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-tsukihime",
+  "title": "Tsukihime",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Tsukihime",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "Type-Moon's 2000 doujin visual novel that grew into one of the best-known route-based works.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-fsn",
+  "title": "Fate/stay night",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Fate/stay_night",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "landmark",
+  "about": "Type-Moon's 2004 visual novel with three routes read in a fixed order, each building on the last.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-higurashi",
+  "title": "Higurashi When They Cry",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Higurashi_When_They_Cry",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "landmark",
+  "about": "07th Expansion's doujin sound novel told as separate question and answer arcs that readers solved together.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-umineko",
+  "title": "Umineko When They Cry",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Umineko_When_They_Cry",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "Ryukishi07's mystery sound novel built as a series of retellings that argue with the reader.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-ever17",
+  "title": "Ever17: The Out of Infinity",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Ever17:_The_Out_of_Infinity",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "Uchikoshi's 2002 game where the hidden final route reframes the two viewpoints the player has read.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-999",
+  "title": "Nine Hours, Nine Persons, Nine Doors",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Nine_Hours,_Nine_Persons,_Nine_Doors",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "structure-patterns"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "key",
+  "about": "The 2009 escape visual novel whose true ending depends on knowledge carried over from other endings.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-katawa",
+  "title": "Katawa Shoujo",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Katawa_Shoujo",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels",
+   "world-scenes"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "global"
+  ],
+  "prominence": "key",
+  "about": "A free Western visual novel made in Ren'Py by an online team, with five heroine routes.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-uchikoshi",
+  "title": "Kotaro Uchikoshi",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Kotaro_Uchikoshi",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The writer of Ever17 and Zero Escape, known for flowcharts and puzzle-like branching.",
+  "verified": "fetched"
+ },
+ {
+  "id": "wiki-ryukishi07",
+  "title": "Ryukishi07",
+  "authors": [
+   "Wikipedia contributors"
+  ],
+  "year": null,
+  "url": "https://en.wikipedia.org/wiki/Ryukishi07",
+  "archived": "",
+  "kind": "wiki",
+  "subkind": "wikipedia",
+  "areas": [
+   "visual-novels"
+  ],
+  "perspective": "community",
+  "access": "free",
+  "level": "beginner",
+  "language": "en",
+  "regions": [
+   "east-asia"
+  ],
+  "prominence": "useful",
+  "about": "The creator of Higurashi and Umineko and the 07th Expansion doujin circle.",
+  "verified": "fetched"
+ }
+]
