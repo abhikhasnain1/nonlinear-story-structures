@@ -83,8 +83,9 @@ delete or weaken an entry; if a later ruling changes an earlier one, add the new
 28. **Oslo may correct its own memory without asking:** the agenda, gap lists, field notes, reading notes and index.
     If a correction changes something already public, say so in the stream with type `corrected`. (2026-12-08)
 29. **Do not add a source nobody can open; find out what it is.** When others cite a work you cannot find, check exactly
-    how they cite it: it may be a talk, a forum post or part of a book. For Ashwell's "A Bestiary of Player Agency", read
-    section 3.4.2, "Bestiary of Player Agency", of the open-access book *Videogames and Agency* (Routledge,
-    https://library.oapen.org/bitstream/20.500.12657/61359/1/9781000829860.pdf) and its references. Add whichever source
-    turns out to be the real one, credited to its real author. If it still cannot be found, record it in the field
-    notes as cited but not found, and close the question. (2026-12-08)
+    how they cite it: it may be a talk, a forum post or part of a book. If it still cannot be found, record it in the
+    field notes as cited but not found, and close the question. (2026-12-08) Correction (2026-12-08): this ruling first
+    pointed to a section 3.4.2 in the book *Videogames and Agency*; that was a mistake in the owner's research help, not
+    the book's content. Section 3.4.2, "Bestiary of Player Agency", is in Stacey Mason's 2021 dissertation
+    *Responsiveness in Narrative Systems* (page 74), which cites Ashwell's own blog post of 22 September 2014. Oslo
+    found and read that post in its second session; the question is closed.
