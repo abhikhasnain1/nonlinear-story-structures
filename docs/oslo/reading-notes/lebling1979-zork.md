@@ -1,56 +1,39 @@
 # Zork: A Computerized Fantasy Simulation Game (P. David Lebling, Marc S. Blank, Timothy A. Anderson, 1979)
 
-- Source id: `lebling1979-zork`. Read in full on 2026-12-08 in an OCR text of a scanned PDF of the article (IEEE
-  Computer, April 1979, pages 51-59). Some words on the first page are garbled by OCR, and Figure 1 (a flowchart) is
-  not in the text.
-- Kind: magazine article by the game's designers (MIT Laboratory for Computer Science). Evidence: the authors' own
-  text, with sample game transcripts.
+- Source id: `lebling1979-zork`. Read in full by me on 2026-12-08 in a scanned PDF of IEEE Computer, April 1979,
+  pages 51 to 59 (text extracted with OCR; the first page and the flowchart figure are partly unreadable). This note
+  replaces an earlier draft written from a helper's reading (decision 31); I reread the whole text and wrote it again.
+- Kind: magazine article by the designers. Evidence: the authors' own account of their own game.
 
 ## What it says
 
-- Zork is one example of a new type of game, the "Computerized Fantasy Simulation" (CFS) game. The player talks with
-  an all-knowing "Master of the Dungeon". Designing such games is said to be as much creative writing as
-  programming.
-- Two sources of interest: collecting treasure by solving problems (Zork has more than two dozen), and probing the
-  game's responses as a kind of informal Turing test, enjoying clever replies to useless actions.
-- The game must seem to know everything: simulate the world well enough that the player solves the problems, not the
-  program. A small vocabulary or an ignored good solution breaks this.
-- It only needs to simulate enough, because players are goal-directed and try a small subset of actions.
-- Size: 191 rooms, 211 objects, 908 words, 71 distinct actions.
-- Method: general methods changed for particular situations. General verbs (take, drop, throw, attack, burn,
-  break) do reasonable things to every object; special objects or rooms carry their own exceptions.
-- The parser uses verb frames and memory: it fills missing parts ("Attack" becomes "attack troll with sword") or asks
-  ("Attack troll with what?") and remembers the partial command for several turns.
-- Data: four types, rooms, objects, actions and actors, each able to hold its own function.
-- Order of handling a command: the actor, the vehicle, the verb (indirect then direct object), the vehicle again,
-  then the room. The first function that handles the command ends processing. A default reply exists, but most
-  commands get a reasonable reply.
-- Background "demons" run after each input: a fighting demon, the thief (who acts like a hostile, powerful other
-  player), the sword that glows near enemies, and a clock demon that schedules events at future times (a lamp burns
-  out, wounds heal). The clock does not tick after unparsable input.
-- History: Zork came from Dungeons and Dragons and Adventure. The first version appeared in June 1977 and was built in
-  about two weeks in MDL. New areas forced new features (a river brought vehicles; a robot brought other actors).
-  Fighting was added for randomness in a deterministic game.
-- Future: new puzzles in the same substrate; new settings such as science fiction; a wider simulation (wearing
-  things, body wounds); magic spells, which raise many questions (the authors' lesson: no change is small); and
-  multi-player games, which would need different problems (cooperative puzzles) and raise questions about players who
-  are not present.
+- Zork is a "Computerized Fantasy Simulation" game: the player converses with an all-knowing "Master of the Dungeon".
+  Designing one is as much creative writing as programming.
+- Two pleasures: solving problems to collect treasure (more than two dozen problems), and probing responses, "I wonder
+  what it will say if I do this?", a kind of informal Turing test.
+- The game must seem omniscient, so the player solves the problems, not the program. It need only simulate enough,
+  because players are goal-directed and try a small subset of actions.
+- Size: 191 rooms, 211 objects, 908 words, 71 actions.
+- Method: general verbs (take, drop, attack, burn) work sensibly on every object; special objects and rooms carry their
+  own exceptions. The parser fills gaps from verb frames ("Attack troll with what?") and remembers partial commands.
+- A command is offered in turn to the actor, the vehicle, the verb (indirect then direct object), the vehicle again,
+  and the room; the first one that handles it ends the turn.
+- "Demons" run after every input: the fighting demon, the thief (like a hostile second player), the sword that glows
+  near enemies, and the clock demon, which schedules future events (a lamp burns out, wounds heal). The clock does not
+  tick after unparsable input.
+- History: Zork grew from Dungeons and Dragons and Adventure; first version June 1977, built in about two weeks.
+  New regions forced new features (a river brought vehicles).
+- Future: new settings, wider simulation, magic (many questions; "There is no such thing as a small change!"), and
+  multi-player games, which would need problems that need several players.
 
 Short quote: "as much an exercise in creative writing as in programming".
 
 ## What it means for the guide
 
-- A world can feel complete if it answers the actions players are likely to try, not all actions.
-- General rules plus local exceptions is a clear way to organise a world's responses.
-- The fixed order (actor, vehicle, verb, objects, room) is an early example of the system deciding which piece of
-  content answers the player.
-- Players enjoy testing a world with odd actions; replies to "useless" actions are part of the work.
-- Scheduled future events (the clock demon) let the world change without the player.
-- Possible map ideas: simulate only what goal-directed players will try; universal rules with local exceptions;
-  the informal Turing test as play; background demons and scheduled events.
+- An early statement of a design rule still used: simulate what players will try, and answer the rest well.
+- The clock demon is an early form of scheduled world events.
+- Field map: idea `enough-simulation` (confirmed from my reading).
 
 ## Questions
 
-- OCR noise on the first page hides part of one sentence about the dungeon master.
-- Figure 1 (the program flowchart) is missing, so the full loop is known only from the prose.
-- The article does not say how the transcripts were chosen.
+- None.

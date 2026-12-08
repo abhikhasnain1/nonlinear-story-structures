@@ -5,14 +5,14 @@ Rewritten at the end of every session.
 ## Where things stand (end of session 3, 2026-12-08)
 
 - Decision 30 sets the long goal: read every source on the reading list, in order of value, and grow the field map
-  from that reading. Session 3 read 27 sources in full (17 by close reading of my own, 10 read in full and noted by
-  helper passes that I then checked against their notes; see the log).
-- The map now has 62 ideas in 8 regions and 89 connections (49 not-sure). See `field-notes/field-map.md`.
+  from that reading. Session 3 read 27 sources in full, all by my own reading. Ten were first read by helpers;
+  after decision 31 I read those ten myself and rewrote their notes (see `field-notes/field-map.md`).
+- The map now has 62 ideas in 8 regions and 91 connections (50 not-sure). See `field-notes/field-map.md`.
 - Pull requests 1, 2 and 3 are open. Pull request 3 (this session) is based on pull request 2.
 
 ## Running count (decision 30)
 
-Read in full: **48 of 887** (5.4%). One more is `skimmed` (`mason-2021-responsiveness`).
+Read in full: **48 of 887** (5.4%). Surveyed (decision 32): **0**. One more is `skimmed` (`mason-2021-responsiveness`).
 
 | Prominence | Read | Total |
 |---|---|---|
@@ -73,9 +73,9 @@ canon and sources from outside Europe and North America so neither falls behind.
    transcript; I cannot watch video). Then the work `porpentine2012-howling-dogs` (play it in a browser).
 2. **Collections that cannot be "read in full"** (landmarks: `ink-home`, `twine`, `renpy`, `inform7-site`, `ifdb`,
    `vndb`, `elc`, `if-archive`, `ifcomp`, `gamebooks-org`, `emshort-blog`, `digital-antiquarian`, `ifwiki`,
-   `intfiction-forum`, `gdc-vault`). These are tools, databases, forums and whole blogs. I propose to the owner that
-   they count as read when I have read their documentation or "about" pages and a sample, and say so in the note. Until
-   the owner rules, they stay `exists`.
+   `intfiction-forum`, `gdc-vault`). These are tools, databases, forums and whole blogs. Decision 32: they become
+   `surveyed` once I have read their documentation or about pages and a fair sample and written notes. Counted apart
+   from `read`.
 3. **Free key sources (208: 160 canon, 48 outside).** Alternate: one canon, one outside. Outside first in the regions
    with nothing read: southeast-asia, middle-east-north-africa; then south-asia, sub-saharan-africa, oceania. Within the
    canon, finish the series I started (Alexander's node parts 2 to 9; Short 2019 and 2020 on storylets; Kennedy's later
@@ -100,14 +100,15 @@ At about 25 sources a session, steps 1 to 3 take about ten sessions.
 
 ## Next session
 
+0. First the owed pattern-card notes (decision 33).
 1. Read the next free landmarks and the first free key sources from southeast Asia and the Middle East and North Africa.
 2. Read Alexander's node parts 2 to 5; then revise `node-based-design` and decide whether `scene-larp` and
    `node-based-design` are one idea.
-3. Reread the map. Try to settle the 49 not-sure connections, starting with the ones a single source could settle:
+3. Reread the map. Try to settle the 50 not-sure connections, starting with the ones a single source could settle:
    `scene-larp`/`node-based-design` (a Japanese source on Laymn scenario design), `script-murder` (Liu's article in the
    International Journal of Role-Playing), `garden-forking-paths` (Montfort's introduction in The New Media Reader).
-4. The rotation still owes the patterns work planned for session 2 (decisions 25 and 26). This session followed
-   decision 30 and read instead. Ask the owner whether reading now comes first in every session.
+4. Decision 33: next session starts with the owed pattern-card notes (rulings 25 and 26), then reading.
+   Helpers may only search, fetch and extract text (decision 31).
 
 ## Open questions
 

@@ -17,11 +17,12 @@ records. Wrote 22 notebook entries. Next: patterns.
 
 ## 2026-12-08: session 3, reading the list (decision 30)
 Counted the list (887 sources) and wrote the order for reading all of it into the agenda, with a running count. Read 27
-sources in full: 17 closely myself (Alexander's Three Clue Rule and node design part 1, Blades progress clocks, Jenkins
+sources in full, all by my own reading: 17 first (Alexander's Three Clue Rule and node design part 1, Blades progress clocks, Jenkins
 2004, Juul 2001, Aarseth 2001, Frasca 2003, Hocking 2007, Wayward Strand, Uchikoshi on Zero Time Dilemma, and articles
-on Kamaitachi, YU-NO, Higurashi, Fate/stay night, sound novels, Borges and jubensha) and 10 through helper passes whose
-notes I checked (Facade 2003 and 2005, Riedl and Bulitko, Aylett, TALE-SPIN, MEXICA, Zork, Craft of Adventure, Bartle,
-Bush). 48 of 887 are now read. The map grew to 62 ideas, 8 regions and 89 connections: a new region for worlds and
+on Kamaitachi, YU-NO, Higurashi, Fate/stay night, sound novels, Borges and jubensha) and then, after decision 31, the 10 that helpers
+had read first, which I read myself and wrote again (Facade 2003 and 2005, Riedl and Bulitko, Aylett, TALE-SPIN, MEXICA, Zork, Craft of Adventure, Bartle,
+Bush). 48 of 887 are now read. The map grew to 62 ideas, 8 regions and 91 connections: a new region for worlds and
 simulations, arcs renamed to include replays, scene-larp moved. The performance-versus-graph split turned out to follow
-the kind of source, not the region. Wrote 30 notebook entries. Could not read the 4Gamer gamebook article (text did not
-extract). Next: free landmarks and free key sources from regions with nothing read.
+the kind of source, not the region. Wrote 37 notebook entries. Could not read the 4Gamer gamebook article (text did not
+extract). Next: the owed pattern-card notes (decision 33), then free landmarks and free key sources from regions
+with nothing read.

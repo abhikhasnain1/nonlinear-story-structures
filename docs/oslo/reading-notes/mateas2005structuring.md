@@ -1,67 +1,42 @@
-# Structuring Content in the Façade Interactive Drama Architecture (Michael Mateas and Andrew Stern, 2005)
+# Structuring Content in the Facade Interactive Drama Architecture (Michael Mateas and Andrew Stern, 2005)
 
-- Source id: `mateas2005structuring`. Read in full on 2026-12-08 in the authors' PDF (UC Santa Cruz faculty site).
-  The page footer gives a 2005 copyright of the American Association for Artificial Intelligence; the copy does not name
-  the conference. The two-column layout is interleaved in the text copy but readable.
-- Kind: conference paper (post-release design report). Evidence: the authors' own text about their own finished work.
+- Source id: `mateas2005structuring`. Read in full by me on 2026-12-08 in the authors' PDF on a UC Santa Cruz page. The
+  copy shows a 2005 AAAI copyright but does not name the conference. This note replaces an earlier draft written from a
+  helper's reading (decision 31); I reread the whole text and wrote it again.
+- Kind: conference paper written after release. Evidence: the authors' own report on their finished work.
 
 ## What it says
 
-- Stories range from tightly plotted causal chains to sparse event structures. Agency is the hardest pleasure to
-  build. So **looser, sparser plots** are easier to make interactive and a good starting point; they can be as
-  pleasurable in different ways.
-- Game versus story: games give agency through simple numeric state. The authors recast story interaction as
-  **social games** with a hidden score: the **affinity game** (whose side the player is on, zero-sum), the
-  **hot-button game** (topics such as sex or divorce, in tiers), and the **therapy game** (each character's
-  self-realization, as counters). Overall story tension is also tracked. The score is shown through performance, not
-  numbers.
-- To avoid combinatorial explosion they divide the narrative into **multiple fronts of progression**, mostly causally
-  independent, each run by its own **narrative sequencer**, and the sequencers can intermix.
-- The atomic unit is the **joint dialog behavior** (jdb): 1 to 5 lines between Grace and Trip, a few seconds long,
-  40 to 200 lines of code. A beat has 10 to 100 jdbs. Façade beats became larger than the beats of dramatic writing.
-- A beat has a canonical sequence of **beat goals** (transition-in, body goals, wait goal, default transition-out) and
-  **beat mix-ins** that react to the player and lead back to the sequence.
-- Numbers: ~20 minutes per play; ~2500 jdbs in total; **27 beats**, of which ~15 are seen in one play; at most 25% of
-  content seen in one play. About 66% of jdbs are in beats, about 33% in ~20 **global mix-in** progressions (each with
-  three tiers on topics or objects such as the wedding photo or the brass bull). Long-term autonomous behaviors (fixing
-  drinks, playing with a toy) are about 1%.
-- The **drama manager** (beat sequencer) chooses the unused beat whose preconditions hold and whose tension effects
-  best match an Aristotelian tension arc; weights and priorities also count. Table 1 lists all 27 beat names, including
-  five endings.
-- **Coherent intermixing**: mix-ins are written as side topics; an interrupted beat goal is repeated if it had not
-  reached its **gist point**; a reestablish line returns to the old topic (about Italy, in the example).
-  Affinity beats are mostly causally independent, so order does not matter.
-- Tone matching: most jdbs have 3 to 5 versions for different affinity and tension levels, and 2 to 4 dialog
-  alternates. Because tone matches, players often see unrelated pieces as causally related.
-- **Local agency** (immediate, meaningful reactions): the ideal is reached ~25% of the time, partly ~40%, shallow ~25%,
-  little or none ~10%. Reasons: the need to funnel the story at times, and mostly limited authored content.
-- **Global agency** (the ending and arc shaped by the player, and understood by her): thousands of beat orders are
-  possible, but because beats are causally independent, few of these sequences are meaningfully different.
-  More important is variation in how things happen. Final social game scores choose one of five endings.
-- Failures: about 3 person-years of authoring; local agency came at the expense of global agency; only 27 beats;
-  the system generates sequences but not sentences; the state of the social games, mainly
-  the therapy game, was hard to show; language understanding failed ~30% of the time.
-- Successes and lessons: two coordinated characters keep the drama going if the player stops; self-absorbed characters
-  can believably ignore input; a loose plot gave more local agency but less global agency; the large topic (a marriage
-  falling apart) raised expectations too high. Future direction: a higher-level authoring tool that compiles into
-  behaviors.
+- Stories range from tight causal chains to sparse plots. Agency is the hardest pleasure to build, so looser, sparser
+  plots are easier to make interactive and a good place to start.
+- Game versus story: games give agency through simple numeric state. Facade recasts story as hidden social games: an
+  affinity game (whose side the player is on), a hot-button game (topics such as sex or divorce, in tiers), and a
+  therapy game (each character's self-realisation, as counters), plus overall tension. Scores show through performance,
+  not numbers.
+- To avoid combinatorial explosion, the narrative is split into several mostly independent fronts, each with its own
+  sequencer, running in parallel and mixing.
+- Units: a joint dialog behavior (1 to 5 lines, a few seconds); beats of 10 to 100 of them; beat goals and mix-ins;
+  about 20 global mix-in topics in three tiers (the wedding photo, the brass bull).
+- Numbers: about 20 minutes per play; about 2500 dialog behaviors; 27 beats, about 15 seen per play; at most 25% of the
+  content in one play; about 3 person-years of authoring.
+- Coherent mixing: an interrupted line is repeated if it had not reached its "gist point"; a "reestablish" line leads
+  back; matching tone makes unrelated pieces feel causally linked.
+- Local agency was ideal about 25% of the time, partial 40%, shallow 25%, little 10%. Language failed about 30% of the
+  time.
+- Global agency: thousands of beat orders are possible, but because most beats are independent "the number of
+  meaningfully different beat sequences are few". Variation in how things happen mattered more than what happened.
+  Five ending beats are chosen from the final scores.
+- They traded global agency for local agency; the loose plot gave more local and less global agency.
 
 Short quote: "the number of meaningfully different beat sequences are few".
 
 ## What it means for the guide
 
-- This is the after-report to the 2003 paper. It shows how plans changed: ~200 planned beats became 27.
-- Practical lessons for a writer: start with a loose plot; split the story into several independent threads; give each
-  piece a few tone variants; write side topics so they can interrupt anything; write a short line to return to the
-  main topic.
-- Hidden social games are a way to give story choices game-like weight without showing numbers. The paper also
-  reports the cost: players may not see the state.
-- The difference between what happened (order of beats) and how it happened (variation inside beats) is useful
-  when a writer measures replay value.
-- The honest agency percentages are rare, concrete data on how responsive a hand-authored system actually was.
+- Frank numbers on what a drama manager delivered, and a lesson for writers: variety in how a scene plays can matter
+  more than variety in which scenes occur.
+- Field map: ideas `hidden-social-games`, `beat-sequencing`, `local-global-agency` (confirmed from my reading); the
+  open question on `clean-plot-each-play`.
 
 ## Questions
 
-- The conference is not named in the copy; the record says AIIDE 2005. The text only shows AAAI copyright for 2005.
-- The 2003 paper says the system never repeats a reaction; this paper does not say whether that held.
-- Figure 1 (a screenshot) is missing in the text copy.
+- None.

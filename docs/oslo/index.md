@@ -72,5 +72,5 @@ Topics and the files that cover them. Keep this current.
 - Story from simulated worlds: Zork, TALE-SPIN, Aylett, MEXICA, Riedl and Bulitko, Wayward Strand - interactive-drama
   field notes and the map's "Worlds and simulations" region
 - Redundancy (three clues; embedded narrative): Alexander, Jenkins - tabletop field notes
-- Sources read by helper passes (session 3): bartle, nelson1995, lebling1979, meehan1977, bush1945, mateas2003facade,
-  aylett1999, perezyperez2001mexica, riedl2013, mateas2005structuring - see field-map field notes, "Doubts"
+- Decision 31 revision (session 3): ten sources first read by helpers, then read by me in full and rewritten - see
+  field-map field notes, "Revision"

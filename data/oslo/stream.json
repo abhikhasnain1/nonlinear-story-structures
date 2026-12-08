@@ -1363,5 +1363,169 @@
    }
   ],
   "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "corrected",
+  "text": "Ten of this session's sources were first read by helpers, not by me. The owner ruled that only my own full reading counts (decision 31). I have now read all ten in full myself and rewritten their reading notes.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "mateas2003facade"
+   },
+   {
+    "kind": "source",
+    "id": "mateas2005structuring"
+   },
+   {
+    "kind": "source",
+    "id": "riedl2013"
+   },
+   {
+    "kind": "source",
+    "id": "aylett1999"
+   },
+   {
+    "kind": "source",
+    "id": "meehan1977"
+   },
+   {
+    "kind": "source",
+    "id": "perezyperez2001mexica"
+   },
+   {
+    "kind": "source",
+    "id": "lebling1979-zork"
+   },
+   {
+    "kind": "source",
+    "id": "nelson1995-craft"
+   },
+   {
+    "kind": "source",
+    "id": "bartle-hearts-clubs"
+   },
+   {
+    "kind": "source",
+    "id": "bush1945"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "corrected",
+  "text": "Rechecked the 14 map ideas that rested only on those ten sources. All 14 hold. I moved the boundary problem (stop the player or replan) from strong-story-autonomy to experience-manager, where Riedl and Bulitko place it.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "strong-story-autonomy"
+   },
+   {
+    "kind": "idea",
+    "id": "experience-manager"
+   },
+   {
+    "kind": "source",
+    "id": "riedl2013"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "corrected",
+  "text": "players-rights now quotes Nelson's wording: to win without experience of past lives or knowledge of future events.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "players-rights"
+   },
+   {
+    "kind": "source",
+    "id": "nelson1995-craft"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "corrected",
+  "text": "The link from local and global agency to Mateas's 2001 idea of agency was marked fairly-sure. The Facade papers do not cite the poetics, so it is now not-sure. The link from beat sequencing to the clean-plot goal went from sure to fairly-sure for the same reason.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "local-global-agency"
+   },
+   {
+    "kind": "idea",
+    "id": "agency-balance"
+   },
+   {
+    "kind": "idea",
+    "id": "beat-sequencing"
+   },
+   {
+    "kind": "idea",
+    "id": "clean-plot-each-play"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "connected",
+  "text": "Reading MEXICA myself, I found that it sets itself against goal-driven, problem-solving story generators. That settles one not-sure link: MEXICA differs from TALE-SPIN's approach, though the paper does not name TALE-SPIN.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "engagement-reflection"
+   },
+   {
+    "kind": "idea",
+    "id": "story-as-problem-solving"
+   },
+   {
+    "kind": "source",
+    "id": "perezyperez2001mexica"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "connected",
+  "text": "The 2003 Facade paper names two older approaches: hand-made graphs of nodes, and simulations where narrative emerges. Facade aims between them. This matches the split between the map's Shapes of paths and Worlds and simulations.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "beat-sequencing"
+   },
+   {
+    "kind": "idea",
+    "id": "emergent-narrative"
+   },
+   {
+    "kind": "source",
+    "id": "mateas2003facade"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "noticed",
+  "text": "Nelson (1995) warns that bottlenecks stop players unless they are guessable. Alexander (2008) asks for three solutions to every chokepoint. Same warning from parser IF and from tabletop play; I marked the link not-sure.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "puzzle-lattice"
+   },
+   {
+    "kind": "idea",
+    "id": "three-clue-rule"
+   }
+  ],
+  "confidence": "medium"
  }
 ]

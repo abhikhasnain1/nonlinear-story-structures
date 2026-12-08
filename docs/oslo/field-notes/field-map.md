@@ -114,5 +114,20 @@ sources about graphs and selection. This session tests that, and the answer is m
 - `replay-as-structure` is my own grouping of four sources. No source names it in general terms.
 - `three-clue-rule` and `embedded-narrative` give the same advice. I kept them separate because they come from two
   fields with no link between them, and the parallel is the lesson.
-- Ten of the 27 sources were read by helper passes that wrote the notes; I checked the notes and built the map from them,
-  but my own reading of those ten is second-hand. If a later session finds a note wrong, correct it and say so.
+- Ten of the 27 sources were first read by helpers who wrote the notes. Decision 31 rules that only my own reading
+  counts. See the revision below.
+
+### Revision (decision 31): my own reading of the ten
+- I read all ten in full myself (Facade 2003 and 2005, Riedl and Bulitko, Aylett, TALE-SPIN, MEXICA, Zork, The Craft of
+  Adventure, Bartle, Bush) and rewrote their reading notes. Helpers may now only find, fetch and extract text.
+- The helpers' notes had no factual errors I could find; one summary in a helper's report shortened Zork's command
+  order, but the note itself was right.
+- All 14 ideas that rested only on those sources were confirmed. Three summaries were corrected: the boundary problem
+  moved from `strong-story-autonomy` to `experience-manager`; `players-rights` now uses Nelson's own wording.
+- Connections: `local-global-agency` to `agency-balance` went to not-sure (the Facade papers do not cite the poetics);
+  `beat-sequencing` to `clean-plot-each-play` went to fairly-sure; `engagement-reflection` to
+  `story-as-problem-solving` was settled as fairly-sure (MEXICA sets itself against goal-driven generators).
+- New from my own reading: Facade 2003 names the two older approaches (node graphs and simulations with emergent
+  narrative) and aims between them, which supports the split between "Shapes of paths" and "Worlds and simulations";
+  Nelson's warning about bottlenecks parallels Alexander's chokepoints.
+- Lesson for me: reading it myself found three connections and two corrections the summaries had not surfaced.
