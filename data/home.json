@@ -1,7 +1,7 @@
 {
   "hero": {
     "kicker": "A field guide for interactive storytellers",
-    "lead": "A reference for how interactive stories are put together: how they branch, rejoin, loop and decide what comes next. Each pattern has a diagram, a plain explanation, a short example you can play, and the sources that describe it. It is written for writers of games, visual novels and interactive fiction, especially those new to the form.",
+    "lead": "A reference for the practical structures and shapes that nonlinear, branching interactive stories can take. It is meant as a conceptual toolkit for organizing and structuring interactive nonlinear stories, and for how to approach writing them. This field guide is designed for new interactive fiction authors from non-Euro-American backgrounds.",
     "cta": "Start here",
     "secondary": "Browse the patterns"
   },
@@ -11,22 +11,22 @@
       {
         "id": "scattered",
         "title": "The knowledge is scattered",
-        "text": "The names for these shapes live in blog posts, conference talks, academic papers, developer notes and fan wikis, written years apart and rarely linked to each other. Two people often use different names for the same shape, or the same name for different shapes."
+        "text": "What the field has learned, its many bodies of knowledge and its conventions are scattered across different media and forms."
       },
       {
-        "id": "jargon",
-        "title": "It assumes you already know the words",
-        "text": "Most writing about structure is for designers who already speak the jargon: storylets, gates, bottlenecks, salience. A new writer cannot tell which ideas matter, or how they fit together, without someone to explain them."
+        "id": "insider",
+        "title": "It assumes you are already inside",
+        "text": "Much of that writing assumes the reader already shares a native understanding of interactive fiction: its forms, and the ways it is written and managed. That becomes a barrier for new authors who do not share that culture, because of where they live, how they grew up, or any other reason."
+      },
+      {
+        "id": "practical",
+        "title": "It shows the practice directly",
+        "text": "This guide shows the practical side of writing nonlinear, branching interactive stories directly: as collections of patterns, modules and combinations, each designed to serve a specific purpose or solve a specific problem. It looks at each shape through many lenses and along many axes, so you can see what it means for you as an author, designer or creator."
       },
       {
         "id": "narrow",
         "title": "It mostly comes from one part of the world",
-        "text": "Almost every published list of patterns is built from North American, European and Japanese games and hypertext. The traditions many writers grew up with, such as frame tales, dilemma tales, linked verse and performances shaped by the audience, are rarely treated as part of the same craft, though they solved the same problems long ago."
-      },
-      {
-        "id": "cost",
-        "title": "The cost of a shape is hidden until it is too late",
-        "text": "Some shapes double in size with every choice. Many first projects are abandoned because the writer picked a shape they could never finish. Knowing the cost before you start is often the difference between finishing a story and giving up."
+        "text": "The field largely carries a Euro-American, hegemonic narrative. It does not do its due diligence in acknowledging or making room for structures and patterns from across the world, and from non-dominant cultures, places and communities."
       }
     ]
   },

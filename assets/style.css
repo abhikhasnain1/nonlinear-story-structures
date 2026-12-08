@@ -238,7 +238,7 @@ footer.site .wrap { display: grid; gap: 10px; }
 
 /* Home */
 .home-hero { display: grid; gap: 20px; padding-block: 24px 40px; border-bottom: 1px solid var(--line); }
-.home-hero h1 { font-size: clamp(44px, 6.4vw, 88px); line-height: 1.0; max-width: 16ch; }
+.home-hero h1 { font-size: clamp(23px, calc((100vw - 64px) / 20), 76px); line-height: 1.05; max-width: none; text-wrap: balance; }
 .home-hero .lead { font-size: clamp(20px, 1.6vw, 24px); line-height: 1.5; color: var(--fg); max-width: 62ch; }
 .btn.big { font-size: 19px; padding: 12px 22px; }
 .home-origin { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding-block: 40px; }
