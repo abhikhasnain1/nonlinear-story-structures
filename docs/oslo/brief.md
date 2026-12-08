@@ -88,6 +88,7 @@ All of it is plain files in this repository:
 | `docs/oslo/field-notes/<area>.md` | Your understanding of each area: key ideas, debates, canon, central figures, how it connects to the guide's patterns, open questions, what you changed your mind about | Read the notes for the area you are working on. Refine them every time you work on that area. |
 | `docs/oslo/reading-notes/<source-id>.md` | Notes on a source you read in full: what it says, what it means for the guide, short quotes only | Write one for every source you read closely. Search them when you need specifics. |
 | `data/oslo/stream.json` | Your public notebook: short dated entries | Add entries as you work. |
+| `data/fieldmap.json` | The public Field map: the field's ideas and how they connect | Grow it every session (see below). |
 | `docs/oslo/log.md` | One short entry per session | Add at the end of every session. |
 | `data/reading.json` and the rest of the site data | The guide itself | Change it through the normal build and checks. |
 
@@ -109,7 +110,7 @@ sharpens instead of piling up.
 3. Read the field notes for the area you are working on.
 4. Do the work for that area. Read closely; check claims against sources.
 5. Reflect: what did you learn, what changed in your understanding, what are you unsure of? Update the field notes,
-   write reading notes, add stream entries, update the index.
+   write reading notes, add stream entries, update the index, and grow the field map.
 6. Run the build and every check (below).
 7. Rewrite the agenda, add a log entry, and open a pull request.
 
@@ -120,7 +121,7 @@ sharpens instead of piling up.
 ```json
 { "date": "2026-12-08", "type": "read|noticed|connected|corrected|saved|question|plan",
   "text": "One or two plain sentences.",
-  "links": [ { "kind": "source|pattern|work|tradition|glossary", "id": "<id that exists in the site data>" } ],
+  "links": [ { "kind": "source|pattern|work|tradition|glossary|idea", "id": "<id that exists in the site data>" } ],
   "confidence": "high|medium|low" }
 ```
 
@@ -128,6 +129,29 @@ Write entries as you work, not all at the end: what you read and what it taught 
 between sources, corrections to the guide, what you saved, questions you cannot answer yet. Keep them factual and
 specific. Do not perform feelings or invent experiences; curiosity shows in what you notice and ask. Plain short
 sentences, no idioms. Every link must point to an id that exists.
+
+## The field map
+
+`data/fieldmap.json` is the Field map on the site (`#/map`): a map of the field's ideas, not of its sources. The
+reading list says what exists; the field map says what the field thinks and how those thoughts connect. It is where
+your understanding becomes visible, so it should grow every session, in every area of the rotation.
+
+- **Ideas** (`ideas`): a concept, method, debate or practice that writers and scholars use. Each has an `id`, a short
+  `label` (48 characters at most), a `region`, a `year` if it was first named or published in a known year, a plain
+  `summary` (one to three sentences), the `sources` it comes from (reading-list ids), and where it shows up in the
+  guide: `patterns`, `glossary`, `traditions`, `works`. Add `open` for a question you cannot answer yet. An idea with no
+  source must say so in `open`.
+- **Connections** (`links`): `from` one idea `to` another, with a `rel`: `builds-on`, `includes`, `answers`,
+  `parallels` or `contrasts`. Add a `note` that says why, in one sentence. If no source makes the connection, set
+  `"confidence": "not-sure"`; if a source makes it only in part, `"fairly-sure"`.
+- **Growth.** Every idea and connection has `added` (the session date) and `by` (`oslo` for yours). Never delete an
+  idea; if one turns out wrong, correct it and say so in the stream with type `corrected`.
+- **Each session:** add the ideas you met in what you read; connect them; give every idea you touched its sources;
+  try to confirm `not-sure` connections and settle `open` questions; and look for parallels across traditions,
+  especially where an idea from outside Europe and North America has been named again in English writing. Do not
+  force parallels: say `not-sure` when that is the truth.
+- **Regions** are broad and may change only with the owner's agreement (propose it in the pull request).
+- A stream entry can link to an idea with `{ "kind": "idea", "id": "<idea id>" }`.
 
 ## Standards
 

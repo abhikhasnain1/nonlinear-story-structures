@@ -1,9 +1,10 @@
-"""Check Oslo's notebook (data/oslo/stream.json) and the public text about Oslo.
+"""Check Oslo's notebook (data/oslo/stream.json), the field map (data/fieldmap.json) and the public text about Oslo.
 
     python build/oslo_check.py
 
-Fails if an entry has a bad date, type or confidence, empty or overlong text, or a link to an id that does not exist;
-or if public text names the company or model behind Oslo, or the guide's owner (see docs/oslo/decisions.md 1-2).
+Fails if a notebook entry has a bad date, type or confidence, empty or overlong text, or a link to an id that does not
+exist; if a field-map idea or connection is malformed or points to something that does not exist; or if public text
+names the company or model behind Oslo, or the guide's owner (see docs/oslo/decisions.md 1-2).
 """
 import json
 import os
@@ -13,12 +14,70 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TYPES = {"read", "noticed", "connected", "corrected", "saved", "question", "plan"}
 CONF = {"high", "medium", "low"}
+LINK_CONF = {None, "sure", "fairly-sure", "not-sure"}
+DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 FORBIDDEN = re.compile(r"\b(claude|anthropic|chatgpt|openai|gpt-\d|llm-generated|abhik|hasnain)\b", re.I)
 
 
 def load(rel):
     with open(os.path.join(ROOT, rel), encoding="utf-8") as f:
         return json.load(f)
+
+
+def check_fieldmap(fm, ids):
+    """The field map: ideas in regions, and typed connections between ideas."""
+    out = []
+    regions = {r["id"] for r in fm.get("regions", [])}
+    rels = {r["id"] for r in fm.get("relations", [])}
+    seen = set()
+    for i in fm.get("ideas", []):
+        where = f"field map idea {i.get('id')}"
+        if not re.fullmatch(r"[a-z0-9-]+", str(i.get("id", ""))) or i["id"] in seen:
+            out.append(f"{where}: id missing, malformed or repeated")
+        seen.add(i.get("id"))
+        if i.get("region") not in regions:
+            out.append(f"{where}: unknown region {i.get('region')}")
+        if not i.get("label") or len(i["label"]) > 48:
+            out.append(f"{where}: label missing or longer than 48 characters")
+        if not i.get("summary") or len(i["summary"]) > 400:
+            out.append(f"{where}: summary missing or longer than 400 characters")
+        if len(i.get("open") or "") > 300:
+            out.append(f"{where}: open question longer than 300 characters")
+        if i.get("year") is not None and not isinstance(i["year"], int):
+            out.append(f"{where}: year must be a whole number")
+        if not DATE.fullmatch(str(i.get("added", ""))) or i.get("by") not in ("seed", "oslo"):
+            out.append(f"{where}: needs added (YYYY-MM-DD) and by (seed or oslo)")
+        if not i.get("sources") and not i.get("open"):
+            out.append(f"{where}: an idea with no source must say so in an open question")
+        for field, kind in (("sources", "source"), ("patterns", "pattern"), ("glossary", "glossary"), ("works", "work"), ("traditions", "tradition")):
+            for x in i.get(field, []):
+                if x not in ids[kind]:
+                    out.append(f"{where}: unknown {kind} {x}")
+        for text in (i.get("label"), i.get("summary"), i.get("open")):
+            if text and FORBIDDEN.search(text):
+                out.append(f"{where}: names something decisions.md keeps off the site")
+    pairs = set()
+    for n, link in enumerate(fm.get("links", []), 1):
+        where = f"field map connection {n} ({link.get('from')} -> {link.get('to')})"
+        if link.get("from") not in seen or link.get("to") not in seen:
+            out.append(f"{where}: both ends must be ideas on the map")
+        if link.get("from") == link.get("to"):
+            out.append(f"{where}: an idea cannot connect to itself")
+        pair = frozenset((link.get("from"), link.get("to")))
+        if pair in pairs:
+            out.append(f"{where}: these two ideas are already connected")
+        pairs.add(pair)
+        if link.get("rel") not in rels:
+            out.append(f"{where}: unknown relation {link.get('rel')}")
+        if link.get("confidence") not in LINK_CONF:
+            out.append(f"{where}: confidence must be sure, fairly-sure or not-sure")
+        if len(link.get("note") or "") > 300:
+            out.append(f"{where}: note longer than 300 characters")
+        if link.get("note") and FORBIDDEN.search(link["note"]):
+            out.append(f"{where}: names something decisions.md keeps off the site")
+        if not DATE.fullmatch(str(link.get("added", ""))) or link.get("by") not in ("seed", "oslo"):
+            out.append(f"{where}: needs added (YYYY-MM-DD) and by (seed or oslo)")
+    return out
 
 
 def main():
@@ -33,6 +92,9 @@ def main():
     }
     trad = load("data/traditions.json")
     ids["tradition"] = {x["id"] for x in trad.get("items", [])} | {x["id"] for x in trad.get("scenes", [])}
+    fieldmap = load("data/fieldmap.json")
+    ids["idea"] = {i["id"] for i in fieldmap.get("ideas", [])}
+    problems += check_fieldmap(fieldmap, ids)
     if not isinstance(stream, list):
         problems.append("stream.json must be a JSON array")
         stream = []
@@ -64,6 +126,7 @@ def main():
     if m:
         problems.append(f"About text names something decisions.md keeps off the site: {m.group(0)}")
     print(f"{len(stream)} notebook entries checked")
+    print(f"{len(fieldmap.get('ideas', []))} field-map ideas and {len(fieldmap.get('links', []))} connections checked")
     if problems:
         print("PROBLEMS:")
         for p in problems:

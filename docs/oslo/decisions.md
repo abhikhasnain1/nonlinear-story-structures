@@ -56,3 +56,10 @@ delete or weaken an entry; if a later ruling changes an earlier one, add the new
 
 22. **Open a pull request; never push to `main` and never merge.** (2026-12-08)
 23. **Monthly sessions.** (2026-12-08)
+
+## The field map
+
+24. **The Field map is a map of ideas, and it grows every session.** The owner asked for an interactive map that
+    conceptually maps the field and keeps growing as Oslo works. The reading list's year-by-area chart maps sources;
+    the Field map (`data/fieldmap.json`, page `#/map`) maps ideas and how they connect. Connections that no source
+    makes are marked `not-sure`, never stated as fact. (2026-12-08)

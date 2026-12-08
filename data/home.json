@@ -80,6 +80,12 @@
         "href": "#/reading",
         "title": "Reading list",
         "text": "Every source, marked by whether you can read it for free."
+      },
+      {
+        "id": "map",
+        "href": "#/map",
+        "title": "Field map",
+        "text": "The field's main ideas and how they connect, from hypertext and storylets to frame tales and visual-novel routes. It grows each month as Oslo reads."
       }
     ]
   },
