@@ -2887,7 +2887,7 @@
    "prominence": "key",
    "about": "Shows how replays (published transcripts of play) and horror videos spread role-playing in Japan.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "ganzon2019-mystic",
@@ -3057,7 +3057,7 @@
    "prominence": "key",
    "about": "Proposes three generations of electronic literature, the third built on social media and mass platforms.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "ingold2018-heavens-vault",
@@ -4032,6 +4032,35 @@
    "depth": "exists"
   },
   {
+   "archived": "",
+   "regions": [
+    "north-america",
+    "global"
+   ],
+   "verified": "fetched",
+   "depth": "read",
+   "id": "ashwell-2014-bestiary",
+   "title": "A Bestiary of Player Agency",
+   "authors": [
+    "Sam Kabo Ashwell"
+   ],
+   "year": 2014,
+   "url": "https://heterogenoustasks.wordpress.com/2014/09/22/a-bestiary-of-player-agency/",
+   "kind": "essay",
+   "subkind": "personal-blog",
+   "areas": [
+    "narrative-theory",
+    "game-narrative",
+    "choice-if"
+   ],
+   "perspective": "practitioner",
+   "access": "free",
+   "level": "intermediate",
+   "language": "en",
+   "prominence": "key",
+   "about": "A blog essay that separates the many things people mean by player agency: big decisions, protagonism, velocity, grasp, focus, identity, aesthetic, challenge, tactics and strategy, creative, meta, negative, reflective, weak-interactive and exploratory agency, and the sense of possibility. The author calls it a collection of traveller's tales, not a full taxonomy. Often cited in design communities."
+  },
+  {
    "id": "analog-game-studies",
    "title": "Analog Game Studies",
    "authors": [
@@ -4971,7 +5000,7 @@
    "prominence": "key",
    "about": "The widely shared blog post that introduced many English-speaking writers to kishotenketsu, a four-part plot built on a turn rather than a conflict.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "archived": "",
@@ -5388,7 +5417,7 @@
    "prominence": "key",
    "about": "Failbetter's first post on Echo Bazaar (Fallen London) structures, introducing qualities, storylets and patterns such as the Venture and Midnight Staircase.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "failbetter2010c",
@@ -5415,7 +5444,7 @@
    "prominence": "key",
    "about": "Third Echo Bazaar structures post, continuing the catalogue of quality-based narrative patterns.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "failbetter2010b",
@@ -5442,7 +5471,7 @@
    "prominence": "key",
    "about": "Second Echo Bazaar structures post, with further quality-driven storylet patterns and diagrams.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "get-lamp",
@@ -6555,7 +6584,7 @@
    "prominence": "key",
    "about": "Murray's DiGRA 2005 keynote answering the ludologists.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "szulborski-this-is-not-a-game",
@@ -10711,7 +10740,7 @@
    "prominence": "useful",
    "about": "A DiGRA 2025 extended abstract on Chinese players of Love and Producer and Love and Deepspace and how they relate to the heroine.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "gmn-wildermyth",
@@ -11325,6 +11354,33 @@
    "depth": "exists"
   },
   {
+   "id": "bailey-mahabharata-frames",
+   "title": "Narrative argument and interlocutory frames in the Mahabharata",
+   "authors": [
+    "Greg Bailey"
+   ],
+   "year": 2023,
+   "url": "https://press-files.anu.edu.au/downloads/press/n11214/pdf/ch01.pdf",
+   "archived": "",
+   "kind": "paper",
+   "subkind": "book-chapter",
+   "areas": [
+    "traditions",
+    "narrative-theory"
+   ],
+   "perspective": "academic",
+   "access": "free",
+   "level": "academic",
+   "language": "en",
+   "regions": [
+    "south-asia"
+   ],
+   "prominence": "useful",
+   "about": "A study of one Mahabharata episode showing how the frame speakers and the speakers inside the story carry different parts of an argument.",
+   "verified": "fetched",
+   "depth": "read"
+  },
+  {
    "id": "medium-bifurcation",
    "title": "Narrative bifurcation",
    "authors": [
@@ -11457,7 +11513,7 @@
    "prominence": "useful",
    "about": "A blog essay on visual-novel true endings and routes that unlock only after others are finished.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "tmtpost-wandan",
@@ -11646,7 +11702,7 @@
    "prominence": "useful",
    "about": "A blog essay on the visual-novel common route: the shared opening before character routes split.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "austin2022wildermyth",
@@ -11866,6 +11922,33 @@
    "about": "A Filipino designer talks about making a tabletop RPG and about the Philippine and Southeast Asian scene.",
    "verified": "fetched",
    "depth": "exists"
+  },
+  {
+   "archived": "",
+   "regions": [
+    "north-america"
+   ],
+   "verified": "fetched",
+   "depth": "skimmed",
+   "id": "mason-2021-responsiveness",
+   "title": "Responsiveness in Narrative Systems",
+   "authors": [
+    "Stacey Mason"
+   ],
+   "year": 2021,
+   "url": "https://escholarship.org/uc/item/9gq229h4",
+   "kind": "paper",
+   "subkind": "thesis",
+   "areas": [
+    "narrative-theory",
+    "interactive-drama"
+   ],
+   "perspective": "academic",
+   "access": "free",
+   "level": "academic",
+   "language": "en",
+   "prominence": "useful",
+   "about": "A PhD dissertation in computer science (University of California, Santa Cruz) on how narrative systems respond to players. Its section 3.4.2, 'Bestiary of Player Agency', tests a model of agency against Ashwell's 2014 essay and cites the essay's blog address."
   },
   {
    "id": "ann2021-ryukishi07",
@@ -14004,7 +14087,7 @@
    "prominence": "useful",
    "about": "A Ghanaian scholar describes Akan storytelling sessions, where listeners comment, sing and join in, and the turn passes to the next teller.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "thon-2016-transmedial-narratology",
@@ -14628,7 +14711,7 @@
    "id": "gd-vlr-storytelling-secrets",
    "title": "The Storytelling Secrets of Virtue's Last Reward",
    "authors": [
-    "Game Developer (Gamasutra)"
+    "Christian Nutt"
    ],
    "year": 2013,
    "url": "https://www.gamedeveloper.com/design/the-storytelling-secrets-of-i-virtue-s-last-reward-i-",
@@ -14647,9 +14730,9 @@
     "east-asia"
    ],
    "prominence": "useful",
-   "about": "A written report of Uchikoshi's 2013 GDC talk for readers who cannot watch the video.",
+   "about": "A Gamasutra feature (January 2013) by Christian Nutt, built on an interview with director Kotaro Uchikoshi, on how Virtue's Last Reward's flowchart, hindsight choices and information 'keys' work.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "twd-no-good-choice",
@@ -20449,33 +20532,6 @@
    ],
    "prominence": "useful",
    "about": "Manual for Narrat, an engine for narrative role-playing games with dialogue and skill checks.",
-   "verified": "fetched",
-   "depth": "exists"
-  },
-  {
-   "id": "bailey-mahabharata-frames",
-   "title": "Narrative argument and interlocutory frames in the Mahabharata",
-   "authors": [
-    "Greg Bailey"
-   ],
-   "year": null,
-   "url": "https://press-files.anu.edu.au/downloads/press/n11214/pdf/ch01.pdf",
-   "archived": "",
-   "kind": "paper",
-   "subkind": "book-chapter",
-   "areas": [
-    "traditions",
-    "narrative-theory"
-   ],
-   "perspective": "academic",
-   "access": "free",
-   "level": "academic",
-   "language": "en",
-   "regions": [
-    "south-asia"
-   ],
-   "prominence": "useful",
-   "about": "A study of one Mahabharata episode showing how the frame speakers and the speakers inside the story carry different parts of an argument.",
    "verified": "fetched",
    "depth": "exists"
   },

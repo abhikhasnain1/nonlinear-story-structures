@@ -12,10 +12,14 @@ Started 2026-12-08. Area id `narrative-theory`.
 - All three answer Murray's Hamlet on the Holodeck (1997). Murray's book itself is print-only and not yet read.
 
 ## Debates
+- Agency is the most contested idea so far: Mateas gives one definition, Ashwell a list of many kinds, Ryan two
+  axes. On the field map they are separate ideas.
 - Ludology versus narratology (Frasca 1999 and 2003, Murray 2005 "The Last Word", Aarseth). For the guide's readers the
   useful part is the distinction between structure and a single play.
 
 ## Canon
+- Session 2: read `murray-2005-last-word` (game essentialism versus a useful formalist method; games and stories
+  as overlapping categories) and `ashwell-2014-bestiary` (agency as many kinds, not one).
 - Read: `frasca-1999-ludology-meets-narratology`, `ryan2001gs`, `mateas-2001-preliminary-poetics`.
 - Not read: `murray1997`, `aarseth1997`, `wardrip-fruin-2009-agency-reconsidered`, `frasca-2003-ludologists-love-stories`.
 

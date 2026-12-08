@@ -1,8 +1,1138 @@
 {
-  "about": "Oslo's map of the main ideas in the field and how they connect. Oslo designs the regions and the kinds of connection, adds an idea only after reading closely a source it comes from, and rethinks the map as it reads.",
-  "regions": [],
-  "relations": [],
-  "ideas": [],
-  "links": [],
-  "changes": []
+ "about": "Oslo's map of the main ideas in the field and how they connect. Oslo designs the regions and the kinds of connection, adds an idea only after reading closely a source it comes from, and rethinks the map as it reads.",
+ "regions": [
+  {
+   "id": "paths",
+   "name": "Shapes of paths",
+   "color": "--sky",
+   "about": "The shapes that writers and scholars draw for interactive works: how paths split, rejoin and loop, and how a player moves through them. Drawn from Ashwell's and Bernstein's lists and from writing on visual-novel structure."
+  },
+  {
+   "id": "selection",
+   "name": "Choosing what comes next",
+   "color": "--violet",
+   "about": "Systems that hold many small pieces of story and choose which one to show next, instead of following one drawn graph. The question is Short's (2016); the pieces and many of the names come from Failbetter (2010)."
+  },
+  {
+   "id": "agency",
+   "name": "What the player can do and feel",
+   "color": "--coral",
+   "about": "Accounts of agency: why a player feels their actions matter, and the different kinds of choice. They range from one definition (Mateas) to a long list of kinds (Ashwell)."
+  },
+  {
+   "id": "play-and-story",
+   "name": "Games, stories and play",
+   "color": "--sunlit",
+   "about": "The argument over whether games are stories, and how one play relates to the set of possible plays. Frasca, Ryan and Murray are the voices read so far."
+  },
+  {
+   "id": "telling",
+   "name": "Tellers, listeners and frames",
+   "color": "--moss",
+   "about": "How a telling is shared between people: frame speakers who carry an argument, listeners who join the performance, and play sessions that are written down and sold. The sources are studies of Sanskrit epic, Akan storytelling and Japanese role-playing."
+  },
+  {
+   "id": "arcs",
+   "name": "Arcs and endings",
+   "color": "--lilac",
+   "about": "How a whole telling gets its shape and its closure, in linear and in branching works."
+  },
+  {
+   "id": "platforms",
+   "name": "Platforms and money",
+   "color": "--k-tool",
+   "about": "How the place a work is published, and the way it earns money, shape its structure and its readers."
+  }
+ ],
+ "relations": [
+  {
+   "id": "builds-on",
+   "name": "builds on",
+   "about": "Takes the other idea as its starting point and extends it."
+  },
+  {
+   "id": "depends-on",
+   "name": "depends on",
+   "about": "Does not work without the other idea."
+  },
+  {
+   "id": "answers",
+   "name": "answers",
+   "about": "Was written as a reply to the other idea, or to the problem it names."
+  },
+  {
+   "id": "part-of",
+   "name": "is one kind of",
+   "about": "Is a named case inside the other, broader idea."
+  },
+  {
+   "id": "overlaps",
+   "name": "overlaps with",
+   "about": "Describes part of the same thing from another side or under another name."
+  },
+  {
+   "id": "differs-from",
+   "name": "differs from",
+   "about": "Looks similar but makes a different claim or describes a different thing; the difference is useful to know."
+  },
+  {
+   "id": "parallels",
+   "name": "parallels",
+   "about": "A similar solution or observation in another tradition or medium, with no known historical link. Most of these are my own comparisons and are marked not-sure."
+  },
+  {
+   "id": "shapes",
+   "name": "shapes",
+   "about": "Changes how the other is built or experienced."
+  }
+ ],
+ "ideas": [
+  {
+   "id": "branch-shapes",
+   "label": "Recurring shapes of choice-based works",
+   "region": "paths",
+   "year": 2015,
+   "summary": "Ashwell names eight common shapes, from the time cave to loop and grow, and gives each one's effect on the player and its cost to the writer. He says the list is not complete and the shapes are not separate boxes: most works combine several.",
+   "sources": [
+    "ashwell2015"
+   ],
+   "patterns": [
+    "time-cave",
+    "deadly-gauntlet",
+    "friendly-gauntlet",
+    "branch-and-bottleneck",
+    "quest",
+    "open-map",
+    "sorting-hat",
+    "loop-and-grow",
+    "hub-and-spoke"
+   ],
+   "glossary": [
+    "branch",
+    "bottleneck"
+   ],
+   "traditions": [],
+   "works": [],
+   "open": "The essay says it was updated from an older text. When were these shapes first written down?",
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "reading-path-patterns",
+   "label": "Patterns of reading paths in hypertext",
+   "region": "paths",
+   "year": 1998,
+   "summary": "Bernstein argues that hypertext has structure but the field lacked words for it. He names patterns such as cycle, counterpoint, tangle, sieve and split/join, by shape and by purpose. They describe how a reader moves through a fixed text, not how a story's state changes.",
+   "sources": [
+    "bernstein1998"
+   ],
+   "patterns": [
+    "cycle",
+    "joyces-cycle",
+    "douglas-cycle",
+    "counterpoint",
+    "mirrorworld",
+    "tangle",
+    "sieve",
+    "montage",
+    "neighborhood",
+    "split-join",
+    "rashomon",
+    "navigational-feint",
+    "missing-link"
+   ],
+   "glossary": [
+    "hypertext",
+    "lexia"
+   ],
+   "traditions": [],
+   "works": [],
+   "open": "Which of the guide's cards describe reading paths and which describe story state? This is for the patterns session.",
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "common-route",
+   "label": "Common route, then character routes",
+   "region": "paths",
+   "summary": "Most visual novels open with a shared common route that sets up the world and cast and holds the choices that pick a route. The essay separates early branching, late branching, and a ladder structure where short routes leave a long main line. It warns that a long common route can drag.",
+   "sources": [
+    "endsky2022"
+   ],
+   "patterns": [
+    "vn-early-branching",
+    "vn-late-branching",
+    "ladder-structure",
+    "sorting-hat"
+   ],
+   "glossary": [
+    "common-route",
+    "route"
+   ],
+   "traditions": [],
+   "works": [],
+   "open": "Does Japanese-language writing on visual-novel structure describe the common route the same way? This rests on one English-language blog.",
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "flowchart-jumps",
+   "label": "A flowchart the player can jump around",
+   "region": "paths",
+   "year": 2012,
+   "summary": "In Virtue's Last Reward the player can jump to any point already reached on an in-game flowchart. Some threads stay blocked until the player learns something in another thread; the keys are always information. The interview says the player's real choice is which thread to explore, and when.",
+   "sources": [
+    "gd-vlr-storytelling-secrets"
+   ],
+   "patterns": [
+    "knowledge-gated-flowchart"
+   ],
+   "glossary": [
+    "flowchart",
+    "knowledge-gate"
+   ],
+   "traditions": [],
+   "works": [],
+   "open": "Uchikoshi's own GDC 2013 talk is behind a login. Does it describe the flowchart the same way?",
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "storylet",
+   "label": "Storylets: reorderable pieces with conditions",
+   "region": "selection",
+   "year": 2010,
+   "summary": "A storylet is a self-contained piece of story that can be played in many orders and is unlocked by conditions on the player's state. Failbetter described storylets for Echo Bazaar (now Fallen London) in 2010. Kreminski and Wardrip-Fruin later mapped four ways storylet systems differ.",
+   "sources": [
+    "failbetter2010b",
+    "kreminski2018"
+   ],
+   "patterns": [
+    "quality-based-narrative",
+    "parametrized-storylets"
+   ],
+   "glossary": [
+    "storylet"
+   ],
+   "traditions": [],
+   "works": [
+    "fallen-london"
+   ],
+   "open": "Who first used the word storylet? The 2010 Failbetter posts use it as their own term but do not say who coined it.",
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "quality-gating",
+   "label": "Qualities: every number can open content",
+   "region": "selection",
+   "year": 2010,
+   "summary": "In Echo Bazaar every item, skill and story stage is a quality, a number. Qualities unlock storylets and their branches, and storylets change qualities. Short calls this quality-based narrative and names its costs: little reward until many storylets exist, and heavy bookkeeping for a long story spine.",
+   "sources": [
+    "failbetter2010b",
+    "short2016"
+   ],
+   "patterns": [
+    "quality-based-narrative",
+    "gating"
+   ],
+   "glossary": [
+    "quality",
+    "qbn"
+   ],
+   "traditions": [],
+   "works": [
+    "fallen-london"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "content-selection",
+   "label": "How the system chooses what comes next",
+   "region": "selection",
+   "year": 2016,
+   "summary": "Short asks one question of systems that do not branch: how is the next piece chosen? Answers include player choice from a list, chance, weighted chance, the most specific match to the world state (salience), a path toward a goal topic (waypoint), and a drama manager. Kreminski and Wardrip-Fruin call this the content selection architecture.",
+   "sources": [
+    "short2016",
+    "kreminski2018"
+   ],
+   "patterns": [
+    "salience-based",
+    "waypoint-narrative",
+    "weighted-deck",
+    "random-selection-pool",
+    "goal-pathfinding-selection",
+    "drama-manager-beats"
+   ],
+   "glossary": [
+    "salience",
+    "waypoint",
+    "pathfinding",
+    "drama-manager",
+    "deck"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "storylet-pattern-language",
+   "label": "Naming storylet structures",
+   "region": "selection",
+   "year": 2010,
+   "summary": "Failbetter built a pattern language for its own storylet structures, saying a problem cannot be handled until it can be described. Examples: the questicle (later 'venture'), a chain of storylets driven by one quality; the Mark of Cain, a quality that closes a storyline after one play; the Midnight Staircase, preparation cashed in at a chosen moment.",
+   "sources": [
+    "failbetter2010a",
+    "failbetter2010b",
+    "failbetter2010c"
+   ],
+   "patterns": [
+    "questicle",
+    "mark-of-cain",
+    "midnight-staircase",
+    "faust-tea-party",
+    "faust-ham-and-eggs",
+    "simple-faust"
+   ],
+   "glossary": [],
+   "traditions": [],
+   "works": [
+    "fallen-london"
+   ],
+   "open": "The post says Echo Bazaar had about sixty kinds of structure in 2010. Were the others ever published?",
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "fires-in-the-desert",
+   "label": "The writer owns the pieces, the player the paths",
+   "region": "selection",
+   "year": 2010,
+   "summary": "Failbetter's image: villages with fires in a dark desert. The writer controls each piece of story; the routes between them belong to the player. They compare it to film montage, where the writer gives the shots and the player arranges them, and offer it as their way out of branching trees that grow too fast.",
+   "sources": [
+    "failbetter2010c"
+   ],
+   "patterns": [
+    "fires-in-the-desert"
+   ],
+   "glossary": [],
+   "traditions": [],
+   "works": [
+    "fallen-london"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "agency-balance",
+   "label": "Agency as a balance of two constraints",
+   "region": "agency",
+   "year": 2001,
+   "summary": "Mateas defines agency as a balance between material constraints (what the work lets the player do) and formal constraints (what the plot makes worth doing). Too many options with no direction gives aimless wandering; a strong plot with too few matching actions feels like being railroaded.",
+   "sources": [
+    "mateas-2001-preliminary-poetics"
+   ],
+   "patterns": [],
+   "glossary": [
+    "agency"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "many-agencies",
+   "label": "Agency is many different things",
+   "region": "agency",
+   "year": 2014,
+   "summary": "Ashwell argues that people who talk about agency often mean different things. He lists kinds such as protagonism, velocity, grasp, focus, identity, aesthetic, challenge, tactics, strategy, creative, meta, negative, reflective, weak-interactive and exploratory agency, and the sense of possibility. He calls it traveller's tales, not a full taxonomy.",
+   "sources": [
+    "ashwell-2014-bestiary"
+   ],
+   "patterns": [],
+   "glossary": [
+    "agency"
+   ],
+   "traditions": [],
+   "works": [],
+   "open": "Which of these kinds can a structure diagram show at all, and which live only in the writing and presentation?",
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "big-decisions",
+   "label": "Big decisions are promises",
+   "region": "agency",
+   "year": 2014,
+   "summary": "Ashwell's big decisions are prominent, one-time choices that suggest lasting consequences. They are dramatic and easy to see, but each one is a promise the work must keep. He notes they are often about choosing endings, and calls the time cave a structure made only of such decisions.",
+   "sources": [
+    "ashwell-2014-bestiary"
+   ],
+   "patterns": [
+    "time-cave",
+    "final-choice-fork"
+   ],
+   "glossary": [
+    "point-of-no-return"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "reflective-choice",
+   "label": "Reflective choices change only meaning",
+   "region": "agency",
+   "year": 2014,
+   "summary": "A reflective choice is made openly but changes nothing in the game's mechanics. It can show the protagonist's attitude or fill in the story. Ashwell calls it an advanced technique: it works when the player already cares about the work, and disguising one as a big decision damages trust.",
+   "sources": [
+    "ashwell-2014-bestiary"
+   ],
+   "patterns": [
+    "expressive-choice-spine"
+   ],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "exploratory-ontological",
+   "label": "Exploratory and ontological choices",
+   "region": "agency",
+   "year": 2001,
+   "summary": "Ryan crosses two pairs: internal or external (the player acts inside the world, or above it) and exploratory or ontological (the player changes the order of discovery, or changes what happens). Classic literary hypertext is external and exploratory; choose-your-own-adventure trees are external and ontological.",
+   "sources": [
+    "ryan2001gs"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "open": "Should the guide filter its cards by this split? Decision 26 asks for a proposal in the patterns session.",
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "hindsight-choice",
+   "label": "Choices that matter only in hindsight",
+   "region": "agency",
+   "year": 2013,
+   "summary": "Uchikoshi says that in his works a decision more often proves important after it is made than before. The interview contrasts this with games where a choice has an immediate effect. The player learns the weight of a choice from information found later.",
+   "sources": [
+    "gd-vlr-storytelling-secrets"
+   ],
+   "patterns": [
+    "delayed-consequence-callback"
+   ],
+   "glossary": [
+    "delayed-consequence"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "self-insertion",
+   "label": "Identity and self-insertion",
+   "region": "agency",
+   "year": 2014,
+   "summary": "Ashwell lists identity and self-insertion as a kind of agency: some players want the player character to be themselves, and feel content that clashes with their identity as a loss of agency. He notes that giving this freedom often makes the character's identity unimportant to the story.",
+   "sources": [
+    "ashwell-2014-bestiary"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "unnamed-heroine",
+   "label": "Players who reject a default heroine",
+   "region": "agency",
+   "summary": "Wang reports that many Chinese players of mobile otome games reject a default heroine name and want the romance to be their own; this is less true of buy-to-play otome visual novels. Papergames said its placeholder name was only for convenience, and Love and Deepspace (2024) calls the player by her job, 'Hunter'.",
+   "sources": [
+    "wang2025-digra"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [
+    "chinese-if"
+   ],
+   "works": [],
+   "open": "This is an extended abstract on interviews still being analysed. What does the full study find?",
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "ludology",
+   "label": "A game is a set of possibilities",
+   "region": "play-and-story",
+   "year": 1999,
+   "summary": "Frasca proposes ludology, the study of games and play, beside narratology. A game is a set of possible actions; a narrative is one chain of events. A play session can produce a narrative, as a film of it would, without the game being one.",
+   "sources": [
+    "frasca-1999-ludology-meets-narratology"
+   ],
+   "patterns": [
+    "emergent-simulation"
+   ],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "jigsaw-reading",
+   "label": "Readers assemble one story",
+   "region": "play-and-story",
+   "year": 2001,
+   "summary": "Ryan answers the early hypertext claim that each reading makes a new story. Fragments cannot be put in any order and stay coherent. A hypertext reader is closer to someone doing a jigsaw puzzle, building one picture from pieces met in a random order.",
+   "sources": [
+    "ryan2001gs"
+   ],
+   "patterns": [
+    "jigsaw-reconstruction",
+    "hidden-story"
+   ],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "games-stories-siblings",
+   "label": "Games and stories overlap",
+   "region": "play-and-story",
+   "year": 2005,
+   "summary": "Murray argues the ludology and narratology debate was never really joined. She separates a useful formalist method from what she calls game essentialism, and states two points she says most people accept: games are not a subset of stories, and some objects have qualities of both.",
+   "sources": [
+    "murray-2005-last-word"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "play-retold",
+   "label": "Narrative appears when play is retold",
+   "region": "play-and-story",
+   "year": 2001,
+   "summary": "Ryan ends by saying that games have a 'virtual' dramatic narrativity, which becomes visible when a play is told again afterwards.",
+   "sources": [
+    "ryan2001gs"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "open": "Ryan states this briefly. Where is it argued in full? Possibly in Narrative as Virtual Reality (print, not read).",
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "frame-interlocutors",
+   "label": "Frame speakers carry the argument",
+   "region": "telling",
+   "summary": "Bailey reads one Mahabharata episode (3.196-206) as layers of dialogue. Frame speakers ask and answer; speakers inside the story act and teach. The sage could state the rules on duty directly but answers through embedded stories, which give a living example. Bailey asks whether this system of speakers is the epic's main way of organising its content.",
+   "sources": [
+    "bailey-mahabharata-frames"
+   ],
+   "patterns": [
+    "nested-frame-tale",
+    "argument-by-story"
+   ],
+   "glossary": [
+    "frame"
+   ],
+   "traditions": [
+    "mahabharata-frames"
+   ],
+   "works": [],
+   "open": "Does this hold for the frame tales of the Panchatantra and the Thousand and One Nights, or is it particular to the Mahabharata?",
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "co-performance",
+   "label": "Listeners as co-performers",
+   "region": "telling",
+   "summary": "In Akan storytelling (Anansesem) the teller opens with a call that the listeners answer. Listeners comment, supply forgotten names, start songs and ask about proverbs. The teller closes with a set formula and passes the turn to the next teller. Gyimah calls teller and audience co-performers.",
+   "sources": [
+    "gyimah2016-akan"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [
+    "anansesem"
+   ],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "replays",
+   "label": "Replays: play sessions published as books",
+   "region": "telling",
+   "year": 1986,
+   "summary": "In Japan, transcripts of real role-playing sessions are edited and sold as books called replays, starting with Record of Lodoss War in 1986. They show new players how a game is meant to be played. Kamm reports that some readers never play at all, and that from 2008 replays also spread as videos on niconico.",
+   "sources": [
+    "kamm-japan-replays-2019"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "scene-larp",
+   "label": "Prepared scenes in an order players find",
+   "region": "telling",
+   "summary": "Kamm describes one-room horror larps in Japan (the Laymn style). The organisers prepare a few scenes, and the order depends on which clues the players find and follow. Play-testing lets them prepare for many player decisions without fixing one ending.",
+   "sources": [
+    "kamm-japan-replays-2019"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "kishotenketsu",
+   "label": "Kishotenketsu: a plot built on a turn",
+   "region": "arcs",
+   "year": 2012,
+   "summary": "A widely shared 2012 blog post presents kishotenketsu, a four-part form used in Chinese and Japanese writing: introduction, development, twist, reconciliation. The third part brings in something new; the fourth draws meaning from the contrast. The post argues that plot does not need conflict. Some replies call its framing orientalist.",
+   "sources": [
+    "seo-plot-without-conflict"
+   ],
+   "patterns": [
+    "four-beat-turn"
+   ],
+   "glossary": [],
+   "traditions": [
+    "kishotenketsu"
+   ],
+   "works": [],
+   "open": "This post is the English entry point, not a primary source. What do Chinese and Japanese writing manuals say about the form?",
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "true-ending",
+   "label": "True endings and true routes",
+   "region": "arcs",
+   "summary": "A true ending is the main ending of one route; it need not be happy, only conclusive. A true route ends the whole game. The essay says true endings let a writer close each route while leaving room for the others, and can state the game's themes by contrast with the other endings.",
+   "sources": [
+    "endsky2023"
+   ],
+   "patterns": [
+    "locked-true-route"
+   ],
+   "glossary": [
+    "true-ending",
+    "true-route"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "clean-plot-each-play",
+   "label": "Each play should have a clean plot",
+   "region": "arcs",
+   "year": 2001,
+   "summary": "Mateas sees a pull between agency and variety across replays. His answer: each play should have a clean, necessary plot, and different plays should have different plots, driven by many small actions rather than obvious branch points. Facade, built from beats chosen by a drama manager, is his test case.",
+   "sources": [
+    "mateas-2001-preliminary-poetics"
+   ],
+   "patterns": [
+    "drama-manager-beats"
+   ],
+   "glossary": [
+    "beat",
+    "drama-manager",
+    "facade"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "third-generation",
+   "label": "Writing for platforms that have readers",
+   "region": "platforms",
+   "year": 2018,
+   "summary": "Flores proposes three generations of electronic literature: before the web, on the open web from 1995, and from about 2005 on social media, apps and other mass platforms. Third-generation works use interfaces readers already know, value spread over originality, and earn money through those platforms.",
+   "sources": [
+    "flores-2019-third-generation"
+   ],
+   "patterns": [],
+   "glossary": [
+    "twine"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "gacha-gated-stories",
+   "label": "Free main story, paid side stories",
+   "region": "platforms",
+   "year": 2017,
+   "summary": "Love and Producer (Papergames, 2017) split its story into a free main storyline and dating stories. A dating story opens only when the player gets the matching card from a paid random draw (gacha). Wang studies how this free-to-play model shapes players' sense of who they are in the game.",
+   "sources": [
+    "wang2025-digra"
+   ],
+   "patterns": [
+    "gating"
+   ],
+   "glossary": [],
+   "traditions": [
+    "chinese-if"
+   ],
+   "works": [],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  }
+ ],
+ "links": [
+  {
+   "from": "storylet",
+   "to": "quality-gating",
+   "rel": "depends-on",
+   "note": "Failbetter says storylets are unlocked and controlled by qualities; without them there is nothing to choose with.",
+   "sources": [
+    "failbetter2010b"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "content-selection",
+   "to": "storylet",
+   "rel": "builds-on",
+   "note": "Kreminski and Wardrip-Fruin sort storylet systems by how they select the next storylet.",
+   "sources": [
+    "kreminski2018"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "content-selection",
+   "to": "branch-shapes",
+   "rel": "differs-from",
+   "note": "Short sets ordinary branching aside, pointing to Ashwell for it, and asks a different question: how the next piece is chosen.",
+   "sources": [
+    "short2016"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "branch-shapes",
+   "to": "quality-gating",
+   "rel": "overlaps",
+   "note": "Ashwell's floating modules shape is the shape of quality-based narrative; he links it to Failbetter's term.",
+   "sources": [
+    "ashwell2015"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "clean-plot-each-play",
+   "to": "content-selection",
+   "rel": "overlaps",
+   "note": "Kreminski and Wardrip-Fruin classify Facade's beats as storylets chosen by a drama manager, one kind of content selection.",
+   "sources": [
+    "kreminski2018"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "storylet-pattern-language",
+   "to": "storylet",
+   "rel": "builds-on",
+   "note": "Each named structure, such as the questicle or the Mark of Cain, is a way of joining storylets through qualities.",
+   "sources": [
+    "failbetter2010b",
+    "failbetter2010c"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "fires-in-the-desert",
+   "to": "branch-shapes",
+   "rel": "answers",
+   "note": "Failbetter offer the disconnected fires as their answer to branching trees that grow too fast; they do not mention Ashwell's shapes, which came later.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "big-decisions",
+   "to": "branch-shapes",
+   "rel": "overlaps",
+   "note": "Ashwell calls the time cave the extreme case of big decisions: a structure made only of them.",
+   "sources": [
+    "ashwell-2014-bestiary"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "reflective-choice",
+   "to": "big-decisions",
+   "rel": "differs-from",
+   "note": "Ashwell warns that disguising a reflective choice as a big decision breaks a promise and damages trust.",
+   "sources": [
+    "ashwell-2014-bestiary"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "big-decisions",
+   "to": "many-agencies",
+   "rel": "part-of",
+   "note": "Big decisions are the first kind of agency in Ashwell's list.",
+   "sources": [
+    "ashwell-2014-bestiary"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "reflective-choice",
+   "to": "many-agencies",
+   "rel": "part-of",
+   "note": "Reflective choice is one of the kinds in Ashwell's list.",
+   "sources": [
+    "ashwell-2014-bestiary"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "self-insertion",
+   "to": "many-agencies",
+   "rel": "part-of",
+   "note": "Identity and self-insertion is one of the kinds in Ashwell's list.",
+   "sources": [
+    "ashwell-2014-bestiary"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "agency-balance",
+   "to": "many-agencies",
+   "rel": "differs-from",
+   "note": "Mateas gives one definition of agency; Ashwell argues the word covers many different things. Neither text discusses the other.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "exploratory-ontological",
+   "to": "many-agencies",
+   "rel": "overlaps",
+   "note": "Ashwell's exploratory agency, freedom to wander without changing anything, looks close to Ryan's exploratory mode. This is my comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "reading-path-patterns",
+   "to": "exploratory-ontological",
+   "rel": "part-of",
+   "note": "Ryan places classic literary hypertext in the external-exploratory mode, the kind of text Bernstein's patterns describe.",
+   "sources": [
+    "ryan2001gs"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "jigsaw-reading",
+   "to": "exploratory-ontological",
+   "rel": "overlaps",
+   "note": "Ryan describes external-exploratory works as a scrambled story the reader puts back together, which is her jigsaw argument.",
+   "sources": [
+    "ryan2001gs"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "games-stories-siblings",
+   "to": "ludology",
+   "rel": "answers",
+   "note": "Murray replies to the ludologists and lists Frasca's 1999 essay among her references, though her main targets are Aarseth and Eskelinen.",
+   "sources": [
+    "murray-2005-last-word"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "play-retold",
+   "to": "ludology",
+   "rel": "overlaps",
+   "note": "Frasca says a filmed session would be a narrative; Ryan says a game's narrativity shows when play is retold. The two points look close, but neither text cites the other on it.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "hindsight-choice",
+   "to": "flowchart-jumps",
+   "rel": "overlaps",
+   "note": "Both come from the same interview: a choice's weight appears later, and the flowchart lets the player go back with what they learned.",
+   "sources": [
+    "gd-vlr-storytelling-secrets"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "hindsight-choice",
+   "to": "big-decisions",
+   "rel": "differs-from",
+   "note": "Ashwell's big decisions announce their weight before the choice; Uchikoshi's choices reveal it afterwards. This is my comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "hindsight-choice",
+   "to": "clean-plot-each-play",
+   "rel": "parallels",
+   "note": "Mateas prefers many small actions to obvious branch points, and Uchikoshi lets weight appear later. Both avoid choices that are loud at the moment they are made. My comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "true-ending",
+   "to": "common-route",
+   "rel": "builds-on",
+   "note": "The true-ending essay works inside the route structure that the common-route essay describes: an ending closes a route that left the common route.",
+   "sources": [
+    "endsky2023"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "common-route",
+   "to": "branch-shapes",
+   "rel": "overlaps",
+   "note": "Ashwell's sorting hat and the early-branching common route look like the same shape, and both writers use Katawa Shoujo as the example. Neither cites the other.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "true-ending",
+   "to": "clean-plot-each-play",
+   "rel": "parallels",
+   "note": "A visual novel that gives each route its own conclusive ending is one way to give each play a clean plot, as Mateas asks. My comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "kishotenketsu",
+   "to": "clean-plot-each-play",
+   "rel": "differs-from",
+   "note": "Mateas builds on Aristotle's model of drama; the kishotenketsu post sets its four-part form against conflict-driven plots of that kind. My comparison; Mateas does not discuss conflict this way.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "self-insertion",
+   "to": "unnamed-heroine",
+   "rel": "parallels",
+   "note": "Ashwell's self-inserting players and the Chinese otome players in Wang's study both resist a defined protagonist. The scenes differ, and neither source knows the other.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "gacha-gated-stories",
+   "to": "unnamed-heroine",
+   "rel": "shapes",
+   "note": "Wang links the players' rejection of a default heroine to the free-to-play model of mobile otome games.",
+   "sources": [
+    "wang2025-digra"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "gacha-gated-stories",
+   "to": "quality-gating",
+   "rel": "parallels",
+   "note": "A dating story opened by owning a card works like a storylet opened by a quality, except that the card is bought by chance. My comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "replays",
+   "to": "play-retold",
+   "rel": "parallels",
+   "note": "Japanese replays are a published genre of retold play, the thing Ryan says reveals a game's narrativity. Kamm does not cite Ryan; this is my comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "replays",
+   "to": "third-generation",
+   "rel": "parallels",
+   "note": "Replay videos on niconico fit Flores's third generation: works made on a mass platform readers already use. Flores writes about electronic literature and does not discuss replays.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "co-performance",
+   "to": "frame-interlocutors",
+   "rel": "parallels",
+   "note": "Both are tellings framed by an exchange between teller and listener: a call and answer in Akan sessions, a question and reply in the Mahabharata. My comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "frame-interlocutors",
+   "to": "storylet",
+   "rel": "parallels",
+   "note": "Bailey says the frame lets stories of many kinds sit in one flow without seeming out of place; storylet systems also hold self-contained pieces in one work. A loose comparison of my own.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "scene-larp",
+   "to": "storylet",
+   "rel": "parallels",
+   "note": "Prepared scenes whose order depends on clues found look like reorderable pieces unlocked by state. Kamm does not use storylet terms; my comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "scene-larp",
+   "to": "flowchart-jumps",
+   "rel": "parallels",
+   "note": "In both, information the players find decides which part of the story opens next. My comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "third-generation",
+   "to": "reading-path-patterns",
+   "rel": "differs-from",
+   "note": "Flores places link-driven hypertext in the first generation and contrasts it with works on mass platforms that need no instructions.",
+   "sources": [
+    "flores-2019-third-generation"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "storylet-pattern-language",
+   "to": "reading-path-patterns",
+   "rel": "parallels",
+   "note": "Failbetter and Bernstein both start from the same point: a structure cannot be discussed until it has a name. My comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "kishotenketsu",
+   "to": "fires-in-the-desert",
+   "rel": "parallels",
+   "note": "Both put meaning in the juxtaposition of separate parts rather than in a single chain of cause: the fourth part of kishotenketsu, and Failbetter's montage. A loose comparison of my own.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-08",
+   "text": "First map, built from 21 sources read in full. Seven regions of my own: shapes of paths, choosing what comes next, agency, games and stories, tellers and listeners, arcs and endings, platforms and money."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "I did not make a separate region for traditions outside Europe and North America. Ideas from Sanskrit epic, Akan storytelling, kishotenketsu and Chinese otome games sit in the region of the problem they address."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Eight kinds of connection. 'Parallels' is for similar solutions with no known historical link. When the comparison is mine and no source I read makes it, the connection is marked not-sure."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Kept Ashwell's branch and bottleneck inside the shapes idea instead of giving it its own idea; Ashwell presents the shapes as one overlapping list."
+  }
+ ]
 }

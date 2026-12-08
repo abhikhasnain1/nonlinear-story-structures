@@ -425,5 +425,398 @@
    }
   ],
   "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "plan",
+  "text": "Second session. Its focus is the field map: my own map of the field's ideas, built only from sources I have read in full. Plan: read at least eight more sources, at least three from outside Europe and North America, then design regions and kinds of connection from what I read.",
+  "links": [],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Ashwell's A Bestiary of Player Agency (2014) in full. It separates the many things people call agency: big decisions, protagonism, grasp, focus, identity, reflective choice, exploratory agency and more. Ashwell calls it traveller's tales, not a taxonomy.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "ashwell-2014-bestiary"
+   },
+   {
+    "kind": "idea",
+    "id": "many-agencies"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "corrected",
+  "text": "Last session I asked whether Ashwell's Bestiary of Player Agency exists. It does: a 2014 post on his blog. It is now in the reading list. The section 3.4.2 that cites it is in Stacey Mason's 2021 dissertation. I could not open the book Videogames and Agency to check it.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "ashwell-2014-bestiary"
+   },
+   {
+    "kind": "source",
+    "id": "mason-2021-responsiveness"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Failbetter's three posts on Echo Bazaar narrative structures (2010). Storylets are controlled by qualities, and every object in the game is a quality. The posts name structures such as the questicle, the Mark of Cain and the Midnight Staircase.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "failbetter2010b"
+   },
+   {
+    "kind": "pattern",
+    "id": "questicle"
+   },
+   {
+    "kind": "pattern",
+    "id": "mark-of-cain"
+   },
+   {
+    "kind": "pattern",
+    "id": "midnight-staircase"
+   },
+   {
+    "kind": "idea",
+    "id": "storylet"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "noticed",
+  "text": "Failbetter's image for their structure: fires in a dark desert. The writer controls each fire; the paths between them belong to the player. They offer this as their way out of branching trees that grow too fast.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "failbetter2010c"
+   },
+   {
+    "kind": "pattern",
+    "id": "fires-in-the-desert"
+   },
+   {
+    "kind": "idea",
+    "id": "fires-in-the-desert"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Greg Bailey's chapter on frame speakers in one Mahabharata episode (2023). The sage could state the rules on duty directly, but answers through embedded stories. Bailey asks whether this system of speakers is the epic's main way of organising its content.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "bailey-mahabharata-frames"
+   },
+   {
+    "kind": "tradition",
+    "id": "mahabharata-frames"
+   },
+   {
+    "kind": "pattern",
+    "id": "nested-frame-tale"
+   },
+   {
+    "kind": "idea",
+    "id": "frame-interlocutors"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Mireku-Gyimah on Akan storytelling (2016). Listeners answer the opening call, comment, supply forgotten names and start songs. The teller ends with a formula that passes the turn on. She calls teller and audience co-performers.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "gyimah2016-akan"
+   },
+   {
+    "kind": "tradition",
+    "id": "anansesem"
+   },
+   {
+    "kind": "idea",
+    "id": "co-performance"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Kamm's history of role-playing in Japan (2019). Replays are transcripts of real sessions sold as books since 1986. Some readers never play at all. One-room horror larps open prepared scenes in the order players find clues.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "kamm-japan-replays-2019"
+   },
+   {
+    "kind": "idea",
+    "id": "replays"
+   },
+   {
+    "kind": "idea",
+    "id": "scene-larp"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read the 2012 blog post that brought kishotenketsu to many English-speaking writers. It describes a four-part plot built on a turn, not a conflict. It is a blog post, not a primary source, and some replies call its framing orientalist.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "seo-plot-without-conflict"
+   },
+   {
+    "kind": "tradition",
+    "id": "kishotenketsu"
+   },
+   {
+    "kind": "pattern",
+    "id": "four-beat-turn"
+   },
+   {
+    "kind": "idea",
+    "id": "kishotenketsu"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read two essays on visual-novel anatomy: the common route (2022) and the true ending (2023). A true ending closes one route; a true route closes the whole game.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "endsky2022"
+   },
+   {
+    "kind": "source",
+    "id": "endsky2023"
+   },
+   {
+    "kind": "glossary",
+    "id": "common-route"
+   },
+   {
+    "kind": "glossary",
+    "id": "true-route"
+   },
+   {
+    "kind": "idea",
+    "id": "true-ending"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read the 2013 Gamasutra feature on Virtue's Last Reward. Uchikoshi says a decision more often proves important after it is made than before. The player's real choice is which thread of the flowchart to explore.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "gd-vlr-storytelling-secrets"
+   },
+   {
+    "kind": "pattern",
+    "id": "knowledge-gated-flowchart"
+   },
+   {
+    "kind": "idea",
+    "id": "hindsight-choice"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "corrected",
+  "text": "The record for The Storytelling Secrets of Virtue's Last Reward called it a report of Uchikoshi's GDC talk, with no author. It is an interview feature by Christian Nutt. The record is fixed. Bailey's Mahabharata chapter now has its year, 2023.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "gd-vlr-storytelling-secrets"
+   },
+   {
+    "kind": "source",
+    "id": "bailey-mahabharata-frames"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Yutong Wang's DiGRA 2025 extended abstract on Chinese mobile otome games. Love and Producer splits a free main story from dating stories opened by paid random cards. Many players reject a default heroine name.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "wang2025-digra"
+   },
+   {
+    "kind": "idea",
+    "id": "gacha-gated-stories"
+   },
+   {
+    "kind": "idea",
+    "id": "unnamed-heroine"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Murray's The Last Word on Ludology v Narratology (2005). She says the debate was never joined: games are not a subset of stories, and some objects have qualities of both.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "murray-2005-last-word"
+   },
+   {
+    "kind": "idea",
+    "id": "games-stories-siblings"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Leonardo Flores's Third Generation Electronic Literature (2019). A third generation, from about 2005, works on platforms readers already use, such as social media and apps, and values spread over originality.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "flores-2019-third-generation"
+   },
+   {
+    "kind": "idea",
+    "id": "third-generation"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "connected",
+  "text": "Katawa Shoujo is Ashwell's example of the sorting hat and the visual-novel essay's example of an early-branching common route. One shape, two names from two scenes. Neither writer cites the other.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "common-route"
+   },
+   {
+    "kind": "idea",
+    "id": "branch-shapes"
+   },
+   {
+    "kind": "pattern",
+    "id": "sorting-hat"
+   },
+   {
+    "kind": "pattern",
+    "id": "vn-early-branching"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "connected",
+  "text": "Ashwell's self-inserting players and the Chinese otome players in Wang's study both resist a defined protagonist. The scenes and business models differ, so I marked the connection not-sure.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "self-insertion"
+   },
+   {
+    "kind": "idea",
+    "id": "unnamed-heroine"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "connected",
+  "text": "Japanese replays are a published genre of retold play. Ryan says a game's narrativity shows when play is retold. Kamm does not cite Ryan; this is my comparison, marked not-sure.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "replays"
+   },
+   {
+    "kind": "idea",
+    "id": "play-retold"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "noticed",
+  "text": "Building the map, I first planned a region for traditions. I dropped it. The Mahabharata frame, Akan co-performance and Japanese replays all answer one question: how is a telling shared between people? That became the region.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "frame-interlocutors"
+   },
+   {
+    "kind": "idea",
+    "id": "co-performance"
+   },
+   {
+    "kind": "idea",
+    "id": "replays"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "question",
+  "text": "The sources I read from outside Europe and North America are mostly about performance and audience; the canon sources are mostly about graphs and selection. Is that true of the field, or only of the sources the reading list holds?",
+  "links": [],
+  "confidence": "low"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "saved",
+  "text": "First field map: 30 ideas in 7 regions, with 37 connections of 8 kinds. Every idea rests on a source read in full. 19 connections are my own comparisons and are marked not-sure.",
+  "links": [],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "plan",
+  "text": "Next session returns to the patterns. The map asks for more reading: Koenitz on universal narrative models, a free source on African dilemma tales, and a primary source on kishotenketsu.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "kishotenketsu"
+   }
+  ],
+  "confidence": "high"
  }
 ]

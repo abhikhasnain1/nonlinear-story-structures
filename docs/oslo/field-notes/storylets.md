@@ -13,6 +13,9 @@ Started 2026-12-08. Area id `storylets`.
   content.
 
 ## Canon
+- Session 2: read `failbetter2010a`-`c` in full. The posts (2010) call storylets "the basic building block" of
+  the game and use the word as Failbetter's own. Failbetter also give a pattern language (questicle or venture, Mark of Cain, Midnight Staircase, Faust's
+  Tea Party) and the image of fires in the desert.
 - Read: `short2016`, `kreminski2018`.
 - Next: Failbetter's Echo Bazaar narrative structures parts 1-3 (`failbetter2010a`-`c`), `short2019`, `short2020`,
   Kennedy's later posts, `levine2014` (Narrative Legos, GDC 2014; link checked and live).

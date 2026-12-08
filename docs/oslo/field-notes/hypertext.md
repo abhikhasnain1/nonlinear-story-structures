@@ -10,6 +10,8 @@ Started 2026-12-08. Area id `hypertext`.
 - Tools shape what authors can see: Bernstein noted in 1998 that site maps hid cycles.
 
 ## Canon
+- Session 2: read `flores-2019-third-generation`. Flores places link-driven hypertext in the first generation of
+  electronic literature and names a third generation on mass platforms.
 - Read: `bernstein1998`, `ryan2001gs`.
 - Present but not read: Landow's Hypertext 3.0, Bolter's Writing Space, Aarseth's Cybertext (print), Joyce's
   exploratory and constructive hypertext (via Koskimaa).
