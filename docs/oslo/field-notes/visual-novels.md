@@ -19,3 +19,17 @@ Started 2026-12-08 (session 2). Area id `visual-novels`.
 - The two Towards the End Sky essays are by one anonymous reviewer. Is there developer writing, in Japanese, that
   describes the common route and true route in the same terms?
 - Katawa Shoujo is both Ashwell's sorting-hat example and the essay's early-branching example.
+
+## Session 3 (2026-12-08)
+- Read encyclopedia articles on `wiki-kamaitachi`, `wiki-yuno`, `wiki-higurashi`, `wiki-fsn`, the Japanese article
+  `ja-wiki-sound-novel`, and the interview `gd-ztd-uchikoshi`.
+- The flowchart is older than Virtue's Last Reward: YU-NO's in-fiction branch map (1996), Kamaitachi's flowchart screen
+  (1998, added to help stuck players).
+- Sound novels: choices grow with the number of endings seen; the Japanese article says the form is close to the
+  gamebook and was influenced by it.
+- Fate/stay night: routes as three variations on one theme, unlocked in order; a "protagonist without a face" chosen to
+  suit bishojo games.
+- Higurashi: question arcs then answer arcs, released over four years, with readers theorising between parts.
+- Zero Time Dilemma: fixed fragments in an order the player chooses.
+- These rest on encyclopedia articles and one interview. Developer writing in Japanese (for example `automaton-nakamura-02`)
+  should come next.

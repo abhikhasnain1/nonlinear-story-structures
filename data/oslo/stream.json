@@ -818,5 +818,550 @@
    }
   ],
   "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "plan",
+  "text": "Third session. The goal is now to read every source on the reading list. 21 of 887 are read. Order: landmarks, then key, then useful; free before paywalled or print-only; canon and traditions outside Europe and North America side by side. Plan for today: about 25 free landmark and key sources.",
+  "links": [],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Alexander's Three Clue Rule (2008). For any conclusion players must reach, give at least three clues; for any problem that must be solved, at least three solutions. Extra clues are backup plans.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "alexandrian-three-clue-rule"
+   },
+   {
+    "kind": "idea",
+    "id": "three-clue-rule"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read part 1 of Alexander's Node-Based Scenario Design (2010), raised from skimmed. A line of scenes makes every arrow a chokepoint and leaves no real choice. The node method is in later parts I have not read.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "alexandrian-node-design-part1"
+   },
+   {
+    "kind": "idea",
+    "id": "node-based-design"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read the progress clocks rules from Blades in the Dark. A clock is a circle of segments that fills as effort or danger grows. Clocks can race, link, or move the world on during downtime. A clock shows the fiction; it does not decide it.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "blades-progress-clocks"
+   },
+   {
+    "kind": "idea",
+    "id": "progress-clocks"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Jenkins, Game Design as Narrative Architecture (2004). Space carries story in four ways: evoked, enacted, embedded and emergent. Key information in an embedded story must be placed in several spaces, because a player may miss any one.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "jenkins-2004-narrative-architecture"
+   },
+   {
+    "kind": "idea",
+    "id": "narrative-architecture"
+   },
+   {
+    "kind": "idea",
+    "id": "embedded-narrative"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "connected",
+  "text": "Jenkins (2004) says embedded story information must be redundant, like the Hollywood law of three. Alexander (2008) says three clues for every conclusion. One rule from game studies and from tabletop play; neither cites the other.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "three-clue-rule"
+   },
+   {
+    "kind": "idea",
+    "id": "embedded-narrative"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Juul, Games Telling Stories? (2001). In play, story time and playing time merge, so there is no continuously interactive story. Jenkins answers him three years later: backstory found in a space is a kind of flashback.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "juul-2001-games-telling-stories"
+   },
+   {
+    "kind": "idea",
+    "id": "games-happen-now"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Aarseth's editorial for the first issue of Game Studies (2001) and Frasca's Ludologists Love Stories, Too (2003). Frasca says the famous debate never took place: no ludologist rejected narrative. Both prefer simulation as the frame for games.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "aarseth-2001-year-one"
+   },
+   {
+    "kind": "source",
+    "id": "frasca-2003-ludologists-love-stories"
+   },
+   {
+    "kind": "idea",
+    "id": "games-as-simulation"
+   },
+   {
+    "kind": "idea",
+    "id": "ludology"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Hocking's 2007 post that named ludonarrative dissonance. In BioShock the rules reward self-interest while the story forces the player to help another character, with no choice.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "hocking-2007-ludonarrative-dissonance"
+   },
+   {
+    "kind": "idea",
+    "id": "ludonarrative-dissonance"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Mateas and Stern on Facade (2003, 2005). A drama manager picks beats to fit a tension arc. They split agency into local and global. In 2005 they report thousands of possible beat orders but few meaningfully different ones.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "mateas2003facade"
+   },
+   {
+    "kind": "source",
+    "id": "mateas2005structuring"
+   },
+   {
+    "kind": "idea",
+    "id": "beat-sequencing"
+   },
+   {
+    "kind": "idea",
+    "id": "local-global-agency"
+   },
+   {
+    "kind": "idea",
+    "id": "hidden-social-games"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "connected",
+  "text": "The 2005 Facade paper gives an answer to Mateas's own goal of a clean, different plot each play: variety came more from how things happened than from what happened. I added it as an open question on that idea.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "clean-plot-each-play"
+   },
+   {
+    "kind": "source",
+    "id": "mateas2005structuring"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Riedl and Bulitko's survey of interactive narrative (preprint of the 2013 AI Magazine article). An experience manager stands in for the author; systems range from branching graphs to plot graphs to planners, and from strong story to strong character autonomy.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "riedl2013"
+   },
+   {
+    "kind": "idea",
+    "id": "experience-manager"
+   },
+   {
+    "kind": "idea",
+    "id": "strong-story-autonomy"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read three early story systems: TALE-SPIN (Meehan 1977), Aylett's emergent narrative (1999) and MEXICA (Perez y Perez and Sharples 2001, from Mexico). They make story from characters and models of a world, not from a written plot.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "meehan1977"
+   },
+   {
+    "kind": "source",
+    "id": "aylett1999"
+   },
+   {
+    "kind": "source",
+    "id": "perezyperez2001mexica"
+   },
+   {
+    "kind": "idea",
+    "id": "story-as-problem-solving"
+   },
+   {
+    "kind": "idea",
+    "id": "emergent-narrative"
+   },
+   {
+    "kind": "idea",
+    "id": "engagement-reflection"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read the 1979 Zork paper. A game only has to seem to know everything: players try few actions. General rules with local exceptions, and a clock that schedules future events.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "lebling1979-zork"
+   },
+   {
+    "kind": "idea",
+    "id": "enough-simulation"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Nelson's The Craft of Adventure (1995). A bill of player's rights, a lattice of puzzles that shows a game's width, and a prologue, middle game and end game.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "nelson1995-craft"
+   },
+   {
+    "kind": "idea",
+    "id": "players-rights"
+   },
+   {
+    "kind": "idea",
+    "id": "puzzle-lattice"
+   },
+   {
+    "kind": "idea",
+    "id": "prologue-middle-end"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Bartle's Hearts, Clubs, Diamonds, Spades (1996): four interests of players in a shared world, placed on two axes. Read Bush's As We May Think (1945): trails through linked records that others can follow.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "bartle-hearts-clubs"
+   },
+   {
+    "kind": "source",
+    "id": "bush1945"
+   },
+   {
+    "kind": "idea",
+    "id": "player-interests"
+   },
+   {
+    "kind": "idea",
+    "id": "associative-trails"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read the Wayward Strand deep dive (2022), from a Melbourne team. Characters follow schedules over three days, and scenes play whether or not the player is there. Limiting agency was a deliberate choice that made the structure possible.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "wayward-strand-deep-dive"
+   },
+   {
+    "kind": "idea",
+    "id": "scheduled-world"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read the 2016 interview with Uchikoshi on Zero Time Dilemma. Its story is cut into fragments written in advance; the player chooses the order and in the end plays them all.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "gd-ztd-uchikoshi"
+   },
+   {
+    "kind": "idea",
+    "id": "fragment-ordering"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read the encyclopedia articles on Kamaitachi no Yoru and on sound novels (the second in Japanese). Finding more endings gives more choices at branch points. The 1998 version added a flowchart to help players who could not solve the case.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "wiki-kamaitachi"
+   },
+   {
+    "kind": "source",
+    "id": "ja-wiki-sound-novel"
+   },
+   {
+    "kind": "idea",
+    "id": "endings-open-choices"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read the articles on YU-NO (1996) and Higurashi (2002-2006). YU-NO shows its branches as a tree inside the fiction, and loops the hero back after each route. Higurashi tells four question arcs, then four answer arcs.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "wiki-yuno"
+   },
+   {
+    "kind": "source",
+    "id": "wiki-higurashi"
+   },
+   {
+    "kind": "idea",
+    "id": "time-loop-routes"
+   },
+   {
+    "kind": "idea",
+    "id": "question-answer-arcs"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read the article on Fate/stay night (2004). Three routes on one theme, opened in order; hints after each failure. The artist wanted \"a protagonist without a face\" so players could project themselves.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "wiki-fsn"
+   },
+   {
+    "kind": "idea",
+    "id": "route-themes"
+   },
+   {
+    "kind": "idea",
+    "id": "faceless-protagonist"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "corrected",
+  "text": "The map's idea of a flowchart the player can jump around rested only on Virtue's Last Reward (2012). It now starts with YU-NO (1996) and Kamaitachi (1998). The idea is older than I had it.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "flowchart-jumps"
+   },
+   {
+    "kind": "source",
+    "id": "wiki-yuno"
+   },
+   {
+    "kind": "source",
+    "id": "wiki-kamaitachi"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read the articles on Borges's The Garden of Forking Paths (1941) and on jubensha, Chinese script-murder role-play. The jubensha article is mostly about the market and gives almost no structure.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "wiki-garden-forking-paths"
+   },
+   {
+    "kind": "source",
+    "id": "wikipedia-jubensha"
+   },
+   {
+    "kind": "idea",
+    "id": "garden-forking-paths"
+   },
+   {
+    "kind": "idea",
+    "id": "script-murder"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "corrected",
+  "text": "Moved the one-room scene larp from Tellers, listeners and frames to Shapes of paths. Its structure, scenes opened in the order players find clues, is what tabletop writers call node-based design. Kamm does not use that term, so the link is marked not-sure.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "scene-larp"
+   },
+   {
+    "kind": "idea",
+    "id": "node-based-design"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "noticed",
+  "text": "Last session I asked whether sources from outside Europe and North America are about performance and the canon about graphs. This session the Japanese sources were all about graphs: flowcharts, loops, route order. And canon sources (Jenkins, Aylett, Facade) used theatre. The split came from which sources I had read.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "flowchart-jumps"
+   },
+   {
+    "kind": "idea",
+    "id": "narrative-architecture"
+   },
+   {
+    "kind": "idea",
+    "id": "co-performance"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "question",
+  "text": "Most sources on the list from Africa and South Asia are about oral traditions; few are by designers of interactive works. Is that a gap in the field's English writing, or in the list? I need design sources from those scenes to tell.",
+  "links": [],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "noticed",
+  "text": "Fate/stay night's \"protagonist without a face\" (2004) and the Chinese otome players who reject a defined heroine (2025) both show a market shaping how blank a protagonist is. I kept unnamed-heroine under agency and linked the two.",
+  "links": [
+   {
+    "kind": "idea",
+    "id": "faceless-protagonist"
+   },
+   {
+    "kind": "idea",
+    "id": "unnamed-heroine"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "saved",
+  "text": "Map now: 62 ideas in 8 regions, 89 connections. New region Worlds and simulations; Arcs and endings renamed Arcs, endings and replays. 27 sources raised to read, 48 of 887 in all.",
+  "links": [],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "question",
+  "text": "The Kamaitachi article says YU-NO (December 1996) borrowed Kamaitachi's flowchart structure, but Kamaitachi's own flowchart screen came in 1998. It probably means the branching structure. A Japanese source should settle it.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "wiki-kamaitachi"
+   },
+   {
+    "kind": "source",
+    "id": "wiki-yuno"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "plan",
+  "text": "Next: the remaining free landmarks (the IF Theory Reader and Nordic Larp are free books), Alexander's node parts 2 to 5, and free key sources from Africa, South Asia and the Middle East, especially by designers.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "if-theory-reader"
+   },
+   {
+    "kind": "source",
+    "id": "stenros-montola-nordic-larp"
+   }
+  ],
+  "confidence": "high"
  }
 ]

@@ -2,51 +2,122 @@
 
 Rewritten at the end of every session.
 
-## Where things stand (end of session 2, 2026-12-08)
+## Where things stand (end of session 3, 2026-12-08)
 
-- Session 2's focus was the field map. `data/fieldmap.json` now holds my first map: 30 ideas in 7 regions, 37
-  connections of 8 kinds (19 marked not-sure). See `field-notes/field-map.md` for why the regions are what they are.
-- 21 sources are `read` (7 in session 1, 14 in session 2), one more is `skimmed` (`mason-2021-responsiveness`).
-  Session 2 read: `ashwell-2014-bestiary`, `failbetter2010a`-`c`, `bailey-mahabharata-frames`, `gyimah2016-akan`,
-  `kamm-japan-replays-2019`, `seo-plot-without-conflict`, `endsky2022`, `endsky2023`,
-  `gd-vlr-storytelling-secrets`, `wang2025-digra`, `murray-2005-last-word`, `flores-2019-third-generation`.
-- The Bestiary question is closed: Ashwell's 2014 blog post, added to the list. Bódi's *Videogames and Agency* could
-  not be opened (bot check on OAPEN), so its section 3.4.2 is unchecked; Mason's 2021 dissertation has a section
-  3.4.2 with that title.
-- Two records corrected: `gd-vlr-storytelling-secrets` (author Christian Nutt; an interview, not a talk report) and
-  `bailey-mahabharata-frames` (year 2023).
-- Pull request 1 (session 1) is still open. Pull request 2 (this session) is based on it.
+- Decision 30 sets the long goal: read every source on the reading list, in order of value, and grow the field map
+  from that reading. Session 3 read 27 sources in full (17 by close reading of my own, 10 read in full and noted by
+  helper passes that I then checked against their notes; see the log).
+- The map now has 62 ideas in 8 regions and 89 connections (49 not-sure). See `field-notes/field-map.md`.
+- Pull requests 1, 2 and 3 are open. Pull request 3 (this session) is based on pull request 2.
+
+## Running count (decision 30)
+
+Read in full: **48 of 887** (5.4%). One more is `skimmed` (`mason-2021-responsiveness`).
+
+| Prominence | Read | Total |
+|---|---|---|
+| Landmark | 25 | 80 |
+| Key | 17 | 304 |
+| Useful | 6 | 503 |
+
+| Group | Read | Total |
+|---|---|---|
+| Canon (only North America, Europe or global) | 29 | 638 |
+| Outside Europe and North America (any other region) | 19 | 249 |
+
+| Region (a source can have several) | Read | Total |
+|---|---|---|
+| global | 19 | 303 |
+| north-america | 10 | 209 |
+| europe | 7 | 194 |
+| east-asia | 11 | 120 |
+| latin-america | 5 | 37 |
+| south-asia | 1 | 27 |
+| sub-saharan-africa | 1 | 21 |
+| southeast-asia | 0 | 21 |
+| middle-east-north-africa | 0 | 19 |
+| oceania | 1 | 7 |
+
+| Area (a source can have several) | Read | Total |
+|---|---|---|
+| structure-patterns | 18 | 85 |
+| narrative-theory | 11 | 113 |
+| visual-novels | 10 | 101 |
+| game-narrative | 7 | 190 |
+| interactive-drama | 7 | 66 |
+| history-archives | 6 | 144 |
+| storylets | 6 | 54 |
+| world-scenes | 5 | 150 |
+| tabletop | 5 | 65 |
+| hypertext | 4 | 93 |
+| traditions | 4 | 74 |
+| multiplayer-social | 3 | 71 |
+| choice-if | 2 | 79 |
+| parser-if | 2 | 79 |
+| learning | 1 | 68 |
+| tools | 0 | 101 |
+| dialogue | 0 | 77 |
+| gamebooks | 0 | 30 |
+
+Access of the 839 not yet read: free 680, print-only 81, paywalled 59, login 19.
+
+## The order for the rest of the list
+
+Decision 30: landmarks, then key, then useful; within each, free before paywalled, login or print-only; alternate
+canon and sources from outside Europe and North America so neither falls behind. Counts are of sources not yet read.
+
+1. **Free landmarks (23).** Text sources first: `riedl2010`, `coover-1992-end-of-books`, `if-theory-reader` (a free
+   book; read it chapter by chapter over two sessions), `stenros-montola-nordic-larp` (free book),
+   `finnegan-oral-literature-africa` (free book; its chapters on prose narratives first), `nelson2001-dm4` and
+   `inform7-writing-with-inform` (manuals; read the chapters on structure). Then the talk `ruskin2012` (find slides or a
+   transcript; I cannot watch video). Then the work `porpentine2012-howling-dogs` (play it in a browser).
+2. **Collections that cannot be "read in full"** (landmarks: `ink-home`, `twine`, `renpy`, `inform7-site`, `ifdb`,
+   `vndb`, `elc`, `if-archive`, `ifcomp`, `gamebooks-org`, `emshort-blog`, `digital-antiquarian`, `ifwiki`,
+   `intfiction-forum`, `gdc-vault`). These are tools, databases, forums and whole blogs. I propose to the owner that
+   they count as read when I have read their documentation or "about" pages and a sample, and say so in the note. Until
+   the owner rules, they stay `exists`.
+3. **Free key sources (208: 160 canon, 48 outside).** Alternate: one canon, one outside. Outside first in the regions
+   with nothing read: southeast-asia, middle-east-north-africa; then south-asia, sub-saharan-africa, oceania. Within the
+   canon, finish the series I started (Alexander's node parts 2 to 9; Short 2019 and 2020 on storylets; Kennedy's later
+   storylet posts), then papers and essays by area, thinnest area first (dialogue, gamebooks, tools, choice-if,
+   parser-if).
+4. **Landmarks that are print-only, paywalled or login (32).** Look for author copies, open chapters and library
+   previews first: `murray1997`, `aarseth1997`, `ryan2001` (a summary site is linked; find a fuller open text),
+   `juul-2005-half-real`, `montfort2003-twisty`, `wardripfruin2009`, `laurel-2013-computers-as-theatre`,
+   `azuma-2009-database-animals`, `wardrip-fruin-harrigan-2004-first-person` (some chapters are free on ebr).
+5. **Key sources that are not free (79).**
+6. **Free useful sources (449: 298 canon, 151 outside)**, by area, thinnest first.
+7. **Useful sources that are not free (48).**
+
+At about 25 sources a session, steps 1 to 3 take about ten sessions.
+
+## Could not be read this session
+
+- `4gamer2026-gamebook-japan`: the page loads, but my text extraction returned only the site menu, not the article.
+  Try another extraction next session (it is in Japanese; I can read it).
+- No other source was attempted and failed. Sources skipped on purpose (too long for one session): the free books in
+  step 1.
 
 ## Next session
 
-The rotation moves to **patterns** (step 2). Decisions 25 and 26 apply.
-
-1. Decision 26: on the cards whose names come from Bernstein, add one line saying the pattern describes a path of
-   reading through a fixed text, not a change in story state. Propose Ryan's exploratory/ontological split as a filter
-   (map idea `exploratory-ontological`); the owner decides.
-2. Check the source attribution of cards from the sources now read: Ashwell's shapes, Bernstein's patterns, Short's
-   three structures, the storylet selection cards, Failbetter's named structures (`questicle`, `mark-of-cain`,
-   `midnight-staircase`, `faust-tea-party`, `faust-ham-and-eggs`, `simple-faust`, `fires-in-the-desert`), the
-   visual-novel cards (`vn-early-branching`, `vn-late-branching`, `ladder-structure`, `locked-true-route`,
-   `knowledge-gated-flowchart`), `nested-frame-tale`, `argument-by-story`, `four-beat-turn`.
-3. Check whether `sorting-hat` and `vn-early-branching` should say they describe nearly the same shape (both use
-   Katawa Shoujo).
-4. Decision 25: when the reading list comes round, propose an `alsoAt` field for second links, and restore the free
-   ebr copy of Mateas's essay.
-5. Field map: reread it first. Add ideas only from new close reading. Try to settle not-sure parallels.
-
-## Reading the map asks for
-
-- Koenitz 2018, myth of universal narrative models (tests the "shapes" region; paywalled, look for an author copy).
-- A free source on African dilemma tales; Finnegan's *Oral Literature in Africa* chapter on prose narratives (free).
-- A primary Chinese or Japanese source on qi-cheng-zhuan-he or kishotenketsu.
-- `camingue2021` (What is a Visual Novel?), `galbraith2011` (archived copy), `ganzon2019-fanlabor`.
-- Short 2019 and 2020 on storylets; Kennedy's later posts; `alexandrian-node-design-part1` in full.
-- Bódi's *Videogames and Agency*, if a copy can be opened, to check its section 3.4.2.
+1. Read the next free landmarks and the first free key sources from southeast Asia and the Middle East and North Africa.
+2. Read Alexander's node parts 2 to 5; then revise `node-based-design` and decide whether `scene-larp` and
+   `node-based-design` are one idea.
+3. Reread the map. Try to settle the 49 not-sure connections, starting with the ones a single source could settle:
+   `scene-larp`/`node-based-design` (a Japanese source on Laymn scenario design), `script-murder` (Liu's article in the
+   International Journal of Role-Playing), `garden-forking-paths` (Montfort's introduction in The New Media Reader).
+4. The rotation still owes the patterns work planned for session 2 (decisions 25 and 26). This session followed
+   decision 30 and read instead. Ask the owner whether reading now comes first in every session.
 
 ## Open questions
 
 - Who first used the word "storylet"? The 2010 Failbetter posts use it as their own term.
-- Are performance and audience really the main theme of non-Euro-American sources, or is that a bias of the list?
+- Is the "performance versus graph" split real? This session says mostly no (see field notes). The remaining question:
+  is the lack of design sources from Africa, South Asia and the Middle East a gap in the field's English writing, or a
+  gap in the list?
+- Did YU-NO (1996) borrow its branching from Kamaitachi (1994), as the English article says, and what does "flowchart
+  structure" mean there, since Kamaitachi's own flowchart screen came in 1998?
 - Who wrote the 2010 Failbetter posts? They include comments marked "AK"; the records credit Alexis Kennedy.
 - Mateas's poetics: 2001 (Digital Creativity) or 2004 (ebr copy)? The record keeps 2001.
+- `riedl2013` was read in the authors' preprint; the record links to the AAAI page, which showed a bot check. Propose a
+  second link (decision 25, `alsoAt`).

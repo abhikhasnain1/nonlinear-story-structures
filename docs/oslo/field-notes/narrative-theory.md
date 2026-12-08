@@ -25,3 +25,14 @@ Started 2026-12-08. Area id `narrative-theory`.
 
 ## Link problems found
 - ludology.org and ludology.typepad.com now redirect to a domain parking page. Records changed to archived copies.
+
+## Session 3 (2026-12-08)
+- Read `juul-2001-games-telling-stories` (games happen "now"; no continuously interactive story; the "ideal
+  sequence"), `aarseth-2001-year-one` (games as simulations; against "colonising" games from film and literature),
+  `frasca-2003-ludologists-love-stories` (the debate never took place; ludology never rejected narrative),
+  `jenkins-2004-narrative-architecture` (designers as narrative architects; four kinds of spatial story; answers Juul),
+  `hocking-2007-ludonarrative-dissonance` (rules and story pulling apart).
+- The debate now has its main texts read except the books (Murray 1997, Aarseth 1997, Juul 2005). Murray 2005 and
+  Frasca 2003 agree on one point from both sides: the sharp two-camp debate was mostly a misunderstanding.
+- For the guide's readers the useful results are practical: Jenkins's four ways space carries story, Juul's ideal
+  sequence, and Hocking's warning that rules and story should not pull apart without purpose.

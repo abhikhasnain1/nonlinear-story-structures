@@ -33,15 +33,21 @@
   },
   {
    "id": "arcs",
-   "name": "Arcs and endings",
+   "name": "Arcs, endings and replays",
    "color": "--lilac",
-   "about": "How a whole telling gets its shape and its closure, in linear and in branching works."
+   "about": "How a whole telling gets its shape and its closure, and how works are built to be read or played more than once, with later plays changed by earlier ones."
   },
   {
    "id": "platforms",
    "name": "Platforms and money",
    "color": "--k-tool",
    "about": "How the place a work is published, and the way it earns money, shape its structure and its readers."
+  },
+  {
+   "id": "worlds",
+   "name": "Worlds and simulations",
+   "color": "--moss",
+   "about": "Story carried by a space or produced by a running model of a world: places to explore, characters with goals, schedules, and systems that make events."
   }
  ],
  "relations": [
@@ -180,12 +186,14 @@
   },
   {
    "id": "flowchart-jumps",
-   "label": "A flowchart the player can jump around",
+   "label": "A flowchart of branches the player can use",
    "region": "paths",
-   "year": 2012,
-   "summary": "In Virtue's Last Reward the player can jump to any point already reached on an in-game flowchart. Some threads stay blocked until the player learns something in another thread; the keys are always information. The interview says the player's real choice is which thread to explore, and when.",
+   "year": 1996,
+   "summary": "Japanese adventure games made the branch map part of play. YU-NO (1996) shows parallel worlds as a tree with points to jump back to. Kamaitachi added a flowchart in 1998 to help stuck players. In Virtue's Last Reward (2012) the player jumps to any point reached, and some threads stay blocked until the player learns something in another.",
    "sources": [
-    "gd-vlr-storytelling-secrets"
+    "gd-vlr-storytelling-secrets",
+    "wiki-yuno",
+    "wiki-kamaitachi"
    ],
    "patterns": [
     "knowledge-gated-flowchart"
@@ -494,9 +502,10 @@
    "label": "A game is a set of possibilities",
    "region": "play-and-story",
    "year": 1999,
-   "summary": "Frasca proposes ludology, the study of games and play, beside narratology. A game is a set of possible actions; a narrative is one chain of events. A play session can produce a narrative, as a film of it would, without the game being one.",
+   "summary": "Frasca proposes ludology, the study of games and play, beside narratology. A game is a set of possible actions; a narrative is one chain of events. A play session can produce a narrative, as a film of it would, without the game being one. Frasca (2003) adds that ludology never meant rejecting narrative; it was meant to work alongside narratology.",
    "sources": [
-    "frasca-1999-ludology-meets-narratology"
+    "frasca-1999-ludology-meets-narratology",
+    "frasca-2003-ludologists-love-stories"
    ],
    "patterns": [
     "emergent-simulation"
@@ -625,7 +634,7 @@
   {
    "id": "scene-larp",
    "label": "Prepared scenes in an order players find",
-   "region": "telling",
+   "region": "paths",
    "summary": "Kamm describes one-room horror larps in Japan (the Laymn style). The organisers prepare a few scenes, and the order depends on which clues the players find and follow. Play-testing lets them prepare for many player decisions without fixing one ending.",
    "sources": [
     "kamm-japan-replays-2019"
@@ -636,7 +645,8 @@
    "works": [],
    "confidence": "fairly-sure",
    "added": "2026-12-08",
-   "revised": "2026-12-08"
+   "revised": "2026-12-08",
+   "open": "Kamm describes the order of scenes set by clues. This is close to node-based design in tabletop play, but Kamm does not use that term, and I have not read a Japanese source on how Laymn scenarios are drawn."
   },
   {
    "id": "kishotenketsu",
@@ -702,7 +712,8 @@
    "works": [],
    "confidence": "sure",
    "added": "2026-12-08",
-   "revised": "2026-12-08"
+   "revised": "2026-12-08",
+   "open": "Mateas and Stern report in 2005 that Facade allows thousands of beat orders but few meaningfully different ones. Does the goal survive in practice?"
   },
   {
    "id": "third-generation",
@@ -741,6 +752,660 @@
    ],
    "works": [],
    "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "node-based-design",
+   "label": "Scenes as nodes, not a line of scenes",
+   "region": "paths",
+   "year": 2010,
+   "summary": "Alexander says most published role-play adventures are a line of scenes, and every arrow is a chokepoint: if the players miss it, play stops. He proposes nodes instead: knowing one thing lets the characters go to another place, so several routes lead through a scenario.",
+   "sources": [
+    "alexandrian-node-design-part1"
+   ],
+   "patterns": [
+    "network"
+   ],
+   "glossary": [
+    "node",
+    "bottleneck"
+   ],
+   "traditions": [],
+   "works": [],
+   "open": "Part 1 names the problem. The node method itself is in parts 2 to 5, which I have not read yet.",
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "three-clue-rule",
+   "label": "Three clues for every needed conclusion",
+   "region": "paths",
+   "year": 2008,
+   "summary": "For any conclusion the players must reach, place at least three clues; for any problem that must be solved, at least three solutions. Extra clues are backup plans, not a weakness. Proactive events bring new clues when players stall.",
+   "sources": [
+    "alexandrian-three-clue-rule"
+   ],
+   "patterns": [
+    "deduction-ledger"
+   ],
+   "glossary": [
+    "bottleneck"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "garden-forking-paths",
+   "label": "A novel that takes every fork",
+   "region": "paths",
+   "year": 1941,
+   "summary": "In Borges's 1941 story, an imagined novel describes every possible outcome of each event in separate chapters, instead of choosing one. The encyclopedia article says hypertext scholars cite this image as an inspiration, and Moulthrop made a hypertext version, Victory Garden, in 1987.",
+   "sources": [
+    "wiki-garden-forking-paths"
+   ],
+   "patterns": [
+    "time-cave"
+   ],
+   "glossary": [],
+   "traditions": [
+    "garden-of-forking-paths"
+   ],
+   "works": [
+    "garden-of-forking-paths"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "associative-trails",
+   "label": "Associative trails between records",
+   "region": "paths",
+   "year": 1945,
+   "summary": "Bush (1945) imagines a desk machine, the memex, where a reader joins any record to any other and builds named trails. One item can sit in many trails, side trails branch off, and trails can be copied for others to follow.",
+   "sources": [
+    "bush1945"
+   ],
+   "patterns": [],
+   "glossary": [
+    "hypertext",
+    "link"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "puzzle-lattice",
+   "label": "A lattice of which puzzle comes first",
+   "region": "paths",
+   "year": 1995,
+   "summary": "Nelson draws a text adventure as a tree or lattice of which puzzle must be solved before which. The drawing checks that the game can be finished and shows its width: wide games keep many puzzles open at once, narrow games make a chain.",
+   "sources": [
+    "nelson1995-craft"
+   ],
+   "patterns": [
+    "lattice-grid",
+    "gating"
+   ],
+   "glossary": [
+    "gate"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "progress-clocks",
+   "label": "Clocks that fill toward an outcome",
+   "region": "selection",
+   "year": 2017,
+   "summary": "A progress clock is a circle of four to eight segments that fills as effort or danger grows. Clocks can race each other, unlock other clocks, or be filled and emptied. Faction clocks move the world on while players are busy. A clock shows the fiction; it does not decide it.",
+   "sources": [
+    "blades-progress-clocks"
+   ],
+   "patterns": [
+    "travel-graph-resource-clock"
+   ],
+   "glossary": [
+    "variable"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "fragment-ordering",
+   "label": "Fixed fragments the player puts in order",
+   "region": "selection",
+   "year": 2016,
+   "summary": "In Zero Time Dilemma all story fragments are written in advance, and the player chooses the order in which to play them. Every player sees them all in the end, in a different order. Uchikoshi says this puts the player in control of editing the story.",
+   "sources": [
+    "gd-ztd-uchikoshi"
+   ],
+   "patterns": [
+    "combinatorial-shuffle",
+    "any-order-collection-gate"
+   ],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "open": "The interview does not say whether some fragments are locked until others are played.",
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "beat-sequencing",
+   "label": "Beats chosen to follow a tension arc",
+   "region": "selection",
+   "year": 2003,
+   "summary": "Facade is written as a bag of dramatic beats, each with preconditions and effects on tension. A drama manager picks the next beat whose effect best fits a target tension arc. The authors say the possible orders cannot be drawn as one flowchart.",
+   "sources": [
+    "mateas2003facade",
+    "mateas2005structuring"
+   ],
+   "patterns": [
+    "drama-manager-beats"
+   ],
+   "glossary": [
+    "beat",
+    "drama-manager",
+    "facade"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "hidden-social-games",
+   "label": "Hidden social games as story state",
+   "region": "selection",
+   "year": 2005,
+   "summary": "Facade keeps its story state as hidden scores in social games: whose side the player takes, which sensitive topics come up, and each character's progress toward self-realisation. Several mostly independent threads run at once, each with its own sequencer.",
+   "sources": [
+    "mateas2005structuring"
+   ],
+   "patterns": [
+    "parallel-threads"
+   ],
+   "glossary": [
+    "affinity",
+    "facade"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "experience-manager",
+   "label": "An experience manager stands in for the author",
+   "region": "selection",
+   "year": 2013,
+   "summary": "Riedl and Bulitko generalise the drama manager as an experience manager: a system that looks ahead and chooses the best future for the player, as the author would. They place systems on a range from hand-written branching graphs to plot graphs with constraints to stories generated by a planner.",
+   "sources": [
+    "riedl2013"
+   ],
+   "patterns": [
+    "drama-manager-beats",
+    "generative-planner"
+   ],
+   "glossary": [
+    "drama-manager"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "local-global-agency",
+   "label": "Local agency and global agency",
+   "region": "agency",
+   "year": 2003,
+   "summary": "Mateas and Stern separate local agency (the immediate reaction to the player inside a scene) from global agency (the effect of the whole history of play on what comes later). In Facade, a looser plot gave more local agency but less global agency.",
+   "sources": [
+    "mateas2003facade",
+    "mateas2005structuring"
+   ],
+   "patterns": [],
+   "glossary": [
+    "agency"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "player-interests",
+   "label": "Four things players enjoy in a shared world",
+   "region": "agency",
+   "year": 1996,
+   "summary": "Bartle sorts players of MUDs by what they enjoy: achieving, exploring, socialising and imposing on others. Two axes place them: acting or interacting, with players or with the world. Design choices shift the balance of who stays.",
+   "sources": [
+    "bartle-hearts-clubs"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "players-rights",
+   "label": "A bill of rights for the player",
+   "region": "agency",
+   "year": 1995,
+   "summary": "Nelson lists rights a text-adventure player should have: not to be killed without warning, to win without knowing events from past lives, and to be warned before an act that cannot be undone. The list is a fairness check for any design with failure.",
+   "sources": [
+    "nelson1995-craft"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "faceless-protagonist",
+   "label": "A protagonist without a face",
+   "region": "agency",
+   "year": 2004,
+   "summary": "For Fate/stay night (2004), the artist wanted a hero with little individuality so players could project themselves, which the article says suited the conventions of Japanese bishojo games. The later all-ages version showed him more often.",
+   "sources": [
+    "wiki-fsn"
+   ],
+   "patterns": [],
+   "glossary": [
+    "visual-novel"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "games-happen-now",
+   "label": "Games happen now, stories tell what was",
+   "region": "play-and-story",
+   "year": 2001,
+   "summary": "Juul argues that in play, story time, telling time and playing time merge, because the player can change events; so there is no continuously interactive story. Games often set an ideal sequence that the player must realise through skill.",
+   "sources": [
+    "juul-2001-games-telling-stories"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "games-as-simulation",
+   "label": "Games as simulations, not labyrinths",
+   "region": "play-and-story",
+   "year": 2001,
+   "summary": "Aarseth (2001) says games are often simulations: rule systems that work bottom up, whose results cannot be known in advance, unlike the static labyrinths of hypertext. Frasca (2003) also prefers simulation over narrative as the main way to understand games.",
+   "sources": [
+    "aarseth-2001-year-one",
+    "frasca-2003-ludologists-love-stories"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "ludonarrative-dissonance",
+   "label": "When the rules and the story pull apart",
+   "region": "play-and-story",
+   "year": 2007,
+   "summary": "Hocking names ludonarrative dissonance in BioShock: the rules reward self-interest, while the story makes the player help another character and gives no choice about it. The conflict, he argues, breaks the player's link to both.",
+   "sources": [
+    "hocking-2007-ludonarrative-dissonance"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "narrative-architecture",
+   "label": "Designers as narrative architects",
+   "region": "play-and-story",
+   "year": 2004,
+   "summary": "Jenkins says game designers build spaces more than they tell stories. Space carries story in four ways: it evokes stories players know, stages events they enact, holds embedded clues to a past story, and gives resources for emergent stories.",
+   "sources": [
+    "jenkins-2004-narrative-architecture"
+   ],
+   "patterns": [
+    "narrative-architecture"
+   ],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "embedded-narrative",
+   "label": "A past story hidden in the space",
+   "region": "worlds",
+   "year": 2004,
+   "summary": "In Jenkins's embedded narrative, a story already happened and its traces are placed in the world for the player to find and piece together, as in a detective plot. Because a player may miss any one trace, key information must be placed in several spaces.",
+   "sources": [
+    "jenkins-2004-narrative-architecture"
+   ],
+   "patterns": [
+    "hidden-story",
+    "jigsaw-reconstruction"
+   ],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "enough-simulation",
+   "label": "Simulate only what players will try",
+   "region": "worlds",
+   "year": 1979,
+   "summary": "The Zork authors say a game need only seem to know everything: players pursue goals and try few actions, so a partial world model is enough. General rules apply to every object, and special objects override them. Background processes and a clock run after each move.",
+   "sources": [
+    "lebling1979-zork"
+   ],
+   "patterns": [],
+   "glossary": [
+    "parser-if"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "story-as-problem-solving",
+   "label": "Stories from characters solving problems",
+   "region": "worlds",
+   "year": 1977,
+   "summary": "TALE-SPIN (1977) makes stories by simulating characters with goals, plans and relationships. The story is a trace of their problem solving. Missing knowledge gave strange stories, and a story needs a problem of some difficulty.",
+   "sources": [
+    "meehan1977"
+   ],
+   "patterns": [
+    "generative-planner"
+   ],
+   "glossary": [
+    "procedural-narrative"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "emergent-narrative",
+   "label": "Emergent narrative from characters",
+   "region": "worlds",
+   "year": 1999,
+   "summary": "Aylett (1999) proposes stories built from the bottom up, from interaction between characters with relationships, a starting conflict and outside events, rather than a plot imposed from above. She warns that a story may not appear, and may make sense from only one viewpoint.",
+   "sources": [
+    "aylett1999"
+   ],
+   "patterns": [
+    "emergent-simulation"
+   ],
+   "glossary": [
+    "emergent-narrative"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "engagement-reflection",
+   "label": "Write freely, then review and repair",
+   "region": "worlds",
+   "year": 2001,
+   "summary": "MEXICA, a story generator from Mexico, alternates engagement (producing events from what similar past stories did in a similar state) and reflection (checking coherence, novelty and interest, and fixing problems). It tracks tension as a curve the reader would feel.",
+   "sources": [
+    "perezyperez2001mexica"
+   ],
+   "patterns": [
+    "generative-planner"
+   ],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "strong-story-autonomy",
+   "label": "Strong story or strong character autonomy",
+   "region": "worlds",
+   "year": 2013,
+   "summary": "Riedl and Bulitko place systems by how far characters obey a central manager. Full autonomy gives emergent narrative; full control gives a fixed story; Facade sits in between. When a player breaks the plan, the system can stop the action or replan around it.",
+   "sources": [
+    "riedl2013"
+   ],
+   "patterns": [],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "scheduled-world",
+   "label": "Stories on schedules; the player visits",
+   "region": "worlds",
+   "year": 2022,
+   "summary": "In Wayward Strand every character follows a schedule across three days, and scenes play whether or not the player is present. The team limited agency on purpose to make this possible. Players may miss scenes and replay to follow another character.",
+   "sources": [
+    "wayward-strand-deep-dive"
+   ],
+   "patterns": [
+    "timed-schedule-loop",
+    "parallel-strands-cross-links"
+   ],
+   "glossary": [
+    "ink"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "script-murder",
+   "label": "Script murder: each player holds a script",
+   "region": "telling",
+   "summary": "Jubensha is a Chinese murder-mystery role-play, popular from the late 2010s. Four to twelve players each receive a character script and play for three to five hours, often in shops. The encyclopedia article says it grew from translated Western games and television shows.",
+   "sources": [
+    "wikipedia-jubensha"
+   ],
+   "patterns": [
+    "asymmetric-information"
+   ],
+   "glossary": [],
+   "traditions": [
+    "chinese-if"
+   ],
+   "works": [],
+   "open": "The article gives almost no structure: how are clues split between scripts, and who decides the order of reveals?",
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "replay-as-structure",
+   "label": "Works built to be played many times",
+   "region": "arcs",
+   "summary": "Several works I read expect many plays and change later plays: Kamaitachi opens new choices as endings are found, Fate/stay night unlocks routes in order, Facade shows a quarter of its content per play, and Wayward Strand expects players to follow another character next time.",
+   "sources": [
+    "wiki-kamaitachi",
+    "wiki-fsn",
+    "mateas2005structuring",
+    "wayward-strand-deep-dive"
+   ],
+   "patterns": [
+    "route-chain",
+    "perspective-shift-ng-plus"
+   ],
+   "glossary": [
+    "new-game-plus"
+   ],
+   "traditions": [],
+   "works": [],
+   "open": "This idea is my grouping of four sources. None of them names replay as a structure in general terms.",
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "endings-open-choices",
+   "label": "Endings found earlier open new choices",
+   "region": "arcs",
+   "year": 1994,
+   "summary": "In Chunsoft's sound novels, the choices at a branch point grow or change with the number of endings seen or the story progress. In Kamaitachi no Yoru (1994), with 21 endings, finding more endings gives more choices; all endings open a parody scenario.",
+   "sources": [
+    "wiki-kamaitachi",
+    "ja-wiki-sound-novel"
+   ],
+   "patterns": [
+    "knowledge-gated-time-loop",
+    "locked-true-route"
+   ],
+   "glossary": [
+    "knowledge-gate"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "question-answer-arcs",
+   "label": "Question arcs, then answer arcs",
+   "region": "arcs",
+   "year": 2002,
+   "summary": "Higurashi (2002-2006) was released in eight parts. Four question arcs tell separate versions of one summer; four answer arcs, each tied to one question arc, explain what happened. Tips and author commentary after each part invite readers to deduce, and fans traded theories between releases.",
+   "sources": [
+    "wiki-higurashi"
+   ],
+   "patterns": [
+    "rashomon"
+   ],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "route-themes",
+   "label": "Routes as variations on one theme",
+   "region": "arcs",
+   "year": 2004,
+   "summary": "Fate/stay night has three routes, each with one heroine, opened in a fixed order. The writer gave each a version of one theme: the ideal self, struggling with that ideal, and the friction between ideal and real. Hints after each failure guide the next attempt.",
+   "sources": [
+    "wiki-fsn"
+   ],
+   "patterns": [
+    "route-chain"
+   ],
+   "glossary": [
+    "route"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "time-loop-routes",
+   "label": "Routes explained as loops in time",
+   "region": "arcs",
+   "year": 1996,
+   "summary": "Some Japanese works make the replay part of the fiction. In YU-NO (1996) the hero loops back after each route and keeps items but not memories. In Higurashi each arc is a reality in which the heroine fails before moving to another.",
+   "sources": [
+    "wiki-yuno",
+    "wiki-higurashi",
+    "wiki-kamaitachi"
+   ],
+   "patterns": [
+    "knowledge-gated-time-loop",
+    "world-line-backtracking"
+   ],
+   "glossary": [
+    "new-game-plus"
+   ],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
+   "added": "2026-12-08",
+   "revised": "2026-12-08"
+  },
+  {
+   "id": "prologue-middle-end",
+   "label": "Prologue, middle game and end game",
+   "region": "arcs",
+   "year": 1995,
+   "summary": "Nelson divides a text adventure into a prologue, a wide middle game and an end game. The phases are closed off from each other; the end game narrows play and ties up the plot, and opening and close should match like book-ends.",
+   "sources": [
+    "nelson1995-craft"
+   ],
+   "patterns": [
+    "branch-and-bottleneck"
+   ],
+   "glossary": [],
+   "traditions": [],
+   "works": [],
+   "confidence": "sure",
    "added": "2026-12-08",
    "revised": "2026-12-08"
   }
@@ -1115,6 +1780,521 @@
    "sources": [],
    "confidence": "not-sure",
    "added": "2026-12-08"
+  },
+  {
+   "from": "three-clue-rule",
+   "to": "node-based-design",
+   "rel": "builds-on",
+   "note": "Alexander presents the Three Clue Rule as the fix for chokepoints, and node design as the next step when a line of scenes still forces one path.",
+   "sources": [
+    "alexandrian-node-design-part1"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "three-clue-rule",
+   "to": "embedded-narrative",
+   "rel": "parallels",
+   "note": "Jenkins says key story information must be placed in several spaces; Alexander says three clues for every conclusion. Same advice from game studies and from tabletop play; neither cites the other.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "node-based-design",
+   "to": "branch-shapes",
+   "rel": "differs-from",
+   "note": "Alexander rejects the line of scenes with false options that Ashwell would call a gauntlet. My comparison: his nodes describe how players move by knowledge, not by menu choices.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "scene-larp",
+   "to": "node-based-design",
+   "rel": "parallels",
+   "note": "Kamm's one-room larps open prepared scenes in the order players find clues, which is the structure Alexander calls nodes. Neither source cites the other; the Japanese and American forms grew apart.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "script-murder",
+   "to": "scene-larp",
+   "rel": "parallels",
+   "note": "Both are murder-mystery live play from East Asia with prepared material and clues. The Jubensha article does not mention Japanese larp, and Kamm does not mention China.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "script-murder",
+   "to": "co-performance",
+   "rel": "overlaps",
+   "note": "In script murder the story is shared out between players who each hold part of it. My comparison with Akan co-performance, where listeners join the telling.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "garden-forking-paths",
+   "to": "reading-path-patterns",
+   "rel": "shapes",
+   "note": "The encyclopedia article says hypertext scholars cite Borges's image as inspiration and that Moulthrop made a hypertext version of the story.",
+   "sources": [
+    "wiki-garden-forking-paths"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "associative-trails",
+   "to": "reading-path-patterns",
+   "rel": "parallels",
+   "note": "Bush's trails through linked records and Bernstein's reading paths both describe paths through fixed linked material. Neither text I read connects them.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "puzzle-lattice",
+   "to": "quality-gating",
+   "rel": "overlaps",
+   "note": "A puzzle that must be solved before another is a gate. My comparison: Nelson draws gates as a lattice; Failbetter counts them as qualities.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "progress-clocks",
+   "to": "quality-gating",
+   "rel": "overlaps",
+   "note": "A clock is a number that opens an outcome when it reaches a value; linked clocks open other clocks. My comparison; the Blades text does not mention storylets.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "enough-simulation",
+   "to": "progress-clocks",
+   "rel": "parallels",
+   "note": "Zork's clock schedules future events after each move, and Blades faction clocks move the world on. Both keep a world moving outside the player's direct action. My comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "fragment-ordering",
+   "to": "storylet",
+   "rel": "overlaps",
+   "note": "Zero Time Dilemma's fragments are fixed pieces played in an order the player sets. My comparison with storylets, which are also reorderable pieces; the interview names no conditions on them.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "fragment-ordering",
+   "to": "jigsaw-reading",
+   "rel": "overlaps",
+   "note": "The player assembles one story from fragments in a self-chosen order, as Ryan's jigsaw reader does. My comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "beat-sequencing",
+   "to": "content-selection",
+   "rel": "part-of",
+   "note": "Choosing the next beat from those whose preconditions hold is a content-selection method; Kreminski and Wardrip-Fruin classify Facade's beats as storylets.",
+   "sources": [
+    "mateas2003facade",
+    "kreminski2018"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "beat-sequencing",
+   "to": "clean-plot-each-play",
+   "rel": "builds-on",
+   "note": "The 2003 Facade paper says plot change should come from many small actions, not visible branch points, the goal Mateas set out in his poetics.",
+   "sources": [
+    "mateas2003facade"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "beat-sequencing",
+   "to": "flowchart-jumps",
+   "rel": "differs-from",
+   "note": "Mateas and Stern say the possible beat orders cannot be drawn as one flowchart; the visual novels show the player one.",
+   "sources": [
+    "mateas2003facade"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "hidden-social-games",
+   "to": "clean-plot-each-play",
+   "rel": "answers",
+   "note": "The 2005 paper reports thousands of beat orders but few meaningfully different ones; variety came more from how things happened than what happened.",
+   "sources": [
+    "mateas2005structuring"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "hidden-social-games",
+   "to": "quality-gating",
+   "rel": "overlaps",
+   "note": "Facade's hidden scores and tiered topics open content the way qualities do. My comparison; the paper does not use the word.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "experience-manager",
+   "to": "beat-sequencing",
+   "rel": "builds-on",
+   "note": "Riedl and Bulitko treat the drama manager, Facade's included, as one kind of experience manager.",
+   "sources": [
+    "riedl2013"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "experience-manager",
+   "to": "branch-shapes",
+   "rel": "differs-from",
+   "note": "Riedl and Bulitko note that hand-written branching graphs grow exponentially, and place them at one end of their range of systems.",
+   "sources": [
+    "riedl2013"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "local-global-agency",
+   "to": "agency-balance",
+   "rel": "builds-on",
+   "note": "Mateas and Stern extend Mateas's definition of agency by splitting it into a local and a global kind.",
+   "sources": [
+    "mateas2003facade"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "local-global-agency",
+   "to": "many-agencies",
+   "rel": "part-of",
+   "note": "Local and global agency are two more of the many things called agency. My grouping with Ashwell's list.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "player-interests",
+   "to": "many-agencies",
+   "rel": "overlaps",
+   "note": "Bartle's four interests are kinds of enjoyment, close to Ashwell's kinds of agency. Ashwell does not cite Bartle in the text I read.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "players-rights",
+   "to": "big-decisions",
+   "rel": "overlaps",
+   "note": "Nelson asks for warning before an act that cannot be undone; Ashwell says big decisions are promises. Both ask the writer to signal weight. My comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "players-rights",
+   "to": "hindsight-choice",
+   "rel": "differs-from",
+   "note": "Nelson calls it unfair to need knowledge from past lives to win; Uchikoshi builds on exactly that knowledge. My comparison of two design positions.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "faceless-protagonist",
+   "to": "self-insertion",
+   "rel": "parallels",
+   "note": "Takeuchi wanted a hero players could project onto; Ashwell describes players who want to insert themselves. My comparison; the two sources do not refer to each other.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "faceless-protagonist",
+   "to": "unnamed-heroine",
+   "rel": "overlaps",
+   "note": "A blank hero for male players in 2004 romance games, and Chinese otome players who reject a defined heroine. In both, the market shapes how blank the protagonist is. My comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "games-happen-now",
+   "to": "ludology",
+   "rel": "overlaps",
+   "note": "Juul writes from the same position as Frasca: games and stories share traits but must be told apart.",
+   "sources": [
+    "frasca-2003-ludologists-love-stories"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "narrative-architecture",
+   "to": "games-happen-now",
+   "rel": "answers",
+   "note": "Jenkins answers Juul directly: backstory revealed in a space is a kind of flashback, and a game need not retell a film to add to its story.",
+   "sources": [
+    "jenkins-2004-narrative-architecture"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "narrative-architecture",
+   "to": "ludology",
+   "rel": "answers",
+   "note": "Jenkins offers a middle position between ludologists and narratologists, with space as the third term.",
+   "sources": [
+    "jenkins-2004-narrative-architecture"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "games-as-simulation",
+   "to": "ludology",
+   "rel": "builds-on",
+   "note": "Frasca's 2003 paper ties ludology to a preference for simulation, and Aarseth's editorial gives the reason.",
+   "sources": [
+    "frasca-2003-ludologists-love-stories",
+    "aarseth-2001-year-one"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "ludonarrative-dissonance",
+   "to": "agency-balance",
+   "rel": "overlaps",
+   "note": "Hocking's clash between what the rules reward and what the story makes the player do is a failure of the match Mateas calls agency. My comparison; Hocking does not cite Mateas.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "embedded-narrative",
+   "to": "narrative-architecture",
+   "rel": "part-of",
+   "note": "Embedded narrative is one of Jenkins's four ways that space carries story.",
+   "sources": [
+    "jenkins-2004-narrative-architecture"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "emergent-narrative",
+   "to": "strong-story-autonomy",
+   "rel": "part-of",
+   "note": "Riedl and Bulitko cite Aylett and place emergent narrative at the autonomy end of their range.",
+   "sources": [
+    "riedl2013"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "story-as-problem-solving",
+   "to": "emergent-narrative",
+   "rel": "parallels",
+   "note": "TALE-SPIN and Aylett both get story from characters acting on goals rather than a plot. Aylett does not cite TALE-SPIN in her paper; my comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "engagement-reflection",
+   "to": "story-as-problem-solving",
+   "rel": "differs-from",
+   "note": "MEXICA adds a reflection step that checks coherence and interest, which TALE-SPIN lacked. My comparison; I have not checked whether MEXICA cites TALE-SPIN.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "engagement-reflection",
+   "to": "kishotenketsu",
+   "rel": "differs-from",
+   "note": "MEXICA judges a story interesting by a rise and fall of tension; kishotenketsu builds on a turn without conflict. My comparison of two ideas of what makes a plot.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "enough-simulation",
+   "to": "play-retold",
+   "rel": "overlaps",
+   "note": "Zork's authors say much of the fun is asking what the game will say to an action. My comparison with Ryan, for whom narrative appears in the retelling.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "scheduled-world",
+   "to": "big-decisions",
+   "rel": "differs-from",
+   "note": "Bakker contrasts his team's choice to limit agency with designers who treat player choice within the story as foundational.",
+   "sources": [
+    "wayward-strand-deep-dive"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "scheduled-world",
+   "to": "enough-simulation",
+   "rel": "overlaps",
+   "note": "Both keep a world running in the background: Zork with processes after each move, Wayward Strand with scheduled scenes. My comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "replay-as-structure",
+   "to": "hindsight-choice",
+   "rel": "overlaps",
+   "note": "Choices that matter in hindsight need a second play. My grouping of replay works with Uchikoshi's idea.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "endings-open-choices",
+   "to": "replay-as-structure",
+   "rel": "part-of",
+   "note": "Kamaitachi's growing choices are one way later plays change.",
+   "sources": [
+    "wiki-kamaitachi"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "endings-open-choices",
+   "to": "quality-gating",
+   "rel": "overlaps",
+   "note": "Endings seen work as a count that opens choices. My comparison with Failbetter's qualities.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "flowchart-jumps",
+   "to": "endings-open-choices",
+   "rel": "builds-on",
+   "note": "The Kamaitachi article says the flowchart was added in 1998 to help players who could not solve the case among the branches.",
+   "sources": [
+    "wiki-kamaitachi"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "time-loop-routes",
+   "to": "flowchart-jumps",
+   "rel": "builds-on",
+   "note": "YU-NO frames its branch map and returns to marked points as travel between worlds in the story.",
+   "sources": [
+    "wiki-yuno"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "time-loop-routes",
+   "to": "replay-as-structure",
+   "rel": "part-of",
+   "note": "Loops in the fiction explain why the player replays.",
+   "sources": [
+    "wiki-yuno",
+    "wiki-higurashi"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "question-answer-arcs",
+   "to": "time-loop-routes",
+   "rel": "overlaps",
+   "note": "In Higurashi the answer arcs reveal that each question arc was a reality the heroine failed in.",
+   "sources": [
+    "wiki-higurashi"
+   ],
+   "confidence": "sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "question-answer-arcs",
+   "to": "co-performance",
+   "rel": "parallels",
+   "note": "Higurashi readers traded theories between releases, and tips invited them to deduce. My comparison with listeners who take part in a telling; the article does not make it.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "route-themes",
+   "to": "common-route",
+   "rel": "builds-on",
+   "note": "Fate/stay night's three heroine routes branch from one opening, as the common-route essay describes. My comparison; the encyclopedia article does not use the term.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "route-themes",
+   "to": "true-ending",
+   "rel": "overlaps",
+   "note": "Each route has a true ending opened by the heroine's affection, as the article says.",
+   "sources": [
+    "wiki-fsn"
+   ],
+   "confidence": "fairly-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "prologue-middle-end",
+   "to": "branch-shapes",
+   "rel": "overlaps",
+   "note": "A closed prologue, a wide middle and a narrow end is close to Ashwell's branch and bottleneck. My comparison.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
+  },
+  {
+   "from": "narrative-architecture",
+   "to": "co-performance",
+   "rel": "parallels",
+   "note": "Jenkins draws on commedia dell'arte, where masks set limits and actors improvise known moves. My comparison with Akan co-performance.",
+   "sources": [],
+   "confidence": "not-sure",
+   "added": "2026-12-08"
   }
  ],
  "changes": [
@@ -1133,6 +2313,26 @@
   {
    "date": "2026-12-08",
    "text": "Kept Ashwell's branch and bottleneck inside the shapes idea instead of giving it its own idea; Ashwell presents the shapes as one overlapping list."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Second map, after reading 27 more sources in full. 32 new ideas and many new connections; four ideas revised."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "New region: Worlds and simulations. Story carried by a space or made by a running model of a world (Zork, TALE-SPIN, Aylett, MEXICA, Wayward Strand). These did not fit shapes or selection."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Renamed Arcs and endings to Arcs, endings and replays. Japanese visual novels and Facade build later plays on earlier ones; that is about the whole telling, so it joined this region."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Moved scene-larp from Tellers, listeners and frames to Shapes of paths: its structure (scenes opened by clues) is what tabletop writers call node-based design."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "flowchart-jumps now rests on three sources and starts in 1996 (YU-NO), not 2012."
   }
  ]
 }

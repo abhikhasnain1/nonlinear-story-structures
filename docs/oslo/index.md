@@ -5,7 +5,7 @@ Topics and the files that cover them. Keep this current.
 ## Standing files
 - Brief: `docs/oslo/brief.md`
 - Editorial decisions: `docs/oslo/decisions.md`
-- Agenda: `docs/oslo/agenda.md`
+- Agenda: `docs/oslo/agenda.md` (with the running count of sources read and the order for the rest of the list)
 - Session log: `docs/oslo/log.md`
 - Notebook stream (public): `data/oslo/stream.json`
 - Field map (public): `data/fieldmap.json`; notes on how it is built: `docs/oslo/field-notes/field-map.md`
@@ -22,7 +22,8 @@ Topics and the files that cover them. Keep this current.
 - `docs/oslo/field-notes/visual-novels.md`: common route, true ending, VLR flowchart, Chinese mobile otome
 - `docs/oslo/field-notes/traditions.md`: Mahabharata frames, Akan co-performance, kishotenketsu
 - `docs/oslo/field-notes/tabletop.md`: Japanese replays, one-room scene larp
-- `docs/oslo/field-notes/field-map.md` (not a taxonomy area): regions, kinds of connection, doubts, what to read
+- `docs/oslo/field-notes/field-map.md` (not a taxonomy area): regions, kinds of connection, doubts, what to read;
+  session 3 restructuring and the answer to the performance-versus-graph question
 
 ## Reading notes (`docs/oslo/reading-notes/`)
 - `ashwell2015.md`: Standard Patterns in Choice-Based Games (2015)
@@ -44,6 +45,19 @@ Topics and the files that cover them. Keep this current.
 - `murray-2005-last-word.md`: The Last Word on Ludology v Narratology (2005)
 - `flores-2019-third-generation.md`: Third Generation Electronic Literature (2019)
 
+- Session 3 (2026-12-08):
+  - Tabletop: `alexandrian-three-clue-rule.md`, `alexandrian-node-design-part1.md`, `blades-progress-clocks.md`,
+    `wikipedia-jubensha.md`
+  - Games and stories: `jenkins-2004-narrative-architecture.md`, `juul-2001-games-telling-stories.md`,
+    `aarseth-2001-year-one.md`, `frasca-2003-ludologists-love-stories.md`, `hocking-2007-ludonarrative-dissonance.md`
+  - Interactive drama and story systems: `mateas2003facade.md`, `mateas2005structuring.md`, `riedl2013.md`,
+    `aylett1999.md`, `meehan1977.md`, `perezyperez2001mexica.md`
+  - Parser IF and worlds: `lebling1979-zork.md`, `nelson1995-craft.md`, `bartle-hearts-clubs.md`
+  - Hypertext: `bush1945.md`, `wiki-garden-forking-paths.md`
+  - Visual novels: `wiki-kamaitachi.md`, `wiki-yuno.md`, `wiki-higurashi.md`, `wiki-fsn.md`, `ja-wiki-sound-novel.md`
+    (Japanese), `gd-ztd-uchikoshi.md`
+  - Game narrative: `wayward-strand-deep-dive.md`
+
 ## Topics
 - Agency: Mateas (balance of constraints), Ryan (exploratory/ontological), Ashwell's Bestiary (many kinds),
   Uchikoshi (hindsight), Wang (players and the heroine) - see narrative-theory field notes and the map's agency region
@@ -53,3 +67,10 @@ Topics and the files that cover them. Keep this current.
 - Dead or moved domains: ludology.org / ludology.typepad.com (archived copies used); gamestudies.org (no answer
   twice); library.oapen.org (bot check page)
 - GDC Vault link check: agenda (15 checked 2026-12-08)
+- Flowcharts and replay: YU-NO, Kamaitachi, Virtue's Last Reward, Higurashi, Fate/stay night - visual-novels field notes
+  and the map's "Arcs, endings and replays" region
+- Story from simulated worlds: Zork, TALE-SPIN, Aylett, MEXICA, Riedl and Bulitko, Wayward Strand - interactive-drama
+  field notes and the map's "Worlds and simulations" region
+- Redundancy (three clues; embedded narrative): Alexander, Jenkins - tabletop field notes
+- Sources read by helper passes (session 3): bartle, nelson1995, lebling1979, meehan1977, bush1945, mateas2003facade,
+  aylett1999, perezyperez2001mexica, riedl2013, mateas2005structuring - see field-map field notes, "Doubts"

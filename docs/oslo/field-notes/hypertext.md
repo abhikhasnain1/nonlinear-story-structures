@@ -23,3 +23,9 @@ Started 2026-12-08. Area id `hypertext`.
 
 ## Open questions
 - Which free, legal copies exist of afternoon, Victory Garden and Patchwork Girl documentation, for the works pass?
+
+## Session 3 (2026-12-08)
+- Read `bush1945` (associative trails; one item in many trails; trails others can follow) and the encyclopedia article
+  `wiki-garden-forking-paths` (Borges, 1941; cited by hypertext scholars; Moulthrop's Victory Garden, 1987).
+- Aarseth (2001) says the Web has mostly become distribution and few texts use non-linear links.
+- Next: `coover-1992-end-of-books` (free), Montfort's introduction to Borges in The New Media Reader.

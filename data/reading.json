@@ -82,7 +82,7 @@
    "prominence": "landmark",
    "about": "The official rules for progress clocks, segmented circles that track threats, projects and faction plans.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "short2016",
@@ -219,7 +219,7 @@
    "prominence": "landmark",
    "about": "A survey of two decades of interactive narrative research, centred on experience management and drama managers.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "uchikoshi2013-gdc",
@@ -495,7 +495,7 @@
    "prominence": "landmark",
    "about": "Opens the series that replaces a linear plot with linked scenes (nodes) that players can reach in any order.",
    "verified": "fetched",
-   "depth": "skimmed"
+   "depth": "read"
   },
   {
    "id": "stenros-montola-nordic-larp",
@@ -717,7 +717,7 @@
    "prominence": "landmark",
    "about": "Explains why every key conclusion in a mystery scenario needs at least three clues, so players do not get stuck.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "hocking-2007-ludonarrative-dissonance",
@@ -744,7 +744,7 @@
    "prominence": "landmark",
    "about": "The blog post that coined ludonarrative dissonance: a clash between what the rules and the story say.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "ifdb",
@@ -989,7 +989,7 @@
    "prominence": "landmark",
    "about": "Explains how Façade's beats, drama manager and authoring languages fit together, and what the authors learned.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "wardrip-fruin-harrigan-2004-first-person",
@@ -1044,7 +1044,7 @@
    "prominence": "landmark",
    "about": "Names evoked, enacted, embedded and emergent narrative, and treats game space as a way to tell story.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "renpy",
@@ -1125,7 +1125,7 @@
    "prominence": "landmark",
    "about": "The GDC paper that set out Façade's goals: a short, replayable drama driven by beats, believable agents and typed dialogue.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "montfort-wardrip-fruin-2003-new-media-reader",
@@ -1237,7 +1237,7 @@
    "prominence": "landmark",
    "about": "The first editorial of the Game Studies journal, which argued that games need their own field and not borrowed narrative theory.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "juul-2001-games-telling-stories",
@@ -1263,7 +1263,7 @@
    "prominence": "landmark",
    "about": "A key early ludology paper on why games are not simply stories.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "ryan2001",
@@ -1400,7 +1400,7 @@
    "prominence": "landmark",
    "about": "The short paper that proposed emergent narrative as a way out of the clash between scripted plot and user freedom.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "archived": "",
@@ -1536,7 +1536,7 @@
    "prominence": "landmark",
    "about": "The four player types of MUDs (achievers, explorers, socialisers, killers) and how they balance a shared world.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "jackson-1995-patchwork-girl",
@@ -1591,7 +1591,7 @@
    "prominence": "landmark",
    "about": "Classic essays on designing text adventures, including the 'Player's Bill of Rights'.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "ifcomp",
@@ -1781,7 +1781,7 @@
    "prominence": "landmark",
    "about": "The Zork authors explain, in IEEE Computer, how their game models a world and reads typed commands.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "meehan1977",
@@ -1808,7 +1808,7 @@
    "prominence": "landmark",
    "about": "An early story generator that made fables by simulating characters with goals.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "finnegan-oral-literature-africa",
@@ -1914,7 +1914,7 @@
    "prominence": "landmark",
    "about": "Bush's 1945 essay imagining the memex, a desk that stores linked \"trails\" through documents; it is the usual starting point of hypertext history.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "gamebooks-org",
@@ -1998,7 +1998,7 @@
    "prominence": "landmark",
    "about": "Type-Moon's 2004 visual novel with three routes read in a fixed order, each building on the last.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "gdc-vault",
@@ -2052,7 +2052,7 @@
    "prominence": "landmark",
    "about": "07th Expansion's doujin sound novel told as separate question and answer arcs that readers solved together.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "ifwiki",
@@ -2106,7 +2106,7 @@
    "prominence": "landmark",
    "about": "The 1994 sound novel mystery whose many branching scenarios set the model for later Japanese novel games.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "wiki-garden-forking-paths",
@@ -2133,7 +2133,7 @@
    "prominence": "landmark",
    "about": "An overview of Borges's 1941 story about a novel in which every choice leads to all outcomes at once, often named as a source of hypertext fiction.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "intfiction-forum",
@@ -2382,7 +2382,7 @@
    "prominence": "key",
    "about": "How Ghost Pattern mapped many overlapping stories that run at the same time.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "millard2022",
@@ -3686,7 +3686,7 @@
    "prominence": "key",
    "about": "An interview on how Uchikoshi builds fragmented, nonlinear stories, with Zero Time Dilemma as the example.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "hargood2016",
@@ -6862,7 +6862,7 @@
    "prominence": "key",
    "about": "Argues that the ludology versus narratology debate was mostly a misunderstanding.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "frasca-2003-simulation-vs-narrative",
@@ -7242,7 +7242,7 @@
    "prominence": "key",
    "about": "A Mexican-built story generator that alternates engagement and reflection, as a writer does.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "qsp-org",
@@ -9064,7 +9064,7 @@
    "prominence": "key",
    "about": "China's 'script murder' games, in which players read character scripts and solve a mystery together.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "wiki-kanon",
@@ -10388,7 +10388,7 @@
    "prominence": "key",
    "about": "A 1996 game whose A.D.M.S. map shows parallel-world branches, an early ancestor of the visual novel flowchart.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "automaton-nakamura-02",
@@ -10470,7 +10470,7 @@
    "prominence": "key",
    "about": "The Japanese article on Chunsoft's sound novel form and the works that followed it.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "orange-light-66rpg",

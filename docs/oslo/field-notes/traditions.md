@@ -23,3 +23,11 @@ tradition entries need community review (brief, decision 13).
 ## Open questions
 - Do the frame tales of the Panchatantra and the Thousand and One Nights use the frame the way Bailey describes?
 - Does any source on Akan storytelling describe listeners changing the course of a tale, not only joining it?
+
+## Session 3 (2026-12-08)
+- Read `wiki-garden-forking-paths`: a Latin American literary source for the forking-path image, used by hypertext
+  writers. Map idea `garden-forking-paths`.
+- Did not reach Finnegan (free book) or a source on dilemma tales. They lead the queue of free landmarks outside the
+  canon.
+- The "performance versus graph" question is answered in `field-map.md`: the split followed the kind of source, not the
+  region.

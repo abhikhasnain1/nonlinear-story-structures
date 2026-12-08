@@ -59,3 +59,60 @@ Started 2026-12-08 (session 2). Not an area of the reading taxonomy: these are n
 - A primary Japanese or Chinese source on kishotenketsu or qi-cheng-zhuan-he, to replace the blog post.
 - Camingue and colleagues, What is a Visual Novel? (2021), to check the visual-novel ideas against academic work.
 - Kennedy's later storylet posts and Short 2019, to test the selection region.
+
+## Session 3 (2026-12-08): a larger map
+
+Built from 27 more sources read in full (48 in all). 62 ideas, 89 connections, 8 regions. 49 connections are
+not-sure.
+
+### What changed, and why
+- **New region: Worlds and simulations.** Zork's partial world model, TALE-SPIN, Aylett's emergent narrative, MEXICA,
+  Riedl and Bulitko's strong story versus strong autonomy, Jenkins's embedded narrative and Wayward Strand's schedules
+  all put story in a running world or a space. They are not shapes of paths, and they are not selection from a pool:
+  the world itself makes or holds the events. Jenkins's umbrella idea, narrative architecture, stays in "Games, stories
+  and play", because he offers it as an answer in that debate.
+- **Arcs and endings became Arcs, endings and replays.** The region was thin. This session's Japanese sources (the
+  articles on Kamaitachi, YU-NO, Higurashi and Fate/stay night) and the Facade papers are full of structures that build
+  later plays on earlier ones: endings that open choices, routes unlocked in order, loops in the fiction, question and
+  answer arcs. That belongs with how a whole telling closes. The region now has nine ideas.
+- **scene-larp moved to Shapes of paths.** Its structure, scenes opened in the order players find clues, is node-based
+  design in the tabletop sense (Alexander). The people side (organisers and players in one room) is real, but the idea
+  as Kamm states it is about the order of scenes. The parallel with node-based design is mine and marked not-sure.
+- **unnamed-heroine stays in agency.** Fate/stay night's "protagonist without a face" (2004) shows that blank
+  protagonists were a market convention in Japanese romance games too. So market and agency are tied in both cases.
+  I left the idea in agency and linked it to the new idea `faceless-protagonist`; the platforms region keeps
+  `gacha-gated-stories`, which shapes it.
+- **flowchart-jumps** now starts in 1996 (YU-NO), not 2012, and rests on three sources. In Kamaitachi (1998) the
+  flowchart was added to help stuck players; in Virtue's Last Reward it became the way to move.
+- No idea was retired. No kind of connection was added; "parallels" carried most of the cross-scene comparisons again.
+
+### The performance-versus-graph question
+Last session I noticed that the non-Euro-American sources I had read were about performance and audience, and the canon
+sources about graphs and selection. This session tests that, and the answer is mostly no:
+- Every Japanese source I read this session is about graphs and order: flowcharts (YU-NO, Kamaitachi), fragment order
+  (Zero Time Dilemma), route order (Fate/stay night), question and answer arcs (Higurashi), choices that grow with
+  replays (sound novels). Japanese commercial games invented the visible branch map that the canon now uses.
+- Canon sources this session reach for theatre and performance: Jenkins (commedia dell'arte, accordion structures),
+  Aylett (improvisation), Facade (drama, beats), Wayward Strand (Sleep No More), Alexander (the game master at the
+  table).
+- So the split followed the kind of source, not the region: oral-tradition scholarship (Akan, Mahabharata) is about
+  performance; design writing is about structure, wherever it comes from. In session 2 I had read mainly scholarship
+  for Africa and South Asia, and design writing for the canon.
+- What remains true: the list has almost no design writing from Africa, South Asia, Southeast Asia or the Middle East.
+  That is the open question now (agenda).
+
+### Settled or tested not-sure connections
+- None of the 19 not-sure connections from session 2 could be settled by a source I read. The Facade papers settled a
+  question instead: `clean-plot-each-play` now carries the 2005 finding that few beat orders were meaningfully different.
+- New sourced connections: Jenkins answers Juul (sure); Riedl and Bulitko build the experience manager on the drama
+  manager and place emergent narrative at one end of a range (sure); Facade's beats cannot be drawn as one flowchart
+  (fairly-sure); Kamaitachi's flowchart came from players failing among branches (fairly-sure).
+
+### Doubts
+- Five of the new ideas rest only on encyclopedia articles (Kamaitachi, YU-NO, Higurashi, Fate/stay night, jubensha).
+  They are marked fairly-sure or rest on several articles. Developer sources in Japanese should replace them over time.
+- `replay-as-structure` is my own grouping of four sources. No source names it in general terms.
+- `three-clue-rule` and `embedded-narrative` give the same advice. I kept them separate because they come from two
+  fields with no link between them, and the parallel is the lesson.
+- Ten of the 27 sources were read by helper passes that wrote the notes; I checked the notes and built the map from them,
+  but my own reading of those ten is second-hand. If a later session finds a note wrong, correct it and say so.
