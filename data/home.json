@@ -1,31 +1,32 @@
 {
   "hero": {
     "kicker": "A field guide for interactive storytellers",
-    "lead": "A reference for the practical structures and shapes that nonlinear, branching interactive stories can take. It is meant as a conceptual toolkit for organizing and structuring interactive nonlinear stories, and for how to approach writing them. This field guide is designed for new interactive fiction authors from non-Euro-American backgrounds.",
+    "lead": "A reference for the practical structures and shapes that nonlinear, branching interactive stories can take. It serves as a conceptual toolkit for organizing, structuring and approaching the writing of interactive nonlinear stories. This field guide is designed for new interactive fiction authors from non-Euro-American backgrounds.",
     "cta": "Start here",
     "secondary": "Browse the patterns"
   },
   "why": {
     "title": "Why this guide is needed",
+    "intro": "Writing about interactive story structure tends to share four problems:",
     "items": [
       {
         "id": "scattered",
-        "title": "The knowledge is scattered",
+        "title": "Scattered knowledge",
         "text": "What the field has learned, its many bodies of knowledge and its conventions are scattered across different media and forms."
       },
       {
         "id": "insider",
-        "title": "It assumes you are already inside",
+        "title": "Presumes an insider",
         "text": "Much of that writing assumes the reader already shares a native understanding of interactive fiction: its forms, and the ways it is written and managed. That becomes a barrier for new authors who do not share that culture, because of where they live, how they grew up, or any other reason."
       },
       {
         "id": "practical",
-        "title": "It shows the practice directly",
+        "title": "Exposes practicalities and complexities",
         "text": "This guide shows the practical side of writing nonlinear, branching interactive stories directly: as collections of patterns, modules and combinations, each designed to serve a specific purpose or solve a specific problem. It looks at each shape through many lenses and along many axes, so you can see what it means for you as an author, designer or creator."
       },
       {
         "id": "narrow",
-        "title": "It mostly comes from one part of the world",
+        "title": "Skewed towards Euro‑American narratives",
         "text": "The field largely carries a Euro-American, hegemonic narrative. It does not do its due diligence in acknowledging or making room for structures and patterns from across the world, and from non-dominant cultures, places and communities."
       }
     ]
@@ -34,22 +35,22 @@
     "title": "What you will find here",
     "items": [
       {
-        "id": "patterns",
-        "href": "#/patterns",
-        "title": "Patterns",
-        "text": "Every shape drawn as a diagram, explained in one plain sentence, with its writing cost, a tip for keeping it small, a tiny story you can play, its other names and its sources."
-      },
-      {
         "id": "start",
         "href": "#/start",
         "title": "Start here",
-        "text": "The five parts every shape is built from, and how to read a card."
+        "text": "The five parts every shape is built from: units, links, gates, state and the rule that picks what comes next. Also how to read a pattern card."
+      },
+      {
+        "id": "patterns",
+        "href": "#/patterns",
+        "title": "Patterns",
+        "text": "Every shape drawn as a diagram and explained in one plain sentence, with a tiny story you can play, a tip for keeping it small, its other names and its sources."
       },
       {
         "id": "choose",
         "href": "#/choose",
         "title": "Which shapes fit my story?",
-        "text": "Answer a few questions and get suggestions, with the reasons for each."
+        "text": "Tell the guide about your story and get suggestions for shapes that fit, with the reasons for each."
       },
       {
         "id": "works",
@@ -61,7 +62,7 @@
         "id": "build",
         "href": "#/build",
         "title": "Build it",
-        "text": "Short recipes for free tools: Twine (in two story formats), ink, ChoiceScript, Ren'Py and Yarn Spinner."
+        "text": "Short recipes for free tools: Twine (in two story formats), ink, ChoiceScript, Ren'Py and Yarn Spinner. Copy one and make a first draft."
       },
       {
         "id": "traditions",
@@ -79,52 +80,21 @@
         "id": "reading",
         "href": "#/reading",
         "title": "Reading list",
-        "text": "Every source, marked by whether you can read it for free."
+        "text": "The sources of the field, with filters for kind, language, region and whether they are free to read."
       },
       {
         "id": "map",
         "href": "#/map",
         "title": "Field map",
         "text": "Oslo's map of the field's main ideas and how they connect, built from what it has read closely. It grows and changes each month."
+      },
+      {
+        "id": "notebook",
+        "href": "#/notebook",
+        "title": "Oslo's Notebook",
+        "text": "Short notes from the guide's research agent on what it reads, notices, connects and corrects as it works."
       }
     ]
-  },
-  "who": {
-    "title": "Who it is for",
-    "text": "Writers who are new to interactive fiction. Writers from any storytelling tradition who want the shared vocabulary without the jargon. Teachers and students. Designers of games and writing tools who need a common language for structure. The guide is free to use and share, and it is available in English, Spanish, Simplified Chinese, Hindi and Bengali."
-  },
-  "path": {
-    "title": "Where to begin",
-    "steps": [
-      {
-        "id": "s1",
-        "href": "#/start",
-        "title": "Learn the five parts",
-        "text": "Units, links, gates, state and the rule that picks what comes next."
-      },
-      {
-        "id": "s2",
-        "href": "#/choose",
-        "title": "Find shapes that fit",
-        "text": "Tell the guide about your story and see which shapes suit it."
-      },
-      {
-        "id": "s3",
-        "href": "#/patterns",
-        "title": "Read the cards",
-        "text": "Play each sample story and check what the shape costs to write."
-      },
-      {
-        "id": "s4",
-        "href": "#/build",
-        "title": "Build a small one",
-        "text": "Copy a recipe into a free tool and make a first draft in an afternoon."
-      }
-    ]
-  },
-  "honesty": {
-    "title": "How sure we are",
-    "text": "Every pattern says where its name comes from and how well that is supported: sourced, partly sourced, or unverified. Some traditions in the guide are living or sacred practices; they are described with care and marked for review by people from those communities. Translations are drafts until native speakers review them."
   },
   "help": {
     "title": "Help build it",
