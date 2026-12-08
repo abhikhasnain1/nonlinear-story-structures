@@ -40,6 +40,14 @@
   const axisById = id => S.db.axes.find(a => a.id === id);
   const gById = id => S.glossary.find(g => g.id === id);
   const confLabel = c => ({ sourced: t("Sourced"), "partly-sourced": t("Partly sourced"), unverified: t("Unverified") }[c] || c);
+  // What each growth value means for the writer, in plain words (patterns.json cost.growth).
+  const GROWTH_TEXT = {
+    flat: "the amount of writing stays about the same, however long the story gets.",
+    linear: "each new scene or choice adds about the same amount of writing.",
+    branching: "every branch adds its own scenes, so writing grows with each new branch.",
+    exponential: "every choice doubles the number of scenes to write.",
+    pool: "you add one piece at a time, and each piece can be used in many places."
+  };
   const costLabel = c => ({ low: t("Low writing cost"), medium: t("Medium writing cost"), high: t("High writing cost"), "very-high": t("Very high writing cost") }[c] || c);
 
   // Wrap glossary terms found in plain English text in tooltip buttons (first use of each term only).
@@ -138,7 +146,7 @@
     const html = `
       <div class="page-head">
         <h1>${t("Patterns")}</h1>
-        <p>${t("Every recurring shape found in branching interactive fiction, games and dialogue, drawn as points and arrows. Each card explains the shape in plain words, shows what it costs to write, plays a tiny sample story, and tells you where the name comes from.")}</p>
+        <p>${t("Every recurring shape found in branching interactive fiction, games and dialogue, drawn as a diagram. Each card explains the shape in plain words, says how much writing it takes as your story grows, lets you play a tiny sample story, and shows where the name comes from.")}</p>
         <div class="cta-row"><a class="btn" href="#/start">${t("New here? Start here")}</a><a class="btn ghost" href="#/choose">${t("Which shapes fit my story?")}</a><a class="btn ghost" href="#/glossary">${t("Glossary")}</a></div>
         <div class="stats"><span><b>${db.patterns.length}</b> ${t("patterns")}</span><span><b>${db.families.length}</b> <a href="#/glossary/family">${t("families")}</a></span><span><b>${db.axes.length}</b> <a href="#/glossary/classification-axis">${t("classification axes")}</a></span><span><b>${db.sources.length}</b> <a href="#/reading">${t("sources")}</a></span><span><b>${by("sourced")}</b> ${t("sourced")} · <b>${by("partly-sourced")}</b> ${t("partly")} · <b>${by("unverified")}</b> ${t("unverified")}</span></div>
       </div>
@@ -208,7 +216,7 @@
       ${p.tags && p.tags.length ? `<section><span class="label">${t("Features")}</span><div class="pills">${tc("patterns", p.id, "tags", p.tags).map(x => `<span class="pill">${esc(x)}</span>`).join("")}</div></section>` : ""}
       <div class="figure" id="fig">${diagramSvg(p.diagram, patName(p), { interactive: !!sample, nodeLabel: n => (sample && sample.nodes[n.id]) || n.id })}<p class="cap">${esc(tc("patterns", p.id, "caption", p.diagram && p.diagram.caption))}</p>${describe(p.diagram, sample, tc("patterns", p.id, "caption", ""))}</div>
       ${sample ? `<section><span class="label">${t("Sample story")}</span><h3>${esc(tc("samples", p.id, "title", sample.title))}</h3><p class="muted">${esc(tc("samples", p.id, "setting", sample.setting))}</p><div class="player" id="player"></div></section>` : ""}
-      ${p.cost ? `<section><span class="label">${t("What it costs to write")}</span><div class="costbox"><div>${badge("cost-" + p.cost.level, costLabel(p.cost.level))} <span class="label">${esc(t("Grows: {g}", { g: t(p.cost.growth) }))}</span></div><p>${esc(tc("patterns", p.id, "costNote", p.cost.note))}</p>${p.keepSmall ? `<p><b>${t("Keep it small:")}</b> ${esc(tc("patterns", p.id, "keepSmall", p.keepSmall))}</p>` : ""}</div></section>` : ""}
+      ${p.cost ? `<section><span class="label">${t("How much writing it takes")}</span><div class="costbox"><div>${badge("cost-" + p.cost.level, costLabel(p.cost.level))}</div>${GROWTH_TEXT[p.cost.growth] ? `<p><b>${t("As the story grows:")}</b> ${t(GROWTH_TEXT[p.cost.growth])}</p>` : ""}<p>${esc(tc("patterns", p.id, "costNote", p.cost.note))}</p>${p.keepSmall ? `<p><b>${t("Keep it small:")}</b> ${esc(tc("patterns", p.id, "keepSmall", p.keepSmall))}</p>` : ""}</div></section>` : ""}
       <section><span class="label">${t("Structure")}</span><p>${linkTerms(p.structure, seen)}</p></section>
       <section><span class="label">${t("State and memory")}</span><p>${linkTerms(p.stateUse, seen)}</p></section>
       <section><span class="label">${t("How it plays")}</span><p>${linkTerms(p.experience, seen)}</p></section>
@@ -332,7 +340,7 @@
     $("#view").innerHTML = `
       <div class="page-head"><h1>${t("How branching stories are built")}</h1><p>${esc(tp("intro", pr.intro))}</p></div>
       <div class="section-gap">
-        <section class="block" style="border:0"><h2>${t("Five parts make every shape")}</h2><p class="muted" style="max-width:78ch">${t("Every pattern in this guide is a different mix of the same five parts. Learn these and every card becomes readable.")}</p></section>
+        <section class="block" style="border:0"><h2>${t("Five parts make every shape")}</h2><p class="muted" style="max-width:78ch">${t("Every pattern in this guide is a different mix of the same five parts.")}</p></section>
         <div class="panel-grid">${pr.parts.map((x, i) => `<article class="panel"><h3>${i + 1}. ${esc(tc("primer", "part-" + x.id, "name", x.name))}</h3><div class="figure">${diagramSvg(x.diagram, x.name)}<p class="cap">${esc(tc("primer", "part-" + x.id, "caption", x.diagram && x.diagram.caption))}</p></div><p>${linkTerms(tc("primer", "part-" + x.id, "plain", x.plain))}</p><p class="muted"><b>${t("Example:")}</b> ${esc(tc("primer", "part-" + x.id, "example", x.example))}</p></article>`).join("")}</div>
         ${pr.ways ? `<section class="block" id="ways"><h2>${esc(tc("primer", "ways", "title", pr.ways.title))}</h2><div class="prose"><p>${esc(tc("primer", "ways", "intro", pr.ways.intro))}</p></div></section>
         <div class="panel-grid">${pr.ways.items.map(w => `<article class="panel" id="way-${esc(w.id)}"><h3>${esc(tc("primer", "way-" + w.id, "name", w.name))}</h3>${w.diagram ? `<div class="figure">${diagramSvg(w.diagram, w.name)}<p class="cap">${esc(tc("primer", "way-" + w.id, "caption", w.diagram.caption))}</p></div>` : ""}<p>${linkTerms(tc("primer", "way-" + w.id, "plain", w.plain))}</p><p class="muted"><b>${t("Example:")}</b> ${esc(tc("primer", "way-" + w.id, "example", w.example))}</p>${(w.see || []).length ? `<div class="pills">${w.see.map(p => pById(p) ? pill("#/pattern/" + p, patName(pById(p))) : "").join("")}</div>` : ""}</article>`).join("")}</div>
@@ -385,7 +393,7 @@
   }
   function viewChoose() {
     $("#view").innerHTML = `
-      <div class="page-head"><h1>${t("Which shapes fit my story?")}</h1><p>${t("Answer any of these questions. Skip the ones you are unsure about. Suggestions update as you go, with the reasons for each one.")}</p></div>
+      <div class="page-head"><h1>${t("Which shapes fit my story?")}</h1><p>${t("Describe the story you want to write, and see which shapes suit it. The guide suggests patterns that fit, and says why each one fits.")}</p></div>
       <div class="section-gap">
         <form class="quiz" id="quiz">${QUIZ.map(q => `<div class="q"><fieldset><legend>${t(q.q)}</legend><div class="opts">${q.opts.map(([v, l]) => `<label><input type="radio" name="${q.id}" value="${v}" ${quiz[q.id] === v ? "checked" : ""}> ${t(l)}</label>`).join("")}<label><input type="radio" name="${q.id}" value="" ${!quiz[q.id] ? "checked" : ""}> ${t("Not sure")}</label></div></fieldset></div>`).join("")}</form>
         <section class="block"><h2>${t("Suggestions")}</h2><div id="results"></div></section>
@@ -419,7 +427,7 @@
       return;
     }
     $("#view").innerHTML = `
-      <div class="page-head"><h1>${t("How real works combine shapes")}</h1><p>${t("Few works use a single shape. These breakdowns show which shapes a work mixes and what a new author can learn from the mix.")}</p></div>
+      <div class="page-head"><h1>${t("How real works combine shapes")}</h1><p>${t("Games, interactive fiction, books and storytelling traditions, broken down into the shapes they combine. Each one shows how a real work mixes several shapes, and what a new author can learn from it.")}</p></div>
       <div class="section-gap"><div class="panel-grid">${S.works.map(w => `<article class="panel"><h3><a href="#/works/${esc(w.id)}">${esc(w.title)}</a></h3><p class="muted meta-line">${esc([w.origin, w.year, w.medium].filter(Boolean).join(" · "))}</p><div class="figure"><a href="#/works/${esc(w.id)}" aria-label="${esc(w.title)}">${diagramSvg(w.diagram, w.title)}</a></div><p>${esc(tc("works", w.id, "plain", w.plain))}</p><div class="pills">${(w.shapes || []).map(s => pById(s.pattern) ? pill("#/pattern/" + s.pattern, patName(pById(s.pattern))) : "").join("")}</div></article>`).join("")}</div></div>`;
   }
 
@@ -504,7 +512,7 @@
   function viewGlossary(id) {
     let mode = store.get("glossary-mode") || "az";
     $("#view").innerHTML = `
-      <div class="page-head"><h1>${t("Glossary")}</h1><p>${t("Every term used in this guide, in plain words. Shaded words on pattern cards link here.")}</p>
+      <div class="page-head"><h1>${t("Glossary")}</h1><p>${t("Important terms in interactive fiction, explained in plain words. Shaded words on pattern cards link here.")}</p>
         <div class="row"><input type="search" id="gq" placeholder="${esc(t("Search the glossary"))}" aria-label="${esc(t("Search the glossary"))}">
         <div class="tabs" role="tablist" id="gmode" aria-label="${esc(t("Order"))}"><button role="tab" data-mode="az">${t("A to Z")}</button><button role="tab" data-mode="topic">${t("By topic")}</button></div></div>
         <nav class="letters" id="letters" aria-label="${esc(t("Jump to letter"))}"></nav></div>

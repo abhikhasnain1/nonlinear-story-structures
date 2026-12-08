@@ -59,6 +59,9 @@ def ui_strings():
     # strings passed through t() indirectly (quiz, nav, glossary groups, scale names, growth names)
     found += re.findall(r'\["[a-z-]+", "#/[a-z]*", "([^"]+)"\]', src)
     found += re.findall(r'q: "([^"]+)"', src)
+    g = re.search(r"const GROWTH_TEXT = \{(.*?)\};", src, re.S)
+    if g:
+        found += re.findall(r':\s*"([^"]+)"', g.group(1))
     found += re.findall(r'\["[a-z-]+", "([^"#][^"]*)"\]', src)
     found += ["macro", "meso", "micro", "flat", "linear", "branching", "exponential", "pool",
               "beginner", "intermediate", "academic", "essay", "talk", "paper", "book", "docs", "wiki", "article", "forum"]
