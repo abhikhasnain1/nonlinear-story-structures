@@ -15,7 +15,7 @@
  "home": {
   "hero": {
    "kicker": "A field guide for interactive storytellers",
-   "lead": "Stories that branch, loop, wait for the reader or answer back are old. People have told them for centuries in frame tales, linked verse and performances where the audience chooses, and they tell them today in games, hypertext and interactive fiction. This guide gathers the shapes those stories take, explains each one in plain words, and shows what each one costs to write.",
+   "lead": "A reference for how interactive stories are put together: how they branch, rejoin, loop and decide what comes next. Each pattern has a diagram, a plain explanation, a short example you can play, and the sources that describe it. It is written for writers of games, visual novels and interactive fiction, especially those new to the form.",
    "cta": "Start here",
    "secondary": "Browse the patterns"
   },
