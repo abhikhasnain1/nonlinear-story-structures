@@ -109,7 +109,7 @@
    "prominence": "landmark",
    "about": "Defines quality-based, salience-based and waypoint narrative as alternatives to branching, explaining how each chooses what content to show next.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "ink-home",
@@ -164,7 +164,7 @@
    "prominence": "landmark",
    "about": "The best-known practical catalogue of choice-game shapes (time cave, gauntlet, branch and bottleneck, quest, open map, sorting hat, floating modules, loop and grow), each with a diagram and examples.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "laurel-2013-computers-as-theatre",
@@ -495,7 +495,7 @@
    "prominence": "landmark",
    "about": "Opens the series that replaces a linear plot with linked scenes (nodes) that players can reach in any order.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "skimmed"
   },
   {
    "id": "stenros-montola-nordic-larp",
@@ -1211,7 +1211,7 @@
    "prominence": "landmark",
    "about": "Joins Murray's and Laurel's ideas into a theory of agency as balance between material and formal limits.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "aarseth-2001-year-one",
@@ -1267,7 +1267,7 @@
   },
   {
    "id": "ryan2001",
-   "title": "Narrative as Virtual Reality (nine architectures; names via secondary sources)",
+   "title": "Narrative as Virtual Reality: Immersion and Interactivity in Literature and Electronic Media",
    "authors": [
     "Marie-Laure Ryan"
    ],
@@ -1355,7 +1355,7 @@
     "Gonzalo Frasca"
    ],
    "year": 1999,
-   "url": "https://www.ludology.org/articles/ludology.htm",
+   "url": "http://web.archive.org/web/20190416185729/https://www.ludology.org/articles/ludology.htm",
    "archived": "http://web.archive.org/web/20190416185729/https://www.ludology.org/articles/ludology.htm",
    "kind": "essay",
    "subkind": "personal-blog",
@@ -1373,7 +1373,7 @@
    "prominence": "landmark",
    "about": "The essay that brought the word ludology into English game studies.",
    "verified": "search",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "aylett1999",
@@ -1403,6 +1403,34 @@
    "depth": "exists"
   },
   {
+   "archived": "",
+   "regions": [
+    "global"
+   ],
+   "verified": "search",
+   "depth": "exists",
+   "id": "bolter-grusin-1999-remediation",
+   "title": "Remediation: Understanding New Media",
+   "authors": [
+    "Jay David Bolter",
+    "Richard Grusin"
+   ],
+   "year": 1999,
+   "url": "https://search.worldcat.org/title/42856059",
+   "kind": "book",
+   "subkind": "monograph",
+   "areas": [
+    "hypertext",
+    "narrative-theory"
+   ],
+   "perspective": "academic",
+   "access": "print-only",
+   "level": "academic",
+   "language": "en",
+   "prominence": "landmark",
+   "about": "Argues that new media refashion older media ('remediation') through two strategies, immediacy and hypermediacy. A standard reference in new-media and hypertext theory. Confirmed through library catalogue records only."
+  },
+  {
    "id": "bernstein1998",
    "title": "Patterns of Hypertext (Hypertext '98)",
    "authors": [
@@ -1427,7 +1455,7 @@
    "prominence": "landmark",
    "about": "The founding catalogue of hypertext patterns (cycle, Joyce's and Douglas's cycles, counterpoint, mirrorworld, tangle, sieve, montage and more).",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "aarseth1997",
@@ -1458,12 +1486,12 @@
   },
   {
    "id": "murray1997",
-   "title": "Hamlet on the Holodeck (multiform story; maze vs rhizome, via secondary sources)",
+   "title": "Hamlet on the Holodeck: The Future of Narrative in Cyberspace",
    "authors": [
     "Janet Murray"
    ],
    "year": 1997,
-   "url": "https://scalar.case.edu/aiqs-workbook-spring-2025/janet-murrays-agency",
+   "url": "https://mitpressbookstore.mit.edu/book/9780262533485",
    "archived": "",
    "kind": "book",
    "subkind": "monograph",
@@ -3249,7 +3277,7 @@
    "prominence": "key",
    "about": "Maps the design space of storylet systems: how storylets are selected, gated and sequenced.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "koenitz2018",
@@ -4447,6 +4475,34 @@
    "depth": "exists"
   },
   {
+   "archived": "",
+   "regions": [
+    "global"
+   ],
+   "verified": "search",
+   "depth": "exists",
+   "id": "sylvester-2013-designing-games",
+   "title": "Designing Games: A Guide to Engineering Experiences",
+   "authors": [
+    "Tynan Sylvester"
+   ],
+   "year": 2013,
+   "url": "https://www.oreilly.com/library/view/designing-games/9781449338015/",
+   "kind": "book",
+   "subkind": "craft-book",
+   "areas": [
+    "game-narrative",
+    "storylets",
+    "learning"
+   ],
+   "perspective": "practitioner",
+   "access": "print-only",
+   "level": "intermediate",
+   "language": "en",
+   "prominence": "key",
+   "about": "A game design book by the designer of RimWorld, with chapters on narrative and on stories that emerge from systems (it is often cited for 'apophenia'). Publisher page confirmed; not read."
+  },
+  {
    "id": "chen-designing-journey",
    "title": "Designing Journey",
    "authors": [
@@ -4916,6 +4972,33 @@
    "about": "The widely shared blog post that introduced many English-speaking writers to kishotenketsu, a four-part plot built on a turn rather than a conflict.",
    "verified": "fetched",
    "depth": "exists"
+  },
+  {
+   "archived": "",
+   "regions": [
+    "global"
+   ],
+   "verified": "search",
+   "depth": "exists",
+   "id": "fabulich-2011-seven-rules-stats",
+   "title": "7 Rules for Designing Great Stats",
+   "authors": [
+    "Dan Fabulich"
+   ],
+   "year": 2011,
+   "url": "https://www.choiceofgames.com/2011/07/7-rules-for-designing-great-stats/",
+   "kind": "essay",
+   "subkind": "studio-blog",
+   "areas": [
+    "choice-if",
+    "learning"
+   ],
+   "perspective": "practitioner",
+   "access": "free",
+   "level": "intermediate",
+   "language": "en",
+   "prominence": "key",
+   "about": "Companion to 'By the Numbers': once branches are merged, stats carry the story, so they must be planned, used and tested. Craft advice from Choice of Games."
   },
   {
    "id": "galbraith2011",
@@ -5418,7 +5501,7 @@
   },
   {
    "id": "alexandrian2010",
-   "title": "Node-Based Scenario Design, Part 5: Alternative Node Designs (layer cake and funnel)",
+   "title": "Node-Based Scenario Design, Part 5: Alternative Node Designs",
    "authors": [
     "Justin Alexander"
    ],
@@ -6501,6 +6584,33 @@
    "depth": "exists"
   },
   {
+   "archived": "",
+   "regions": [
+    "middle-east-north-africa"
+   ],
+   "verified": "search",
+   "depth": "exists",
+   "id": "yaqtin-2005-text-to-hypertext",
+   "title": "من النص إلى النص المترابط: مدخل إلى جماليات الإبداع التفاعلي (From Text to Hypertext: An Introduction to the Aesthetics of Interactive Creativity)",
+   "authors": [
+    "Said Yaqtin"
+   ],
+   "year": 2005,
+   "url": "https://islamonline.net/%D9%85%D9%86-%D8%A7%D9%84%D9%86%D8%B5-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%86%D8%B5-%D8%A7%D9%84%D9%85%D8%AA%D8%B1%D8%A7%D8%A8%D8%B7-%D9%85%D8%AF%D8%AE%D9%84-%D8%A5%D9%84%D9%89-%D8%AC%D9%85%D8%A7/",
+   "kind": "book",
+   "subkind": "monograph",
+   "areas": [
+    "hypertext",
+    "world-scenes"
+   ],
+   "perspective": "academic",
+   "access": "print-only",
+   "level": "academic",
+   "language": "ar",
+   "prominence": "key",
+   "about": "A founding Arabic book on hypertext and 'interactive creativity' by the Moroccan critic Said Yaqtin (also spelled Yaktine), published in Casablanca by the Arab Cultural Center. The link is a review; a 2022 article in Tabayun cites the book with these details."
+  },
+  {
    "id": "acid-free-bits",
    "title": "Acid-Free Bits: Recommendations for Long-Lasting Electronic Literature",
    "authors": [
@@ -6732,7 +6842,7 @@
     "Gonzalo Frasca"
    ],
    "year": 2003,
-   "url": "https://ludology.typepad.com/weblog/articles/VGT_final.pdf",
+   "url": "http://web.archive.org/web/20250808021150/https://ludology.typepad.com/weblog/articles/VGT_final.pdf",
    "archived": "http://web.archive.org/web/20250808021150/https://ludology.typepad.com/weblog/articles/VGT_final.pdf",
    "kind": "paper",
    "subkind": "book-chapter",
@@ -6995,7 +7105,7 @@
    "prominence": "key",
    "about": "Ryan's Game Studies essay on whether and how digital media can tell stories, including tree-shaped interactive structures.",
    "verified": "fetched",
-   "depth": "exists"
+   "depth": "read"
   },
   {
    "id": "blast-theory-can-you-see-me-now",
@@ -12330,6 +12440,33 @@
    "depth": "exists"
   },
   {
+   "archived": "",
+   "regions": [
+    "east-asia"
+   ],
+   "verified": "page",
+   "depth": "exists",
+   "id": "kwon-2020-volume-branch",
+   "title": "실시간 편집 영상으로 구현하는 인터랙티브 스토리텔링: 볼륨 브렌치 구조 제안 (Interactive Storytelling Materialized with Real-Time Edited Videos: A Proposal of a Volume Branch Structure)",
+   "authors": [
+    "Dong-Hyun Kwon"
+   ],
+   "year": 2020,
+   "url": "https://m.earticle.net/Article/A381417",
+   "kind": "paper",
+   "subkind": "journal-article",
+   "areas": [
+    "structure-patterns",
+    "game-narrative"
+   ],
+   "perspective": "academic",
+   "access": "paywalled",
+   "level": "academic",
+   "language": "ko",
+   "prominence": "useful",
+   "about": "Korean journal article (Journal of Digital Convergence 18(9), 2020, pp. 391-402) proposing a 'volume branch' structure with a plot border and an adjuster, so a story keeps its arc while players act freely. Bibliographic page checked; full-text access not confirmed."
+  },
+  {
    "id": "short2019ryanreview",
    "title": "Curating Simulated Storyworlds (James Ryan) - Ch 1-3",
    "authors": [
@@ -13438,6 +13575,32 @@
    "about": "An open-access reading of Nitroplus's Soukou Akki Muramasa that shows how heroine routes carry the story, using Azuma's database idea.",
    "verified": "fetched",
    "depth": "exists"
+  },
+  {
+   "archived": "",
+   "regions": [
+    "global"
+   ],
+   "verified": "search",
+   "depth": "exists",
+   "id": "short-2017-loose-tight-stats",
+   "title": "Loose, Tight, Flat, and Bumpy Stats in ChoiceScript Games",
+   "authors": [
+    "Emily Short"
+   ],
+   "year": 2017,
+   "url": "https://emshort.blog/2017/05/09/loose-tight-flat-and-bumpy-stats-in-choicescript-games/",
+   "kind": "essay",
+   "subkind": "personal-blog",
+   "areas": [
+    "choice-if"
+   ],
+   "perspective": "practitioner",
+   "access": "free",
+   "level": "intermediate",
+   "language": "en",
+   "prominence": "useful",
+   "about": "An analysis of how stat-based choice games feel depending on how stats are designed. Found by search; not yet read."
   },
   {
    "id": "alder-monsterhearts",
@@ -15553,7 +15716,7 @@
   },
   {
    "id": "leiden-wayang",
-   "title": "Shaping the Javanese Play: Improvisation of the Script in Theatre Performance (glossary: lakon carangan)",
+   "title": "Shaping the Javanese Play: Improvisation of the Script in Theatre Performance",
    "authors": [
     "J. E. Bosnak"
    ],
