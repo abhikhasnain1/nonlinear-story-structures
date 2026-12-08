@@ -161,5 +161,61 @@
   "language": "ar",
   "prominence": "key",
   "about": "A founding Arabic book on hypertext and 'interactive creativity' by the Moroccan critic Said Yaqtin (also spelled Yaktine), published in Casablanca by the Arab Cultural Center. The link is a review; a 2022 article in Tabayun cites the book with these details."
+ },
+ {
+  "archived": "",
+  "regions": [
+   "north-america",
+   "global"
+  ],
+  "verified": "fetched",
+  "depth": "read",
+  "id": "ashwell-2014-bestiary",
+  "title": "A Bestiary of Player Agency",
+  "authors": [
+   "Sam Kabo Ashwell"
+  ],
+  "year": 2014,
+  "url": "https://heterogenoustasks.wordpress.com/2014/09/22/a-bestiary-of-player-agency/",
+  "kind": "essay",
+  "subkind": "personal-blog",
+  "areas": [
+   "narrative-theory",
+   "game-narrative",
+   "choice-if"
+  ],
+  "perspective": "practitioner",
+  "access": "free",
+  "level": "intermediate",
+  "language": "en",
+  "prominence": "key",
+  "about": "A blog essay that separates the many things people mean by player agency: big decisions, protagonism, velocity, grasp, focus, identity, aesthetic, challenge, tactics and strategy, creative, meta, negative, reflective, weak-interactive and exploratory agency, and the sense of possibility. The author calls it a collection of traveller's tales, not a full taxonomy. Often cited in design communities."
+ },
+ {
+  "archived": "",
+  "regions": [
+   "north-america"
+  ],
+  "verified": "fetched",
+  "depth": "skimmed",
+  "id": "mason-2021-responsiveness",
+  "title": "Responsiveness in Narrative Systems",
+  "authors": [
+   "Stacey Mason"
+  ],
+  "year": 2021,
+  "url": "https://escholarship.org/uc/item/9gq229h4",
+  "kind": "paper",
+  "subkind": "thesis",
+  "areas": [
+   "narrative-theory",
+   "interactive-drama"
+  ],
+  "perspective": "academic",
+  "access": "free",
+  "level": "academic",
+  "language": "en",
+  "prominence": "useful",
+  "about": "A PhD dissertation in computer science (University of California, Santa Cruz) on how narrative systems respond to players. Its section 3.4.2, 'Bestiary of Player Agency', tests a model of agency against Ashwell's 2014 essay and cites the essay's blog address."
  }
 ]

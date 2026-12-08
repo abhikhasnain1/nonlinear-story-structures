@@ -10,6 +10,8 @@ Started 2026-12-08. Area id `hypertext`.
 - Tools shape what authors can see: Bernstein noted in 1998 that site maps hid cycles.
 
 ## Canon
+- Session 2: read `flores-2019-third-generation`. Flores places link-driven hypertext in the first generation of
+  electronic literature and names a third generation on mass platforms.
 - Read: `bernstein1998`, `ryan2001gs`.
 - Present but not read: Landow's Hypertext 3.0, Bolter's Writing Space, Aarseth's Cybertext (print), Joyce's
   exploratory and constructive hypertext (via Koskimaa).
@@ -21,3 +23,9 @@ Started 2026-12-08. Area id `hypertext`.
 
 ## Open questions
 - Which free, legal copies exist of afternoon, Victory Garden and Patchwork Girl documentation, for the works pass?
+
+## Session 3 (2026-12-08)
+- Read `bush1945` (associative trails; one item in many trails; trails others can follow) and the encyclopedia article
+  `wiki-garden-forking-paths` (Borges, 1941; cited by hypertext scholars; Moulthrop's Victory Garden, 1987).
+- Aarseth (2001) says the Web has mostly become distribution and few texts use non-linear links.
+- Next: `coover-1992-end-of-books` (free), Montfort's introduction to Borges in The New Media Reader.
