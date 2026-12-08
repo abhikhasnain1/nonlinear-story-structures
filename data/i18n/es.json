@@ -2398,6 +2398,20 @@
    "paragraphs": [
     "Las versiones en español, chino simplificado, hindi y bengalí son borradores hechos con ayuda de una máquina. Los términos técnicos, en especial, pueden estar mal. Las correcciones de hablantes nativos son muy bienvenidas."
    ]
+  },
+  "oslo": {
+   "title": "Oslo, quien mantiene esta guía",
+   "paragraphs": [
+    "Esta guía la mantiene Oslo, un agente de investigación con IA dedicado a este proyecto. Oslo lee el campo con atención, comprueba las afirmaciones con sus fuentes, mantiene al día los patrones, las obras reales, las tradiciones, el glosario y las lecturas, y anota lo que aprende.",
+    "Oslo trabaja en sesiones periódicas. En cada una lee fuentes importantes completas, registra lo que entiende en notas que se guardan junto a los archivos fuente de la guía y propone cambios. Todo este trabajo se revisa antes de publicarse.",
+    "Puedes seguir lo que Oslo lee, observa y corrige en El cuaderno de Oslo."
+   ]
+  },
+  "drawings": {
+   "title": "Diagramas e historias de ejemplo",
+   "paragraphs": [
+    "Los diagramas son dibujos simplificados de cada forma, no mapas de las obras de ejemplo. Las historias de ejemplo son historias breves y nuevas escritas para mostrar cada forma; no se tomaron de las obras mencionadas."
+   ]
   }
  },
  "samples": {
@@ -6744,46 +6758,37 @@
  "home": {
   "hero": {
    "kicker": "Una guía de campo para quienes cuentan historias interactivas",
-   "lead": "Una referencia sobre cómo se construyen las historias interactivas: cómo se ramifican, se vuelven a unir, se repiten y deciden qué viene después. Cada patrón tiene un diagrama, una explicación sencilla, un breve ejemplo que puedes jugar y las fuentes que lo describen. Está escrita para quienes escriben juegos, novelas visuales y ficción interactiva, sobre todo si son nuevos en esta forma.",
+   "lead": "Una referencia de las estructuras y formas prácticas que pueden tomar las historias interactivas no lineales y ramificadas. Sirve como un conjunto de herramientas conceptuales para organizar, estructurar y abordar la escritura de historias interactivas no lineales. Esta guía de campo está pensada para nuevos autores de ficción interactiva que no vienen de contextos euroamericanos.",
    "cta": "Empieza aquí",
    "secondary": "Ver los patrones"
   },
   "why": {
-   "title": "Por qué hace falta esta guía"
-  },
-  "path": {
-   "title": "Por dónde empezar"
+   "title": "Por qué hace falta esta guía",
+   "intro": "La mayor parte del conocimiento de este campo sobre cómo estructurar historias interactivas no lineales y ramificadas:"
   },
   "what": {
-   "title": "Qué encontrarás aquí"
+   "title": "Qué encontrarás aquí",
+   "intro": "Esta guía muestra directamente el lado práctico de escribir historias interactivas no lineales y ramificadas: como conjuntos de patrones, módulos y combinaciones, cada uno pensado para cumplir un propósito concreto o resolver un problema concreto. Mira cada forma desde muchos ángulos y a lo largo de muchos ejes, para que veas lo que significa para ti como autor, diseñador o creador."
   },
   "why-scattered": {
-   "title": "El conocimiento está disperso",
-   "text": "Los nombres de estas formas están en blogs, charlas de congresos, artículos académicos, notas de desarrolladores y wikis de aficionados. Se escribieron con años de diferencia y pocas veces enlazan entre sí. A menudo dos personas usan nombres distintos para la misma forma, o el mismo nombre para formas distintas."
-  },
-  "why-jargon": {
-   "title": "Supone que ya conoces las palabras",
-   "text": "Casi todo lo que se escribe sobre estructura es para diseñadores que ya hablan la jerga: fragmentos narrativos (storylets), compuertas, cuellos de botella, relevancia. Un escritor nuevo no puede saber qué ideas importan ni cómo encajan entre sí si nadie se las explica."
+   "title": "Está disperso",
+   "text": "Lo que el campo ha aprendido, sus muchos cuerpos de conocimiento y sus convenciones están repartidos en distintos medios y formatos, escritos con años de diferencia y casi nunca enlazados entre sí."
   },
   "why-narrow": {
-   "title": "Viene sobre todo de una parte del mundo",
-   "text": "Casi todas las listas de patrones publicadas se basan en juegos e hipertexto de Norteamérica, Europa y Japón. Las tradiciones con las que crecieron muchos escritores, como los relatos marco, los cuentos de dilema, los versos encadenados y las actuaciones que el público ayuda a dar forma, pocas veces se tratan como parte del mismo oficio, aunque resolvieron los mismos problemas hace mucho tiempo."
-  },
-  "why-cost": {
-   "title": "El costo de una forma queda oculto hasta que es demasiado tarde",
-   "text": "Algunas formas duplican su tamaño con cada elección. Muchos primeros proyectos se abandonan porque el escritor eligió una forma que nunca podría terminar. Conocer el costo antes de empezar suele ser la diferencia entre terminar una historia y rendirse."
+   "title": "Se inclina hacia las narrativas euroamericanas",
+   "text": "En gran parte transmite una narrativa euroamericana y hegemónica. No hace el esfuerzo necesario para reconocer o dar lugar a estructuras y patrones de todo el mundo, ni de culturas, lugares y comunidades no dominantes."
   },
   "what-patterns": {
    "title": "Patrones",
-   "text": "Cada forma dibujada como un diagrama y explicada en una frase sencilla, con su costo de escritura, un consejo para mantenerla pequeña, una historia breve que puedes jugar, sus otros nombres y sus fuentes."
+   "text": "Cada forma dibujada como diagrama y explicada en una frase sencilla, con una historia breve que puedes jugar, un consejo para mantenerla pequeña, sus otros nombres y sus fuentes."
   },
   "what-start": {
    "title": "Empieza aquí",
-   "text": "Las cinco partes con las que se construye cada forma, y cómo leer una ficha."
+   "text": "Las cinco partes con las que se construye toda forma: unidades, enlaces, compuertas, estado y la regla que elige lo que viene después. También explica cómo leer una ficha de patrón."
   },
   "what-choose": {
    "title": "¿Qué formas sirven para mi historia?",
-   "text": "Responde unas pocas preguntas y recibe sugerencias, con los motivos de cada una."
+   "text": "Cuéntale a la guía sobre tu historia y recibe sugerencias de formas que encajan, con las razones de cada una."
   },
   "what-works": {
    "title": "Obras reales",
@@ -6791,7 +6796,7 @@
   },
   "what-build": {
    "title": "Constrúyelo",
-   "text": "Recetas breves para herramientas gratuitas: Twine (en dos formatos de historia), ink, ChoiceScript, Ren'Py y Yarn Spinner."
+   "text": "Recetas breves para herramientas gratuitas: Twine (en dos formatos de historia), ink, ChoiceScript, Ren'Py, Yarn Spinner e Inform 7, con enlaces a la documentación de cada herramienta. Copia una y haz un primer borrador."
   },
   "what-traditions": {
    "title": "Tradiciones",
@@ -6803,36 +6808,482 @@
   },
   "what-reading": {
    "title": "Lecturas",
-   "text": "Cada fuente, marcada según si puedes leerla gratis."
-  },
-  "step-s1": {
-   "title": "Aprende las cinco partes",
-   "text": "Unidades, enlaces, compuertas, estado y la regla que elige lo que viene después."
-  },
-  "step-s2": {
-   "title": "Encuentra formas que encajen",
-   "text": "Cuéntale a la guía cómo es tu historia y mira qué formas le sirven."
-  },
-  "step-s3": {
-   "title": "Lee las fichas",
-   "text": "Juega cada historia de ejemplo y comprueba cuánto cuesta escribir la forma."
-  },
-  "step-s4": {
-   "title": "Construye una pequeña",
-   "text": "Copia una receta en una herramienta gratuita y haz un primer borrador en una tarde."
-  },
-  "who": {
-   "title": "Para quién es",
-   "text": "Para escritores nuevos en la ficción interactiva. Para escritores de cualquier tradición narrativa que quieran el vocabulario común sin la jerga. Para docentes y estudiantes. Para diseñadores de juegos y de herramientas de escritura que necesitan un lenguaje común para hablar de estructura. La guía es gratuita para usar y compartir, y está disponible en inglés, español, chino simplificado, hindi y bengalí."
-  },
-  "honesty": {
-   "title": "Qué tan seguros estamos",
-   "text": "Cada patrón indica de dónde viene su nombre y qué tan bien está respaldado: con fuentes, con fuentes parciales o sin verificar. Algunas tradiciones de la guía son prácticas vivas o sagradas; se describen con cuidado y están marcadas para que las revisen personas de esas comunidades. Las traducciones son borradores hasta que las revisen hablantes nativos."
+   "text": "Las fuentes del campo, con filtros por tipo, idioma, región y si se pueden leer gratis."
   },
   "help": {
    "title": "Ayuda a construirla",
    "text": "La guía crece cuando los escritores comparten lo que saben: una forma que falta, una fuente, una tradición, una corrección o una traducción mejor.",
    "cta": "Colaborar"
+  },
+  "why-insider": {
+   "title": "Supone que el lector ya es de dentro",
+   "text": "Da por hecho que el lector ya comparte una comprensión propia de la ficción interactiva: sus formas y las maneras de escribirla y gestionarla. Eso se vuelve una barrera para los nuevos autores que no comparten esa cultura, por el lugar donde viven, por cómo crecieron o por cualquier otra razón."
+  },
+  "why-practical": {
+   "title": "Esconde lo práctico",
+   "text": "A menudo se queda en lo abstracto, o se dirige a personas que ya construyen estas historias. Un nuevo autor rara vez ve lo práctico y lo complejo: cuáles son las piezas, para qué sirve cada una y cómo se combinan."
+  },
+  "what-map": {
+   "title": "Mapa del campo",
+   "text": "El mapa de Oslo con las ideas principales del campo y cómo se conectan, hecho a partir de lo que ha leído con atención. Crece y cambia cada mes."
+  },
+  "what-notebook": {
+   "title": "El cuaderno de Oslo",
+   "text": "Notas breves del agente de investigación de la guía sobre lo que lee, observa, conecta y corrige mientras trabaja."
+  }
+ },
+ "tools": {
+  "harlowe": {
+   "note": "El formato de historia predeterminado de Twine: dibujas pasajes en un mapa y los enlazas. Es bueno para una primera historia ramificada en el navegador."
+  },
+  "sugarcube": {
+   "note": "Un formato de historia de Twine con partidas guardadas, macros y acceso a JavaScript. Es bueno cuando una historia de Twine necesita más estado y más lógica."
+  },
+  "ink": {
+   "note": "Un lenguaje de guion pensado para escribir, con el editor Inky. Es bueno para texto con muchas ramas que también puedes llevar a Unity, Godot o la web."
+  },
+  "choicescript": {
+   "note": "Un lenguaje de texto plano para novelas de opción múltiple basadas en atributos. Es gratuito para uso no comercial; para vender un juego hace falta un acuerdo con Choice of Games."
+  },
+  "renpy": {
+   "note": "Un motor de novelas visuales con Python por debajo. Es bueno para historias ilustradas con menús y para juegos completos de escritorio, móvil y web."
+  },
+  "yarn": {
+   "note": "Un lenguaje de diálogo para juegos en Unity, Godot y Unreal, con relevancia integrada para elegir la mejor línea o escena (versión 3)."
+  },
+  "inform7": {
+   "note": "Un sistema para ficción interactiva con analizador, escrito con oraciones en inglés: el lector escribe órdenes como GO NORTH o ASK CLERK ABOUT FIRE, y tú escribes reglas sobre habitaciones, cosas y acciones. En estas recetas, una elección es una orden que escribe el lector."
+  }
+ },
+ "recipes": {
+  "linear-passages": {
+   "name": "Pasajes lineales",
+   "what": "Las escenas se suceden en un orden fijo, sin nada que el lector deba elegir. Úsalo para la columna de una historia, las escenas cinemáticas y las piezas fijas.",
+   "note:ink": "En ink el texto simplemente sigue; añade una sola opción + [Continue] donde quieras que el lector haga clic.",
+   "note:renpy": "Cada línea espera un clic, así que una escena lineal de Ren'Py no necesita código adicional.",
+   "note:inform7": "En un juego con analizador el lector escribe órdenes. Aquí cada escena es una habitación, y el lector avanza escribiendo una dirección (DOWN, luego NORTH)."
+  },
+  "branching-choice": {
+   "name": "Una elección que se ramifica",
+   "what": "El lector elige una opción y la historia se divide en escenas separadas que no vuelven a encontrarse. Úsalo para bifurcaciones, finales distintos y divisiones tempranas de ruta.",
+   "note:inform7": "Cada opción es una acción nueva: una palabra que escribe el lector. Dile al lector cuáles son las palabras, o no las conocerá."
+  },
+  "branch-and-rejoin": {
+   "name": "Ramas que se reúnen (cuello de botella)",
+   "what": "La historia se divide durante una o dos escenas, y luego todas las ramas llegan a la misma escena compartida, con una variable que recuerda la diferencia. Úsalo para dar elecciones reales sin escribir una historia aparte para cada una.",
+   "note:ink": "La línea - es una reunión (gather): todas las opciones que están encima fluyen hacia ella. ink llama a este patrón tejido (weave).",
+   "note:choicescript": "@{wet first|second} imprime el primer texto cuando wet es verdadero. ChoiceScript no permite que un bloque *if pase de largo al *else, así que las variaciones cortas usan @{} y las largas usan *goto.",
+   "note:renpy": "Cuando termina el bloque de una opción de menú, Ren'Py sigue con la línea que viene después del menú, así que la reunión es automática.",
+   "note:yarn": "Después de que se ejecutan las líneas con sangría de una opción, el diálogo continúa debajo del grupo de opciones.",
+   "note:inform7": "Las dos acciones llevan al lector a la misma habitación (el cuello de botella); una variable de verdadero o falso (truth state) recuerda por dónde llegó."
+  },
+  "hub-and-return": {
+   "name": "Un centro al que se vuelve",
+   "what": "Una escena central ofrece varios lugares a los que ir, y cada uno lleva de vuelta al centro; una salida se abre cuando se ha visto lo suficiente. Úsalo para pueblos, menús de conversación y cualquier sección de explorar y luego salir.",
+   "note:harlowe": "(visited:) necesita Harlowe 3.3 o posterior, que viene con la versión actual de Twine 2. En versiones anteriores usa (history:) contains \"Well\".",
+   "note:sugarcube": "visited() con varios nombres devuelve el número más bajo, así que vale 0 hasta que se haya visto cada pasaje de la lista.",
+   "note:ink": "En ink el nombre de un nudo (knot) es también su número de visitas, así que {well and chapel} es verdadero cuando ambos se han leído.",
+   "note:inform7": "Un centro es algo natural en un juego con analizador: una habitación con salidas que llevan de vuelta a ella. Inform recuerda qué habitaciones se visitaron, así que la salida se abre sola."
+  },
+  "exhaustible-options": {
+   "name": "Opciones que se agotan (de un solo uso, fijas, de reserva)",
+   "what": "Las opciones de un solo uso desaparecen después de elegirlas, una opción fija se queda, y una opción de reserva se usa sola cuando se acaban las opciones de un solo uso. Úsalo para temas de conversación y para registrar una habitación.",
+   "note:ink": "Las opciones * son de un solo uso, las opciones + son fijas, y una opción sin texto (* ->) es una opción de reserva que ink toma sola cuando no queda nada más.",
+   "note:choicescript": "*hide_reuse oculta una opción después de usarla; *disable_reuse, en cambio, la muestra en gris. ChoiceScript no tiene opción de reserva automática, así que la activa un contador.",
+   "note:renpy": "Con un set en el menú, las opciones elegidas se ocultan, y cuando no queda ninguna opción el menú se salta, así que la línea que sigue al menú hace de opción de reserva. La opción fija se quita a sí misma del set.",
+   "note:yarn": "<<once>> en una opción necesita Yarn Spinner 3. En la versión 2, usa una variable por opción: -> Ask about the fire <<if not $asked_fire>>.",
+   "note:inform7": "Un juego con analizador no puede ocultar un tema, así que un tema de un solo uso da una respuesta corta si se pregunta otra vez. El reloj es fijo: siempre se puede examinar. La opción de reserva es una regla de cada turno (every-turn) que termina la escena cuando se han usado los dos temas."
+  },
+  "flag-gate": {
+   "name": "Poner una bandera y comprobarla después (compuerta)",
+   "what": "Una escena pone una variable de verdadero o falso, y una opción o un pasaje posterior solo se abre cuando es verdadera. Úsalo para llaves, pistas, promesas y cualquier cosa que desbloquee o bloquee contenido.",
+   "note:choicescript": "*selectable_if muestra en gris una opción bloqueada; *if la oculta por completo.",
+   "note:sugarcube": "[[Text|Passage][$var to value]] es un enlace que asigna: pone la variable cuando el lector sigue el enlace.",
+   "note:inform7": "Inform ya trae llaves y puertas cerradas: el lector escribe TAKE KEY, UNLOCK DOOR WITH KEY, OPEN DOOR y DOWN. Para una compuerta que no sea una puerta, usa una variable de verdadero o falso (truth state), como en la receta de ramas que se reúnen."
+  },
+  "quality-threshold": {
+   "name": "Un número que sube y baja, con un umbral",
+   "what": "Las elecciones suman o restan a un número (confianza, dinero, miedo), y una opción se abre cuando el número pasa un umbral. Úsalo para relaciones, recursos, habilidades y medidores de amenaza.",
+   "note:choicescript": "Para atributos de porcentaje de 0 a 100, ChoiceScript también tiene fairmath: *set trust %+20 acerca el atributo a 100 en una proporción justa.",
+   "note:renpy": "En el texto de Ren'Py, los corchetes imprimen una variable: [trust].",
+   "note:inform7": "Una regla check bloquea la acción hasta que el número es lo bastante alto; el lector sigue viendo la opción, pero se rechaza con una razón."
+  },
+  "delayed-callback": {
+   "name": "Una elección que se recuerda más tarde (consecuencia diferida)",
+   "what": "Una elección pone una variable sin llamar la atención, se le dice al lector que se recordará, y una escena mucho posterior cambia por ella. Úsalo para que las elecciones se sientan importantes sin ramificar la trama."
+  },
+  "revisit-variation": {
+   "name": "Texto que cambia en cada visita",
+   "what": "La misma escena se lee distinto la primera vez, la segunda y las siguientes veces que llega el lector, gracias a un número de visitas. Úsalo para ciclos, bucles y lugares a los que el lector vuelve, para que la repetición tenga sentido.",
+   "note:ink": "{a|b|c} es una secuencia que se detiene: muestra el siguiente elemento en cada visita y se queda en el último. {&a|b} da vueltas y {~a|b} mezcla al azar.",
+   "note:harlowe": "visits cuenta también la visita actual, así que vale 1 en la primera visita.",
+   "note:yarn": "visited_count() cuenta las visitas terminadas, así que vale 0 en la primera visita.",
+   "note:choicescript": "@{n a|b|c} imprime el texto número n, así que el contador se detiene en 3.",
+   "note:inform7": "[one of]...[or]...[stopping] muestra el texto siguiente cada vez y se queda en el último. [cycling] vuelve a empezar desde el primero, y [at random] elige uno al azar."
+  },
+  "loop-with-memory": {
+   "name": "Un bucle que se reinicia pero guarda algo de memoria",
+   "what": "La historia vuelve al mismo punto de partida y reinicia la mayoría de las variables, pero unas pocas (lo que el protagonista ha aprendido) se conservan en cada vuelta. Úsalo para bucles temporales, muertes al estilo roguelite y recorridos de pruebas que te mandan de vuelta al inicio.",
+   "note:harlowe": "Las variables que reinicias al principio del pasaje del bucle (aquí $coins) se olvidan; las que nunca reinicias son la memoria.",
+   "note:inform7": "El bucle reinicia las variables que eliges (aquí coins) y conserva las que representan el conocimiento."
+  },
+  "random-scene": {
+   "name": "Elección al azar entre varias escenas",
+   "what": "La historia salta a una de varias escenas elegida al azar. Úsalo para el clima, encuentros, fragmentos mezclados y barajas de sucesos.",
+   "note:ink": "{~a|b|c} es una mezcla: cada vez elige un elemento al azar, y un elemento puede ser una redirección (divert).",
+   "note:renpy": "jump expression salta a la etiqueta cuyo nombre devuelve una expresión de Python.",
+   "note:yarn": "En Yarn Spinner 3 también puedes hacer varios nodos con el mismo título y when: always; la estrategia de relevancia predeterminada elige entonces uno de ellos al azar y evita las repeticiones.",
+   "note:inform7": "Si agrupas las escenas como un tipo de habitación (kind of room), una sola línea puede elegir entre todas ellas. Para texto al azar dentro de una escena, usa [one of]...[or]...[at random]."
+  },
+  "storylet-pool": {
+   "name": "Conjunto de fragmentos narrativos (mostrar cada escena abierta y dejar que el lector elija)",
+   "what": "Las escenas se escriben como fichas separadas, cada una con sus propias condiciones, y un menú muestra cada ficha cuyas condiciones se cumplen en ese momento. Úsalo para narrativa basada en cualidades, días abiertos, ruedas de sucesos y fuegos en el desierto.",
+   "note:harlowe": "(storylet:) y (open-storylets:) vienen incluidos en Harlowe 3.2 y posteriores. La línea (storylet:) debe ir primero en su pasaje; dentro de ella, visits significa las visitas a ese fragmento narrativo.",
+   "note:sugarcube": "SugarCube no tiene macros para fragmentos narrativos, así que una pequeña lista en Story JavaScript guarda la condición de cada ficha y el pasaje Town muestra las que están abiertas.",
+   "note:ink": "Cada línea <- trae un hilo (thread), así que las opciones de todas las fichas se reúnen en un solo menú; una ficha que no cumple su condición no añade nada.",
+   "note:choicescript": "ChoiceScript no puede listar escenas automáticamente; cada ficha es una opción protegida por su propio *if.",
+   "note:renpy": "renpy.display_menu() construye el menú a partir de una lista de Python, así que cada ficha nueva ocupa una sola línea.",
+   "note:yarn": "Las opciones con condición muestran las fichas abiertas. Para que el juego elija una ficha por el lector, usa grupos de nodos (consulta la receta de elección por relevancia).",
+   "note:inform7": "Cada ficha es una acción con una regla check; la descripción de la habitación muestra solo las fichas cuyas condiciones se cumplen. Mantén la misma condición de cada ficha en los dos lugares."
+  },
+  "salience-pick": {
+   "name": "Elección por relevancia (el sistema elige la línea o escena que mejor encaja)",
+   "what": "Se escriben varias versiones de una línea o escena con condiciones, y el sistema usa la más específica que se cumple, con una opción de reserva sencilla. Úsalo para frases sueltas de personajes, saludos, narración que reacciona y fragmentos narrativos que el juego reparte al lector.",
+   "note:harlowe": "Una cadena ordenada de (if:)/(else-if:) es la versión sencilla. Para relevancia a nivel de escena, da a los fragmentos narrativos un (urgency:) y ve a (open-storylets:)'s 1st's name.",
+   "note:sugarcube": "Pon primero la condición más específica; gana la primera rama que se cumple.",
+   "note:ink": "En un condicional de varias líneas se usa la primera rama que se cumple, así que ordena las ramas de la más específica a la menos específica.",
+   "note:choicescript": "Gana el primer *if que se cumple y que termina en *finish (o *goto), así que ordénalos del más específico al menos específico. ChoiceScript no deja que una rama pase de largo al *else; por eso cada rama termina con *finish.",
+   "note:yarn": "Los grupos de líneas (=>) y los grupos de nodos (mismo título con encabezados when:) necesitan Yarn Spinner 3. La estrategia predeterminada usa el contenido con las condiciones cumplidas más específicas y evita las repeticiones. En la versión 2, usa <<if>>/<<elseif>>.",
+   "note:inform7": "Se usa la primera rama que se cumple, así que ordénalas de la más específica a la menos específica. Si hay muchas líneas, guárdalas en una tabla y elige la primera fila cuya condición se cumpla."
+  },
+  "counted-clock": {
+   "name": "Un reloj con cuenta (las acciones cuestan tiempo)",
+   "what": "Un contador baja con cada acción, y cuando llega a cero la historia avanza a la fuerza. Úsalo para plazos, días, búsquedas limitadas e investigaciones con tiempo limitado.",
+   "note:ink": "ink también cuenta los turnos por ti: TURNS() es el número de elecciones hechas hasta ahora, y TURNS_SINCE(-> knot) cuenta desde la última vez que se vio un nudo (knot).",
+   "note:inform7": "Cada orden que escribe el lector es un turno, así que una regla de cada turno (every-turn) es un reloj. Inform también lleva una hora del día: reglas como At 6:00 AM: se ejecutan a una hora fija."
+  },
+  "timed-choice": {
+   "name": "Una elección con tiempo real",
+   "what": "Una elección se muestra con un temporizador, y si el lector espera demasiado la historia toma sola una rama de «no decir nada». Úsalo con moderación para dar presión, para interrupciones y para conversaciones en movimiento.",
+   "note:ink": "El temporizador en sí debe escribirse en el juego que ejecuta ink (Unity, Godot, inkjs en la web); ink solo marca dónde va.",
+   "note:choicescript": "En ChoiceScript no se puede usar un temporizador; lo más cercano es un reloj con cuenta o una opción explícita de «no decir nada».",
+   "note:yarn": "Tu código de Unity, Godot o Unreal lee las etiquetas con #, hace correr el temporizador y elige la opción #timeout cuando termina.",
+   "note:harlowe": "(after:) necesita Harlowe 3.3 o posterior.",
+   "note:inform7": "Inform cuenta turnos, no segundos: aquí el lector tiene una orden para responder, y hacer cualquier otra cosa cuenta como silencio. Un reloj real necesita una extensión para los temporizadores de Glulx."
+  },
+  "parallel-tracks": {
+   "name": "Vías paralelas (cambiar entre dos personajes)",
+   "what": "Dos personajes tienen cada uno su propia línea argumental y su propio contador de avance, y el lector elige de quién leer la siguiente escena hasta que ambos se encuentran. Úsalo para tramas trenzadas, contrapunto e historias con varios protagonistas.",
+   "note:renpy": "Cuando no se cumple la condición de ninguna opción, el menú se salta, así que el encuentro se reproduce solo.",
+   "note:ink": "Cada vía tiene su propio contador de pasos; la comprobación al principio del cambio manda al lector al encuentro cuando ambas han terminado.",
+   "note:inform7": "Cada vía tiene su propio contador. Para vías en las que el lector de verdad pasa a ser el otro personaje, Inform puede cambiar quién es el jugador: now the player is Ben."
+  },
+  "hot-seat-turns": {
+   "name": "Dos jugadores en un dispositivo (por turnos)",
+   "what": "Ninguna de estas herramientas es multijugador, así que dos personas comparten una pantalla: una variable de turno dice quién juega, cada jugador responde a la última jugada del otro, y el dispositivo pasa de mano entre turnos. Úsalo para hacer prototipos de historias para dos jugadores y de historias de pasar el mando.",
+   "note:harlowe": "Para jugar de verdad en línea necesitas un servidor; jugar por turnos en un mismo dispositivo es la opción gratuita honesta en cada herramienta de esta guía.",
+   "note:ink": "Usa una variable, no el número de visitas del nudo (knot), para contar la ronda: ink no vuelve a contar un nudo cuando redirige hacia sí mismo. Un motor de juego que ejecuta ink puede tener una historia por jugador e intercambiarlas, pero ink por sí solo no tiene idea de jugadores.",
+   "note:renpy": "No se usa round como nombre de variable porque es una función integrada de Python.",
+   "note:inform7": "Una frase (To take a move of ...) contiene lo que comparten las dos acciones, así que cada jugada se escribe una sola vez."
+  },
+  "cross-playthrough-memory": {
+   "name": "Memoria entre partidas",
+   "what": "Un valor se guarda fuera de la partida guardada actual, para que, cuando el lector vuelva a empezar, la historia pueda recordar un final que ya alcanzó. Úsalo para rutas verdaderas bloqueadas detrás de otros finales, cadenas de rutas y personajes que recuerdan partidas anteriores.",
+   "note:harlowe": "Harlowe no tiene un almacén de memoria aparte, así que aquí se guarda todo el juego en una ranura con el nombre del final y se comprueba si esa ranura existe. La ranura queda en el almacenamiento del navegador del lector.",
+   "note:sugarcube": "memorize() y recall() guardan valores en el almacenamiento del navegador entre reinicios (SugarCube 2.29 y posteriores).",
+   "note:ink": "ink no guarda datos entre partidas; el programa anfitrión (Unity, Godot, inkjs) debe guardarlos y asignar la variable antes de que empiece la historia.",
+   "note:choicescript": "Los logros son lo único que ChoiceScript conserva entre partidas; *check_achievements llena choice_achieved_<name>.",
+   "note:renpy": "Los campos de persistent se guardan aparte de las partidas guardadas y se conservan tras reiniciar.",
+   "note:yarn": "Las variables de Yarn viven en el almacenamiento de variables del juego; guarda esta en un almacenamiento que tu juego no borre al empezar una partida nueva.",
+   "note:inform7": "Inform puede escribir archivos pequeños que se conservan cuando termina el juego; la siguiente partida comprueba si el archivo existe. Esto necesita el formato de historia Glulx, que es el predeterminado de Inform."
+  },
+  "detour-and-return": {
+   "name": "Un desvío que regresa (escena reutilizable)",
+   "what": "Una escena compartida se escribe una vez y se usa desde varios lugares, y cuando termina la historia vuelve a donde se la llamó. Úsalo para escenas retrospectivas, un compañero con el que siempre puedes hablar, centros anidados y piezas fijas que se repiten.",
+   "note:harlowe": "(display:) muestra el texto de otro pasaje en el mismo lugar. Para visitarlo como página propia, enlázalo y vuelve con (link-goto: \"Back\", (history:)'s last).",
+   "note:sugarcube": "<<include>> muestra otro pasaje en el mismo lugar; <<return>> manda al lector de vuelta al pasaje del que vino.",
+   "note:ink": "-> knot -> es un túnel: ejecuta el nudo (knot), y ->-> vuelve a la línea que sigue a la llamada.",
+   "note:choicescript": "*gosub_scene hace lo mismo entre archivos de escena.",
+   "note:yarn": "<<detour>> y <<return>> necesitan Yarn Spinner 3. En la versión 2, salta al nodo compartido y haz que vuelva a saltar al punto de partida.",
+   "note:inform7": "Una frase (To remember the summer) es la escena reutilizable: se ejecuta dondequiera que se la llame, y la historia sigue desde ese punto."
+  }
+ },
+ "patternNotes": {
+  "deadly-gauntlet": {
+   "text": "Escribe la columna como pasajes lineales; cada rama lateral es una elección que termina la historia o que salta atrás a un punto anterior, como en la receta del bucle."
+  },
+  "string-of-pearls": {
+   "text": "Cada perla es un pequeño centro cuyas escenas laterales vuelven a él; el enlace Continuar hacia la perla siguiente siempre está ahí."
+  },
+  "cut-scene-alternation": {
+   "text": "Las escenas cinemáticas son pasajes lineales sin elecciones (en Ren'Py, añade videos o imágenes); las partes jugables son elecciones normales entre ellas."
+  },
+  "invisible-bottleneck": {
+   "text": "Las ramas nunca se reúnen de forma explícita, pero cada rama puede llamar a la misma escena compartida como desvío, así que llegan a situaciones parecidas."
+  },
+  "vn-late-branching": {
+   "text": "Las elecciones de la ruta común suben los números de afecto; al final, la receta de relevancia manda al lector a la ruta con el número más alto."
+  },
+  "act-split-mirrored": {
+   "text": "Una elección a nivel de acto pone una bandera; las dos campañas son recorridos lineales que leen la bandera en los lugares que comparten."
+  },
+  "web-ring": {
+   "text": "Cada obra es lineal con un enlace de salida hacia la obra siguiente, y la última enlaza de vuelta con la primera."
+  },
+  "carousel": {
+   "text": "Un reloj con cuenta marca las semanas de un periodo; cada semana muestra el conjunto de fragmentos narrativos, y cuando el reloj llega a cero se abren los fragmentos finales."
+  },
+  "timed-schedule-loop": {
+   "text": "Un reloj con cuenta es la hora del día; la relevancia elige dónde está cada personaje a esa hora; la receta del bucle conserva lo que se desbloquea de forma permanente."
+  },
+  "roguelite-narrative-loop": {
+   "text": "La muerte salta de vuelta al centro (receta del bucle); la conversación del centro se elige por relevancia a partir de lo que ha pasado hasta ahora."
+  },
+  "complete-graph": {
+   "text": "Pon un enlace a cada uno de los otros pasajes en cada pasaje; un pie de página compartido o un pasaje de navegación incluido ahorra escribir."
+  },
+  "maze": {
+   "text": "Cada habitación es un pequeño centro con salidas; los callejones sin salida y los bucles son solo salidas que llevan de vuelta."
+  },
+  "tangle": {
+   "text": "Ofrece varios enlaces que casi no se distinguen entre sí; la receta de elección al azar puede hacer que el destino sea impredecible a propósito."
+  },
+  "neighborhood": {
+   "text": "Pon la navegación compartida en un pasaje e inclúyelo en todas partes (Harlowe (display:), SugarCube <<include>> o un pasaje con la etiqueta footer)."
+  },
+  "lattice-grid": {
+   "text": "Guarda una variable de fila y un contador de pasos; cada elección avanza un paso y puede cambiar de fila."
+  },
+  "combinatorial-shuffle": {
+   "text": "Saca fragmentos al azar sin repetir: ink mezcla con {~}, o guarda una lista y quita cada fragmento después de usarlo."
+  },
+  "combinatorial-matrix": {
+   "text": "Guarda una elección de cada columna en su propia variable y luego imprímelas juntas en un pasaje final."
+  },
+  "metroidbrainia": {
+   "text": "Las áreas son centros con compuertas basadas en banderas de conocimiento que se conservan en el bucle, no en objetos."
+  },
+  "quality-based-narrative": {
+   "text": "Cada fragmento narrativo tiene compuertas basadas en cualidades que otros fragmentos suben y bajan; el conjunto muestra lo que está abierto."
+  },
+  "waypoint-narrative": {
+   "text": "Ninguna de estas herramientas busca caminos entre temas por ti; un centro de temas más relevancia se acerca, y SugarCube (JavaScript) o Ren'Py (Python) pueden hacer una búsqueda de caminos real."
+  },
+  "goal-pathfinding-selection": {
+   "text": "Buscar en el conjunto una secuencia que llegue a un objetivo necesita código propio (JavaScript de SugarCube, Python de Ren'Py, o el motor de juego que rodea a ink o Yarn); las recetas del conjunto y de relevancia son la parte de escritura."
+  },
+  "weighted-deck": {
+   "text": "Arma el conjunto abierto y luego elige de él al azar; repite una ficha en la lista para darle más peso."
+  },
+  "random-selection-pool": {
+   "text": "Filtra el conjunto para quedarte con los fragmentos narrativos abiertos y luego elige uno al azar en lugar de mostrar un menú (Harlowe: (either: ...(open-storylets:)))."
+  },
+  "drama-manager-beats": {
+   "text": "Ninguna herramienta de esta guía tiene un director dramático; puedes aproximarlo con un número de tensión y reglas de relevancia que prefieran los pulsos que coinciden con la tensión actual."
+  },
+  "generative-planner": {
+   "text": "Una planificación real necesita código propio fuera de estos lenguajes; la forma de escritura más cercana es un conjunto de fragmentos narrativos con reglas de relevancia."
+  },
+  "emergent-simulation": {
+   "text": "Ninguna de estas herramientas hace la simulación por ti; lo más cercano son números que cambian en cada turno más un centro de acciones, y el Python de Ren'Py puede contener una simulación real."
+  },
+  "ai-storyteller": {
+   "text": "Un narrador lee el estado y dispara sucesos: con un reloj con cuenta, elige al azar un suceso cuyas condiciones coincidan con lo tranquila o tensa que está la situación."
+  },
+  "parametrized-storylets": {
+   "text": "Asocia un personaje o un objeto a una variable antes de usar un fragmento narrativo, e imprímelo en el texto; los objetos de SugarCube, el Python de Ren'Py y las LIST de ink lo manejan mejor."
+  },
+  "database-narrative": {
+   "text": "Twine y Ren'Py pueden recibir palabras de búsqueda escritas con un cuadro de texto; compáralas con los nombres de los fragmentos y muestra los resultados como enlaces."
+  },
+  "deduction-ledger": {
+   "text": "Cada hecho correcto pone una bandera; cuenta los hechos correctos y confirma solo cuando todo un grupo está bien."
+  },
+  "jigsaw-reconstruction": {
+   "text": "Presenta los fragmentos como pasajes lineales en un orden revuelto o al azar; la reconstrucción ocurre en la cabeza del lector."
+  },
+  "any-order-collection-gate": {
+   "text": "Cada pieza pone su propia bandera en un centro; la opción final comprueba todas las banderas a la vez."
+  },
+  "unverifiable-judgement": {
+   "text": "Un reloj con cuenta limita la investigación en el centro; la acusación es una elección que se ramifica y cuyo resultado la historia nunca confirma."
+  },
+  "time-block-braid": {
+   "text": "Cada protagonista tiene una bandera de «terminó este bloque»; el bloque siguiente solo se abre cuando todas las banderas están puestas."
+  },
+  "survivor-vector-braid": {
+   "text": "Da a cada protagonista una bandera de «vivo»; salta sus escenas cuando sea falsa y deja que el final lea quién sobrevivió."
+  },
+  "mirrorworld": {
+   "text": "Escribe la voz del espejo como desvíos llamados desde el hilo principal en los momentos que se corresponden."
+  },
+  "token-net-sync-barriers": {
+   "text": "En un dispositivo compartido, una escena conjunta se abre cuando la bandera de «llegó» de cada jugador está puesta; el juego real en red necesita tu propio servidor."
+  },
+  "matchmaking-then-braid": {
+   "text": "Las primeras elecciones por turnos en un mismo dispositivo asignan el papel de cada jugador; las escenas posteriores cambian entre las vías de cada papel y las juntan."
+  },
+  "parallel-split-cross-effects": {
+   "text": "Los jugadores juegan por turnos en un mismo dispositivo sobre vías separadas, y una elección en una vía pone una bandera que la otra vía lee más tarde."
+  },
+  "faust-tea-party": {
+   "text": "Por turnos en un mismo dispositivo: quien invita ofrece, y quien recibe la invitación acepta o rechaza; los dos números cambian solo si acepta."
+  },
+  "faust-ham-and-eggs": {
+   "text": "Como en La merienda de Fausto, pero cobra el costo de quien invita antes de preguntar."
+  },
+  "asymmetric-information": {
+   "text": "En un dispositivo, muestra el secreto de cada jugador solo en su propio turno, detrás de una pantalla de «no mires»; una asimetría real necesita dispositivos separados y tu propia conexión en red."
+  },
+  "pass-the-pad": {
+   "text": "Cada jugador es dueño de ciertos personajes; la variable de turno decide qué vía se juega después."
+  },
+  "choice-limited-hub": {
+   "text": "Cuenta las elecciones en el centro y ciérralo cuando se llegue al límite."
+  },
+  "ask-tell-topics": {
+   "text": "Los temas escritos libremente necesitan un cuadro de texto (Twine, Ren'Py) o una entrada del motor de juego (ink, Yarn); relaciona la palabra escrita con una escena usando relevancia y una opción de reserva."
+  },
+  "versu-social-practice": {
+   "text": "Que los personajes elijan según su utilidad necesita código propio; números para cada personaje más reglas de relevancia es la forma de escritura más cercana."
+  },
+  "train-of-thought": {
+   "text": "Pon una variable de «lo último aprendido» cada vez que se aprende algo, y deja que la relevancia prefiera las líneas que coinciden con ella."
+  },
+  "always-available-companion": {
+   "text": "Ofrece en todas partes una opción fija de «Llamar al compañero» que se desvía a una conversación elegida por relevancia y luego regresa."
+  },
+  "walk-and-talk-interrupt": {
+   "text": "Necesita un motor de juego para moverse libremente; en las herramientas de texto, lo más cercano es una elección con tiempo que se puede responder o ignorar."
+  },
+  "cross-examination": {
+   "text": "El testimonio es un centro de declaraciones; presentar la bandera de la prueba correcta en la declaración correcta abre el camino para seguir."
+  },
+  "emotional-state-machine": {
+   "text": "Guarda el estado de ánimo en una variable de texto; las opciones tienen compuertas según ese estado y las líneas se eligen según él."
+  },
+  "frame-reset-narrator": {
+   "text": "Cada final salta de vuelta al principio; un contador de bucles se conserva, y las líneas del narrador cambian con él."
+  },
+  "knowledge-gated-flowchart": {
+   "text": "Usa un centro como diagrama de flujo; las ramas tienen compuertas basadas en banderas aprendidas en otras ramas, que se conservan al saltar de un lado a otro."
+  },
+  "meta-restart": {
+   "text": "Cambiar los propios archivos del juego está fuera del alcance de estas herramientas (el Python de Ren'Py puede escribir archivos); la memoria entre partidas lleva el estado de un acto a otro."
+  },
+  "world-line-backtracking": {
+   "text": "Saltar atrás a un punto anterior conserva las banderas puestas en el futuro, que abren caminos nuevos en el pasado."
+  },
+  "island-ending": {
+   "text": "Escribe un pasaje al que no enlace nada; Twine lo publica de todos modos, y un lector solo puede encontrarlo fuera de la historia normal."
+  },
+  "peripheral-interactivity": {
+   "text": "Deja que los clics cambien solo la decoración (un enlace que va rotando, una imagen), nunca qué pasaje viene después."
+  },
+  "navigational-feint": {
+   "text": "Muestra el enlace o el mapa desde temprano pero en gris (ChoiceScript *selectable_if, Ren'Py config.menu_include_disabled) hasta que se abra su compuerta."
+  },
+  "missing-link": {
+   "text": "Esto es una técnica de escritura, no código: rompe a propósito un patrón establecido de enlaces o deja uno fuera."
+  },
+  "montage": {
+   "text": "Muestra varios pasajes a la vez incluyéndolos uno al lado del otro (Harlowe (display:), SugarCube <<include>>); ink, ChoiceScript y Yarn muestran un solo flujo de texto."
+  },
+  "holographic": {
+   "text": "Texto que se expande en el mismo lugar: Harlowe (link-reveal:) o (link-replace:), SugarCube <<linkreplace>>; en otras herramientas, lo más cercano es la receta de texto que cambia en cada visita."
+  },
+  "constructive-hypertext": {
+   "text": "Ninguna de estas herramientas deja que los lectores editen la estructura; lo más cercano es un cuadro de texto cuyas respuestas se guardan y se muestran a lectores posteriores a través de tu propio servidor."
+  },
+  "fractal-nested": {
+   "text": "Cada nodo de una estructura grande de ramas que se reúnen es a su vez una pequeña estructura de ramas que se reúnen, escrita una vez y llamada como desvío."
+  },
+  "reactive-infinite-loop": {
+   "text": "Twine (after:)/(live:) o <<timed>>/<<repeat>> y los temporizadores de Ren'Py pueden cambiar el texto sin que el lector haga nada; los datos externos necesitan JavaScript o Python."
+  },
+  "questicle": {
+   "text": "Un número de avance controla una cadena de fragmentos narrativos: cada fragmento necesita progress = n y lo cambia a n + 1."
+  },
+  "mark-of-cain": {
+   "text": "El último fragmento narrativo pone una bandera de «terminado» que comprueba cada fragmento de la cadena, así que la cadena se cierra."
+  },
+  "midnight-staircase": {
+   "text": "Los fragmentos narrativos de preparación suben un número oculto; la elección final muestra mejores objetivos cuando el valor es más alto."
+  },
+  "menace": {
+   "text": "Cuando un número de amenaza pasa un umbral, desvía al lector a una zona de recuperación que lo baja, y luego regresa."
+  },
+  "wheel": {
+   "text": "En cada turno, reparte unas pocas fichas al azar del conjunto abierto en lugar de mostrarlo entero."
+  },
+  "rhombus-aftermath": {
+   "text": "Un recorrido lineal corto con un contador que corre y que obliga a llegar al momento de suspenso."
+  },
+  "fires-in-the-desert": {
+   "text": "Los fragmentos son fragmentos narrativos separados a los que se llega desde un centro; el viaje entre ellos no se escribe."
+  },
+  "phasing": {
+   "text": "Guarda una variable de fase; cada fragmento narrativo de una fase la necesita, y el último fragmento de una fase la hace avanzar."
+  },
+  "locking-unlocking": {
+   "text": "Usa comprobaciones de visitas o banderas: leer un pasaje abre otro y puede cerrar un tercero."
+  },
+  "alternative-nodes": {
+   "text": "Elegir una versión pone una bandera que oculta las demás."
+  },
+  "flashback-uncommon-pattern": {
+   "text": "Cuatro nodos con relaciones de bloqueo entre ellos: la bandera de cada nodo abre o cierra los demás; la escena retrospectiva en sí es un desvío."
+  },
+  "conditional-link": {
+   "text": "Un enlace cuyo destino depende del estado: un if/else (o la relevancia) elige adónde va."
+  },
+  "nested-frame-tale": {
+   "text": "Cada historia interior es un desvío que vuelve al marco; pon desvíos dentro de desvíos para tener historias dentro de historias."
+  },
+  "argument-by-story": {
+   "text": "Deja que un personaje responda con una elección entre historias; cada historia es un desvío que vuelve a la discusión."
+  },
+  "story-duel-countdown": {
+   "text": "Cuenta los días con un reloj, cuenta cada historia como un desvío y guarda un número que diga qué lado va ganando."
+  },
+  "present-past-connection": {
+   "text": "Muestra la escena del presente, desvíate al relato del pasado y luego usa una bandera para desbloquear la escena final que une los dos."
+  },
+  "link-and-shift-chain": {
+   "text": "La regla es para quienes escriben, no para la herramienta: cada pasaje nuevo enlaza con el anterior y se aleja del que vino antes de ese."
+  },
+  "open-question-ending": {
+   "text": "Termina con un pasaje que hace una pregunta sin respuesta fija; si quieres, ofrece respuestas como elecciones y regístralas con una bandera."
+  },
+  "responder-line": {
+   "text": "Después de cada línea, ofrece una sola respuesta corta que el lector debe elegir para oír la línea siguiente."
+  },
+  "canon-preserving-side-story": {
+   "text": "Ramifica hacia una historia lateral y luego vuelve a los sucesos principales fijos; una bandera puede recordar lo que pasó en la historia lateral."
+  },
+  "sponsor-chosen-episode": {
+   "text": "Empieza con un menú que deja al lector elegir qué episodio jugar, y luego vuelve al menú."
+  },
+  "three-prompt-story": {
+   "text": "Saca tres consignas al azar y luego muestra las escenas del conjunto que encajan con esas consignas."
+  },
+  "paired-editions": {
+   "text": "Una bandera puesta al principio elige la edición; el pasaje que cambia lee la bandera. Para dos jugadores, da una edición a cada uno y jueguen por turnos."
+  },
+  "two-reading-orders": {
+   "text": "Ofrece los dos órdenes al principio; cada pasaje enlaza con su pasaje siguiente en los dos órdenes, y el segundo orden termina en un bucle."
+  },
+  "four-beat-turn": {
+   "text": "Escribe cada escena en cuatro pasajes: presentación, desarrollo, un giro desde un lado inesperado y un final que los une."
+  },
+  "relay-story": {
+   "text": "Cada escritor añade el pasaje siguiente después de leer solo lo que vino antes; en una herramienta, las nuevas contribuciones pueden añadirse como escenas nuevas en un conjunto."
+  },
+  "trait-save": {
+   "text": "Pon banderas de rasgos al principio; en cada dilema, muestra la salida adicional solo si la bandera de su rasgo está puesta, y luego vuelve a unir la historia."
+  },
+  "lose-lose-dilemma": {
+   "text": "Ramifica hacia dos resultados costosos, vuelve a unir enseguida, pon una bandera para el resultado y recupéralo más tarde."
   }
  }
 }

@@ -130,7 +130,10 @@ def extract():
             stories["scenes"][sc["id"]] = {"plain": sc["plain"]}
     write(os.path.join(I18N, "source.core.json"), core)
     write(os.path.join(I18N, "source.home.json"), home_part())
-    write(os.path.join(I18N, "source.extra.json"), extra_part(db, works, trad, pr, set(core["ui"])))
+    extra = extra_part(db, works, trad, pr, set(core["ui"]))
+    write(os.path.join(I18N, "source.extra.json"), extra)
+    write(os.path.join(I18N, "source.names.json"), names_part(set(core["ui"]) | set(extra["ui"]) | set(HOME_UI)))
+    write(os.path.join(I18N, "source.recipes.json"), recipes_part())
     ids = list(stories["samples"])
     half = len(ids) // 2
     write(os.path.join(I18N, "source.stories-1.json"), {"samples": {k: stories["samples"][k] for k in ids[:half]}})
@@ -142,6 +145,49 @@ def extract():
         os.remove(old)
     words = lambda o: sum(len(str(v).split()) for v in walk(o))
     print("core words:", words(core), " stories words:", words(stories))
+
+
+def names_part(have_ui):
+    """Names the interface passes through t() from data files: reading-list taxonomy, world regions, documentation
+    link labels, and the regions and kinds of connection on Oslo's field map. (Oslo's own ideas and notes stay English.)"""
+    ui = {}
+    def add(x):
+        if x and isinstance(x, str) and x not in have_ui:
+            ui[x] = x
+    tax = read(os.path.join(ROOT, "data", "reading_taxonomy.json"), {})
+    for key in ("areas", "kinds", "perspectives", "access", "levels", "prominence"):
+        for x in tax.get(key, []):
+            add(x.get("name"))
+            for sk in x.get("subkinds", []):
+                add(sk.get("name"))
+    src = open(os.path.join(ROOT, "assets", "app.js"), encoding="utf-8").read()
+    m = re.search(r"const REGION_NAMES = \{(.*?)\};", src)
+    if m:
+        for v in re.findall(r':\s*"([^"]+)"', m.group(1)):
+            add(v)
+    rec = read(os.path.join(ROOT, "data", "recipes.json"), {})
+    for tl in rec.get("tools", []):
+        for d in tl.get("docs", []):
+            add(d.get("label"))
+    fm = read(os.path.join(ROOT, "data", "fieldmap.json"), {})
+    for x in fm.get("regions", []) + fm.get("relations", []):
+        add(x.get("name"))
+    return {"ui": ui}
+
+
+def recipes_part():
+    """Build it: what each tool is, and each recipe's name, purpose and per-tool notes. Code stays as written."""
+    rec = read(os.path.join(ROOT, "data", "recipes.json"), {})
+    tools = {t["id"]: {"note": t["note"]} for t in rec.get("tools", []) if t.get("note")}
+    recipes = {}
+    for r in rec.get("recipes", []):
+        e = {"name": r["name"], "what": r["what"]}
+        for tool, note in (r.get("notes") or {}).items():
+            if note:
+                e["note:" + tool] = note
+        recipes[r["id"]] = e
+    notes = {k: {"text": v} for k, v in (rec.get("patternNotes") or {}).items()}
+    return {"tools": tools, "recipes": recipes, "patternNotes": notes}
 
 
 def extra_part(db, works, trad, pr, have_ui):
@@ -219,7 +265,7 @@ def keys(o, prefix=""):
     return out
 
 
-PARTS = ("core", "stories-1", "stories-2", "extra", "home")
+PARTS = ("core", "stories-1", "stories-2", "extra", "home", "names", "recipes")
 
 
 def deep_merge(a, b):

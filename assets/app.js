@@ -113,6 +113,11 @@
       <div class="meta">${badge(p.confidence, confLabel(p.confidence))}${p.cost ? badge("cost-" + p.cost.level, costLabel(p.cost.level)) : ""}<span class="label">${esc(t(p.scale))}</span></div></div></a>`;
   }
   function pill(href, text) { return `<a class="pill" href="${esc(href)}">${esc(text)}</a>`; }
+  // Ideas on Oslo's field map that point to a pattern, glossary term, work, tradition or source (kind: patterns, glossary, works, traditions, sources).
+  function mapIdeas(kind, id) {
+    const ideas = ((S.fieldmap || {}).ideas || []).filter(i => !i.retired && (i[kind] || []).includes(id));
+    return ideas.length ? `<div class="pills map-pills">${ideas.map(i => `<a class="pill map-pill" href="#/map/${esc(i.id)}">${esc(i.label)}</a>`).join("")}</div>` : "";
+  }
 
   /* ---------- views ---------- */
   const filters = { family: "", q: "", conf: "", scale: "", cost: "" };
@@ -209,11 +214,12 @@
       <section><span class="label">${t("How it plays")}</span><p>${linkTerms(p.experience, seen)}</p></section>
       <section class="twoup"><div><span class="label">${t("Strengths")}</span>${list(p.strengths)}</div><div><span class="label">${t("Weaknesses")}</span>${list(p.weaknesses)}</div></section>
       ${p.twoPlayerNotes ? `<section><span class="label">${t("For two players")}</span><p>${linkTerms(p.twoPlayerNotes, seen)}</p></section>` : ""}
-      ${recipes.length ? `<section><span class="label">${t("Build it in a free tool")}</span><div class="pills">${recipes.map(r => pill("#/build/" + r.id, r.name)).join("")}</div>${S.recipes.patternNotes && S.recipes.patternNotes[p.id] ? `<p>${esc(S.recipes.patternNotes[p.id])}</p>` : ""}</section>` : ""}
+      ${recipes.length ? `<section><span class="label">${t("Build it in a free tool")}</span><div class="pills">${recipes.map(r => pill("#/build/" + r.id, tc("recipes", r.id, "name", r.name))).join("")}</div>${S.recipes.patternNotes && S.recipes.patternNotes[p.id] ? `<p>${esc(tc("patternNotes", p.id, "text", S.recipes.patternNotes[p.id]))}</p>` : ""}</section>` : ""}
       <section><span class="label">${t("Examples")}</span>${[...(p.examples || []), ...(p.examplesMore || [])].length ? `<ul>${[...(p.examples || []), ...(p.examplesMore || [])].map(x => `<li><b>${esc(x.title)}</b>${x.origin ? ` <span class="muted">(${esc(x.origin)})</span>` : ""}${x.note ? " — " + esc(x.note) : ""}</li>`).join("")}</ul>` : "<p>—</p>"}</section>
       ${p.origin && p.origin.work && S.works.find(x => x.id === p.origin.work) ? `<section><span class="label">${t("Comes from")}</span><p><a href="#/works/${esc(p.origin.work)}">${esc(S.works.find(x => x.id === p.origin.work).title)}</a></p></section>` : ""}
       ${p.origin && p.origin.tradition ? `<section><span class="label">${t("Comes from")}</span><p><a href="#/traditions/${esc(p.origin.tradition)}">${esc((((S.traditions || {}).items || []).find(x => x.id === p.origin.tradition) || {}).name || p.origin.tradition)}</a>${p.origin.region ? ` <span class="muted">(${esc(p.origin.region)})</span>` : ""}</p></section>` : ""}
       ${works.length ? `<section><span class="label">${t("Seen in these works")}</span><div class="pills">${works.map(w => pill("#/works/" + w.id, w.title)).join("")}</div></section>` : ""}
+      ${mapIdeas("patterns", p.id) ? `<section><span class="label">${t("Ideas behind it, on Oslo's field map")}</span>${mapIdeas("patterns", p.id)}</section>` : ""}
       <section><span class="label">${t("Where the name comes from")}</span>${named ? `<ul>${named}</ul>` : `<p>${t("No published source found so far names this shape.")}</p>`}<p>${badge(p.confidence, confLabel(p.confidence))} <a href="#/glossary/${esc(p.confidence)}">${t("What this means")}</a></p></section>
       ${p.axes ? `<section><span class="label"><a href="#/glossary/classification-axis">${t("Classification")}</a></span><dl class="axes">${Object.entries(p.axes).map(([k, v]) => `<dt><a href="#/glossary/axis-${esc(kebab(k))}">${esc(tc("axes", k, "name", (axisById(k) || { name: k }).name))}</a></dt><dd>${esc(t(v))}</dd>`).join("")}</dl></section>` : ""}
       ${(p.relatedIds || []).length ? `<section><span class="label">${t("Related shapes")}</span><div class="pills">${p.relatedIds.map(r => pById(r) ? pill("#/pattern/" + r, patName(pById(r))) : "").join("")}</div></section>` : ""}`;
@@ -406,6 +412,7 @@
           <div class="figure">${diagramSvg(w.diagram, w.title)}<p class="cap">${esc(tc("works", w.id, "caption", w.diagram && w.diagram.caption))}</p>${describe(w.diagram, null, tc("works", w.id, "caption", ""))}</div>
           <div class="prose"><p>${linkTerms(tc("works", w.id, "plain", w.plain))}</p><p><b>${t("Lesson:")}</b> ${esc(tc("works", w.id, "lesson", w.lesson))}</p></div>
           ${(w.lessons || []).length ? `<section class="block"><h2>${t("What to learn from it")}</h2><ul class="prose" style="padding-left:24px">${tc("works", w.id, "lessons", w.lessons).map(l => `<li>${linkTerms(l)}</li>`).join("")}</ul></section>` : ""}
+          ${mapIdeas("works", w.id) ? `<section class="block"><h2>${t("On Oslo's field map")}</h2>${mapIdeas("works", w.id)}</section>` : ""}
           <section class="block"><h2>${t("Shapes it combines")}</h2><div class="grid">${(w.shapes || []).map(s => { const p = pById(s.pattern); return p ? `<a class="card" href="#/pattern/${esc(p.id)}">${diagramSvg(p.diagram, patName(p))}<h3>${esc(patName(p))}</h3><p class="sum">${esc(tc("works", w.id, "role:" + s.pattern, s.role))}</p></a>` : ""; }).join("")}</div></section>
           <section class="block"><h2>${t("Sources")}</h2><ul>${(w.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul><p>${badge(w.confidence, confLabel(w.confidence))}</p></section>
         </div>`;
@@ -430,21 +437,21 @@
         const code = (r.code || {})[tool];
         const st = (r.status || {})[tool];
         const used = users(r.id), SHOW = 12;
-        return `<article class="panel" id="recipe-${esc(r.id)}"><h3>${esc(r.name)}</h3><p>${linkTerms(r.what)}</p>
+        return `<article class="panel" id="recipe-${esc(r.id)}"><h3>${esc(tc("recipes", r.id, "name", r.name))}</h3><p>${linkTerms(tc("recipes", r.id, "what", r.what))}</p>
           <div class="code-head"><span class="label">${(tl.docs || []).length ? `<a href="${esc(tl.docs[0].url)}" target="_blank" rel="noopener" title="${esc(t("Documentation"))}">${esc(tl.name)}</a>` : esc(tl.name)}</span>${st ? badge(st, statusText(st)) : ""}${code ? `<button class="btn small ghost" data-copy="${esc(r.id)}">${t("Copy code")}</button>` : ""}</div>
           ${code ? `<pre class="code" tabindex="0"><code>${esc(code)}</code></pre>` : `<p class="muted">${t("No recipe for this tool.")}</p>`}
-          ${r.notes && r.notes[tool] ? `<p class="muted">${esc(r.notes[tool])}</p>` : ""}
+          ${r.notes && r.notes[tool] ? `<p class="muted">${esc(tc("recipes", r.id, "note:" + tool, r.notes[tool]))}</p>` : ""}
           ${used.length ? `<div><span class="label">${t("Used to build {n} patterns", { n: used.length })}</span><div class="pills" style="margin-top:6px">${used.map((u, i) => pById(u) ? `<a class="pill" href="#/pattern/${esc(u)}"${i >= SHOW ? " hidden" : ""}>${esc(patName(pById(u)))}</a>` : "").join("")}</div>${used.length > SHOW ? `<button class="btn small ghost show-all" data-more="${esc(r.id)}" style="margin-top:8px">${t("Show all {n}", { n: used.length })}</button>` : ""}</div>` : ""}</article>`;
       }).join("");
       $$("#tooltabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tool === tool));
       const docs = tl.docs || [];
-      $("#toolnote").innerHTML = `<strong>${esc(tl.name)}</strong>: ${esc(tl.note)}<span class="tool-links"><a href="${esc(tl.url)}" target="_blank" rel="noopener">${t("Website")}</a>${docs.map(d => `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(t(d.label))}</a>`).join("")}</span>`;
+      $("#toolnote").innerHTML = `<strong>${esc(tl.name)}</strong>: ${esc(tc("tools", tl.id, "note", tl.note))}<span class="tool-links"><a href="${esc(tl.url)}" target="_blank" rel="noopener">${t("Website")}</a>${docs.map(d => `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(t(d.label))}</a>`).join("")}</span>`;
     }
     $("#view").innerHTML = `
       <div class="page-head"><h1>${t("Build these shapes in free tools")}</h1><p>${t("A pattern is a shape: how a story is arranged. A recipe is a technique: one small mechanism you write in a tool, such as offering a choice, returning to a hub or checking a flag. Most patterns combine two to four recipes, and these {r} recipes build most of the {p} patterns directly. A few patterns, such as drama managers, simulations and true two-device multiplayer, need programming or a game engine; for those, the recipes give the closest version these tools allow, and the pattern's card says what is missing. Each recipe lists the patterns it helps build, and each pattern card lists its recipes.", { r: R.recipes.length, p: S.db.patterns.length })}</p><p>${t("Badges say whether a recipe was run in the real tool or checked against its documentation.")}</p></div>
       <div class="section-gap">
         <details class="tool-list"><summary>${t("The tools, with links to their documentation")}</summary>
-          <table><thead><tr><th>${t("Tool")}</th><th>${t("What it is")}</th><th>${t("Links")}</th></tr></thead><tbody>${R.tools.map(x => `<tr><td><strong>${esc(x.name)}</strong></td><td>${esc(x.note)}</td><td><a href="${esc(x.url)}" target="_blank" rel="noopener">${t("Website")}</a>${(x.docs || []).map(d => `<br><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(t(d.label))}</a>`).join("")}</td></tr>`).join("")}</tbody></table></details>
+          <table><thead><tr><th>${t("Tool")}</th><th>${t("What it is")}</th><th>${t("Links")}</th></tr></thead><tbody>${R.tools.map(x => `<tr><td><strong>${esc(x.name)}</strong></td><td>${esc(tc("tools", x.id, "note", x.note))}</td><td><a href="${esc(x.url)}" target="_blank" rel="noopener">${t("Website")}</a>${(x.docs || []).map(d => `<br><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(t(d.label))}</a>`).join("")}</td></tr>`).join("")}</tbody></table></details>
         <div role="tablist" class="tabs" id="tooltabs" aria-label="${esc(t("Tool"))}">${R.tools.map(x => `<button role="tab" data-tool="${esc(x.id)}">${esc(x.name)}</button>`).join("")}</div>
         <p id="toolnote" class="muted"></p>
         <div class="panel-grid" id="recipes"></div>
@@ -474,6 +481,7 @@
       <p>${linkTerms(tc("traditions", x.id, "plain", x.plain))}</p>
       ${x.borrow ? `<p><b>${t("What you can borrow:")}</b> ${esc(tc("traditions", x.id, "borrow", x.borrow))}</p>` : ""}
       ${x.cautions ? `<p class="muted"><b>${t("Care:")}</b> ${esc(tc("traditions", x.id, "cautions", x.cautions))}</p>` : ""}
+      ${mapIdeas("traditions", x.id) ? `<p class="muted">${t("On Oslo's field map:")}</p>${mapIdeas("traditions", x.id)}` : ""}
       ${(x.closest || []).length ? `<div class="pills">${x.closest.map(c => pById(c) ? pill("#/pattern/" + c, patName(pById(c))) : "").join("")}</div>` : ""}
       <p>${badge(x.confidence || "sourced", confLabel(x.confidence || "sourced"))} ${x.review ? badge("unverified", t("Community review advised")) : ""} ${(x.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(" · ")}</p></article>`;
     const scene = x => `<article class="panel" id="scene-${esc(x.id)}"><h3>${esc(x.language)}</h3>${x.region ? `<p class="muted meta-line">${esc(x.region)}</p>` : ""}<p>${linkTerms(tc("scenes", x.id, "plain", x.plain))}</p>
@@ -506,7 +514,8 @@
     const latin = /^[A-Za-zÀ-ÿ]/;
     const article = x => `<article id="g-${esc(x.id)}"><h3>${esc(termOf(x))}</h3><div class="body"><p><b>${esc(tc("glossary", x.id, "short", x.short))}</b></p><p>${esc(tc("glossary", x.id, "long", x.long))}</p>
           ${(x.seePatterns || []).length ? `<div class="pills">${x.seePatterns.map(p => pById(p) ? pill("#/pattern/" + p, patName(pById(p))) : "").join("")}</div>` : ""}
-          ${(x.seeTerms || []).length ? `<p class="muted">${t("See also:")} ${x.seeTerms.map(s => gById(s) ? `<a href="#/glossary/${esc(s)}">${esc(termOf(gById(s)))}</a>` : "").join(", ")}</p>` : ""}</div></article>`;
+          ${(x.seeTerms || []).length ? `<p class="muted">${t("See also:")} ${x.seeTerms.map(s => gById(s) ? `<a href="#/glossary/${esc(s)}">${esc(termOf(gById(s)))}</a>` : "").join(", ")}</p>` : ""}
+          ${mapIdeas("glossary", x.id) ? `<p class="muted">${t("On Oslo's field map:")}</p>${mapIdeas("glossary", x.id)}` : ""}</div></article>`;
     // Search ranks results: exact name, then names starting with the query, then names containing it,
     // then other names for the term, then the short and long definitions.
     const rank = (x, q) => {
@@ -565,7 +574,7 @@
      prominence). Every filter changes both the map and the list. */
   const KIND_COLOR = { book: "var(--k-book)", paper: "var(--k-paper)", talk: "var(--k-talk)", podcast: "var(--k-podcast)", essay: "var(--k-essay)", article: "var(--k-article)", docs: "var(--k-docs)", wiki: "var(--k-wiki)", archive: "var(--k-archive)", community: "var(--k-community)", tool: "var(--k-tool)", work: "var(--k-work)" };
   const REGION_NAMES = { global: "Global", "north-america": "North America", europe: "Europe", "east-asia": "East Asia", "south-asia": "South Asia", "southeast-asia": "Southeast Asia", "middle-east-north-africa": "Middle East and North Africa", "sub-saharan-africa": "Sub-Saharan Africa", "latin-america": "Latin America", oceania: "Oceania" };
-  const readState = { off: new Set(), areas: new Set(), access: "", level: "", prominence: "", language: "", region: "", q: "", selected: "" };
+  const readState = { off: new Set(), areas: new Set(), access: "", level: "", prominence: "", language: "", region: "", depth: "", q: "", selected: "" };
   function viewReading(openId) {
     const R = (S.reading && S.reading.sources) || [];
     const T = S.readingTax;
@@ -588,7 +597,8 @@
           <select id="rlev">${opts(T.levels, t("Any level"))}</select>
           <select id="rpro">${opts(T.prominence, t("Any prominence"))}</select>
           <select id="rlang">${opts(langs.map(c => ({ id: c, name: langName(c) })), t("Any language"))}</select>
-          <select id="rreg">${opts(T.regions.map(g => ({ id: g, name: t(REGION_NAMES[g] || g) })), t("Any region"))}</select></div>
+          <select id="rreg">${opts(T.regions.map(g => ({ id: g, name: t(REGION_NAMES[g] || g) })), t("Any region"))}</select>
+          <select id="rdepth">${opts([{ id: "read", name: t("Read closely by Oslo") }, { id: "surveyed", name: t("Surveyed by Oslo") }], t("Read or not"))}</select></div>
         <div class="kind-legend" id="rkinds" role="group" aria-label="${esc(t("Kinds of source"))}"></div>
         <details class="kind-detail"><summary>${t("Choose exactly which kinds to show")}</summary><div id="rsubkinds" class="subkinds"></div></details>
         <div class="row presets"><span class="muted">${t("Quick choices:")}</span>
@@ -608,6 +618,7 @@
       if (readState.prominence && r.prominence !== readState.prominence) return false;
       if (readState.language && r.language !== readState.language) return false;
       if (readState.region && !(r.regions || []).includes(readState.region)) return false;
+      if (readState.depth && r.depth !== readState.depth) return false;
       if (readState.q) {
         const hay = [r.title, ...(r.authors || []), r.about, ...r.areas.map(a => name(T.areas, a))].join(" ").toLowerCase();
         if (!readState.q.split(/\s+/).every(w => hay.includes(w))) return false;
@@ -686,12 +697,13 @@
       const n = used(r.id);
       return `<article id="src-${esc(r.id)}"><div><h3 style="font-size:20px"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></h3><p class="muted">${esc((r.authors || []).join(", "))}${r.year ? ", " + esc(r.year) : ""}</p></div>
         <div class="body">${r.about ? `<p>${esc(r.about)}</p>` : ""}
-        <div class="row"><span class="badge" style="color:${KIND_COLOR[r.kind]}">${esc(t(sk ? sk.name : k.name))}</span>${badge(r.access || "", t(name(T.access, r.access)))}${badge("cost-" + ({ landmark: "very-high", key: "medium", useful: "low" }[r.prominence]), t(name(T.prominence, r.prominence)))}<span class="label">${esc(t(name(T.levels, r.level)))}</span>${r.language && r.language !== "en" ? `<span class="label">${esc(langName(r.language))}</span>` : ""}${n ? `<span class="label">${t("cited by {n} patterns", { n })}</span>` : ""}${r.archived ? `<a href="${esc(r.archived)}" target="_blank" rel="noopener">${t("Archived copy")}</a>` : ""}</div>
-        <div class="pills">${r.areas.map(a => `<button class="pill" data-area="${esc(a)}">${esc(t(name(T.areas, a)))}</button>`).join("")}</div></div></article>`;
+        <div class="row"><span class="badge" style="color:${KIND_COLOR[r.kind]}">${esc(t(sk ? sk.name : k.name))}</span>${badge(r.access || "", t(name(T.access, r.access)))}${badge("cost-" + ({ landmark: "very-high", key: "medium", useful: "low" }[r.prominence]), t(name(T.prominence, r.prominence)))}<span class="label">${esc(t(name(T.levels, r.level)))}</span>${r.language && r.language !== "en" ? `<span class="label">${esc(langName(r.language))}</span>` : ""}${n ? `<span class="label">${t("cited by {n} patterns", { n })}</span>` : ""}${r.depth === "read" ? `<span class="label read-mark">${t("Read closely by Oslo")}</span>` : r.depth === "surveyed" ? `<span class="label read-mark">${t("Surveyed by Oslo")}</span>` : ""}${r.archived ? `<a href="${esc(r.archived)}" target="_blank" rel="noopener">${t("Archived copy")}</a>` : ""}</div>
+        <div class="pills">${r.areas.map(a => `<button class="pill" data-area="${esc(a)}">${esc(t(name(T.areas, a)))}</button>`).join("")}</div>
+        ${mapIdeas("sources", r.id) ? `<p class="muted">${t("Ideas from this source on Oslo's field map:")}</p>${mapIdeas("sources", r.id)}` : ""}</div></article>`;
     }
     function draw() {
       const rows = R.filter(shown);
-      $("#rstats").innerHTML = `<span><b>${rows.length}</b> ${t("of {n} sources shown", { n: R.length })}</span><span><b>${rows.filter(r => r.prominence === "landmark").length}</b> ${t("landmarks")}</span><span><b>${rows.filter(r => r.access === "free").length}</b> ${t("free to read")}</span><span><b>${new Set(rows.map(r => r.language)).size}</b> ${t("languages")}</span>`;
+      $("#rstats").innerHTML = `<span><b>${rows.length}</b> ${t("of {n} sources shown", { n: R.length })}</span><span><b>${rows.filter(r => r.prominence === "landmark").length}</b> ${t("landmarks")}</span><span><b>${rows.filter(r => r.depth === "read").length}</b> ${t("read closely by Oslo")}</span><span><b>${rows.filter(r => r.access === "free").length}</b> ${t("free to read")}</span><span><b>${new Set(rows.map(r => r.language)).size}</b> ${t("languages")}</span>`;
       drawMap(rows);
       $("#rlisth").textContent = readState.areas.size ? [...readState.areas].map(a => t(name(T.areas, a))).join(", ") : t("All sources");
       const LIMIT = 150;
@@ -748,7 +760,7 @@
       saveOff(); drawKinds(); draw();
     }));
     const bind = (sel, key) => { const el = $(sel); el.value = readState[key]; el.onchange = e => { readState[key] = e.target.value; draw(); }; };
-    bind("#racc", "access"); bind("#rlev", "level"); bind("#rpro", "prominence"); bind("#rlang", "language"); bind("#rreg", "region");
+    bind("#racc", "access"); bind("#rlev", "level"); bind("#rpro", "prominence"); bind("#rlang", "language"); bind("#rreg", "region"); bind("#rdepth", "depth");
     $("#rq").value = readState.q;
     $("#rq").addEventListener("input", e => { readState.q = e.target.value.trim().toLowerCase(); draw(); });
     drawKinds(); draw();
@@ -846,7 +858,7 @@
     $("#view").innerHTML = `<div id="mappage">
       <div class="page-head"><h1>${t("Field map")}</h1>
         <p>${t("The main ideas in the field and how they connect, drawn by Oslo, the research agent that maintains this guide. Oslo adds an idea only after reading closely a source it comes from, and it keeps rethinking the map as it reads: regions, ideas and connections all change as its understanding does. Click an idea to see its sources and the patterns in this guide that use it.")}</p>
-        <div class="stats"><span><b>${M.ideas.length}</b> ${t("ideas")}</span><span><b>${M.links.length}</b> ${t("connections")}</span><span><b>${cited.size}</b> ${t("sources cited")}</span><span><b>${[...cited].filter(id => (src(id) || {}).depth === "read").length}</b> ${t("sources read closely")}</span></div></div>
+        <div class="stats"><span><b>${M.ideas.length}</b> ${t("ideas")}</span><span><b>${M.links.length}</b> ${t("connections")}</span><span><b>${cited.size}</b> ${t("sources cited")}</span><span><b>${[...cited].filter(id => (src(id) || {}).depth === "read").length}</b> ${t("sources read closely")}</span></div>${S.lang !== "en" ? `<p class="muted">${t("Oslo writes the map in English; the ideas are not translated yet.")}</p>` : ""}</div>
       <section class="block" style="border:0">
         <div class="row"><input type="search" id="mq" placeholder="${esc(t("Find an idea, a person or a word"))}" aria-label="${esc(t("Find an idea"))}">
           ${dates.length > 1 ? `<select id="msince"><option value="">${t("Mark nothing as new")}</option>${dates.slice(1).map(d => `<option value="${d}">${t("Mark what is new since {d}", { d: fmtDate(d) })}</option>`).join("")}</select>` : ""}</div>
@@ -982,6 +994,7 @@
     $("#view").innerHTML = `
       <div class="page-head"><h1>${t("Oslo's Notebook")}</h1>
         <p>${t("Short notes from Oslo, the AI research agent that maintains this guide: what it reads, notices, connects and corrects as it works. All of this work is reviewed before it is published.")}</p>
+        ${S.lang !== "en" ? `<p class="muted">${t("Oslo writes its notes in English; they are not translated yet.")}</p>` : ""}
         <p><a href="https://github.com/${esc(S.config.repo)}/tree/main/docs/oslo" target="_blank" rel="noopener">${t("Oslo's field notes and reading notes")}</a></p>
         <div class="row" id="ntypes" role="group" aria-label="${esc(t("Kinds of note"))}"></div></div>
       <div id="notes"></div>`;

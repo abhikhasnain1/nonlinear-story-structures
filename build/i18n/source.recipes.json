@@ -1,0 +1,456 @@
+{
+ "tools": {
+  "harlowe": {
+   "note": "Twine's default story format: draw passages on a map and link them, good for a first branching story in the browser."
+  },
+  "sugarcube": {
+   "note": "A Twine story format with saves, macros and JavaScript access, good when a Twine story needs more state and logic."
+  },
+  "ink": {
+   "note": "A writing-first scripting language with the Inky editor, good for dense branching text that you can also drop into Unity, Godot or the web."
+  },
+  "choicescript": {
+   "note": "A plain-text language for stat-driven multiple-choice novels; free for non-commercial use, selling a game needs an agreement with Choice of Games."
+  },
+  "renpy": {
+   "note": "A visual novel engine with Python underneath, good for illustrated stories with menus and full games for desktop, mobile and web."
+  },
+  "yarn": {
+   "note": "A dialogue language for games in Unity, Godot and Unreal, with built-in saliency for picking the best line or scene (version 3)."
+  },
+  "inform7": {
+   "note": "A system for parser interactive fiction, written in English sentences: the reader types commands such as GO NORTH or ASK CLERK ABOUT FIRE, and you write rules about rooms, things and actions. In these recipes, a choice is a command the reader types."
+  }
+ },
+ "recipes": {
+  "linear-passages": {
+   "name": "Linear passages",
+   "what": "Scenes play one after another in a fixed order, with nothing for the reader to choose. Use it for the spine of a story, cut-scenes, and set pieces.",
+   "note:ink": "ink text simply flows on; add a single + [Continue] choice where you want the reader to click.",
+   "note:renpy": "Each line waits for a click, so a linear Ren'Py scene needs no extra code.",
+   "note:inform7": "In a parser game the reader types commands. Here each scene is a room, and the reader moves on by typing a direction (DOWN, then NORTH)."
+  },
+  "branching-choice": {
+   "name": "A choice that branches",
+   "what": "The reader picks one option and the story splits into separate scenes that do not meet again. Use it for forks, different endings and early route splits.",
+   "note:inform7": "Each option is a new action: a word the reader types. Tell the reader the words, or they will not know them."
+  },
+  "branch-and-rejoin": {
+   "name": "Branches that rejoin (bottleneck)",
+   "what": "The story splits for a scene or two, then every branch arrives at the same shared scene, carrying a variable that remembers the difference. Use it to give real choices without writing a separate story for each one.",
+   "note:ink": "The - line is a gather: every choice above it flows into it. ink calls this pattern a weave.",
+   "note:choicescript": "@{wet first|second} prints the first text when wet is true. ChoiceScript does not allow an *if block to fall through into *else, so short variations use @{} and longer ones use *goto.",
+   "note:renpy": "After a menu choice's block ends, Ren'Py carries on with the line after the menu, so the rejoin is automatic.",
+   "note:yarn": "After an option's indented lines run, the dialogue continues below the option group.",
+   "note:inform7": "Both actions move the reader to the same room (the bottleneck); a truth state remembers which way they came."
+  },
+  "hub-and-return": {
+   "name": "A hub you return to",
+   "what": "A central scene offers several places to go, and each one leads back to the centre; an exit opens once enough has been seen. Use it for towns, conversation menus and any explore-then-leave section.",
+   "note:harlowe": "(visited:) needs Harlowe 3.3 or later, which ships with current Twine 2. On older versions use (history:) contains \"Well\".",
+   "note:sugarcube": "visited() with several names returns the lowest count, so it is 0 until every listed passage has been seen.",
+   "note:ink": "In ink a knot's name is also its visit count, so {well and chapel} is true once both were read.",
+   "note:inform7": "A hub is natural in a parser game: a room with exits that lead back to it. Inform remembers which rooms are visited, so the exit opens by itself."
+  },
+  "exhaustible-options": {
+   "name": "Options that run out (once-only, sticky, fallback)",
+   "what": "Once-only options vanish after they are picked, a sticky option stays, and a fallback plays by itself when the once-only options are used up. Use it for conversation topics and for searching a room.",
+   "note:ink": "* choices are once-only, + choices are sticky, and a choice with no text (* ->) is a fallback that ink takes by itself when nothing else is left.",
+   "note:choicescript": "*hide_reuse hides an option after it is used; *disable_reuse greys it out instead. ChoiceScript has no automatic fallback, so a counter triggers it.",
+   "note:renpy": "With a menu set, picked captions are hidden, and when no choice is left the menu is skipped, so the line after the menu acts as the fallback. The sticky option removes itself from the set.",
+   "note:yarn": "<<once>> on an option needs Yarn Spinner 3. In version 2, use a variable per option: -> Ask about the fire <<if not $asked_fire>>.",
+   "note:inform7": "A parser game cannot hide a topic, so a once-only topic gives a short reply when asked again. The clock is sticky: it can always be examined. The fallback is an every-turn rule that ends the scene once both topics are used."
+  },
+  "flag-gate": {
+   "name": "Set a flag, check it later (gate)",
+   "what": "One scene sets a true/false variable and a later option or passage only opens when it is true. Use it for keys, clues, promises and anything that unlocks or locks content.",
+   "note:choicescript": "*selectable_if shows a locked option greyed out; *if hides it completely.",
+   "note:sugarcube": "[[Text|Passage][$var to value]] is a setter link: it sets the variable as the reader follows the link.",
+   "note:inform7": "Inform has keys and locked doors built in: the reader types TAKE KEY, UNLOCK DOOR WITH KEY, OPEN DOOR and DOWN. For a gate that is not a door, use a truth state, as in the branch-and-rejoin recipe."
+  },
+  "quality-threshold": {
+   "name": "A number that rises and falls, with a threshold",
+   "what": "Choices add to or take from a number (trust, money, fear), and an option opens once the number passes a threshold. Use it for relationships, resources, skills and menace meters.",
+   "note:choicescript": "For 0-100 percentage stats ChoiceScript also has fairmath: *set trust %+20 moves the stat a fair share toward 100.",
+   "note:renpy": "Square brackets in Ren'Py text print a variable: [trust].",
+   "note:inform7": "A check rule blocks the action until the number is high enough; the reader still sees the option, but it is refused with a reason."
+  },
+  "delayed-callback": {
+   "name": "A choice that is remembered later (callback)",
+   "what": "A choice quietly sets a variable, the reader is told it will be remembered, and a much later scene changes because of it. Use it to make choices feel weighty without branching the plot."
+  },
+  "revisit-variation": {
+   "name": "Text that changes on each visit",
+   "what": "The same scene reads differently the first, second and later times the reader arrives, using a visit count. Use it for cycles, loops and places the reader returns to, so repetition carries meaning.",
+   "note:ink": "{a|b|c} is a stopping sequence: it shows the next item on each visit and stays on the last. {&a|b} cycles and {~a|b} shuffles.",
+   "note:harlowe": "visits counts the current visit too, so it is 1 on the first visit.",
+   "note:yarn": "visited_count() counts finished visits, so it is 0 on the first visit.",
+   "note:choicescript": "@{n a|b|c} prints the nth text, so the counter stops at 3.",
+   "note:inform7": "[one of]...[or]...[stopping] shows the next text each time and stays on the last. [cycling] starts again from the first, and [at random] picks one."
+  },
+  "loop-with-memory": {
+   "name": "A loop that resets but keeps some memory",
+   "what": "The story returns to the same starting point and resets most variables, but a few (what the hero has learned) survive each loop. Use it for time loops, roguelite deaths and send-you-back gauntlets.",
+   "note:harlowe": "Variables you reset at the top of the loop passage (here $coins) are forgotten; the ones you never reset are the memory.",
+   "note:inform7": "The loop resets the variables you choose (coins here) and keeps the ones that stand for knowledge."
+  },
+  "random-scene": {
+   "name": "Random pick from several scenes",
+   "what": "The story jumps to one of several scenes chosen at random. Use it for weather, encounters, shuffled fragments and decks of events.",
+   "note:ink": "{~a|b|c} is a shuffle: each time it picks one item at random, and an item can be a divert.",
+   "note:renpy": "jump expression jumps to the label whose name a Python expression returns.",
+   "note:yarn": "In Yarn Spinner 3 you can also make several nodes with the same title and when: always; the default saliency strategy then picks among them at random, avoiding repeats.",
+   "note:inform7": "Grouping the scenes as a kind of room lets one line pick from all of them. For random text inside one scene, use [one of]...[or]...[at random]."
+  },
+  "storylet-pool": {
+   "name": "Storylet pool (show every open scene, let the reader pick)",
+   "what": "Scenes are written as separate cards, each with its own conditions, and a menu lists every card whose conditions are currently true. Use it for quality-based narrative, open days, wheels of events and fires in the desert.",
+   "note:harlowe": "(storylet:) and (open-storylets:) are built into Harlowe 3.2 and later. The (storylet:) line must come first in its passage; inside it, visits means visits to that storylet.",
+   "note:sugarcube": "SugarCube has no storylet macros, so a small list in Story JavaScript holds each card's condition and the Town passage shows the open ones.",
+   "note:ink": "Each <- line pulls in a thread, so every card's options are gathered into one menu; a card that fails its condition adds nothing.",
+   "note:choicescript": "ChoiceScript cannot list scenes automatically; each card is an option guarded by its own *if.",
+   "note:renpy": "renpy.display_menu() builds the menu from a Python list, so new cards are one line each.",
+   "note:yarn": "Conditional options show the open cards. To let the game pick a card for the reader instead, use node groups (see the salience recipe).",
+   "note:inform7": "Each card is an action with a check rule; the room description lists only the cards whose conditions are true. Keep each card's condition the same in both places."
+  },
+  "salience-pick": {
+   "name": "Salience pick (the system chooses the best-matching line or scene)",
+   "what": "Several versions of a line or scene are written with conditions, and the system plays the most specific one that is true, with a plain fallback. Use it for barks, greetings, reactive narration and storylets the game deals for the reader.",
+   "note:harlowe": "An ordered (if:)/(else-if:) chain is the simple version. For scene-level salience, give storylets an (urgency:) and go to (open-storylets:)'s 1st's name.",
+   "note:sugarcube": "Put the most specific condition first; the first true branch wins.",
+   "note:ink": "In a multi-line conditional, the first true branch plays, so order the branches from most to least specific.",
+   "note:choicescript": "The first true *if that ends in *finish (or *goto) wins, so order them from most to least specific. ChoiceScript does not let a branch fall through into *else, which is why each branch ends with *finish.",
+   "note:yarn": "Line groups (=>) and node groups (same title with when: headers) need Yarn Spinner 3. The default strategy plays the content with the most specific passing conditions and avoids repeats. In version 2, use <<if>>/<<elseif>>.",
+   "note:inform7": "The first true branch plays, so order them from most to least specific. For many lines, keep them in a table and choose the first row whose condition is true."
+  },
+  "counted-clock": {
+   "name": "A counted clock (actions cost time)",
+   "what": "A counter goes down with every action, and when it runs out the story moves on by force. Use it for deadlines, days, limited searches and time-boxed investigations.",
+   "note:ink": "ink also counts turns for you: TURNS() is the number of choices made so far, and TURNS_SINCE(-> knot) counts since a knot was last seen.",
+   "note:inform7": "Every command the reader types is a turn, so an every-turn rule is a clock. Inform also keeps a time of day: rules such as At 6:00 AM: run at a set time."
+  },
+  "timed-choice": {
+   "name": "A real-time timed choice",
+   "what": "A choice is shown with a timer, and if the reader waits too long the story takes a 'say nothing' branch by itself. Use it sparingly for pressure, interruptions and walk-and-talk conversations.",
+   "note:ink": "The timer itself must be written in the game that runs ink (Unity, Godot, inkjs on the web); ink only marks where it goes.",
+   "note:choicescript": "No timer is possible in ChoiceScript; the nearest is a counted clock or an explicit 'say nothing' option.",
+   "note:yarn": "Your Unity, Godot or Unreal code reads the hashtags, runs the timer and selects the #timeout option when it ends.",
+   "note:harlowe": "(after:) needs Harlowe 3.3 or later.",
+   "note:inform7": "Inform counts turns, not seconds: here the reader has one command to answer, and doing anything else counts as silence. A real clock needs an extension for Glulx timers."
+  },
+  "parallel-tracks": {
+   "name": "Parallel tracks (switch between two characters)",
+   "what": "Two characters each have their own storyline and progress counter, and the reader chooses whose scene to read next until both meet. Use it for braided plots, counterpoint and multi-protagonist stories.",
+   "note:renpy": "When neither option's condition is true the menu is skipped, so the meeting plays by itself.",
+   "note:ink": "Each track keeps its own step counter; the check at the top of the switch sends the reader to the meeting once both are done.",
+   "note:inform7": "Each track keeps its own counter. For tracks where the reader really becomes the other character, Inform can switch who the player is: now the player is Ben."
+  },
+  "hot-seat-turns": {
+   "name": "Two players on one device (hot seat)",
+   "what": "None of these tools is multiplayer, so two people share one screen: a whose-turn variable says who plays, each player answers the other's last move, and the device is passed between turns. Use it to prototype two-player and pass-the-pad stories.",
+   "note:harlowe": "For true online play you need a server; hot seat is the honest free option in every tool here.",
+   "note:ink": "Use a variable, not the knot's visit count, for the round: ink does not count a knot again when it diverts to itself. A game engine running ink can keep one story per player and swap them, but ink itself has no idea of players.",
+   "note:renpy": "round is avoided as a variable name because it is a Python built-in.",
+   "note:inform7": "A phrase (To take a move of ...) holds what both actions share, so each move is written once."
+  },
+  "cross-playthrough-memory": {
+   "name": "Memory across playthroughs",
+   "what": "A value is stored outside the current save, so that after the reader restarts, the story can remember an ending they already reached. Use it for true routes locked behind other endings, route chains and characters who remember earlier runs.",
+   "note:harlowe": "Harlowe has no separate memory store, so this saves the whole game into a slot named after the ending and checks whether that slot exists. The slot lives in the reader's browser storage.",
+   "note:sugarcube": "memorize() and recall() keep values in browser storage across restarts (SugarCube 2.29 and later).",
+   "note:ink": "ink keeps no data between runs; the host (Unity, Godot, inkjs) must store it and set the variable before the story starts.",
+   "note:choicescript": "Achievements are the one thing ChoiceScript keeps across playthroughs; *check_achievements fills choice_achieved_<name>.",
+   "note:renpy": "Fields of persistent are saved apart from save games and survive restarts.",
+   "note:yarn": "Yarn variables live in the game's variable storage; keep this one in storage your game does not clear on a new game.",
+   "note:inform7": "Inform can write small files that stay after the game ends; the next playthrough checks whether the file exists. This needs the Glulx story format, which is Inform's default."
+  },
+  "detour-and-return": {
+   "name": "A detour that returns (reusable scene)",
+   "what": "A shared scene is written once and played from several places, and when it ends the story returns to where it was called. Use it for flashbacks, a companion you can always talk to, nested hubs and recurring set pieces.",
+   "note:harlowe": "(display:) shows another passage's text in place. To visit it as its own page, link to it and come back with (link-goto: \"Back\", (history:)'s last).",
+   "note:sugarcube": "<<include>> shows another passage in place; <<return>> sends the reader back to the passage they came from.",
+   "note:ink": "-> knot -> is a tunnel: it runs the knot and ->-> returns to the line after the call.",
+   "note:choicescript": "*gosub_scene does the same across scene files.",
+   "note:yarn": "<<detour>> and <<return>> need Yarn Spinner 3. In version 2, jump to the shared node and have it jump back.",
+   "note:inform7": "A phrase (To remember the summer) is the reusable scene: it runs wherever it is called, and the story carries on from that point."
+  }
+ },
+ "patternNotes": {
+  "deadly-gauntlet": {
+   "text": "Write the spine as linear passages; each side branch is a choice that ends the story, or jumps back to an earlier point as in the loop recipe."
+  },
+  "string-of-pearls": {
+   "text": "Each pearl is a small hub whose side scenes return to it; the Continue link to the next pearl is always there."
+  },
+  "cut-scene-alternation": {
+   "text": "Cut-scenes are linear passages with no choices (in Ren'Py, add movies or images); play sections are ordinary choices between them."
+  },
+  "invisible-bottleneck": {
+   "text": "Branches never formally rejoin, but each branch can call the same shared scene as a detour so they arrive at similar situations."
+  },
+  "vn-late-branching": {
+   "text": "Choices on the common route raise affection numbers; at the end, the salience recipe sends the reader to the route with the highest one."
+  },
+  "act-split-mirrored": {
+   "text": "One act-level choice sets a flag; both campaigns are linear runs that read the flag where they share places."
+  },
+  "web-ring": {
+   "text": "Each work is linear with one link out to the next work, and the last links back to the first."
+  },
+  "carousel": {
+   "text": "A counted clock marks the weeks of a term; each week shows the storylet pool, and when the clock runs out the final storylets open."
+  },
+  "timed-schedule-loop": {
+   "text": "A counted clock is the hour of day; salience picks where each character is at that hour; the loop recipe keeps permanent unlocks."
+  },
+  "roguelite-narrative-loop": {
+   "text": "Death jumps back to the hub (loop recipe); the hub conversation is picked by salience from what has happened so far."
+  },
+  "complete-graph": {
+   "text": "Put a link to every other passage in every passage; a shared footer or included navigation passage saves typing."
+  },
+  "maze": {
+   "text": "Each room is a small hub with exits; dead ends and loops are just exits that lead back."
+  },
+  "tangle": {
+   "text": "Offer several links with little to tell them apart; random-scene can make the destination unpredictable on purpose."
+  },
+  "neighborhood": {
+   "text": "Put shared navigation in one passage and include it everywhere (Harlowe (display:), SugarCube <<include>> or a footer-tagged passage)."
+  },
+  "lattice-grid": {
+   "text": "Keep a row variable and a step counter; each choice moves one step forward and may change row."
+  },
+  "combinatorial-shuffle": {
+   "text": "Draw fragments at random without repeats: ink shuffles {~}, or keep a list and remove each fragment once used."
+  },
+  "combinatorial-matrix": {
+   "text": "Store one pick from each column in its own variable, then print them together in a final passage."
+  },
+  "metroidbrainia": {
+   "text": "Areas are hubs gated on knowledge flags that survive the loop, not on items."
+  },
+  "quality-based-narrative": {
+   "text": "Every storylet is gated on qualities that other storylets raise and lower; the pool shows what is open."
+  },
+  "waypoint-narrative": {
+   "text": "None of these tools pathfinds through topics for you; a hub of topics plus salience gets close, and SugarCube (JavaScript) or Ren'Py (Python) can run real pathfinding."
+  },
+  "goal-pathfinding-selection": {
+   "text": "Searching the pool for a sequence that reaches a goal needs custom code (SugarCube JavaScript, Ren'Py Python, or the game engine around ink or Yarn); the pool and salience recipes are the authoring side."
+  },
+  "weighted-deck": {
+   "text": "Build the open pool, then pick from it at random, repeating a card in the list to give it more weight."
+  },
+  "random-selection-pool": {
+   "text": "Filter the pool to the open storylets, then pick one at random instead of showing a menu (Harlowe: (either: ...(open-storylets:)))."
+  },
+  "drama-manager-beats": {
+   "text": "No tool here has a drama manager; approximate it with a tension number and salience rules that prefer beats matching the current tension."
+  },
+  "generative-planner": {
+   "text": "Real planning needs custom code outside these languages; the nearest authoring shape is a storylet pool with salience rules."
+  },
+  "emergent-simulation": {
+   "text": "None of these tools simulates for you; numbers that change each turn plus a hub of actions is the closest, and Ren'Py's Python can hold a real simulation."
+  },
+  "ai-storyteller": {
+   "text": "A storyteller reads state and fires events: on a counted clock, pick a random event whose conditions match how calm or tense things are."
+  },
+  "parametrized-storylets": {
+   "text": "Bind a character or item to a variable before playing a storylet and print it in the text; SugarCube objects, Ren'Py Python and ink LISTs handle this best."
+  },
+  "database-narrative": {
+   "text": "Twine and Ren'Py can take typed search words with a text box; match them against fragment names and show the hits as links."
+  },
+  "deduction-ledger": {
+   "text": "Each correct fact sets a flag; count the correct facts and confirm only when a whole group is right."
+  },
+  "jigsaw-reconstruction": {
+   "text": "Present fragments as linear passages in a scrambled or random order; the reconstruction happens in the reader's head."
+  },
+  "any-order-collection-gate": {
+   "text": "Each piece sets its own flag in a hub; the final option checks all flags at once."
+  },
+  "unverifiable-judgement": {
+   "text": "A counted clock limits investigation in the hub; the accusation is a branching choice whose result the story never confirms."
+  },
+  "time-block-braid": {
+   "text": "Each protagonist has a 'finished this block' flag; the next block opens only when every flag is set."
+  },
+  "survivor-vector-braid": {
+   "text": "Give each protagonist an alive flag; skip their scenes once it is false and let the ending read who survived."
+  },
+  "mirrorworld": {
+   "text": "Write the mirror voice as detours called from the main thread at matching moments."
+  },
+  "token-net-sync-barriers": {
+   "text": "On one shared device, a joint scene opens when every player's 'arrived' flag is set; true networked play needs your own server."
+  },
+  "matchmaking-then-braid": {
+   "text": "Early hot-seat choices set each player's role; later scenes switch between role tracks and bring them together."
+  },
+  "parallel-split-cross-effects": {
+   "text": "Players take hot-seat turns on separate tracks, and a choice on one track sets a flag the other track reads later."
+  },
+  "faust-tea-party": {
+   "text": "Hot seat: the inviter offers, the invitee accepts or refuses; both numbers change only on acceptance."
+  },
+  "faust-ham-and-eggs": {
+   "text": "As Faust's Tea Party, but take the inviter's cost before asking."
+  },
+  "asymmetric-information": {
+   "text": "On one device, show each player's secret only on their own turn behind a 'look away' screen; real asymmetry needs separate devices and your own networking."
+  },
+  "pass-the-pad": {
+   "text": "Each player owns certain characters; the whose-turn variable decides which track plays next."
+  },
+  "choice-limited-hub": {
+   "text": "Count picks in the hub and close it when the cap is reached."
+  },
+  "ask-tell-topics": {
+   "text": "Free-typed topics need a text box (Twine, Ren'Py) or game-engine input (ink, Yarn); map the typed word to a scene with salience and a fallback."
+  },
+  "versu-social-practice": {
+   "text": "Characters choosing by utility needs custom code; numbers per character plus salience rules is the closest authoring shape."
+  },
+  "train-of-thought": {
+   "text": "Set a 'last learned' variable whenever something is learned, and let salience prefer lines that match it."
+  },
+  "always-available-companion": {
+   "text": "Offer a sticky 'Call companion' option everywhere that detours into a salience-picked conversation and returns."
+  },
+  "walk-and-talk-interrupt": {
+   "text": "Needs a game engine for free movement; in text tools, a timed choice that can be answered or ignored is the nearest."
+  },
+  "cross-examination": {
+   "text": "The testimony is a hub of statements; presenting the right evidence flag at the right statement opens the way on."
+  },
+  "emotional-state-machine": {
+   "text": "Keep the mood in one string variable; options are gated on it and lines are picked by it."
+  },
+  "frame-reset-narrator": {
+   "text": "Every ending jumps back to the start; a loop counter survives, and the narrator's lines change with it."
+  },
+  "knowledge-gated-flowchart": {
+   "text": "Use a hub as the flowchart; branches are gated on flags learned in other branches, which survive jumping around."
+  },
+  "meta-restart": {
+   "text": "Changing the game's own files is beyond these tools (Ren'Py's Python can write files); cross-playthrough memory carries the state between acts."
+  },
+  "world-line-backtracking": {
+   "text": "Jumping back to an earlier point keeps flags set in the future, which open new paths in the past."
+  },
+  "island-ending": {
+   "text": "Write a passage that nothing links to; Twine still publishes it, and a reader can only find it outside the normal story."
+  },
+  "peripheral-interactivity": {
+   "text": "Let clicks change only decoration (a cycling link, an image), never which passage comes next."
+  },
+  "navigational-feint": {
+   "text": "Show the link or map early but greyed out (ChoiceScript *selectable_if, Ren'Py config.menu_include_disabled) until its gate opens."
+  },
+  "missing-link": {
+   "text": "This is a writing technique, not code: break an established pattern of links or leave one out on purpose."
+  },
+  "montage": {
+   "text": "Show several passages at once by including them side by side (Harlowe (display:), SugarCube <<include>>); ink, ChoiceScript and Yarn show one stream of text."
+  },
+  "holographic": {
+   "text": "Text that expands in place: Harlowe (link-reveal:) or (link-replace:), SugarCube <<linkreplace>>; in other tools, revisit-variation is the nearest."
+  },
+  "constructive-hypertext": {
+   "text": "None of these tools lets readers edit the structure; the nearest is a text box whose answers are stored and shown to later readers through your own server."
+  },
+  "fractal-nested": {
+   "text": "Each node of a large branch-and-rejoin is itself a small branch-and-rejoin, written once and called as a detour."
+  },
+  "reactive-infinite-loop": {
+   "text": "Twine (after:)/(live:) or <<timed>>/<<repeat>> and Ren'Py timers can change text without input; outside data needs JavaScript or Python."
+  },
+  "questicle": {
+   "text": "One progress number gates a chain of storylets: each storylet needs progress = n and sets it to n + 1."
+  },
+  "mark-of-cain": {
+   "text": "The last storylet sets a 'done' flag that every storylet in the chain checks, so the chain closes."
+  },
+  "midnight-staircase": {
+   "text": "Preparation storylets raise a hidden number; the final choice shows better targets at higher values."
+  },
+  "menace": {
+   "text": "When a menace number passes a threshold, detour to a recovery area that lowers it, then return."
+  },
+  "wheel": {
+   "text": "Each turn, deal a few random cards from the open pool rather than showing all of it."
+  },
+  "rhombus-aftermath": {
+   "text": "A short linear run with a ticking counter that forces the cliffhanger."
+  },
+  "fires-in-the-desert": {
+   "text": "Chunks are separate storylets reached from a hub; the travel between them is not written out."
+  },
+  "phasing": {
+   "text": "Keep a phase variable; every storylet in a phase requires it, and the last storylet of a phase moves it on."
+  },
+  "locking-unlocking": {
+   "text": "Use visited checks or flags: reading one passage opens another and can close a third."
+  },
+  "alternative-nodes": {
+   "text": "Picking one version sets a flag that hides the others."
+  },
+  "flashback-uncommon-pattern": {
+   "text": "Four nodes with lock relations between them: each node's flag opens or closes the others; the flashback itself is a detour."
+  },
+  "conditional-link": {
+   "text": "One link whose target depends on state: an if/else (or salience) picks where it goes."
+  },
+  "nested-frame-tale": {
+   "text": "Each inner story is a detour that returns to the frame; put detours inside detours for stories within stories."
+  },
+  "argument-by-story": {
+   "text": "Let a character answer with a choice of stories; each story is a detour that returns to the argument."
+  },
+  "story-duel-countdown": {
+   "text": "Count the days with a clock, tell each story as a detour, and keep a number for which side is winning."
+  },
+  "present-past-connection": {
+   "text": "Play the present scene, detour into the past tale, then use a flag to unlock the closing scene that links the two."
+  },
+  "link-and-shift-chain": {
+   "text": "The rule is for writers, not the tool: each new passage links to the one before and moves away from the one before that."
+  },
+  "open-question-ending": {
+   "text": "End on a passage that asks a question with no fixed answer; if you like, offer answers as choices and record them with a flag."
+  },
+  "responder-line": {
+   "text": "After each line, offer a single short reply the reader must choose to hear the next line."
+  },
+  "canon-preserving-side-story": {
+   "text": "Branch into a side story, then rejoin the fixed main events; a flag can remember what happened on the side."
+  },
+  "sponsor-chosen-episode": {
+   "text": "Start from a menu that lets the reader pick which episode to play, then return to the menu afterwards."
+  },
+  "three-prompt-story": {
+   "text": "Draw three prompts at random, then show the scenes from the pool that fit those prompts."
+  },
+  "paired-editions": {
+   "text": "One flag set at the start picks the edition; the passage that differs reads the flag. For two players, give each one edition and take turns."
+  },
+  "two-reading-orders": {
+   "text": "Offer the two orders at the start; each passage links to its next passage in both orders, and the second order ends in a loop."
+  },
+  "four-beat-turn": {
+   "text": "Write each scene in four passages: set-up, development, a turn from an unexpected side, and an ending that ties them together."
+  },
+  "relay-story": {
+   "text": "Each writer adds the next passage after reading only what came before; in a tool, new contributions can be added as new scenes in a pool."
+  },
+  "trait-save": {
+   "text": "Set trait flags at the start; in each dilemma, show the extra way out only if its trait flag is set, and rejoin the story afterwards."
+  },
+  "lose-lose-dilemma": {
+   "text": "Branch into two costly outcomes, rejoin straight away, set a flag for the outcome, and call back to it later."
+  }
+ }
+}

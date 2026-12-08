@@ -15,46 +15,37 @@
  "home": {
   "hero": {
    "kicker": "Una guía de campo para quienes cuentan historias interactivas",
-   "lead": "Una referencia sobre cómo se construyen las historias interactivas: cómo se ramifican, se vuelven a unir, se repiten y deciden qué viene después. Cada patrón tiene un diagrama, una explicación sencilla, un breve ejemplo que puedes jugar y las fuentes que lo describen. Está escrita para quienes escriben juegos, novelas visuales y ficción interactiva, sobre todo si son nuevos en esta forma.",
+   "lead": "Una referencia de las estructuras y formas prácticas que pueden tomar las historias interactivas no lineales y ramificadas. Sirve como un conjunto de herramientas conceptuales para organizar, estructurar y abordar la escritura de historias interactivas no lineales. Esta guía de campo está pensada para nuevos autores de ficción interactiva que no vienen de contextos euroamericanos.",
    "cta": "Empieza aquí",
    "secondary": "Ver los patrones"
   },
   "why": {
-   "title": "Por qué hace falta esta guía"
-  },
-  "path": {
-   "title": "Por dónde empezar"
+   "title": "Por qué hace falta esta guía",
+   "intro": "La mayor parte del conocimiento de este campo sobre cómo estructurar historias interactivas no lineales y ramificadas:"
   },
   "what": {
-   "title": "Qué encontrarás aquí"
+   "title": "Qué encontrarás aquí",
+   "intro": "Esta guía muestra directamente el lado práctico de escribir historias interactivas no lineales y ramificadas: como conjuntos de patrones, módulos y combinaciones, cada uno pensado para cumplir un propósito concreto o resolver un problema concreto. Mira cada forma desde muchos ángulos y a lo largo de muchos ejes, para que veas lo que significa para ti como autor, diseñador o creador."
   },
   "why-scattered": {
-   "title": "El conocimiento está disperso",
-   "text": "Los nombres de estas formas están en blogs, charlas de congresos, artículos académicos, notas de desarrolladores y wikis de aficionados. Se escribieron con años de diferencia y pocas veces enlazan entre sí. A menudo dos personas usan nombres distintos para la misma forma, o el mismo nombre para formas distintas."
-  },
-  "why-jargon": {
-   "title": "Supone que ya conoces las palabras",
-   "text": "Casi todo lo que se escribe sobre estructura es para diseñadores que ya hablan la jerga: fragmentos narrativos (storylets), compuertas, cuellos de botella, relevancia. Un escritor nuevo no puede saber qué ideas importan ni cómo encajan entre sí si nadie se las explica."
+   "title": "Está disperso",
+   "text": "Lo que el campo ha aprendido, sus muchos cuerpos de conocimiento y sus convenciones están repartidos en distintos medios y formatos, escritos con años de diferencia y casi nunca enlazados entre sí."
   },
   "why-narrow": {
-   "title": "Viene sobre todo de una parte del mundo",
-   "text": "Casi todas las listas de patrones publicadas se basan en juegos e hipertexto de Norteamérica, Europa y Japón. Las tradiciones con las que crecieron muchos escritores, como los relatos marco, los cuentos de dilema, los versos encadenados y las actuaciones que el público ayuda a dar forma, pocas veces se tratan como parte del mismo oficio, aunque resolvieron los mismos problemas hace mucho tiempo."
-  },
-  "why-cost": {
-   "title": "El costo de una forma queda oculto hasta que es demasiado tarde",
-   "text": "Algunas formas duplican su tamaño con cada elección. Muchos primeros proyectos se abandonan porque el escritor eligió una forma que nunca podría terminar. Conocer el costo antes de empezar suele ser la diferencia entre terminar una historia y rendirse."
+   "title": "Se inclina hacia las narrativas euroamericanas",
+   "text": "En gran parte transmite una narrativa euroamericana y hegemónica. No hace el esfuerzo necesario para reconocer o dar lugar a estructuras y patrones de todo el mundo, ni de culturas, lugares y comunidades no dominantes."
   },
   "what-patterns": {
    "title": "Patrones",
-   "text": "Cada forma dibujada como un diagrama y explicada en una frase sencilla, con su costo de escritura, un consejo para mantenerla pequeña, una historia breve que puedes jugar, sus otros nombres y sus fuentes."
+   "text": "Cada forma dibujada como diagrama y explicada en una frase sencilla, con una historia breve que puedes jugar, un consejo para mantenerla pequeña, sus otros nombres y sus fuentes."
   },
   "what-start": {
    "title": "Empieza aquí",
-   "text": "Las cinco partes con las que se construye cada forma, y cómo leer una ficha."
+   "text": "Las cinco partes con las que se construye toda forma: unidades, enlaces, compuertas, estado y la regla que elige lo que viene después. También explica cómo leer una ficha de patrón."
   },
   "what-choose": {
    "title": "¿Qué formas sirven para mi historia?",
-   "text": "Responde unas pocas preguntas y recibe sugerencias, con los motivos de cada una."
+   "text": "Cuéntale a la guía sobre tu historia y recibe sugerencias de formas que encajan, con las razones de cada una."
   },
   "what-works": {
    "title": "Obras reales",
@@ -62,7 +53,7 @@
   },
   "what-build": {
    "title": "Constrúyelo",
-   "text": "Recetas breves para herramientas gratuitas: Twine (en dos formatos de historia), ink, ChoiceScript, Ren'Py y Yarn Spinner."
+   "text": "Recetas breves para herramientas gratuitas: Twine (en dos formatos de historia), ink, ChoiceScript, Ren'Py, Yarn Spinner e Inform 7, con enlaces a la documentación de cada herramienta. Copia una y haz un primer borrador."
   },
   "what-traditions": {
    "title": "Tradiciones",
@@ -74,36 +65,28 @@
   },
   "what-reading": {
    "title": "Lecturas",
-   "text": "Cada fuente, marcada según si puedes leerla gratis."
-  },
-  "step-s1": {
-   "title": "Aprende las cinco partes",
-   "text": "Unidades, enlaces, compuertas, estado y la regla que elige lo que viene después."
-  },
-  "step-s2": {
-   "title": "Encuentra formas que encajen",
-   "text": "Cuéntale a la guía cómo es tu historia y mira qué formas le sirven."
-  },
-  "step-s3": {
-   "title": "Lee las fichas",
-   "text": "Juega cada historia de ejemplo y comprueba cuánto cuesta escribir la forma."
-  },
-  "step-s4": {
-   "title": "Construye una pequeña",
-   "text": "Copia una receta en una herramienta gratuita y haz un primer borrador en una tarde."
-  },
-  "who": {
-   "title": "Para quién es",
-   "text": "Para escritores nuevos en la ficción interactiva. Para escritores de cualquier tradición narrativa que quieran el vocabulario común sin la jerga. Para docentes y estudiantes. Para diseñadores de juegos y de herramientas de escritura que necesitan un lenguaje común para hablar de estructura. La guía es gratuita para usar y compartir, y está disponible en inglés, español, chino simplificado, hindi y bengalí."
-  },
-  "honesty": {
-   "title": "Qué tan seguros estamos",
-   "text": "Cada patrón indica de dónde viene su nombre y qué tan bien está respaldado: con fuentes, con fuentes parciales o sin verificar. Algunas tradiciones de la guía son prácticas vivas o sagradas; se describen con cuidado y están marcadas para que las revisen personas de esas comunidades. Las traducciones son borradores hasta que las revisen hablantes nativos."
+   "text": "Las fuentes del campo, con filtros por tipo, idioma, región y si se pueden leer gratis."
   },
   "help": {
    "title": "Ayuda a construirla",
    "text": "La guía crece cuando los escritores comparten lo que saben: una forma que falta, una fuente, una tradición, una corrección o una traducción mejor.",
    "cta": "Colaborar"
+  },
+  "why-insider": {
+   "title": "Supone que el lector ya es de dentro",
+   "text": "Da por hecho que el lector ya comparte una comprensión propia de la ficción interactiva: sus formas y las maneras de escribirla y gestionarla. Eso se vuelve una barrera para los nuevos autores que no comparten esa cultura, por el lugar donde viven, por cómo crecieron o por cualquier otra razón."
+  },
+  "why-practical": {
+   "title": "Esconde lo práctico",
+   "text": "A menudo se queda en lo abstracto, o se dirige a personas que ya construyen estas historias. Un nuevo autor rara vez ve lo práctico y lo complejo: cuáles son las piezas, para qué sirve cada una y cómo se combinan."
+  },
+  "what-map": {
+   "title": "Mapa del campo",
+   "text": "El mapa de Oslo con las ideas principales del campo y cómo se conectan, hecho a partir de lo que ha leído con atención. Crece y cambia cada mes."
+  },
+  "what-notebook": {
+   "title": "El cuaderno de Oslo",
+   "text": "Notas breves del agente de investigación de la guía sobre lo que lee, observa, conecta y corrige mientras trabaja."
   }
  }
 }

@@ -374,3 +374,7 @@ footer.site .wrap { display: grid; gap: 10px; }
 .tool-list th { font-family: var(--mono); font-size: 13px; color: var(--muted); font-weight: 500; }
 pre.code { tab-size: 4; }
 @media (max-width: 700px) { .tool-list thead { display: none; } .tool-list tr { display: grid; gap: 4px; padding: 10px 0; border-top: 1px solid var(--line); } .tool-list td { border: 0; padding: 0; } }
+/* Links into Oslo's field map from cards, glossary, works, traditions and the reading list */
+.map-pill { border-color: var(--aurora); }
+.map-pills { margin-top: 4px; }
+.read-mark { color: var(--aurora); }

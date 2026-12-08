@@ -1,0 +1,456 @@
+{
+ "tools": {
+  "harlowe": {
+   "note": "Twine 的默认故事格式：在地图上画出段落并把它们链接起来，适合在浏览器里写第一个分支故事。"
+  },
+  "sugarcube": {
+   "note": "一种 Twine 故事格式，带存档、宏和 JavaScript 接口，适合需要更多状态和逻辑的 Twine 故事。"
+  },
+  "ink": {
+   "note": "一种以写作为先的脚本语言，配有 Inky 编辑器，适合密集的分支文本，也可以放进 Unity、Godot 或网页中。"
+  },
+  "choicescript": {
+   "note": "一种纯文本语言，用于由数值驱动的多选项小说；非商业用途免费，出售游戏需要与 Choice of Games 签订协议。"
+  },
+  "renpy": {
+   "note": "一个底层使用 Python 的视觉小说引擎，适合带菜单的插图故事，以及面向桌面、手机和网页的完整游戏。"
+  },
+  "yarn": {
+   "note": "一种用于 Unity、Godot 和 Unreal 游戏的对话语言，内置显著性机制，可以挑选最合适的台词或场景（第 3 版）。"
+  },
+  "inform7": {
+   "note": "一个用于解析器互动小说的系统，用英语句子编写：读者输入 GO NORTH 或 ASK CLERK ABOUT FIRE 这样的指令，你则编写关于房间、物品和动作的规则。在这些做法中，一个选择就是读者输入的一条指令。"
+  }
+ },
+ "recipes": {
+  "linear-passages": {
+   "name": "线性段落",
+   "what": "场景按固定顺序一个接一个播放，读者没有什么可选。用于故事的主干、过场和固定段落。",
+   "note:ink": "ink 文本会直接往下走；在你希望读者点击的地方，加一个单独的 + [Continue] 选项。",
+   "note:renpy": "每一行都会等待一次点击，所以线性的 Ren'Py 场景不需要额外的代码。",
+   "note:inform7": "在解析器游戏中，读者输入指令。这里每个场景是一个房间，读者输入一个方向（DOWN，然后 NORTH）来继续。"
+  },
+  "branching-choice": {
+   "name": "会分支的选择",
+   "what": "读者选择一个选项，故事分成几个不再汇合的独立场景。用于分岔、不同的结局和早期的路线分歧。",
+   "note:inform7": "每个选项都是一个新的动作：读者输入的一个词。要告诉读者这些词，否则他们不会知道。"
+  },
+  "branch-and-rejoin": {
+   "name": "重新汇合的分支（瓶颈）",
+   "what": "故事分开一两个场景，然后每个分支都来到同一个共享场景，并带着一个记住差异的变量。用它提供真实的选择，而不必为每个选择单独写一个故事。",
+   "note:ink": "- 这一行是汇聚点（gather）：它上面的每个选项都会流入它。ink 把这种模式称为编织（weave）。",
+   "note:choicescript": "当 wet 为真时，@{wet first|second} 打印第一段文本。ChoiceScript 不允许 *if 块直接落入 *else，所以较短的变化用 @{}，较长的用 *goto。",
+   "note:renpy": "菜单选项的代码块结束后，Ren'Py 会接着执行菜单之后的那一行，所以汇合是自动的。",
+   "note:yarn": "选项下缩进的行运行完之后，对话会从这组选项下面继续。",
+   "note:inform7": "两个动作都会把读者带到同一个房间（瓶颈）；一个 truth state 记住读者是从哪条路来的。"
+  },
+  "hub-and-return": {
+   "name": "可以反复回来的枢纽",
+   "what": "一个中心场景提供几个可去的地方，每个地方都通回中心；看够之后，出口就会打开。用于城镇、对话菜单，以及任何先探索再离开的段落。",
+   "note:harlowe": "(visited:) 需要 Harlowe 3.3 或更高版本，当前的 Twine 2 自带这个版本。在旧版本中，用 (history:) contains \"Well\"。",
+   "note:sugarcube": "给 visited() 传入多个名字时，它返回其中最小的次数，所以在列出的每个段落都被看过之前，它都是 0。",
+   "note:ink": "在 ink 中，结（knot）的名字同时也是它的访问次数，所以两个都读过之后，{well and chapel} 为真。",
+   "note:inform7": "枢纽在解析器游戏中很自然：一个房间，它的出口通往的地方又会通回这里。Inform 会记住哪些房间已经去过，所以出口会自己打开。"
+  },
+  "exhaustible-options": {
+   "name": "会用完的选项（一次性、常驻、兜底）",
+   "what": "一次性选项被选过之后就会消失，常驻选项会一直留着；当一次性选项用完时，兜底内容会自动播放。用于对话话题和搜索房间。",
+   "note:ink": "* 选项是一次性的，+ 选项是常驻的；没有文本的选项（* ->）是兜底选项，在别的都不剩时，ink 会自动选它。",
+   "note:choicescript": "*hide_reuse 会在选项用过之后隐藏它；*disable_reuse 则把它变灰。ChoiceScript 没有自动兜底，所以用一个计数器来触发兜底。",
+   "note:renpy": "给菜单设置 set 之后，选过的选项文字会被隐藏；当没有选项剩下时，菜单会被跳过，所以菜单之后的那一行就起到兜底作用。常驻选项会把自己从 set 中移除。",
+   "note:yarn": "选项上的 <<once>> 需要 Yarn Spinner 3。在第 2 版中，每个选项用一个变量：-> Ask about the fire <<if not $asked_fire>>。",
+   "note:inform7": "解析器游戏无法隐藏话题，所以一次性话题在再次被问到时，只给出简短的回答。钟是常驻的：它随时都可以被查看。兜底是一条每回合规则（every-turn rule），在两个话题都用过之后结束这个场景。"
+  },
+  "flag-gate": {
+   "name": "设置标记，稍后检查（门槛）",
+   "what": "一个场景设置一个真/假变量，后面的某个选项或段落只有在它为真时才会打开。用于钥匙、线索、承诺，以及任何解锁或锁住内容的东西。",
+   "note:choicescript": "*selectable_if 把锁住的选项显示为灰色；*if 则把它完全隐藏。",
+   "note:sugarcube": "[[Text|Passage][$var to value]] 是设值链接：读者点击这个链接时，它会设置变量。",
+   "note:inform7": "Inform 内置了钥匙和上锁的门：读者输入 TAKE KEY、UNLOCK DOOR WITH KEY、OPEN DOOR 和 DOWN。如果门槛不是一扇门，就用 truth state，就像“重新汇合的分支”做法中那样。"
+  },
+  "quality-threshold": {
+   "name": "会升降的数值和一个阈值",
+   "what": "选择会增加或减少一个数值（信任、金钱、恐惧），当这个数值超过阈值时，一个选项就会打开。用于人际关系、资源、技能和威胁值。",
+   "note:choicescript": "对于 0-100 的百分比数值，ChoiceScript 还有 fairmath：*set trust %+20 会让数值朝 100 移动合理的一部分。",
+   "note:renpy": "Ren'Py 文本中的方括号会打印一个变量：[trust]。",
+   "note:inform7": "一条 check 规则会阻止这个动作，直到数值足够高；读者仍然能看到这个选项，但它会被拒绝，并给出理由。"
+  },
+  "delayed-callback": {
+   "name": "稍后会被记起的选择（回响）",
+   "what": "一个选择悄悄设置一个变量，读者被告知这件事会被记住，很久之后的某个场景会因此改变。用它让选择显得有分量，而不必让情节分支。"
+  },
+  "revisit-variation": {
+   "name": "每次来访都会变化的文本",
+   "what": "读者第一次、第二次以及之后来到同一个场景时，用访问次数让它读起来不一样。用于周期、循环和读者会回来的地方，让重复带有意义。",
+   "note:ink": "{a|b|c} 是停止序列：每次访问显示下一项，到最后一项时停住。{&a|b} 会循环，{~a|b} 会随机打乱。",
+   "note:harlowe": "visits 也会计算当前这次访问，所以第一次访问时它是 1。",
+   "note:yarn": "visited_count() 计算的是已经结束的访问，所以第一次访问时它是 0。",
+   "note:choicescript": "@{n a|b|c} 打印第 n 段文本，所以计数器在 3 停止。",
+   "note:inform7": "[one of]...[or]...[stopping] 每次显示下一段文本，到最后一段时停住。[cycling] 会从第一段重新开始，[at random] 则随机选一段。"
+  },
+  "loop-with-memory": {
+   "name": "会重置但保留部分记忆的循环",
+   "what": "故事回到同一个起点，并重置大多数变量，但有少数变量（主角学到的东西）在每次循环中都会保留下来。用于时间循环、肉鸽式死亡，以及把你送回起点的试炼。",
+   "note:harlowe": "在循环段落开头重置的变量（这里是 $coins）会被忘掉；从不重置的变量就是记忆。",
+   "note:inform7": "循环会重置你选择的变量（这里是 coins），并保留代表知识的变量。"
+  },
+  "random-scene": {
+   "name": "从几个场景中随机选一个",
+   "what": "故事跳到随机选中的几个场景之一。用于天气、遭遇、打乱顺序的片段和事件牌组。",
+   "note:ink": "{~a|b|c} 是随机打乱：每次随机选一项，而一项可以是一个跳转（divert）。",
+   "note:renpy": "jump expression 会跳到某个 Python 表达式返回的那个名字的标签。",
+   "note:yarn": "在 Yarn Spinner 3 中，你也可以创建几个标题相同、并带有 when: always 的节点；这样默认的显著性策略会在它们中间随机选择，并避免重复。",
+   "note:inform7": "把这些场景归为一种房间（a kind of room），就可以用一行代码从中挑选。如果要在一个场景内随机选择文本，用 [one of]...[or]...[at random]。"
+  },
+  "storylet-pool": {
+   "name": "故事片段池（显示所有开放的场景，让读者挑选）",
+   "what": "场景写成一张张独立的卡片，每张都有自己的条件，菜单会列出当前条件为真的所有卡片。用于基于属性的叙事、自由安排的日子、事件转轮和沙漠中的篝火。",
+   "note:harlowe": "(storylet:) 和 (open-storylets:) 内置于 Harlowe 3.2 及更高版本。(storylet:) 这一行必须放在所在段落的最前面；在其中，visits 指的是对这个故事片段的访问次数。",
+   "note:sugarcube": "SugarCube 没有故事片段宏，所以用 Story JavaScript 中的一个小列表保存每张卡片的条件，再由 Town 段落显示开放的卡片。",
+   "note:ink": "每一行 <- 都会引入一个线程（thread），所以每张卡片的选项都会汇集到同一个菜单中；条件不满足的卡片不会添加任何内容。",
+   "note:choicescript": "ChoiceScript 不能自动列出场景；每张卡片都是一个选项，由它自己的 *if 把守。",
+   "note:renpy": "renpy.display_menu() 根据一个 Python 列表生成菜单，所以每张新卡片只需一行。",
+   "note:yarn": "带条件的选项会显示开放的卡片。如果要让游戏替读者挑一张卡片，就用节点组（见“显著性挑选”做法）。",
+   "note:inform7": "每张卡片是一个带 check 规则的动作；房间描述只列出条件为真的卡片。要让每张卡片在这两处的条件保持一致。"
+  },
+  "salience-pick": {
+   "name": "显著性挑选（由系统选出最匹配的台词或场景）",
+   "what": "一句台词或一个场景写出几个带条件的版本，系统播放条件为真的版本中最具体的那个，另有一个普通的兜底版本。用于短台词（bark）、问候、会回应的旁白，以及由游戏发给读者的故事片段。",
+   "note:harlowe": "按顺序排列的 (if:)/(else-if:) 链是简单的做法。如果要在场景层面做显著性，就给故事片段设置 (urgency:)，然后前往 (open-storylets:)'s 1st's name。",
+   "note:sugarcube": "把最具体的条件放在最前面；第一个为真的分支胜出。",
+   "note:ink": "在多行条件中，第一个为真的分支会播放，所以要把分支从最具体到最不具体排列。",
+   "note:choicescript": "第一个为真、并以 *finish（或 *goto）结束的 *if 胜出，所以要从最具体到最不具体排列。ChoiceScript 不允许分支落入 *else，所以每个分支都以 *finish 结束。",
+   "note:yarn": "台词组（=>）和节点组（标题相同、带 when: 头部的节点）需要 Yarn Spinner 3。默认策略会播放所通过的条件最具体的内容，并避免重复。在第 2 版中，用 <<if>>/<<elseif>>。",
+   "note:inform7": "第一个为真的分支会播放，所以要从最具体到最不具体排列。如果台词很多，就把它们放进一张表格（table），并选择条件为真的第一行。"
+  },
+  "counted-clock": {
+   "name": "计数时钟（行动会花时间）",
+   "what": "每个行动都会让一个计数器减少，计数用完时，故事被强制推进。用于期限、天数、次数有限的搜索和限时调查。",
+   "note:ink": "ink 也会替你数回合：TURNS() 是到目前为止做过的选择数量，TURNS_SINCE(-> knot) 计算自上次看到某个结（knot）以来的次数。",
+   "note:inform7": "读者输入的每条指令都是一个回合，所以每回合规则就是一个时钟。Inform 还会记录一天中的时间：像 At 6:00 AM: 这样的规则会在设定的时间运行。"
+  },
+  "timed-choice": {
+   "name": "实时的限时选择",
+   "what": "一个选择带着计时器出现，如果读者等得太久，故事就会自动走“什么都不说”的分支。要少用，用于制造压力、打断和边走边谈的对话。",
+   "note:ink": "计时器本身必须写在运行 ink 的游戏里（Unity、Godot、网页上的 inkjs）；ink 只标出它的位置。",
+   "note:choicescript": "ChoiceScript 无法实现计时器；最接近的是计数时钟，或一个明确的“什么都不说”选项。",
+   "note:yarn": "你的 Unity、Godot 或 Unreal 代码读取这些标签（hashtag），运行计时器，并在时间到时选择 #timeout 选项。",
+   "note:harlowe": "(after:) 需要 Harlowe 3.3 或更高版本。",
+   "note:inform7": "Inform 数的是回合，不是秒：这里读者只有一条指令的机会来回答，做其他任何事都算沉默。真正的计时需要一个支持 Glulx 计时器的扩展。"
+  },
+  "parallel-tracks": {
+   "name": "平行轨道（在两个角色之间切换）",
+   "what": "两个角色各有自己的故事线和进度计数器，读者选择接下来读谁的场景，直到两人相遇。用于编织情节、对位和多主角故事。",
+   "note:renpy": "当两个选项的条件都不为真时，菜单会被跳过，所以相遇的场景会自动播放。",
+   "note:ink": "每条轨道都有自己的步数计数器；切换处开头的检查会在两条轨道都完成后，把读者送到相遇的场景。",
+   "note:inform7": "每条轨道都有自己的计数器。如果读者真的要变成另一个角色，Inform 可以切换玩家是谁：now the player is Ben。"
+  },
+  "hot-seat-turns": {
+   "name": "两个玩家共用一台设备（热座）",
+   "what": "这些工具都不支持多人游戏，所以两个人共用一个屏幕：一个表示轮到谁的变量决定谁来玩，每个玩家回应对方的上一步，每轮之间把设备交给对方。用它为双人故事和传递手柄式故事做原型。",
+   "note:harlowe": "真正的在线游玩需要服务器；在这里的每个工具中，热座都是切实可行的免费方案。",
+   "note:ink": "用一个变量来记录轮次，而不是用结的访问次数：当一个结跳转到它自己时，ink 不会再次计数。运行 ink 的游戏引擎可以为每个玩家保留一个故事并来回切换，但 ink 本身没有玩家的概念。",
+   "note:renpy": "这里没有用 round 作为变量名，因为它是 Python 的内置函数。",
+   "note:inform7": "一个短语（To take a move of ...）保存两个动作共有的部分，所以每一步只需写一次。"
+  },
+  "cross-playthrough-memory": {
+   "name": "跨周目的记忆",
+   "what": "一个值被保存在当前存档之外，这样读者重新开始后，故事仍能记住他们已经达到过的结局。用于锁在其他结局之后的真结局路线、路线链，以及记得之前周目的角色。",
+   "note:harlowe": "Harlowe 没有单独的记忆存储，所以这里把整个游戏存进一个以该结局命名的存档槽，再检查这个槽是否存在。这个槽保存在读者浏览器的存储中。",
+   "note:sugarcube": "memorize() 和 recall() 把值保存在浏览器存储中，重新开始后依然存在（SugarCube 2.29 及更高版本）。",
+   "note:ink": "ink 不会在两次运行之间保留数据；宿主程序（Unity、Godot、inkjs）必须保存它，并在故事开始前设置变量。",
+   "note:choicescript": "成就是 ChoiceScript 唯一会跨周目保留的东西；*check_achievements 会填入 choice_achieved_<name>。",
+   "note:renpy": "persistent 的字段与存档分开保存，重新开始后依然存在。",
+   "note:yarn": "Yarn 变量存放在游戏的变量存储中；把这个变量放在开始新游戏时不会被清空的存储里。",
+   "note:inform7": "Inform 可以写入在游戏结束后仍然保留的小文件；下一个周目会检查这个文件是否存在。这需要 Glulx 故事格式，它也是 Inform 的默认格式。"
+  },
+  "detour-and-return": {
+   "name": "会返回的绕行（可重复使用的场景）",
+   "what": "一个共享场景只写一次，从多个地方播放；它结束时，故事回到调用它的地方。用于闪回、随时可以交谈的同伴、嵌套枢纽和反复出现的固定段落。",
+   "note:harlowe": "(display:) 会在原处显示另一个段落的文本。如果要把它作为单独的一页访问，就链接到它，并用 (link-goto: \"Back\", (history:)'s last) 返回。",
+   "note:sugarcube": "<<include>> 在原处显示另一个段落；<<return>> 把读者送回他们来时的段落。",
+   "note:ink": "-> knot -> 是隧道（tunnel）：它运行这个结，然后 ->-> 返回到调用之后的那一行。",
+   "note:choicescript": "*gosub_scene 在不同的场景文件之间做同样的事。",
+   "note:yarn": "<<detour>> 和 <<return>> 需要 Yarn Spinner 3。在第 2 版中，跳到共享节点，再让它跳回来。",
+   "note:inform7": "一个短语（To remember the summer）就是这个可重复使用的场景：在哪里调用它，它就在哪里运行，之后故事从那个位置继续。"
+  }
+ },
+ "patternNotes": {
+  "deadly-gauntlet": {
+   "text": "用线性段落写主干；每条支线都是一个结束故事的选择，或者像循环做法那样，跳回之前的某个点。"
+  },
+  "string-of-pearls": {
+   "text": "每颗珍珠都是一个小枢纽，它的支线场景会回到它；通往下一颗珍珠的 Continue 链接一直都在。"
+  },
+  "cut-scene-alternation": {
+   "text": "过场是没有选择的线性段落（在 Ren'Py 中可以加入影片或图片）；游玩部分是它们之间的普通选择。"
+  },
+  "invisible-bottleneck": {
+   "text": "分支从不正式汇合，但每个分支都可以把同一个共享场景作为绕行来调用，这样它们会来到相似的情境。"
+  },
+  "vn-late-branching": {
+   "text": "共通线上的选择会提高好感度数值；到最后，显著性做法把读者送到数值最高的那条路线。"
+  },
+  "act-split-mirrored": {
+   "text": "一个幕级别的选择设置一个标记；两条战役线都是线性的，在共享的地点读取这个标记。"
+  },
+  "web-ring": {
+   "text": "每部作品都是线性的，有一个链接通往下一部作品，最后一部链接回第一部。"
+  },
+  "carousel": {
+   "text": "一个计数时钟标记一个学期中的各周；每周显示故事片段池，时钟用完时，最后的故事片段打开。"
+  },
+  "timed-schedule-loop": {
+   "text": "计数时钟代表一天中的时刻；显著性挑选每个角色在那个时刻所在的地方；循环做法保留永久解锁的内容。"
+  },
+  "roguelite-narrative-loop": {
+   "text": "死亡后跳回枢纽（循环做法）；枢纽里的对话由显著性根据到目前为止发生的事来挑选。"
+  },
+  "complete-graph": {
+   "text": "在每个段落里放上通往其他所有段落的链接；共享的页脚，或被包含进来的导航段落，可以省去重复输入。"
+  },
+  "maze": {
+   "text": "每个房间都是一个带出口的小枢纽；死胡同和回环只是通回去的出口。"
+  },
+  "tangle": {
+   "text": "提供几个难以区分的链接；随机场景做法可以有意让目的地无法预测。"
+  },
+  "neighborhood": {
+   "text": "把共享的导航放在一个段落里，并在每处都包含它（Harlowe (display:)、SugarCube <<include>>，或带 footer 标签的段落）。"
+  },
+  "lattice-grid": {
+   "text": "保存一个行变量和一个步数计数器；每个选择向前移动一步，并可能换到另一行。"
+  },
+  "combinatorial-shuffle": {
+   "text": "随机抽取片段，不重复：ink 用 {~} 打乱，或者保存一个列表，每个片段用过一次就移除。"
+  },
+  "combinatorial-matrix": {
+   "text": "把每一列中选出的一项存进各自的变量，然后在最后一个段落中把它们一起打印出来。"
+  },
+  "metroidbrainia": {
+   "text": "区域是枢纽，由循环后依然保留的知识标记把守，而不是由物品把守。"
+  },
+  "quality-based-narrative": {
+   "text": "每个故事片段都由属性把守，而这些属性由其他故事片段提高和降低；片段池显示哪些已经开放。"
+  },
+  "waypoint-narrative": {
+   "text": "这些工具都不会替你在话题之间寻路；话题枢纽加上显著性可以接近这种效果，而 SugarCube（JavaScript）或 Ren'Py（Python）可以运行真正的寻路。"
+  },
+  "goal-pathfinding-selection": {
+   "text": "在片段池中搜索能达成目标的序列需要自定义代码（SugarCube 的 JavaScript、Ren'Py 的 Python，或运行 ink 或 Yarn 的游戏引擎）；故事片段池和显著性做法是创作的一面。"
+  },
+  "weighted-deck": {
+   "text": "先建立开放的片段池，再从中随机挑选；在列表中重复某张卡片，可以增加它的权重。"
+  },
+  "random-selection-pool": {
+   "text": "把片段池筛选到开放的故事片段，然后随机挑一个，而不是显示菜单（Harlowe：(either: ...(open-storylets:))）。"
+  },
+  "drama-manager-beats": {
+   "text": "这里没有一个工具带戏剧管理器；可以用一个紧张度数值和显著性规则来近似，让规则优先选择与当前紧张度相符的节拍。"
+  },
+  "generative-planner": {
+   "text": "真正的规划需要这些语言之外的自定义代码；最接近的创作形式是带显著性规则的故事片段池。"
+  },
+  "emergent-simulation": {
+   "text": "这些工具都不会替你做模拟；每回合变化的数值加上一个行动枢纽是最接近的做法，而 Ren'Py 的 Python 可以承载真正的模拟。"
+  },
+  "ai-storyteller": {
+   "text": "说书人读取状态并触发事件：在计数时钟上，随机挑选一个条件与当前平静或紧张程度相符的事件。"
+  },
+  "parametrized-storylets": {
+   "text": "在播放一个故事片段之前，把一个角色或物品绑定到一个变量上，并在文本中打印出来；SugarCube 的对象、Ren'Py 的 Python 和 ink 的 LIST 最适合处理这种情况。"
+  },
+  "database-narrative": {
+   "text": "Twine 和 Ren'Py 可以用文本框接收读者输入的搜索词；把它们与片段名称进行匹配，并把匹配结果显示为链接。"
+  },
+  "deduction-ledger": {
+   "text": "每个正确的事实设置一个标记；统计正确事实的数量，只有在一整组都正确时才确认。"
+  },
+  "jigsaw-reconstruction": {
+   "text": "以打乱或随机的顺序，把片段作为线性段落呈现；重建发生在读者的脑子里。"
+  },
+  "any-order-collection-gate": {
+   "text": "每一块内容都在枢纽中设置自己的标记；最后的选项一次检查所有标记。"
+  },
+  "unverifiable-judgement": {
+   "text": "计数时钟限制在枢纽中调查的次数；指认是一个分支选择，故事从不确认它的结果。"
+  },
+  "time-block-braid": {
+   "text": "每个主角都有一个“已完成这个时间块”的标记；只有每个标记都设置之后，下一个时间块才会打开。"
+  },
+  "survivor-vector-braid": {
+   "text": "给每个主角一个存活标记；它为假之后就跳过他们的场景，让结局读取谁活了下来。"
+  },
+  "mirrorworld": {
+   "text": "把镜像的声音写成绕行，在主线的对应时刻调用。"
+  },
+  "token-net-sync-barriers": {
+   "text": "在一台共用设备上，当每个玩家的“已到达”标记都设置后，一个共同场景就会打开；真正的联网游玩需要你自己的服务器。"
+  },
+  "matchmaking-then-braid": {
+   "text": "早期的热座选择设定每个玩家的角色；之后的场景在各个角色轨道之间切换，并把它们汇合到一起。"
+  },
+  "parallel-split-cross-effects": {
+   "text": "玩家以热座方式在各自的轨道上轮流行动，一条轨道上的选择会设置一个标记，另一条轨道稍后读取它。"
+  },
+  "faust-tea-party": {
+   "text": "热座：邀请方提出邀请，被邀请方接受或拒绝；只有在接受时，双方的数值才会改变。"
+  },
+  "faust-ham-and-eggs": {
+   "text": "和浮士德茶会一样，但在提出邀请之前，先扣除邀请方的代价。"
+  },
+  "asymmetric-information": {
+   "text": "在一台设备上，只在每个玩家自己的回合、在一个“请回避”屏幕之后显示他的秘密；真正的不对称需要不同的设备和你自己的联网功能。"
+  },
+  "pass-the-pad": {
+   "text": "每个玩家拥有特定的角色；表示轮到谁的变量决定接下来播放哪条轨道。"
+  },
+  "choice-limited-hub": {
+   "text": "统计在枢纽中挑选的次数，达到上限时关闭枢纽。"
+  },
+  "ask-tell-topics": {
+   "text": "自由输入话题需要文本框（Twine、Ren'Py）或游戏引擎的输入（ink、Yarn）；用显著性和兜底内容，把输入的词对应到一个场景。"
+  },
+  "versu-social-practice": {
+   "text": "让角色按效用做选择需要自定义代码；每个角色各有数值，再加上显著性规则，是最接近的创作形式。"
+  },
+  "train-of-thought": {
+   "text": "每当学到什么，就设置一个“最近学到”的变量，让显著性优先选择与它相符的台词。"
+  },
+  "always-available-companion": {
+   "text": "在每个地方都提供一个常驻的“呼叫同伴”选项，它绕行到一段由显著性挑选的对话，然后返回。"
+  },
+  "walk-and-talk-interrupt": {
+   "text": "自由移动需要游戏引擎；在文本工具中，最接近的是一个可以回答、也可以忽略的限时选择。"
+  },
+  "cross-examination": {
+   "text": "证词是一个由陈述组成的枢纽；在正确的陈述上出示正确的证据标记，就能打开前进的路。"
+  },
+  "emotional-state-machine": {
+   "text": "把情绪保存在一个字符串变量中；选项由它把守，台词也按它挑选。"
+  },
+  "frame-reset-narrator": {
+   "text": "每个结局都跳回开头；一个循环计数器会保留下来，旁白的台词随它变化。"
+  },
+  "knowledge-gated-flowchart": {
+   "text": "用一个枢纽作为流程图；分支由在其他分支中学到的标记把守，这些标记在来回跳转时会保留下来。"
+  },
+  "meta-restart": {
+   "text": "修改游戏自身的文件超出了这些工具的能力（Ren'Py 的 Python 可以写文件）；跨周目的记忆会在各幕之间传递状态。"
+  },
+  "world-line-backtracking": {
+   "text": "跳回之前的某个点时，在未来设置的标记会保留下来，从而在过去打开新的路径。"
+  },
+  "island-ending": {
+   "text": "写一个没有任何链接指向的段落；Twine 仍然会发布它，读者只能在正常故事之外找到它。"
+  },
+  "peripheral-interactivity": {
+   "text": "让点击只改变装饰（一个循环切换的链接、一张图片），绝不改变接下来出现哪个段落。"
+  },
+  "navigational-feint": {
+   "text": "早早显示链接或地图，但把它变灰（ChoiceScript 的 *selectable_if、Ren'Py 的 config.menu_include_disabled），直到它的门槛打开。"
+  },
+  "missing-link": {
+   "text": "这是一种写作技巧，不是代码：有意打破一个已经建立的链接规律，或者故意漏掉一个链接。"
+  },
+  "montage": {
+   "text": "把几个段落并排包含进来，同时显示它们（Harlowe (display:)、SugarCube <<include>>）；ink、ChoiceScript 和 Yarn 只显示一条文本流。"
+  },
+  "holographic": {
+   "text": "在原处展开的文本：Harlowe 的 (link-reveal:) 或 (link-replace:)、SugarCube 的 <<linkreplace>>；在其他工具中，最接近的是来访变化做法。"
+  },
+  "constructive-hypertext": {
+   "text": "这些工具都不允许读者编辑结构；最接近的是一个文本框，读者的回答被保存下来，并通过你自己的服务器显示给之后的读者。"
+  },
+  "fractal-nested": {
+   "text": "一个大型“分支后重新汇合”结构中的每个节点，本身也是一个小的“分支后重新汇合”，只写一次，作为绕行来调用。"
+  },
+  "reactive-infinite-loop": {
+   "text": "Twine 的 (after:)/(live:) 或 <<timed>>/<<repeat>>，以及 Ren'Py 的计时器，可以在没有输入时改变文本；外部数据需要 JavaScript 或 Python。"
+  },
+  "questicle": {
+   "text": "一个进度数值把守着一连串故事片段：每个故事片段要求 progress = n，并把它设为 n + 1。"
+  },
+  "mark-of-cain": {
+   "text": "最后一个故事片段设置一个“已完成”标记，链条中的每个故事片段都会检查它，于是这条链就关闭了。"
+  },
+  "midnight-staircase": {
+   "text": "准备阶段的故事片段会提高一个隐藏数值；数值越高，最后的选择中显示的目标越好。"
+  },
+  "menace": {
+   "text": "当威胁值超过阈值时，绕行到一个可以降低它的恢复区域，然后返回。"
+  },
+  "wheel": {
+   "text": "每个回合，从开放的片段池中随机发几张卡片，而不是全部显示。"
+  },
+  "rhombus-aftermath": {
+   "text": "一段简短的线性内容，带一个不断减少的计数器，迫使故事走到悬念结尾。"
+  },
+  "fires-in-the-desert": {
+   "text": "各个片段是从枢纽进入的独立故事片段；片段之间的路程不写出来。"
+  },
+  "phasing": {
+   "text": "保存一个阶段变量；一个阶段中的每个故事片段都需要它，而这个阶段的最后一个故事片段会把它推进到下一阶段。"
+  },
+  "locking-unlocking": {
+   "text": "使用访问检查或标记：读了一个段落，就会打开另一个段落，并可能关闭第三个。"
+  },
+  "alternative-nodes": {
+   "text": "选择一个版本会设置一个标记，把其他版本隐藏起来。"
+  },
+  "flashback-uncommon-pattern": {
+   "text": "四个节点之间有锁定关系：每个节点的标记会打开或关闭其他节点；闪回本身是一个绕行。"
+  },
+  "conditional-link": {
+   "text": "一个链接，它的目标取决于状态：用 if/else（或显著性）决定它通往哪里。"
+  },
+  "nested-frame-tale": {
+   "text": "每个内层故事都是一个返回框架的绕行；在绕行中再放绕行，就得到故事中的故事。"
+  },
+  "argument-by-story": {
+   "text": "让角色用讲故事来回答，并提供几个故事供选择；每个故事都是一个绕行，讲完后回到争论中。"
+  },
+  "story-duel-countdown": {
+   "text": "用时钟数天数，把每个故事作为绕行来讲，并用一个数值记录哪一方占上风。"
+  },
+  "present-past-connection": {
+   "text": "先播放现在的场景，再绕行进入过去的故事，然后用一个标记解锁把两者联系起来的结尾场景。"
+  },
+  "link-and-shift-chain": {
+   "text": "这条规则是给作者的，不是给工具的：每个新段落都与前一个段落衔接，并离开再前面的那一个。"
+  },
+  "open-question-ending": {
+   "text": "以一个提出问题、却没有固定答案的段落结尾；如果你愿意，可以把答案作为选项提供，并用一个标记记录下来。"
+  },
+  "responder-line": {
+   "text": "每一句之后，提供一个简短的回应，读者必须选择它，才能听到下一句。"
+  },
+  "canon-preserving-side-story": {
+   "text": "分支进入一个支线故事，然后汇合回固定的主线事件；一个标记可以记住支线中发生了什么。"
+  },
+  "sponsor-chosen-episode": {
+   "text": "从一个菜单开始，让读者挑选要玩哪一集，结束后再回到菜单。"
+  },
+  "three-prompt-story": {
+   "text": "随机抽三个提示，然后从素材池中显示符合这些提示的场景。"
+  },
+  "paired-editions": {
+   "text": "开头设置的一个标记决定版本；不同的那个段落读取这个标记。如果是两个玩家，给每人一个版本，轮流进行。"
+  },
+  "two-reading-orders": {
+   "text": "在开头提供两种顺序；每个段落在两种顺序中都链接到各自的下一个段落，而第二种顺序以一个循环结束。"
+  },
+  "four-beat-turn": {
+   "text": "每个场景写成四个段落：开端、发展、从意想不到的方向出现的转折，以及把它们联系起来的结尾。"
+  },
+  "relay-story": {
+   "text": "每位作者只读过之前的内容，然后加上下一段；在工具中，新的贡献可以作为新场景加入素材池。"
+  },
+  "trait-save": {
+   "text": "在开头设置特质标记；在每个两难处境中，只有当对应的特质标记已设置时，才显示额外的出路，之后再汇合回故事。"
+  },
+  "lose-lose-dilemma": {
+   "text": "分支进入两种都有代价的结果，立即汇合，为结果设置一个标记，并在之后呼应它。"
+  }
+ }
+}
