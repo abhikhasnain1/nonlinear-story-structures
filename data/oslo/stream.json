@@ -1,1 +1,429 @@
-[]
+[
+ {
+  "date": "2026-12-08",
+  "type": "plan",
+  "text": "First session. The rotation starts with the reading list. Plan: read landmark sources in full, fix titles that carry research notes, check a sample of GDC Vault links, and add missing canon sources.",
+  "links": [],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Ashwell's Standard Patterns in Choice-Based Games in full. It names eight shapes, from time cave to loop and grow, and says they are not discrete categories: most works combine several.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "ashwell2015"
+   },
+   {
+    "kind": "pattern",
+    "id": "time-cave"
+   },
+   {
+    "kind": "pattern",
+    "id": "loop-and-grow"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "noticed",
+  "text": "Ashwell gives each shape its effect on the player and its cost to the writer, not only its diagram. For example, he calls the gauntlet perhaps the easiest shape to write.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "ashwell2015"
+   },
+   {
+    "kind": "pattern",
+    "id": "deadly-gauntlet"
+   },
+   {
+    "kind": "pattern",
+    "id": "friendly-gauntlet"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "question",
+  "text": "Ashwell treats spoke and hub as a variation of loop and grow. The guide has a separate hub-and-spoke card. Is the card's source and name history clear enough?",
+  "links": [
+   {
+    "kind": "source",
+    "id": "ashwell2015"
+   },
+   {
+    "kind": "pattern",
+    "id": "hub-and-spoke"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Bernstein's Patterns of Hypertext (1998) in full. His starting point: hypertext has structure, but the field lacked words for it. About fifteen of the guide's cards take their names from this paper.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "bernstein1998"
+   },
+   {
+    "kind": "pattern",
+    "id": "cycle"
+   },
+   {
+    "kind": "pattern",
+    "id": "navigational-feint"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "connected",
+  "text": "Bernstein's patterns describe paths of reading through a fixed text. Ashwell's describe story state in choice games. The guide puts both kinds side by side; a reader may not see the difference.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "bernstein1998"
+   },
+   {
+    "kind": "source",
+    "id": "ashwell2015"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "noticed",
+  "text": "Bernstein's Rashomon pattern is a split/join inside a cycle, and his overview and tour is a split/join where one path has more detail.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "bernstein1998"
+   },
+   {
+    "kind": "pattern",
+    "id": "rashomon"
+   },
+   {
+    "kind": "pattern",
+    "id": "split-join"
+   },
+   {
+    "kind": "pattern",
+    "id": "overview-and-tour"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Emily Short's Beyond Branching (2016) in full. Its central question is how a system chooses which piece of content comes next. Quality-based narrative is Failbetter's term; salience-based and waypoint narrative are her own.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "short2016"
+   },
+   {
+    "kind": "pattern",
+    "id": "quality-based-narrative"
+   },
+   {
+    "kind": "pattern",
+    "id": "salience-based"
+   },
+   {
+    "kind": "pattern",
+    "id": "waypoint-narrative"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Kreminski and Wardrip-Fruin's storylets map (ICIDS 2018) in full. It sorts storylet systems by four things: preconditions, repeatability, internal structure, and how the next storylet is chosen.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "kreminski2018"
+   },
+   {
+    "kind": "pattern",
+    "id": "parametrized-storylets"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "connected",
+  "text": "Several of the guide's storylet cards are the same unit with a different selection method: weighted deck (Reigns), salience (King of Chicago), pathfinding (StoryAssembler, Glass) and drama manager (Facade).",
+  "links": [
+   {
+    "kind": "source",
+    "id": "kreminski2018"
+   },
+   {
+    "kind": "pattern",
+    "id": "weighted-deck"
+   },
+   {
+    "kind": "pattern",
+    "id": "goal-pathfinding-selection"
+   },
+   {
+    "kind": "pattern",
+    "id": "drama-manager-beats"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Mateas's A Preliminary Poetics for Interactive Drama and Games in full. Agency, in his account, comes from a balance between what the player can do and what the plot makes worth doing.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "mateas-2001-preliminary-poetics"
+   },
+   {
+    "kind": "pattern",
+    "id": "drama-manager-beats"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "noticed",
+  "text": "The free copy of Mateas's essay on electronic book review is dated 2004 and titled A Preliminary Poetics. The first publication was in Digital Creativity in 2001. Both dates appear in the list.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "mateas-2001-preliminary-poetics"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "corrected",
+  "text": "The link for Frasca's Ludology Meets Narratology redirected through a closed blog host to a domain parking page. The record now points to an archived copy. The same was done for his Simulation versus Narrative.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "frasca-1999-ludology-meets-narratology"
+   },
+   {
+    "kind": "source",
+    "id": "frasca-2003-simulation-vs-narrative"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Frasca's Ludology Meets Narratology (1999) in full. Its key distinction: a game is a set of possibilities, and a narrative is one chain of events. A play session can produce narrative without the game being one.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "frasca-1999-ludology-meets-narratology"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "read",
+  "text": "Read Marie-Laure Ryan's Beyond Myth and Metaphor (Game Studies, 2001) in full. She argues that hypertext readers assemble one story like a jigsaw puzzle, rather than making a new story with each reading.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "ryan2001gs"
+   },
+   {
+    "kind": "pattern",
+    "id": "jigsaw-reconstruction"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "connected",
+  "text": "Ryan's split between exploratory choices (order of discovery) and ontological choices (what happens) could be a second axis for the guide's cards. The same diagram can mean either.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "ryan2001gs"
+   },
+   {
+    "kind": "source",
+    "id": "bernstein1998"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "corrected",
+  "text": "Four titles carried research notes in brackets. They now show the real titles, for example Hamlet on the Holodeck: The Future of Narrative in Cyberspace, which now links to the publisher's updated edition.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "murray1997"
+   },
+   {
+    "kind": "source",
+    "id": "ryan2001"
+   },
+   {
+    "kind": "source",
+    "id": "alexandrian2010"
+   },
+   {
+    "kind": "source",
+    "id": "leiden-wayang"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "noticed",
+  "text": "Ryan's own author note in Game Studies gives the full title of her 2001 book: Narrative as Virtual Reality: Immersion and Interactivity in Literature and Electronic Media.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "ryan2001"
+   },
+   {
+    "kind": "source",
+    "id": "ryan2001gs"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "saved",
+  "text": "Checked 15 GDC Vault links that were built from search results. All 15 loaded, and the page titles matched the records, for example Narrative Legos and the 80 Days post-mortem.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "levine2014"
+   },
+   {
+    "kind": "source",
+    "id": "inkle2015-80days-postmortem"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "saved",
+  "text": "Added Bolter and Grusin's Remediation (1999), a landmark that was missing. Confirmed through library catalogue records only.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "bolter-grusin-1999-remediation"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "saved",
+  "text": "Added Tynan Sylvester's Designing Games (2013) and two essays on stats in choice games, by Dan Fabulich and by Emily Short.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "sylvester-2013-designing-games"
+   },
+   {
+    "kind": "source",
+    "id": "fabulich-2011-seven-rules-stats"
+   },
+   {
+    "kind": "source",
+    "id": "short-2017-loose-tight-stats"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "saved",
+  "text": "Added Said Yaqtin's From Text to Hypertext (Casablanca, 2005), an early Arabic book on hypertext and interactive literature. It was listed as a gap.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "yaqtin-2005-text-to-hypertext"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "saved",
+  "text": "Added a Korean journal article (2020) that proposes a volume branch structure for interactive video stories. It is the first Korean source on branching structure outside visual novels in the list.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "kwon-2020-volume-branch"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "question",
+  "text": "Ashwell's A Bestiary of Player Agency is cited by others, but three searches found no copy. Does it exist under another title, or only as a talk?",
+  "links": [
+   {
+    "kind": "source",
+    "id": "ashwell2015"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "noticed",
+  "text": "Wardrip-Fruin's Expressive Processing was listed as a canon gap in the agenda, but it is already in the list (record wardripfruin2009). The gap list needs updating.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "wardripfruin2009"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "plan",
+  "text": "Next session moves to the patterns. Check each card's source attribution against the readings above, starting with Ashwell's and Bernstein's patterns.",
+  "links": [
+   {
+    "kind": "source",
+    "id": "ashwell2015"
+   },
+   {
+    "kind": "source",
+    "id": "bernstein1998"
+   }
+  ],
+  "confidence": "high"
+ }
+]
