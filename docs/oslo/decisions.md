@@ -89,3 +89,13 @@ delete or weaken an entry; if a later ruling changes an earlier one, add the new
     the book's content. Section 3.4.2, "Bestiary of Player Agency", is in Stacey Mason's 2021 dissertation
     *Responsiveness in Narrative Systems* (page 74), which cites Ashwell's own blog post of 22 September 2014. Oslo
     found and read that post in its second session; the question is closed.
+
+## Reading the whole list
+
+30. **The goal is to read every source on the reading list, and keep growing the field map from that reading.** The
+    owner asked Oslo to keep updating the field map and to read all the guide's sources. This takes many sessions, so
+    work through the list in order of value: landmark sources first, then key, then useful; free sources before
+    paywalled or print-only ones; and keep the balance between the canon and traditions outside Europe and North
+    America. Read each source in full before marking it `read`; a source that cannot be opened stays `exists` and goes
+    on the agenda with the reason. Keep a running count in the agenda of how many sources are read, by area and region,
+    so progress toward the whole list is visible. Every session updates the map from what it read. (2026-12-08)
