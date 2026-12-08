@@ -24,17 +24,60 @@ def load(rel):
         return json.load(f)
 
 
-def check_fieldmap(fm, ids):
-    """The field map: ideas in regions, and typed connections between ideas."""
+MAP_COLORS = {"--violet", "--aurora", "--sky", "--coral", "--sunlit", "--lilac", "--moss", "--k-community",
+              "--k-archive", "--k-tool", "--k-podcast", "--k-book"}
+IDEA_CONF = {None, "sure", "fairly-sure", "not-sure"}
+
+
+def check_fieldmap(fm, ids, depth):
+    """Oslo's field map: regions and kinds of connection Oslo defines, ideas built from close reading, and connections.
+
+    Every live idea must rest on at least one source Oslo has read in full (depth "read"). A connection must name the
+    sources it rests on, including one Oslo has read, or be marked not-sure.
+    """
     out = []
-    regions = {r["id"] for r in fm.get("regions", [])}
-    rels = {r["id"] for r in fm.get("relations", [])}
-    seen = set()
-    for i in fm.get("ideas", []):
+    def forbidden(where, *texts):
+        for text in texts:
+            if text and FORBIDDEN.search(text):
+                out.append(f"{where}: names something decisions.md keeps off the site")
+    def read(sid):
+        return depth.get(sid) == "read"
+    regions = set()
+    for r in fm.get("regions", []):
+        where = f"field map region {r.get('id')}"
+        if not re.fullmatch(r"[a-z0-9-]+", str(r.get("id", ""))) or r["id"] in regions or not r.get("name"):
+            out.append(f"{where}: needs a unique id and a name")
+        if r.get("color") is not None and r["color"] not in MAP_COLORS:
+            out.append(f"{where}: color must be one of {', '.join(sorted(MAP_COLORS))}")
+        regions.add(r.get("id"))
+        forbidden(where, r.get("name"), r.get("about"))
+    rels = set()
+    for r in fm.get("relations", []):
+        if not re.fullmatch(r"[a-z0-9-]+", str(r.get("id", ""))) or r["id"] in rels or not r.get("name"):
+            out.append(f"field map relation {r.get('id')}: needs a unique id and a name")
+        rels.add(r.get("id"))
+    all_ids, live = set(), set()
+    ideas = fm.get("ideas", [])
+    for i in ideas:
         where = f"field map idea {i.get('id')}"
-        if not re.fullmatch(r"[a-z0-9-]+", str(i.get("id", ""))) or i["id"] in seen:
+        if not re.fullmatch(r"[a-z0-9-]+", str(i.get("id", ""))) or i["id"] in all_ids:
             out.append(f"{where}: id missing, malformed or repeated")
-        seen.add(i.get("id"))
+        all_ids.add(i.get("id"))
+        if not i.get("retired"):
+            live.add(i.get("id"))
+    used_regions = set()
+    for i in ideas:
+        where = f"field map idea {i.get('id')}"
+        if not DATE.fullmatch(str(i.get("added", ""))):
+            out.append(f"{where}: needs added (YYYY-MM-DD)")
+        if i.get("revised") is not None and not DATE.fullmatch(str(i["revised"])):
+            out.append(f"{where}: revised must be YYYY-MM-DD")
+        if i.get("retired"):
+            rb = i.get("replacedBy")
+            if rb is not None and rb not in live:
+                out.append(f"{where}: replacedBy must be a live idea")
+            continue
+        used_regions.add(i.get("region"))
         if i.get("region") not in regions:
             out.append(f"{where}: unknown region {i.get('region')}")
         if not i.get("label") or len(i["label"]) > 48:
@@ -45,22 +88,22 @@ def check_fieldmap(fm, ids):
             out.append(f"{where}: open question longer than 300 characters")
         if i.get("year") is not None and not isinstance(i["year"], int):
             out.append(f"{where}: year must be a whole number")
-        if not DATE.fullmatch(str(i.get("added", ""))) or i.get("by") not in ("seed", "oslo"):
-            out.append(f"{where}: needs added (YYYY-MM-DD) and by (seed or oslo)")
-        if not i.get("sources") and not i.get("open"):
-            out.append(f"{where}: an idea with no source must say so in an open question")
+        if i.get("confidence") not in IDEA_CONF:
+            out.append(f"{where}: confidence must be sure, fairly-sure or not-sure")
+        if not any(read(x) for x in i.get("sources", [])):
+            out.append(f"{where}: must cite at least one source Oslo has read in full (depth read)")
         for field, kind in (("sources", "source"), ("patterns", "pattern"), ("glossary", "glossary"), ("works", "work"), ("traditions", "tradition")):
             for x in i.get(field, []):
                 if x not in ids[kind]:
                     out.append(f"{where}: unknown {kind} {x}")
-        for text in (i.get("label"), i.get("summary"), i.get("open")):
-            if text and FORBIDDEN.search(text):
-                out.append(f"{where}: names something decisions.md keeps off the site")
+        forbidden(where, i.get("label"), i.get("summary"), i.get("open"))
+    for r in regions - used_regions:
+        out.append(f"field map region {r}: has no ideas; remove it or give it some")
     pairs = set()
     for n, link in enumerate(fm.get("links", []), 1):
         where = f"field map connection {n} ({link.get('from')} -> {link.get('to')})"
-        if link.get("from") not in seen or link.get("to") not in seen:
-            out.append(f"{where}: both ends must be ideas on the map")
+        if link.get("from") not in live or link.get("to") not in live:
+            out.append(f"{where}: both ends must be live ideas on the map")
         if link.get("from") == link.get("to"):
             out.append(f"{where}: an idea cannot connect to itself")
         pair = frozenset((link.get("from"), link.get("to")))
@@ -71,12 +114,20 @@ def check_fieldmap(fm, ids):
             out.append(f"{where}: unknown relation {link.get('rel')}")
         if link.get("confidence") not in LINK_CONF:
             out.append(f"{where}: confidence must be sure, fairly-sure or not-sure")
-        if len(link.get("note") or "") > 300:
-            out.append(f"{where}: note longer than 300 characters")
-        if link.get("note") and FORBIDDEN.search(link["note"]):
-            out.append(f"{where}: names something decisions.md keeps off the site")
-        if not DATE.fullmatch(str(link.get("added", ""))) or link.get("by") not in ("seed", "oslo"):
-            out.append(f"{where}: needs added (YYYY-MM-DD) and by (seed or oslo)")
+        if not link.get("note") or len(link["note"]) > 300:
+            out.append(f"{where}: needs a note of at most 300 characters saying why")
+        for x in link.get("sources", []):
+            if x not in ids["source"]:
+                out.append(f"{where}: unknown source {x}")
+        if link.get("confidence") != "not-sure" and not any(read(x) for x in link.get("sources", [])):
+            out.append(f"{where}: name a source Oslo has read that makes this connection, or mark it not-sure")
+        if not DATE.fullmatch(str(link.get("added", ""))):
+            out.append(f"{where}: needs added (YYYY-MM-DD)")
+        forbidden(where, link.get("note"))
+    for n, c in enumerate(fm.get("changes", []), 1):
+        if not DATE.fullmatch(str(c.get("date", ""))) or not c.get("text") or len(c["text"]) > 300:
+            out.append(f"field map change {n}: needs a date and a text of at most 300 characters")
+        forbidden(f"field map change {n}", c.get("text"))
     return out
 
 
@@ -94,7 +145,8 @@ def main():
     ids["tradition"] = {x["id"] for x in trad.get("items", [])} | {x["id"] for x in trad.get("scenes", [])}
     fieldmap = load("data/fieldmap.json")
     ids["idea"] = {i["id"] for i in fieldmap.get("ideas", [])}
-    problems += check_fieldmap(fieldmap, ids)
+    depth = {x["id"]: x.get("depth") for x in load("data/reading.json")["sources"]}
+    problems += check_fieldmap(fieldmap, ids, depth)
     if not isinstance(stream, list):
         problems.append("stream.json must be a JSON array")
         stream = []

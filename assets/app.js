@@ -762,6 +762,21 @@
   const mapState = { off: new Set(), q: "", since: "", selected: null };
   let mapLayout = null;
   // Each region is a cell in a 3-column grid; inside it, ideas are packed in rows, earliest first.
+  // Oslo designs the regions and kinds of connection; the page lays out whatever it finds.
+  const MAP_COLORS = ["--violet", "--aurora", "--sky", "--coral", "--sunlit", "--lilac", "--moss", "--k-community", "--k-archive", "--k-tool", "--k-podcast", "--k-book"];
+  let mapNorm = null;
+  function normMap(raw) {
+    if (mapNorm && mapNorm.raw === raw) return mapNorm.M;
+    const live = (raw.ideas || []).filter(i => !i.retired);
+    const ids = new Set(live.map(i => i.id));
+    const regions = (raw.regions || []).filter(r => live.some(i => i.region === r.id))
+      .map((r, k) => ({ ...r, color: MAP_COLORS.includes(r.color) ? r.color : MAP_COLORS[k % MAP_COLORS.length], col: k % 3, row: Math.floor(k / 3) }));
+    const M = { ...raw, regions, ideas: live, links: (raw.links || []).filter(l => ids.has(l.from) && ids.has(l.to)),
+      relations: raw.relations || [], changes: raw.changes || [],
+      retired: Object.fromEntries((raw.ideas || []).filter(i => i.retired).map(i => [i.id, i.replacedBy || null])) };
+    mapNorm = { raw, M };
+    return M;
+  }
   function layoutMap(M, W) {
     const cols = W < 760 ? 1 : 3, gap = 12, pad = 14, head = 42, rowGap = 10, colGap = 10, line = 17;
     const cw = (W - gap * (cols + 1)) / cols;
@@ -810,27 +825,34 @@
     return [n.x + dx * s, n.y + dy * s];
   }
   function viewMap(openId) {
-    const M = S.fieldmap;
-    if (!M || !M.ideas) { $("#view").innerHTML = `<p class="empty">${t("This page is being written.")}</p>`; return; }
+    if (!S.fieldmap) { $("#view").innerHTML = `<p class="empty">${t("This page is being written.")}</p>`; return; }
+    const M = normMap(S.fieldmap);
+    if (openId && !M.ideas.some(i => i.id === openId) && M.retired[openId]) openId = M.retired[openId];
+    if (!M.ideas.length) {
+      $("#view").innerHTML = `<div class="page-head"><h1>${t("Field map")}</h1>
+        <p>${t("A map of the main ideas in the field and how they connect, drawn by Oslo, the research agent that maintains this guide. Oslo adds an idea only after reading closely a source it comes from, and it keeps rethinking the map as it reads.")}</p></div>
+        <section class="block"><p class="empty">${t("Oslo is drawing its first map. It will appear here after it has been reviewed.")}</p>
+        <p><a href="#/notebook">${t("Follow Oslo's reading in its notebook")}</a></p></section>`;
+      return;
+    }
     const R = (S.reading && S.reading.sources) || [];
     const src = id => R.find(r => r.id === id);
     const regOf = id => M.regions.find(r => r.id === id) || { name: id, color: "--fg" };
     const relName = id => t((M.relations.find(r => r.id === id) || { name: id }).name);
     const idea = id => M.ideas.find(i => i.id === id);
-    const isRead = i => (i.sources || []).some(s => (src(s) || {}).depth === "read");
     const dates = [...new Set([...M.ideas, ...M.links].map(x => x.added).filter(Boolean))].sort();
     const fmtDate = d => { try { return new Date(d + "T00:00:00").toLocaleDateString(S.lang === "zh-Hans" ? "zh-CN" : S.lang, { year: "numeric", month: "long", day: "numeric" }); } catch (e) { return d; } };
     const cited = new Set(M.ideas.flatMap(i => i.sources || []));
     let L = null;
     $("#view").innerHTML = `<div id="mappage">
       <div class="page-head"><h1>${t("Field map")}</h1>
-        <p>${t("The main ideas in the field and how they connect: where an idea came from, what it answers, and where the same idea appears in another tradition or under another name. Click an idea to see its sources and the patterns in this guide that use it. Oslo adds ideas and connections as it reads, so the map grows over time.")}</p>
-        <div class="stats"><span><b>${M.ideas.length}</b> ${t("ideas")}</span><span><b>${M.links.length}</b> ${t("connections")}</span><span><b>${cited.size}</b> ${t("sources cited")}</span><span><b>${M.ideas.filter(isRead).length}</b> ${t("ideas with a source Oslo has read")}</span></div></div>
+        <p>${t("The main ideas in the field and how they connect, drawn by Oslo, the research agent that maintains this guide. Oslo adds an idea only after reading closely a source it comes from, and it keeps rethinking the map as it reads: regions, ideas and connections all change as its understanding does. Click an idea to see its sources and the patterns in this guide that use it.")}</p>
+        <div class="stats"><span><b>${M.ideas.length}</b> ${t("ideas")}</span><span><b>${M.links.length}</b> ${t("connections")}</span><span><b>${cited.size}</b> ${t("sources cited")}</span><span><b>${[...cited].filter(id => (src(id) || {}).depth === "read").length}</b> ${t("sources read closely")}</span></div></div>
       <section class="block" style="border:0">
         <div class="row"><input type="search" id="mq" placeholder="${esc(t("Find an idea, a person or a word"))}" aria-label="${esc(t("Find an idea"))}">
           ${dates.length > 1 ? `<select id="msince"><option value="">${t("Mark nothing as new")}</option>${dates.slice(1).map(d => `<option value="${d}">${t("Mark what is new since {d}", { d: fmtDate(d) })}</option>`).join("")}</select>` : ""}</div>
         <div class="row" id="mregions" role="group" aria-label="${esc(t("Regions of the map"))}"></div>
-        <p class="map-legend muted"><span><i class="lg-dot on"></i>${t("Oslo has read a source for this idea")}</span><span><i class="lg-dot"></i>${t("not yet")}</span><span><i class="lg-box dashed"></i>${t("no source yet")}</span><span><i class="lg-line dashed"></i>${t("connection not yet confirmed by a source")}</span></p>
+        <p class="map-legend muted"><span><i class="lg-box dashed"></i>${t("an idea Oslo is not yet sure of")}</span><span><i class="lg-line dashed"></i>${t("a connection Oslo is not yet sure of")}</span></p>
       </section>
       <div class="imap-layout"><div class="imap-wrap" id="imapwrap"><div id="imap"></div></div><aside class="ipanel" id="ipanel" aria-live="polite"></aside></div>
       <section class="block section-gap"><h2>${t("Every idea, by region")}</h2><div class="idea-index" id="mindex"></div></section></div>`;
@@ -859,7 +881,7 @@
         return `<line class="${cls}" x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" marker-end="url(#${on ? "arr-on" : "arr"})"><title>${esc(a.i.label + " " + relName(l.rel) + " " + b.i.label)}</title></line>`;
       }).join("");
       const nodeSvg = L.nodes.filter(n => !mapState.off.has(n.i.region)).map(n => {
-        const col = `var(${n.reg.color})`, read = isRead(n.i), none = !(n.i.sources || []).length;
+        const col = `var(${n.reg.color})`, read = true, none = n.i.confidence === "not-sure";
         const cls = ["inode", n.i.id === sel ? "cur" : "", nb && !nb.has(n.i.id) ? "dim" : "", nb && nb.has(n.i.id) && n.i.id !== sel ? "near" : "", visible(n) ? "" : "faded", isNew(n.i) ? "new" : ""].join(" ");
         return `<g class="${cls}" data-idea="${esc(n.i.id)}" transform="translate(${(n.x - n.w / 2).toFixed(1)},${(n.y - n.h / 2).toFixed(1)})" tabindex="0" role="button" aria-label="${esc(n.i.label)}">
           <rect width="${n.w}" height="${n.h}" rx="4" fill="var(--card)" stroke="${col}" stroke-width="1.4" ${none ? 'stroke-dasharray="4 3"' : ""}/>
@@ -882,19 +904,20 @@
     function drawPanel() {
       const i = idea(mapState.selected);
       if (!i) {
-        const growth = dates.map(d => ({ d, ideas: M.ideas.filter(x => x.added === d).length, links: M.links.filter(x => x.added === d).length })).reverse();
+        const growth = [...new Set([...dates, ...M.changes.map(c => c.date)])].sort().reverse().map(d => ({ d, ideas: M.ideas.filter(x => x.added === d).length, links: M.links.filter(x => x.added === d).length, notes: M.changes.filter(c => c.date === d).map(c => c.text) }));
         const open = M.ideas.filter(x => x.open);
         $("#ipanel").innerHTML = `<h2>${t("How to read the map")}</h2>
           <p>${t("Each box is an idea. An arrow runs from an idea to the one it builds on, answers, includes, differs from or runs parallel to. Pick an idea to see its sources and connections.")}</p>
-          <h3>${t("How the map has grown")}</h3><ul class="growth">${growth.map(g => `<li><b>${esc(fmtDate(g.d))}</b> ${t("{a} ideas and {b} connections added", { a: g.ideas, b: g.links })}</li>`).join("")}</ul>
+          <h3>${t("How the map has grown")}</h3><ul class="growth">${growth.map(g => `<li><b>${esc(fmtDate(g.d))}</b> ${g.ideas || g.links ? t("{a} ideas and {b} connections added", { a: g.ideas, b: g.links }) : ""}${g.notes.map(n => `<br>${esc(n)}`).join("")}</li>`).join("")}</ul>
           ${open.length ? `<h3>${t("Open questions")}</h3><ul class="open-qs">${open.map(x => `<li>${ideaBtn(x.id)}: ${esc(x.open)}</li>`).join("")}</ul>` : ""}`;
         return;
       }
       const reg = regOf(i.region);
       const out = M.links.filter(l => l.from === i.id), inc = M.links.filter(l => l.to === i.id);
+      const basis = l => { const ss = (l.sources || []).map(src).filter(Boolean); return ss.length ? `<p class="muted small">${t("Based on")} ${ss.map(r => `<a href="#/reading/${esc(r.id)}">${esc(r.title)}</a>`).join("; ")}</p>` : ""; };
       const conn = [
-        ...out.map(l => `<li><span>${esc(relName(l.rel))} ${ideaBtn(l.to)}</span>${confLabelMap(l.confidence)}${l.note ? `<p class="muted">${esc(l.note)}</p>` : ""}</li>`),
-        ...inc.map(l => `<li><span>${ideaBtn(l.from)} ${esc(relName(l.rel))} ${t("this idea")}</span>${confLabelMap(l.confidence)}${l.note ? `<p class="muted">${esc(l.note)}</p>` : ""}</li>`)
+        ...out.map(l => `<li><span>${esc(relName(l.rel))} ${ideaBtn(l.to)}</span>${confLabelMap(l.confidence)}${l.note ? `<p class="muted">${esc(l.note)}</p>` : ""}${basis(l)}</li>`),
+        ...inc.map(l => `<li><span>${ideaBtn(l.from)} ${esc(relName(l.rel))} ${t("this idea")}</span>${confLabelMap(l.confidence)}${l.note ? `<p class="muted">${esc(l.note)}</p>` : ""}${basis(l)}</li>`)
       ];
       const tradAll = [...((S.traditions || {}).items || []), ...((S.traditions || {}).scenes || [])];
       const pills = [
@@ -905,12 +928,12 @@
       ];
       const srcs = (i.sources || []).map(src).filter(Boolean);
       $("#ipanel").innerHTML = `<p class="imeta"><span class="dot" style="background:var(${reg.color})"></span>${esc(t(reg.name))}${i.year ? " · " + esc(i.year) : ""}</p>
-        <h2>${esc(i.label)}</h2><p>${esc(i.summary)}</p>
+        <h2>${esc(i.label)}</h2>${confLabelMap(i.confidence)}<p>${esc(i.summary)}</p>
         ${i.open ? `<p class="open-q"><b>${t("Open question")}:</b> ${esc(i.open)}</p>` : ""}
         ${conn.length ? `<h3>${t("Connections")}</h3><ul class="iconn">${conn.join("")}</ul>` : ""}
         ${pills.length ? `<h3>${t("In this guide")}</h3><div class="pills">${pills.join("")}</div>` : ""}
         <h3>${t("Sources")}</h3>${srcs.length ? `<ul class="isrc">${srcs.map(r => `<li><a href="#/reading/${esc(r.id)}">${esc(r.title)}</a><span class="muted">${esc((r.authors || []).slice(0, 3).join(", "))}${r.year ? ", " + esc(r.year) : ""}</span>${r.depth === "read" ? `<span class="label">${t("Read by Oslo")}</span>` : ""}</li>`).join("")}</ul>` : `<p class="muted">${t("No source on the reading list yet.")}</p>`}
-        <p class="muted small">${i.by === "oslo" ? t("Added by Oslo on {d}.", { d: esc(fmtDate(i.added)) }) : t("On the map since it began, {d}.", { d: esc(fmtDate(i.added)) })}</p>
+        <p class="muted small">${t("Added on {d}.", { d: esc(fmtDate(i.added)) })}${i.revised ? " " + t("Last revised on {d}.", { d: esc(fmtDate(i.revised)) }) : ""}</p>
         <p><button type="button" class="btn small ghost" id="mclear">${t("Back to the whole map")}</button></p>`;
     }
     function drawIndex() {

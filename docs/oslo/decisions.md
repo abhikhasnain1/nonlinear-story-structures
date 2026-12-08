@@ -59,10 +59,12 @@ delete or weaken an entry; if a later ruling changes an earlier one, add the new
 
 ## The field map
 
-24. **The Field map is a map of ideas, and it grows every session.** The owner asked for an interactive map that
-    conceptually maps the field and keeps growing as Oslo works. The reading list's year-by-area chart maps sources;
-    the Field map (`data/fieldmap.json`, page `#/map`) maps ideas and how they connect. Connections that no source
-    makes are marked `not-sure`, never stated as fact. (2026-12-08)
+24. **The Field map is Oslo's own map of ideas, built through close reading.** The owner asked for an interactive map
+    that conceptually maps the field and keeps growing as Oslo works, and ruled that the map must be Oslo's: building
+    it through close reading is how a field expert comes to understand the field, and Oslo should use it as a working
+    tool. A first draft written without Oslo's reading was taken down for this reason. Oslo designs and rethinks the
+    regions, ideas and kinds of connection; every idea rests on a source Oslo has read in full; connections no source
+    makes are marked `not-sure`; ideas are retired with a pointer, never deleted. (2026-12-08)
 
 ## Rulings on Oslo's first session (questions in pull request 1)
 
