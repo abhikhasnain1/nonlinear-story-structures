@@ -7,7 +7,10 @@
   "traditions": "tradiciones",
   "languages": "idiomas",
   "Home": "Inicio",
-  "Field Guide": "Guía de campo"
+  "Field Guide": "Guía de campo",
+  "Pattern gallery": "Galería de patrones",
+  "Pause": "Pausar",
+  "Play": "Reanudar"
  },
  "home": {
   "hero": {
@@ -15,10 +18,6 @@
    "lead": "Las historias que se ramifican, se repiten, esperan al lector o le responden son antiguas. La gente las cuenta desde hace siglos en relatos marco, versos encadenados y actuaciones en las que el público elige. Hoy las cuenta en juegos, hipertexto y ficción interactiva. Esta guía reúne las formas que toman esas historias, explica cada una con palabras sencillas y muestra cuánto cuesta escribir cada una.",
    "cta": "Empieza aquí",
    "secondary": "Ver los patrones"
-  },
-  "origin": {
-   "title": "Tres ejemplos de la guía",
-   "text": "Estas son tres de las formas de esta guía. Cada ficha dibuja la forma, la explica con palabras sencillas, muestra cuánto cuesta escribirla y te deja jugar una historia breve con ella."
   },
   "why": {
    "title": "Por qué hace falta esta guía"

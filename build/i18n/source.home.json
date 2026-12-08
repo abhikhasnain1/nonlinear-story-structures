@@ -7,7 +7,10 @@
   "traditions": "traditions",
   "languages": "languages",
   "Home": "Home",
-  "Field Guide": "Field Guide"
+  "Field Guide": "Field Guide",
+  "Pattern gallery": "Pattern gallery",
+  "Pause": "Pause",
+  "Play": "Play"
  },
  "home": {
   "hero": {
@@ -15,10 +18,6 @@
    "lead": "Stories that branch, loop, wait for the reader or answer back are old. People have told them for centuries in frame tales, linked verse and performances where the audience chooses, and they tell them today in games, hypertext and interactive fiction. This guide gathers the shapes those stories take, explains each one in plain words, and shows what each one costs to write.",
    "cta": "Start here",
    "secondary": "Browse the patterns"
-  },
-  "origin": {
-   "title": "Three examples from the guide",
-   "text": "These are three of the shapes in this guide. Each card draws the shape, explains it in plain words, shows what it costs to write and lets you play a tiny story in it."
   },
   "why": {
    "title": "Why this guide is needed"

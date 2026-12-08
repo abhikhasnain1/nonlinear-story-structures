@@ -32,12 +32,12 @@ def write(path, obj):
 
 
 # Interface strings added with the home page; translated in the "home" part, not "core".
-HOME_UI = ["Light", "Dark", "Match device", "Colour theme", "traditions", "languages", "Home", "Field Guide"]
+HOME_UI = ["Light", "Dark", "Match device", "Colour theme", "traditions", "languages", "Home", "Field Guide", "Pattern gallery", "Pause", "Play"]
 
 
 def home_part():
     H = read(os.path.join(ROOT, "data", "home.json"), {})
-    out = {"hero": dict(H["hero"]), "origin": {"title": H["origin"]["title"], "text": H["origin"]["text"]}}
+    out = {"hero": dict(H["hero"])}
     for sec in ("why", "path", "what"):
         out[sec] = {"title": H[sec]["title"]}
     for it in H["why"]["items"]:

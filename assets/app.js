@@ -270,7 +270,16 @@
     if (!H) { viewCatalogue(); return; }
     const h = (sec, f, fb) => tc("home", sec, f, fb);
     const db = S.db;
-    const origin = (H.origin.patterns || []).map(pById).filter(Boolean);
+    // Gallery: two sourced patterns from every family, split across two rows that drift in opposite directions.
+    const picks = [];
+    db.families.forEach(f => {
+      const ps = db.patterns.filter(p => p.family === f.id);
+      const best = [...ps.filter(p => p.confidence === "sourced"), ...ps.filter(p => p.confidence !== "sourced")];
+      best.slice(0, 2).forEach(p => picks.push(p));
+    });
+    const half = Math.ceil(picks.length / 2);
+    const tile = (p, copy) => `<a class="gallery-card" href="#/pattern/${esc(p.id)}"${copy ? ' aria-hidden="true" tabindex="-1"' : ""}>${diagramSvg(p.diagram, patName(p))}<span>${esc(patName(p))}</span></a>`;
+    const row = (ps, reverse) => `<div class="gallery-row${reverse ? " reverse" : ""}">${ps.map(p => tile(p, false)).join("")}${ps.map(p => tile(p, true)).join("")}</div>`;
     const by = c => db.patterns.filter(p => p.confidence === c).length;
     $("#view").innerHTML = `
       <section class="home-hero">
@@ -279,9 +288,9 @@
         <div class="cta-row"><a class="btn big" href="#/start">${esc(h("hero", "cta", H.hero.cta))} →</a><a class="btn ghost big" href="#/patterns">${esc(h("hero", "secondary", H.hero.secondary))}</a></div>
         <div class="stats"><span><b>${db.patterns.length}</b> ${t("patterns")}</span><span><b>${db.families.length}</b> ${t("families")}</span><span><b>${((S.traditions || {}).items || []).length}</b> ${t("traditions")}</span><span><b>${(S.config.languages || []).length}</b> ${t("languages")}</span><span><b>${by("sourced")}</b> ${t("sourced")}</span></div>
       </section>
-      <section class="block home-origin">
-        <div class="prose"><h2>${esc(h("origin", "title", H.origin.title))}</h2><p>${esc(h("origin", "text", H.origin.text))}</p></div>
-        <div class="trio">${origin.map(p => `<a class="card" href="#/pattern/${esc(p.id)}">${diagramSvg(p.diagram, patName(p))}<h3>${esc(patName(p))}</h3><p class="sum">${esc(patPlain(p))}</p></a>`).join("")}</div>
+      <section class="gallery" id="gallery" aria-label="${esc(t("Pattern gallery"))}">
+        ${row(picks.slice(0, half), false)}${row(picks.slice(half), true)}
+        <button class="icon-btn gallery-pause" id="gallery-pause" type="button" aria-pressed="false" aria-label="${esc(t("Pause"))}" title="${esc(t("Pause"))}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
       </section>
       <section class="block"><h2>${esc(h("why", "title", H.why.title))}</h2>
         <div class="why-grid">${H.why.items.map(it => `<article class="panel"><h3>${esc(h("why-" + it.id, "title", it.title))}</h3><p>${esc(h("why-" + it.id, "text", it.text))}</p></article>`).join("")}</div></section>
@@ -293,6 +302,23 @@
         <div class="prose"><h2>${esc(h("honesty", "title", H.honesty.title))}</h2><p>${esc(h("honesty", "text", H.honesty.text))}</p></div></section>
       <section class="block home-help"><div class="prose"><h2>${esc(h("help", "title", H.help.title))}</h2><p>${esc(h("help", "text", H.help.text))}</p></div>
         <div class="cta-row"><a class="btn" href="#/start">${esc(h("hero", "cta", H.hero.cta))} →</a><a class="btn ghost" href="#/contribute">${esc(h("help", "cta", H.help.cta))}</a></div></section>`;
+  }
+
+  function wireGallery() {
+    const g = $("#gallery"), b = $("#gallery-pause");
+    if (!g || !b) return;
+    const PAUSE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
+    const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
+    const set = paused => {
+      g.classList.toggle("paused", paused);
+      b.setAttribute("aria-pressed", paused);
+      b.innerHTML = paused ? PLAY : PAUSE;
+      const label = paused ? t("Play") : t("Pause");
+      b.setAttribute("aria-label", label); b.title = label;
+      store.set("gallery-paused", paused ? "1" : "");
+    };
+    b.onclick = () => set(!g.classList.contains("paused"));
+    set(store.get("gallery-paused") === "1");
   }
 
   /* ---------- Start here ---------- */
@@ -623,7 +649,7 @@
     const titleBase = t("Field Guide to Nonlinear Story Structures");
     const keepCatalogue = (sec === "patterns" || sec === "pattern") && lastView === "catalogue" && $("#sheet");
     switch (sec) {
-      case undefined: viewHome(); setNav("home"); lastView = "home"; document.title = titleBase; window.scrollTo(0, 0); return;
+      case undefined: viewHome(); wireGallery(); setNav("home"); lastView = "home"; document.title = titleBase; window.scrollTo(0, 0); return;
       case "patterns": case "pattern":
         if (keepCatalogue) { if (a) renderSheet(a); else { $("#sheet").hidden = true; $("#layout").classList.remove("open"); renderList(); } }
         else { viewCatalogue(a); window.scrollTo(0, 0); }

@@ -5,15 +5,6 @@
     "cta": "Start here",
     "secondary": "Browse the patterns"
   },
-  "origin": {
-    "title": "Three examples from the guide",
-    "text": "These are three of the shapes in this guide. Each card draws the shape, explains it in plain words, shows what it costs to write and lets you play a tiny story in it.",
-    "patterns": [
-      "hub-and-spoke",
-      "ouroboros",
-      "complete-graph"
-    ]
-  },
   "why": {
     "title": "Why this guide is needed",
     "items": [

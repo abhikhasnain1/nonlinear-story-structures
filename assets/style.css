@@ -260,3 +260,24 @@ footer.site .wrap { display: grid; gap: 10px; }
 .letters a { font-family: var(--mono); font-size: 15px; padding: 4px 9px; border-radius: var(--r); color: var(--ink); }
 .letters a:hover { background: var(--paper); text-decoration: none; }
 .gloss article, .section-gap[id^="letter-"] { scroll-margin-top: calc(var(--topbar-h, 60px) + 16px); }
+
+/* Home: a slowly drifting gallery of patterns. Pauses on hover, keyboard focus or the pause button;
+   still and scrollable when the device asks for reduced motion. */
+.gallery { position: relative; display: grid; gap: 14px; padding-block: 36px 40px; overflow: hidden; border-bottom: 1px solid var(--line);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
+.gallery-row { display: flex; gap: 14px; width: max-content; animation: gallery-drift 150s linear infinite; }
+.gallery-row.reverse { animation-direction: reverse; animation-duration: 170s; }
+.gallery:hover .gallery-row, .gallery:focus-within .gallery-row, .gallery.paused .gallery-row { animation-play-state: paused; }
+@keyframes gallery-drift { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.gallery-card { flex: none; width: 230px; display: grid; gap: 8px; padding: 10px 10px 12px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); color: var(--ink); text-decoration: none; }
+.gallery-card:hover { border-color: var(--ink); text-decoration: none; }
+.gallery-card svg { width: 100%; height: auto; display: block; background: var(--paper); border-radius: 2px; }
+.gallery-card span { font-size: 15px; font-weight: 600; line-height: 1.3; }
+.gallery-pause { position: absolute; right: 8px; bottom: 6px; width: 30px; height: 28px; }
+.gallery-pause svg { width: 14px; height: 14px; }
+@media (prefers-reduced-motion: reduce) {
+  .gallery { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+  .gallery-row { animation: none; }
+  .gallery-row a[aria-hidden="true"] { display: none; }
+  .gallery-pause { display: none; }
+}
