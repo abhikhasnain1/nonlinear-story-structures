@@ -581,6 +581,7 @@
     $("#view").innerHTML = `
       <div class="page-head"><h1>${t("Reading list")}</h1>
         <p>${t("A map of the field: books, papers, talks, essays, documentation, archives and communities about nonlinear interactive storytelling. Each dot is a source, placed by area and year; its colour shows the kind of source, and bigger dots with a dark ring are landmarks of the field. Point at a dot to see what it is; click it to read more, or click an area to list its sources.")}</p>
+        <p><a href="#/map">${t("For the ideas behind these sources and how they connect, see the Field map.")}</a></p>
         <div class="stats" id="rstats"></div></div>
       <section class="block" style="border:0">
         <div class="row"><input type="search" id="rq" placeholder="${esc(t("Search titles, authors, topics"))}" aria-label="${esc(t("Search the reading list"))}">
@@ -756,6 +757,213 @@
     window.addEventListener("resize", () => { if (location.hash.startsWith("#/reading")) drawMap(R.filter(shown)); });
   }
 
+  /* ---------- Field map: the field's ideas and how they connect ---------- */
+  // Data: data/fieldmap.json (regions, relations, ideas, links). Oslo adds to it each session; build/oslo_check.py checks it.
+  const mapState = { off: new Set(), q: "", since: "", selected: null };
+  let mapLayout = null;
+  // Each region is a cell in a 3-column grid; inside it, ideas are packed in rows, earliest first.
+  // Oslo designs the regions and kinds of connection; the page lays out whatever it finds.
+  const MAP_COLORS = ["--violet", "--aurora", "--sky", "--coral", "--sunlit", "--lilac", "--moss", "--k-community", "--k-archive", "--k-tool", "--k-podcast", "--k-book"];
+  let mapNorm = null;
+  function normMap(raw) {
+    if (mapNorm && mapNorm.raw === raw) return mapNorm.M;
+    const live = (raw.ideas || []).filter(i => !i.retired);
+    const ids = new Set(live.map(i => i.id));
+    const regions = (raw.regions || []).filter(r => live.some(i => i.region === r.id))
+      .map((r, k) => ({ ...r, color: MAP_COLORS.includes(r.color) ? r.color : MAP_COLORS[k % MAP_COLORS.length], col: k % 3, row: Math.floor(k / 3) }));
+    const M = { ...raw, regions, ideas: live, links: (raw.links || []).filter(l => ids.has(l.from) && ids.has(l.to)),
+      relations: raw.relations || [], changes: raw.changes || [],
+      retired: Object.fromEntries((raw.ideas || []).filter(i => i.retired).map(i => [i.id, i.replacedBy || null])) };
+    mapNorm = { raw, M };
+    return M;
+  }
+  function layoutMap(M, W) {
+    const cols = W < 760 ? 1 : 3, gap = 12, pad = 14, head = 42, rowGap = 10, colGap = 10, line = 17;
+    const cw = (W - gap * (cols + 1)) / cols;
+    const ctx = document.createElement("canvas").getContext("2d");
+    ctx.font = "600 14px " + getComputedStyle(document.body).fontFamily;
+    const maxText = cw - pad * 2 - 34;
+    const wrap = txt => {
+      if (ctx.measureText(txt).width <= maxText) return [txt];
+      const words = txt.split(" "), lines = [""];
+      words.forEach(w => { const tryL = lines[lines.length - 1] ? lines[lines.length - 1] + " " + w : w; if (ctx.measureText(tryL).width <= maxText || !lines[lines.length - 1]) lines[lines.length - 1] = tryL; else lines.push(w); });
+      return lines;
+    };
+    const place = (r, k) => cols === 1 ? { col: 0, row: k } : { col: r.col, row: r.row };
+    const cells = M.regions.map((r, k) => {
+      const ideas = M.ideas.map((i, k) => ({ i, k })).filter(x => x.i.region === r.id).sort((a, b) => (a.i.year || 9999) - (b.i.year || 9999) || a.k - b.k).map(x => x.i);
+      const nodes = ideas.map(i => { const lines = wrap(i.label); return { i, reg: r, lines, w: Math.ceil(Math.max(...lines.map(l => ctx.measureText(l).width))) + 34, h: 12 + lines.length * line }; });
+      const rows = [];
+      nodes.forEach(n => { const row = rows[rows.length - 1]; if (row && row.w + colGap + n.w <= cw - pad * 2) { row.items.push(n); row.w += colGap + n.w; row.h = Math.max(row.h, n.h); } else rows.push({ items: [n], w: n.w, h: n.h }); });
+      return { r, ...place(r, k), nodes, rows, need: head + rows.reduce((s, row) => s + row.h + rowGap, 0) + pad };
+    });
+    let y = gap;
+    const all = [];
+    for (let row = 0; row * cols < cells.length; row++) {
+      const band = cells.filter(c => c.row === row);
+      const h = Math.max(cols === 1 ? 0 : 150, ...band.map(c => c.need));
+      band.forEach(c => {
+        Object.assign(c, { x: gap + c.col * (cw + gap), y, w: cw, h });
+        let ry = y + head;
+        c.rows.forEach(rw => {
+          let rx = c.x + (cw - rw.w) / 2;
+          rw.items.forEach(n => { n.x = rx + n.w / 2; n.y = ry + rw.h / 2; rx += n.w + colGap; all.push(n); });
+          ry += rw.h + rowGap;
+        });
+      });
+      y += h + gap;
+    }
+    const by = Object.fromEntries(all.map(n => [n.i.id, n]));
+    const edges = M.links.map(l => ({ l, a: by[l.from], b: by[l.to] })).filter(e => e.a && e.b);
+    return { W, H: y, cells, nodes: all, by, edges, line };
+  }
+  // Point where the segment from the centre of box n toward (tx, ty) leaves the box.
+  function boxExit(n, tx, ty, pad = 3) {
+    const dx = tx - n.x, dy = ty - n.y;
+    const sx = dx ? (n.w / 2 + pad) / Math.abs(dx) : Infinity, sy = dy ? (n.h / 2 + pad) / Math.abs(dy) : Infinity;
+    const s = Math.min(sx, sy, 1);
+    return [n.x + dx * s, n.y + dy * s];
+  }
+  function viewMap(openId) {
+    if (!S.fieldmap) { $("#view").innerHTML = `<p class="empty">${t("This page is being written.")}</p>`; return; }
+    const M = normMap(S.fieldmap);
+    if (openId && !M.ideas.some(i => i.id === openId) && M.retired[openId]) openId = M.retired[openId];
+    if (!M.ideas.length) {
+      $("#view").innerHTML = `<div class="page-head"><h1>${t("Field map")}</h1>
+        <p>${t("A map of the main ideas in the field and how they connect, drawn by Oslo, the research agent that maintains this guide. Oslo adds an idea only after reading closely a source it comes from, and it keeps rethinking the map as it reads.")}</p></div>
+        <section class="block"><p class="empty">${t("Oslo is drawing its first map. It will appear here after it has been reviewed.")}</p>
+        <p><a href="#/notebook">${t("Follow Oslo's reading in its notebook")}</a></p></section>`;
+      return;
+    }
+    const R = (S.reading && S.reading.sources) || [];
+    const src = id => R.find(r => r.id === id);
+    const regOf = id => M.regions.find(r => r.id === id) || { name: id, color: "--fg" };
+    const relName = id => t((M.relations.find(r => r.id === id) || { name: id }).name);
+    const idea = id => M.ideas.find(i => i.id === id);
+    const dates = [...new Set([...M.ideas, ...M.links].map(x => x.added).filter(Boolean))].sort();
+    const fmtDate = d => { try { return new Date(d + "T00:00:00").toLocaleDateString(S.lang === "zh-Hans" ? "zh-CN" : S.lang, { year: "numeric", month: "long", day: "numeric" }); } catch (e) { return d; } };
+    const cited = new Set(M.ideas.flatMap(i => i.sources || []));
+    let L = null;
+    $("#view").innerHTML = `<div id="mappage">
+      <div class="page-head"><h1>${t("Field map")}</h1>
+        <p>${t("The main ideas in the field and how they connect, drawn by Oslo, the research agent that maintains this guide. Oslo adds an idea only after reading closely a source it comes from, and it keeps rethinking the map as it reads: regions, ideas and connections all change as its understanding does. Click an idea to see its sources and the patterns in this guide that use it.")}</p>
+        <div class="stats"><span><b>${M.ideas.length}</b> ${t("ideas")}</span><span><b>${M.links.length}</b> ${t("connections")}</span><span><b>${cited.size}</b> ${t("sources cited")}</span><span><b>${[...cited].filter(id => (src(id) || {}).depth === "read").length}</b> ${t("sources read closely")}</span></div></div>
+      <section class="block" style="border:0">
+        <div class="row"><input type="search" id="mq" placeholder="${esc(t("Find an idea, a person or a word"))}" aria-label="${esc(t("Find an idea"))}">
+          ${dates.length > 1 ? `<select id="msince"><option value="">${t("Mark nothing as new")}</option>${dates.slice(1).map(d => `<option value="${d}">${t("Mark what is new since {d}", { d: fmtDate(d) })}</option>`).join("")}</select>` : ""}</div>
+        <div class="row" id="mregions" role="group" aria-label="${esc(t("Regions of the map"))}"></div>
+        <p class="map-legend muted"><span><i class="lg-box dashed"></i>${t("an idea Oslo is not yet sure of")}</span><span><i class="lg-line dashed"></i>${t("a connection Oslo is not yet sure of")}</span></p>
+      </section>
+      <div class="imap-layout"><div class="imap-wrap" id="imapwrap"><div id="imap"></div></div><aside class="ipanel" id="ipanel" aria-live="polite"></aside></div>
+      <section class="block section-gap"><h2>${t("Every idea, by region")}</h2><div class="idea-index" id="mindex"></div></section></div>`;
+    const near = id => {
+      const s = new Set([id]);
+      M.links.forEach(l => { if (l.from === id) s.add(l.to); if (l.to === id) s.add(l.from); });
+      return s;
+    };
+    function matches(i) {
+      if (!mapState.q) return true;
+      const hay = [i.label, i.summary, i.open, ...(i.sources || []).map(s => { const r = src(s); return r ? r.title + " " + (r.authors || []).join(" ") : ""; })].join(" ").toLowerCase();
+      return mapState.q.split(/\s+/).every(w => hay.includes(w));
+    }
+    function drawSvg() {
+      const cw = Math.floor($("#imapwrap").clientWidth - 2), W = cw < 760 ? Math.max(300, cw) : Math.max(900, cw);
+      if (!mapLayout || mapLayout.data !== M || mapLayout.W !== W) mapLayout = Object.assign(layoutMap(M, W), { data: M });
+      L = mapLayout;
+      const sel = mapState.selected, nb = sel ? near(sel) : null;
+      const visible = n => !mapState.off.has(n.i.region) && matches(n.i);
+      const isNew = x => mapState.since && x.added && x.added > mapState.since;
+      const edgeSvg = L.edges.map(({ l, a, b }) => {
+        if (mapState.off.has(a.i.region) || mapState.off.has(b.i.region)) return "";
+        const [x1, y1] = boxExit(a, b.x, b.y), [x2, y2] = boxExit(b, a.x, a.y, 6);
+        const on = sel && (l.from === sel || l.to === sel);
+        const cls = ["iedge", on ? "on" : "", sel && !on ? "dim" : "", l.confidence === "not-sure" ? "unsure" : "", isNew(l) ? "new" : ""].join(" ");
+        return `<line class="${cls}" x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" marker-end="url(#${on ? "arr-on" : "arr"})"><title>${esc(a.i.label + " " + relName(l.rel) + " " + b.i.label)}</title></line>`;
+      }).join("");
+      const nodeSvg = L.nodes.filter(n => !mapState.off.has(n.i.region)).map(n => {
+        const col = `var(${n.reg.color})`, read = true, none = n.i.confidence === "not-sure";
+        const cls = ["inode", n.i.id === sel ? "cur" : "", nb && !nb.has(n.i.id) ? "dim" : "", nb && nb.has(n.i.id) && n.i.id !== sel ? "near" : "", visible(n) ? "" : "faded", isNew(n.i) ? "new" : ""].join(" ");
+        return `<g class="${cls}" data-idea="${esc(n.i.id)}" transform="translate(${(n.x - n.w / 2).toFixed(1)},${(n.y - n.h / 2).toFixed(1)})" tabindex="0" role="button" aria-label="${esc(n.i.label)}">
+          <rect width="${n.w}" height="${n.h}" rx="4" fill="var(--card)" stroke="${col}" stroke-width="1.4" ${none ? 'stroke-dasharray="4 3"' : ""}/>
+          <circle cx="13" cy="${n.h / 2}" r="4" fill="${read ? col : "var(--card)"}" stroke="${col}" stroke-width="1.4"/>
+          <text x="23" y="${n.h / 2 - (n.lines.length - 1) * L.line / 2 + 5}" font-size="14" font-weight="600" fill="var(--ink)">${n.lines.map((ln, k) => `<tspan x="23" dy="${k ? L.line : 0}">${esc(ln)}</tspan>`).join("")}</text></g>`;
+      }).join("");
+      $("#imap").innerHTML = `<svg class="imap${sel ? " focus" : ""}" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}" height="${L.H}" role="img" aria-label="${esc(t("Field map"))}">
+        <defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="var(--line-strong)"/></marker>
+          <marker id="arr-on" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="var(--ink)"/></marker></defs>
+        ${L.cells.map(c => `<g class="icell${mapState.off.has(c.r.id) ? " off" : ""}"><rect x="${c.x}" y="${c.y}" width="${c.w}" height="${c.h}" rx="4" fill="var(--paper)" stroke="var(--line)"/>
+          <rect x="${c.x}" y="${c.y}" width="4" height="${c.h}" fill="var(${c.r.color})"/>
+          <text x="${c.x + 18}" y="${c.y + 26}" font-size="15" font-weight="700" fill="var(--ink)">${esc(t(c.r.name))}</text></g>`).join("")}
+        ${edgeSvg}${nodeSvg}</svg>`;
+    }
+    function drawRegions() {
+      $("#mregions").innerHTML = M.regions.map(r => `<button class="chip" data-region="${esc(r.id)}" aria-pressed="${!mapState.off.has(r.id)}"><span class="dot" style="background:var(${r.color})"></span>${esc(t(r.name))}<span class="n">${M.ideas.filter(i => i.region === r.id).length}</span></button>`).join("");
+    }
+    function ideaBtn(id) { const i = idea(id); return i ? `<button type="button" class="linklike" data-idea="${esc(id)}">${esc(i.label)}</button>` : esc(id); }
+    function confLabelMap(c) { return c === "not-sure" ? `<span class="label">${t("Not sure yet")}</span>` : c === "fairly-sure" ? `<span class="label">${t("Fairly sure")}</span>` : ""; }
+    function drawPanel() {
+      const i = idea(mapState.selected);
+      if (!i) {
+        const growth = [...new Set([...dates, ...M.changes.map(c => c.date)])].sort().reverse().map(d => ({ d, ideas: M.ideas.filter(x => x.added === d).length, links: M.links.filter(x => x.added === d).length, notes: M.changes.filter(c => c.date === d).map(c => c.text) }));
+        const open = M.ideas.filter(x => x.open);
+        $("#ipanel").innerHTML = `<h2>${t("How to read the map")}</h2>
+          <p>${t("Each box is an idea. An arrow runs from an idea to the one it builds on, answers, includes, differs from or runs parallel to. Pick an idea to see its sources and connections.")}</p>
+          <h3>${t("How the map has grown")}</h3><ul class="growth">${growth.map(g => `<li><b>${esc(fmtDate(g.d))}</b> ${g.ideas || g.links ? t("{a} ideas and {b} connections added", { a: g.ideas, b: g.links }) : ""}${g.notes.map(n => `<br>${esc(n)}`).join("")}</li>`).join("")}</ul>
+          ${open.length ? `<h3>${t("Open questions")}</h3><ul class="open-qs">${open.map(x => `<li>${ideaBtn(x.id)}: ${esc(x.open)}</li>`).join("")}</ul>` : ""}`;
+        return;
+      }
+      const reg = regOf(i.region);
+      const out = M.links.filter(l => l.from === i.id), inc = M.links.filter(l => l.to === i.id);
+      const basis = l => { const ss = (l.sources || []).map(src).filter(Boolean); return ss.length ? `<p class="muted small">${t("Based on")} ${ss.map(r => `<a href="#/reading/${esc(r.id)}">${esc(r.title)}</a>`).join("; ")}</p>` : ""; };
+      const conn = [
+        ...out.map(l => `<li><span>${esc(relName(l.rel))} ${ideaBtn(l.to)}</span>${confLabelMap(l.confidence)}${l.note ? `<p class="muted">${esc(l.note)}</p>` : ""}${basis(l)}</li>`),
+        ...inc.map(l => `<li><span>${ideaBtn(l.from)} ${esc(relName(l.rel))} ${t("this idea")}</span>${confLabelMap(l.confidence)}${l.note ? `<p class="muted">${esc(l.note)}</p>` : ""}${basis(l)}</li>`)
+      ];
+      const tradAll = [...((S.traditions || {}).items || []), ...((S.traditions || {}).scenes || [])];
+      const pills = [
+        ...(i.patterns || []).filter(pById).map(id => pill(`#/pattern/${id}`, patName(pById(id)))),
+        ...(i.glossary || []).filter(gById).map(id => pill(`#/glossary/${id}`, tc("glossary", id, "term", gById(id).term))),
+        ...(i.traditions || []).map(id => tradAll.find(x => x.id === id)).filter(Boolean).map(x => pill(`#/traditions/${x.id}`, x.name || x.language)),
+        ...(i.works || []).map(id => S.works.find(w => w.id === id)).filter(Boolean).map(w => pill(`#/works/${w.id}`, w.title))
+      ];
+      const srcs = (i.sources || []).map(src).filter(Boolean);
+      $("#ipanel").innerHTML = `<p class="imeta"><span class="dot" style="background:var(${reg.color})"></span>${esc(t(reg.name))}${i.year ? " · " + esc(i.year) : ""}</p>
+        <h2>${esc(i.label)}</h2>${confLabelMap(i.confidence)}<p>${esc(i.summary)}</p>
+        ${i.open ? `<p class="open-q"><b>${t("Open question")}:</b> ${esc(i.open)}</p>` : ""}
+        ${conn.length ? `<h3>${t("Connections")}</h3><ul class="iconn">${conn.join("")}</ul>` : ""}
+        ${pills.length ? `<h3>${t("In this guide")}</h3><div class="pills">${pills.join("")}</div>` : ""}
+        <h3>${t("Sources")}</h3>${srcs.length ? `<ul class="isrc">${srcs.map(r => `<li><a href="#/reading/${esc(r.id)}">${esc(r.title)}</a><span class="muted">${esc((r.authors || []).slice(0, 3).join(", "))}${r.year ? ", " + esc(r.year) : ""}</span>${r.depth === "read" ? `<span class="label">${t("Read by Oslo")}</span>` : ""}</li>`).join("")}</ul>` : `<p class="muted">${t("No source on the reading list yet.")}</p>`}
+        <p class="muted small">${t("Added on {d}.", { d: esc(fmtDate(i.added)) })}${i.revised ? " " + t("Last revised on {d}.", { d: esc(fmtDate(i.revised)) }) : ""}</p>
+        <p><button type="button" class="btn small ghost" id="mclear">${t("Back to the whole map")}</button></p>`;
+    }
+    function drawIndex() {
+      $("#mindex").innerHTML = M.regions.map(r => `<div><h3><span class="dot" style="background:var(${r.color})"></span>${esc(t(r.name))}</h3><ul>${M.ideas.filter(i => i.region === r.id).sort((a, b) => (a.year || 9999) - (b.year || 9999)).map(i => `<li>${ideaBtn(i.id)}${i.year ? ` <span class="muted">${esc(i.year)}</span>` : ""}</li>`).join("")}</ul></div>`).join("");
+    }
+    function select(id, scroll) {
+      mapState.selected = id && idea(id) ? id : null;
+      history.replaceState(null, "", mapState.selected ? "#/map/" + encodeURIComponent(mapState.selected) : "#/map");
+      drawSvg(); drawPanel();
+      const narrow = matchMedia("(max-width: 1100px)").matches;
+      if (narrow && mapState.selected) $("#ipanel").scrollIntoView({ block: "start", behavior: "smooth" });
+      else if (scroll) $("#imapwrap").scrollIntoView({ block: "start", behavior: "smooth" });
+    }
+    $("#mappage").addEventListener("click", e => {
+      if (e.target.closest("#mclear")) { select(null); return; }
+      const n = e.target.closest("[data-idea]");
+      if (n) { select(n.dataset.idea === mapState.selected && n.closest("#imap") ? null : n.dataset.idea, !!n.closest("#mindex")); return; }
+      const r = e.target.closest("[data-region]");
+      if (r) { const k = r.dataset.region; mapState.off.has(k) ? mapState.off.delete(k) : mapState.off.add(k); drawRegions(); drawSvg(); }
+    });
+    $("#imap").addEventListener("keydown", e => { const n = e.target.closest("[data-idea]"); if (n && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); select(n.dataset.idea); } });
+    $("#mq").addEventListener("input", e => { mapState.q = e.target.value.trim().toLowerCase(); drawSvg(); });
+    $("#mq").value = mapState.q;
+    if ($("#msince")) { $("#msince").value = mapState.since; $("#msince").onchange = e => { mapState.since = e.target.value; drawSvg(); }; }
+    mapState.selected = openId && idea(openId) ? openId : null;
+    drawRegions(); drawSvg(); drawPanel(); drawIndex();
+    let rt = 0;
+    window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { if (location.hash.startsWith("#/map") && $("#imap")) drawSvg(); }, 150); });
+  }
+
   /* ---------- Oslo's Notebook ---------- */
   const NOTE_TYPES = [["read", "Read"], ["noticed", "Noticed"], ["connected", "Connected"], ["corrected", "Corrected"], ["saved", "Saved"], ["question", "Question"], ["plan", "Plan"]];
   const noteFilter = new Set();
@@ -768,6 +976,7 @@
       if (l.kind === "glossary" && gById(l.id)) return [`#/glossary/${l.id}`, tc("glossary", l.id, "term", gById(l.id).term)];
       if (l.kind === "tradition") { const tr = [...((S.traditions || {}).items || []), ...((S.traditions || {}).scenes || [])].find(x => x.id === l.id); if (tr) return [`#/traditions/${l.id}`, tr.name || tr.language]; }
       if (l.kind === "source") { const r = ((S.reading || {}).sources || []).find(x => x.id === l.id); if (r) return [`#/reading/${l.id}`, r.title]; }
+      if (l.kind === "idea") { const i = ((S.fieldmap || {}).ideas || []).find(x => x.id === l.id); if (i) return [`#/map/${l.id}`, i.label]; }
       return null;
     };
     const fmtDate = d => { try { return new Date(d + "T00:00:00").toLocaleDateString(S.lang === "zh-Hans" ? "zh-CN" : S.lang, { year: "numeric", month: "long", day: "numeric" }); } catch (e) { return d; } };
@@ -888,6 +1097,7 @@
       case "glossary": viewGlossary(a); setNav("glossary"); break;
       case "reading": viewReading(a); setNav("reading"); break;
       case "notebook": viewNotebook(); setNav("notebook"); break;
+      case "map": viewMap(a); setNav("map"); break;
       case "compare": viewCompare(a, b); setNav("patterns"); break;
       case "contribute": viewContribute(); setNav("contribute"); break;
       case "about": viewAbout(); setNav("about"); break;
@@ -900,7 +1110,7 @@
   }
 
   /* ---------- shell ---------- */
-  const NAV = [["start", "#/start", "Start here"], ["patterns", "#/patterns", "Patterns"], ["choose", "#/choose", "Choose"], ["works", "#/works", "Real works"], ["build", "#/build", "Build it"], ["traditions", "#/traditions", "Traditions"], ["glossary", "#/glossary", "Glossary"], ["reading", "#/reading", "Reading"], ["notebook", "#/notebook", "Notebook"], ["contribute", "#/contribute", "Contribute"], ["about", "#/about", "About"]];
+  const NAV = [["start", "#/start", "Start here"], ["patterns", "#/patterns", "Patterns"], ["choose", "#/choose", "Choose"], ["works", "#/works", "Real works"], ["build", "#/build", "Build it"], ["traditions", "#/traditions", "Traditions"], ["glossary", "#/glossary", "Glossary"], ["reading", "#/reading", "Reading"], ["map", "#/map", "Field map"], ["notebook", "#/notebook", "Notebook"], ["contribute", "#/contribute", "Contribute"], ["about", "#/about", "About"]];
   function shell() {
     const langs = S.config.languages || [{ code: "en", name: "English" }];
     const L = langs.find(l => l.code === S.lang) || langs[0];
@@ -975,12 +1185,12 @@
   }
 
   async function boot() {
-    const [db, glossary, primer, works, recipes, reading, traditions, config, credits, home, readingTax, stream] = await Promise.all([
+    const [db, glossary, primer, works, recipes, reading, traditions, config, credits, home, readingTax, stream, fieldmap] = await Promise.all([
       getJSON("patterns.json", null), getJSON("data/glossary.json", []), getJSON("data/primer.json", null), getJSON("data/works.json", []),
-      getJSON("data/recipes.json", null), getJSON("data/reading.json", null), getJSON("data/traditions.json", null), getJSON("data/config.json", {}), getJSON("data/credits.json", []), getJSON("data/home.json", null), getJSON("data/reading_taxonomy.json", null), getJSON("data/oslo/stream.json", [])
+      getJSON("data/recipes.json", null), getJSON("data/reading.json", null), getJSON("data/traditions.json", null), getJSON("data/config.json", {}), getJSON("data/credits.json", []), getJSON("data/home.json", null), getJSON("data/reading_taxonomy.json", null), getJSON("data/oslo/stream.json", []), getJSON("data/fieldmap.json", null)
     ]);
     if (!db) { $("#view").innerHTML = `<p class="empty">The pattern database could not be loaded. Try reloading the page.</p>`; return; }
-    Object.assign(S, { db, glossary, primer, works, recipes, reading, traditions, config, credits, home, readingTax, stream });
+    Object.assign(S, { db, glossary, primer, works, recipes, reading, traditions, config, credits, home, readingTax, stream, fieldmap });
     S.termIndex = buildTermIndex();
     const saved = store.get("lang"), langs = (config.languages || []).map(l => l.code);
     const browser = (navigator.language || "en").toLowerCase();

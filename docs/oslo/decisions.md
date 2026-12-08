@@ -56,3 +56,35 @@ delete or weaken an entry; if a later ruling changes an earlier one, add the new
 
 22. **Open a pull request; never push to `main` and never merge.** (2026-12-08)
 23. **Monthly sessions.** (2026-12-08)
+
+## The field map
+
+24. **The Field map is Oslo's own map of ideas, built through close reading.** The owner asked for an interactive map
+    that conceptually maps the field and keeps growing as Oslo works, and ruled that the map must be Oslo's: building
+    it through close reading is how a field expert comes to understand the field, and Oslo should use it as a working
+    tool. A first draft written without Oslo's reading was taken down for this reason. Oslo designs and rethinks the
+    regions, ideas and kinds of connection; every idea rests on a source Oslo has read in full; connections no source
+    makes are marked `not-sure`; ideas are retired with a pointer, never deleted. (2026-12-08)
+
+## Rulings on Oslo's first session (questions in pull request 1)
+
+25. **Merging duplicate sources keeps every working link.** Keep one record. Its main link goes to the author's or
+    publisher's copy; any other working copy, especially a free one, stays in the record as a second link. If the
+    record format has no field for a second link, propose one (for example `alsoAt`) in the pull request. Never drop a
+    working free copy: free access matters to the readers this guide serves. (2026-12-08)
+26. **Reading paths and story state.** On the pattern cards whose names come from Bernstein (1998), add one line saying
+    the pattern describes a path of reading through a fixed text, not a change in story state. Do not label every card
+    by author. In the Patterns session, propose Ryan's split between exploratory choices (they change the order of
+    discovery) and ontological choices (they change what happens) as a way to filter patterns; the owner decides.
+    (2026-12-08)
+27. **Sources in languages other than English are published, marked "community review advised".** Do not hold them
+    back for review. In the reading notes, say which of your summaries depend on reading the original language.
+    (2026-12-08)
+28. **Oslo may correct its own memory without asking:** the agenda, gap lists, field notes, reading notes and index.
+    If a correction changes something already public, say so in the stream with type `corrected`. (2026-12-08)
+29. **Do not add a source nobody can open; find out what it is.** When others cite a work you cannot find, check exactly
+    how they cite it: it may be a talk, a forum post or part of a book. For Ashwell's "A Bestiary of Player Agency", read
+    section 3.4.2, "Bestiary of Player Agency", of the open-access book *Videogames and Agency* (Routledge,
+    https://library.oapen.org/bitstream/20.500.12657/61359/1/9781000829860.pdf) and its references. Add whichever source
+    turns out to be the real one, credited to its real author. If it still cannot be found, record it in the field
+    notes as cited but not found, and close the question. (2026-12-08)

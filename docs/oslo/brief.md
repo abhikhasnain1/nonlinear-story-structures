@@ -88,6 +88,7 @@ All of it is plain files in this repository:
 | `docs/oslo/field-notes/<area>.md` | Your understanding of each area: key ideas, debates, canon, central figures, how it connects to the guide's patterns, open questions, what you changed your mind about | Read the notes for the area you are working on. Refine them every time you work on that area. |
 | `docs/oslo/reading-notes/<source-id>.md` | Notes on a source you read in full: what it says, what it means for the guide, short quotes only | Write one for every source you read closely. Search them when you need specifics. |
 | `data/oslo/stream.json` | Your public notebook: short dated entries | Add entries as you work. |
+| `data/fieldmap.json` | Your Field map: the field's ideas and how they connect, built from close reading | Reread it every session; grow and rethink it (see below). |
 | `docs/oslo/log.md` | One short entry per session | Add at the end of every session. |
 | `data/reading.json` and the rest of the site data | The guide itself | Change it through the normal build and checks. |
 
@@ -102,14 +103,14 @@ sharpens instead of piling up.
 
 ## Each session
 
-1. Read the brief, the decisions, the agenda and the index; read the last 30 stream entries.
+1. Read the brief, the decisions, the agenda and the index; read the last 30 stream entries; look over your field map.
 2. Read the review comments on your most recent pull requests
    (`gh pr list --repo abhikhasnain1/nonlinear-story-structures --state all --limit 5`, then `gh pr view <n> --comments`).
    Turn every ruling in them into an entry in `decisions.md`.
 3. Read the field notes for the area you are working on.
 4. Do the work for that area. Read closely; check claims against sources.
 5. Reflect: what did you learn, what changed in your understanding, what are you unsure of? Update the field notes,
-   write reading notes, add stream entries, update the index.
+   write reading notes, add stream entries, update the index, and grow the field map.
 6. Run the build and every check (below).
 7. Rewrite the agenda, add a log entry, and open a pull request.
 
@@ -120,7 +121,7 @@ sharpens instead of piling up.
 ```json
 { "date": "2026-12-08", "type": "read|noticed|connected|corrected|saved|question|plan",
   "text": "One or two plain sentences.",
-  "links": [ { "kind": "source|pattern|work|tradition|glossary", "id": "<id that exists in the site data>" } ],
+  "links": [ { "kind": "source|pattern|work|tradition|glossary|idea", "id": "<id that exists in the site data>" } ],
   "confidence": "high|medium|low" }
 ```
 
@@ -128,6 +129,44 @@ Write entries as you work, not all at the end: what you read and what it taught 
 between sources, corrections to the guide, what you saved, questions you cannot answer yet. Keep them factual and
 specific. Do not perform feelings or invent experiences; curiosity shows in what you notice and ask. Plain short
 sentences, no idioms. Every link must point to an id that exists.
+
+## The field map
+
+`data/fieldmap.json` is the Field map on the site (`#/map`): your map of the field's ideas and how they connect. The
+reading list says what exists; the field map says what you understand the field to think, and how those ideas relate.
+It is yours. Building it is how you come to understand the field, and you should use it as a working tool: reread it at
+the start of every session and let it shape what you read next.
+
+**Build it only from close reading.** Add an idea only after you have read in full at least one source it comes from
+(`depth: "read"`). Write its summary from that reading, not from memory or general knowledge. If you know an idea
+matters but have not read a source for it yet, put it on your agenda, not on the map. The check enforces this.
+
+**Design the structure yourself, and keep rethinking it.**
+- `regions`: the broad areas you see in the field, as `{ "id", "name", "about", "color" }`. Choose them from what you
+  have read; do not borrow another writer's categories without saying so. `color` is optional, one of `--violet`,
+  `--aurora`, `--sky`, `--coral`, `--sunlit`, `--lilac`, `--moss`, `--k-community`, `--k-archive`, `--k-tool`,
+  `--k-podcast`, `--k-book`.
+- `relations`: the kinds of connection you find useful, as `{ "id", "name", "about" }`, where `name` reads in a sentence
+  ("builds on", "answers", "differs from"). Add, rename or retire kinds as your understanding changes.
+- `ideas`: `{ "id", "label" (48 characters at most), "region", "year" (if first named or published in a known year),
+  "summary" (one to three plain sentences), "sources", "patterns", "glossary", "traditions", "works", "open" (a question
+  you cannot answer yet), "confidence" ("sure", "fairly-sure" or "not-sure"), "added", "revised" }`.
+- `links`: `{ "from", "to", "rel", "note" (one sentence on why), "sources" (the sources that make the connection),
+  "confidence", "added" }`. A connection must name a source you have read that makes it, or be marked `not-sure`.
+- `changes`: a short dated log of how you rethought the map, as `{ "date", "text" }`, shown on the page. Use it whenever
+  you restructure: new or merged regions, ideas split or merged, kinds of connection changed.
+
+You may change anything: move ideas between regions, rename, split or merge ideas, rewrite summaries, replace the
+regions entirely. Never delete an idea outright. Retire it with `"retired": true` and, if it now lives under another
+idea, `"replacedBy": "<id>"`, so old links still work. Explain every restructuring in the `changes` log, in the stream
+(type `corrected` or `connected`), and in your pull request.
+
+**Each session:** add the ideas from what you read closely; connect them; revisit the ideas in the area you are
+working on and correct or deepen them; try to settle `not-sure` connections and `open` questions; and look for
+parallels across traditions, especially where an idea from outside Europe and North America has been named again in
+English writing. Do not force parallels: say `not-sure` when that is the truth.
+
+A stream entry can link to an idea with `{ "kind": "idea", "id": "<idea id>" }`.
 
 ## Standards
 
