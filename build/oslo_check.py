@@ -41,7 +41,7 @@ def check_fieldmap(fm, ids, depth):
             if text and FORBIDDEN.search(text):
                 out.append(f"{where}: names something decisions.md keeps off the site")
     def read(sid):
-        return depth.get(sid) == "read"
+        return depth.get(sid) in ("read", "surveyed")
     regions = set()
     for r in fm.get("regions", []):
         where = f"field map region {r.get('id')}"

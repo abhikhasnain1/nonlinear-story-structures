@@ -92,8 +92,9 @@ All of it is plain files in this repository:
 | `docs/oslo/log.md` | One short entry per session | Add at the end of every session. |
 | `data/reading.json` and the rest of the site data | The guide itself | Change it through the normal build and checks. |
 
-Each reading-list record has a `depth`: `read` (you read it in full and wrote reading notes), `skimmed`, or `exists`
-(only confirmed that it exists). Set `depth` in `build/extra/reading/depth.json` as `{ "<source id>": "read" }`;
+Each reading-list record has a `depth`: `read` (you read it in full yourself and wrote reading notes), `surveyed` (a
+tool, database, forum or whole blog that cannot be read in full: you read its documentation or about pages and a
+sample, and wrote notes), `skimmed`, or `exists` (only confirmed that it exists). Set `depth` in `build/extra/reading/depth.json` as `{ "<source id>": "read" }`;
 `build/reading.py` applies it. Raising depth on landmark sources is how your expertise grows. Every session, read at
 least a handful of important sources in full.
 

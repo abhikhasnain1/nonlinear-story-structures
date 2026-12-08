@@ -103,11 +103,12 @@ def main():
     if missing:
         problems.append(f"sources cited by patterns but missing from the reading list: {missing}")
 
-    # how deeply Oslo has read each source: read (in full, with reading notes), skimmed, or exists (confirmed only)
+    # how deeply Oslo has read each source: read (in full, with reading notes), surveyed (a tool, database, forum or
+    # whole blog that cannot be read in full: its documentation or about pages plus a sample), skimmed, or exists
     depth = load(os.path.join(SRC, "depth.json"), {})
     for r in out:
         r["depth"] = depth.get(r["id"], r.get("depth") or "exists")
-        if r["depth"] not in ("read", "skimmed", "exists"):
+        if r["depth"] not in ("read", "surveyed", "skimmed", "exists"):
             problems.append(f"{r['id']}: depth {r['depth']}")
     for k in depth:
         if k not in ids:
